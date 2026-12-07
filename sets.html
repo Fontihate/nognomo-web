@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NO GNOMO · Todos los sets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:#121212;color:#ddd;font:15px/1.5 'Open Sans',sans-serif}
+main,header div{max-width:1100px;margin:auto;padding:16px}
+header{background:#1b1b1b;border-bottom:1px solid #333}
+h1{font-family:Cinzel,serif;color:#ffd100;margin:8px 0}
+a{color:#ffd100}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+input,select{background:#1f1f1f;color:#eee;border:1px solid #444;border-radius:6px;padding:8px 10px;font:inherit}
+input{flex:1;min-width:200px}
+details{background:#1b1b1b;border:1px solid #333;border-left:4px solid var(--c,#777);border-radius:6px;margin:8px 0}
+summary{cursor:pointer;padding:10px 14px}
+summary b{color:var(--c,#ddd);font-size:17px}
+small{color:#aaa;white-space:nowrap}
+.in{padding:0 14px 14px;overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+td{border-top:1px solid #2c2c2c;padding:5px 8px 5px 0;vertical-align:top}
+td:first-child{color:#aaa;width:90px;white-space:nowrap}
+</style></head><body>
+<header><div><a href="./">← NO GNOMO</a></div></header>
+<main><h1>Todos los sets</h1>
+<p>Sets que los jugadores han subido con el bot de Discord. Se actualiza solo.</p>
+<div class="bar"><input id="q" type="search" placeholder="Buscar personaje, spec, etiqueta o ítem…" aria-label="Buscar">
+<select id="cls" aria-label="Clase"><option value="">Todas las clases</option></select></div>
+<p><small id="count" role="status">Cargando…</small></p><div id="list"></div></main>
+<script>const whTooltips={colorLinks:true,iconizeLinks:true,renameLinks:false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" async></script>
+<script>
+const CL={druid:['Druid','#FF7C0A'],hunter:['Hunter','#AAD372'],mage:['Mage','#3FC7EB'],paladin:['Paladin','#F48CBA'],
+priest:['Priest','#FFFFFF'],rogue:['Rogue','#FFF468'],shaman:['Shaman','#0070DD'],warlock:['Warlock','#8788EE'],warrior:['Warrior','#C69B6D']};
+const SLOTS=['Head','Neck','Shoulders','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Ring 1','Ring 2','Trinket 1','Trinket 2','Main Hand','Off Hand','Ranged'];
+const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id);
+// Los textos los escriben los jugadores: siempre con textContent, nunca como HTML
+function el(tag,text,...kids){const e=document.createElement(tag);if(text)e.textContent=text;e.append(...kids);return e}
+function link(href,text){const a=el('a',text);if(/^https?:\/\//.test(href))a.href=href;a.target='_blank';a.rel='noopener';return a}
+function body(s){const d=el('div');d.className='in';const p=el('p','',link(s.url,'Set original'));
+if(s.wowhead)p.append(' · ',link(s.wowhead,'Ver en Wowhead'));d.append(p);
+const rows=SLOTS.filter(n=>s.slots[n]);if(!rows.length){d.append(el('p','El bot no puede leer los ítems de este enlace.'));return d}
+d.append(el('table','',...rows.map(n=>{const x=s.slots[n],e=el('td');
+if(x.enchant){const m=/^spell:(\d+)$/.exec(x.enchant_id);e.append(m?link(BASE+'spell='+m[1],x.enchant):x.enchant)}
+return el('tr','',el('td',n),el('td','',link(BASE+'item='+x.id,x.name)),e)})));return d}
+function card(s){const d=el('details'),c=CL[s.class];if(c)d.style.setProperty('--c',c[1]);
+d.append(el('summary','',el('b',s.character),' · '+s.spec+(s.tag?' · '+s.tag:'')+' ',el('small',s.updated.slice(0,10))));
+d.addEventListener('toggle',()=>{if(d.open&&d.children.length===1){d.append(body(s));window.$WowheadPower?.refreshLinks?.()}});return d}
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(({sets})=>{
+for(const k of Object.keys(CL))if(sets.some(s=>s.class===k)){const o=el('option',CL[k][0]);o.value=k;$('cls').append(o)}
+const draw=()=>{const q=$('q').value.trim().toLowerCase(),c=$('cls').value;
+const l=sets.filter(s=>(!c||s.class===c)&&(!q||[s.character,s.spec,s.tag,...Object.values(s.slots).map(x=>x.name)].join('\n').toLowerCase().includes(q)));
+$('list').replaceChildren(...l.map(card));$('count').textContent=l.length+(l.length===1?' set':' sets')};
+$('q').oninput=$('cls').onchange=draw;draw()}).catch(()=>{$('count').textContent='No se han podido cargar los sets.'});
+</script></body></html>
