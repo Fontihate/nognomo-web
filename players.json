@@ -227,6 +227,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcAAAAAQAB1LbBCy5h8AosBAD4vJrBF48HZ8AqFSAG4vJqBH4vJs8AqFSBI4vJv8AqFSBJ41xT8AhvwBK0PH8AqFUAL46P2AMz51ANzJwAO46QWAP0OOBQ0OR8AhfcASzJS"
   },
   {
+   "id": 40,
+   "character": "Bily Dákid",
+   "spec": "Priest Holy",
+   "tag": "Release",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO",
+   "updated": "2026-12-07T11:02:28+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 226947,
+     "name": "Virtuous Crown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 18723,
+     "name": "Animated Chain Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 14139,
+     "name": "Mooncloth Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226945,
+     "name": "Virtuous Robe",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272394,
+     "name": "Penitent's Cinch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226946,
+     "name": "Virtuous Skirt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226952,
+     "name": "Virtuous Sandals",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226949,
+     "name": "Virtuous Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226950,
+     "name": "Virtuous Mitts",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 22334,
+     "name": "Band of Mending",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 18469,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 22254,
+     "name": "Wand of Eternal Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": true,
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO"
+  },
+  {
    "id": 5,
    "character": "Bladorz Almighty",
    "spec": "Paladin Retribution",
@@ -1361,6 +1477,354 @@
    "slots": {}
   },
   {
+   "id": 43,
+   "character": "Emsis Main",
+   "spec": "Shaman Restoration",
+   "tag": "Release",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjAF4vKoAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA",
+   "updated": "2026-12-07T11:02:28+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 227013,
+     "name": "Crown of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 13141,
+     "name": "Tooth of Gnarr",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 227011,
+     "name": "Mantle of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 227016,
+     "name": "Tunic of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 227010,
+     "name": "Sash of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 227012,
+     "name": "Leggings of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 227015,
+     "name": "Greaves of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 13969,
+     "name": "Loomguard Armbraces",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 227014,
+     "name": "Grasp of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 22334,
+     "name": "Band of Mending",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 18471,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 17718,
+     "name": "Gizlock's Hypertech Buckler",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 23200,
+     "name": "Totem of Sustaining",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": true,
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjAF4vKoAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA"
+  },
+  {
+   "id": 41,
+   "character": "Falete Mandokiriano",
+   "spec": "Druid Restoration",
+   "tag": "Release",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAFzACAG46PuAH4vHDAI4vG9AJ4vG-AK4vHAAL46P3AM1MeANy95AO46QXAP0QuAQzAQARzmdAS46QN",
+   "updated": "2026-12-07T11:02:28+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 252561,
+     "name": "Living Crown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 18723,
+     "name": "Animated Chain Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226785,
+     "name": "Feralheart Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13346,
+     "name": "Robes of the Exalted",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272398,
+     "name": "Caretaker's Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226787,
+     "name": "Feralheart Pants",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226781,
+     "name": "Feralheart Sandals",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226782,
+     "name": "Feralheart Bindings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226784,
+     "name": "Feralheart Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22334,
+     "name": "Band of Mending",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13209,
+     "name": "Seal of the Dawn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272429,
+     "name": "Idol of Synthesis",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": true,
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAFzACAG46PuAH4vHDAI4vG9AJ4vG-AK4vHAAL46P3AM1MeANy95AO46QXAP0QuAQzAQARzmdAS46QN"
+  },
+  {
+   "id": 45,
+   "character": "Fu Ladin",
+   "spec": "Paladin Holy",
+   "tag": "Release",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A5AhiJEwXiJ4gKgCGvgakgdARAB41ZxAC0NtAD1K6AF48G7AG0O3AH41YmAI46e1AJzJxAK46ezALzqaAM1MeAN46QXAO0QIAP0QuAQ1MLAR0dQAS46QU",
+   "updated": "2026-12-07T11:02:28+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 252561,
+     "name": "Living Crown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 18317,
+     "name": "Tempest Talisman",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 22234,
+     "name": "Mantle of Lost Hope",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280027,
+     "name": "Crownroar Chestplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 18391,
+     "name": "Eyestalk Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 273365,
+     "name": "Premier Luminous Sabatons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 13969,
+     "name": "Loomguard Armbraces",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 273363,
+     "name": "Premier Luminous Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22334,
+     "name": "Band of Mending",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 18472,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 22315,
+     "name": "Hammer of Revitalization",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 19312,
+     "name": "Lei of the Lifegiver",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272436,
+     "name": "Libram of Economy",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": true,
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB41ZxAC0NtAD1K6AF48G7AG0O3AH41YmAI46e1AJzJxAK46ezALzqaAM1MeAN46QXAO0QIAP0QuAQ1MLAR0dQAS46QU"
+  },
+  {
    "id": 31,
    "character": "Grem Hunt",
    "spec": "Hunter Marksmanship",
@@ -1915,6 +2379,122 @@
    "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB1LbAC1NjADzSqAFzMoAG4vJWAHy9SAIzUHAJ4vJRAK4vJSAL46P2AMyzhANzJwAO46QWAP46P7AQzJsAR0NsAS0OC"
+  },
+  {
+   "id": 42,
+   "character": "Nardur Picual",
+   "spec": "Druid Restoration",
+   "tag": "Release",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAF4vG_AGzS5AH4vHDAI4vG9AJ4vG-AK4vHAAL1MeAM46P3AN0c4AO46QXAP0QuAQzAQAR0dQAS46QN",
+   "updated": "2026-12-07T11:02:28+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 252561,
+     "name": "Living Crown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 18723,
+     "name": "Animated Chain Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226785,
+     "name": "Feralheart Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226783,
+     "name": "Feralheart Embrace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 14553,
+     "name": "Sash of Mercy",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226787,
+     "name": "Feralheart Pants",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226781,
+     "name": "Feralheart Sandals",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226782,
+     "name": "Feralheart Bindings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226784,
+     "name": "Feralheart Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 22334,
+     "name": "Band of Mending",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 19312,
+     "name": "Lei of the Lifegiver",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272429,
+     "name": "Idol of Synthesis",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": true,
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAF4vG_AGzS5AH4vHDAI4vG9AJ4vG-AK4vHAAL1MeAM46P3AN0c4AO46QXAP0QuAQzAQAR0dQAS46QN"
   },
   {
    "id": 29,
@@ -3615,6 +4195,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vG6BF48HZ8AqFSAG4vG0BH4vG78AqFSBI4vG28AqFSBJ4vG38AhvwBK4vG58AgCaAL46P2AM1MjAN45txAOzJwAP46P7BQ1Mf8AhfcAS46QO"
   },
   {
+   "id": 44,
+   "character": "Yy Kk",
+   "spec": "Druid Restoration",
+   "tag": "Release",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQCgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLAK46QwAL1MjAMzqaAN46QXAO0c4AP0QuBQ0FU8AonVAR0dQAS46QN",
+   "updated": "2026-12-07T11:02:28+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 252561,
+     "name": "Living Crown",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 17707,
+     "name": "Gemshard Heart",
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
+    },
+    "Shoulders": {
+     "id": 272642,
+     "name": "Premier Kodohide Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 940,
+     "name": "Robes of Insight",
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
+    },
+    "Waist": {
+     "id": 273420,
+     "name": "Premier Legionnaire's Kodohide Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 226774,
+     "name": "Feralheart Galoshes",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 273417,
+     "name": "Premier Legionnaire's Kodohide Bracers",
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
+    },
+    "Hands": {
+     "id": 272464,
+     "name": "Premier Kodohide Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 17780,
+     "name": "Blade of Eternal Darkness",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 19312,
+     "name": "Lei of the Lifegiver",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272429,
+     "name": "Idol of Synthesis",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": true,
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLAK46QwAL1MjAMzqaAN46QXAO0c4AP0QuBQ0FU8AonVAR0dQAS46QN"
+  },
+  {
    "id": 15,
    "character": "Zeon Zz",
    "spec": "Rogue Combat",
@@ -4264,6 +4960,30 @@
   }
  ],
  "items": {
+  "940": {
+   "n": "Robes of Insight",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    33,
+    24,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 47,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
   "11928": {
    "n": "Thaurissan's Royal Scepter",
    "q": 3,
@@ -4283,6 +5003,78 @@
    "rl": 0,
    "b": "",
    "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "13141": {
+   "n": "Tooth of Gnarr",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    15,
+    11,
+    0,
+    3,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "13209": {
+   "n": "Seal of the Dawn",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "13346": {
+   "n": "Robes of the Exalted",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    40,
+    8,
+    25,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
    "u": 0,
    "dps": 0,
    "set": "",
@@ -4360,6 +5152,78 @@
    "set": "",
    "ic": -1
   },
+  "14139": {
+   "n": "Mooncloth Shoulders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    37,
+    0,
+    11,
+    0,
+    0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "14553": {
+   "n": "Sash of Mercy",
+   "q": 4,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    53,
+    0,
+    12,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "15805": {
+   "n": "Penelope's Rose",
+   "q": 3,
+   "sl": "Held In Off-hand",
+   "sub": "",
+   "v": [
+    22,
+    11,
+    10,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
   "16058": {
    "n": "Fordring's Seal",
    "q": 3,
@@ -4384,7 +5248,175 @@
    "set": "",
    "ic": -1
   },
+  "17707": {
+   "n": "Gemshard Heart",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    15,
+    9,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 54,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "17718": {
+   "n": "Gizlock's Hypertech Buckler",
+   "q": 3,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    13,
+    10,
+    0,
+    4,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 53,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "17780": {
+   "n": "Blade of Eternal Darkness",
+   "q": 4,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    62,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 54,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "18317": {
+   "n": "Tempest Talisman",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    7,
+    6,
+    6,
+    0,
+    1.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 58,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "18391": {
+   "n": "Eyestalk Cord",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    31,
+    18,
+    0,
+    0,
+    0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
   "18469": {
+   "n": "Royal Seal of Eldre'Thalas",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    22,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "18471": {
+   "n": "Royal Seal of Eldre'Thalas",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "18472": {
    "n": "Royal Seal of Eldre'Thalas",
    "q": 3,
    "sl": "Trinket",
@@ -4456,6 +5488,30 @@
    "set": "",
    "ic": -1
   },
+  "19288": {
+   "n": "Darkmoon Card: Blue Dragon",
+   "q": 4,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
   "19312": {
    "n": "Lei of the Lifegiver",
    "q": 4,
@@ -4475,6 +5531,78 @@
    "rl": 0,
    "b": "",
    "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "22234": {
+   "n": "Mantle of Lost Hope",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    26,
+    11,
+    0,
+    4,
+    0,
+    5
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 53,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "22254": {
+   "n": "Wand of Eternal Light",
+   "q": 3,
+   "sl": "Ranged",
+   "sub": "",
+   "v": [
+    9,
+    6,
+    0,
+    2,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 57,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "22315": {
+   "n": "Hammer of Revitalization",
+   "q": 3,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    131,
+    0,
+    0,
+    5,
+    0,
+    5
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
    "u": 0,
    "dps": 0,
    "set": "",
@@ -4523,6 +5651,222 @@
    "rl": 0,
    "b": "",
    "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "22339": {
+   "n": "Rune Band of Wizardry",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    13,
+    0,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "23200": {
+   "n": "Totem of Sustaining",
+   "q": 3,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "226774": {
+   "n": "Feralheart Galoshes",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    22,
+    16,
+    10,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "226781": {
+   "n": "Feralheart Sandals",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    20,
+    13,
+    20,
+    2,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "226782": {
+   "n": "Feralheart Bindings",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    18,
+    9,
+    11,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "226783": {
+   "n": "Feralheart Embrace",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    37,
+    16,
+    15,
+    0,
+    0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "226784": {
+   "n": "Feralheart Gauntlets",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    24,
+    11,
+    18,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "226785": {
+   "n": "Feralheart Mantle",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    22,
+    13,
+    12,
+    0,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "226787": {
+   "n": "Feralheart Pants",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    31,
+    16,
+    18,
+    0,
+    0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 66,
    "u": 0,
    "dps": 0,
    "set": "",
@@ -4792,6 +6136,174 @@
    "set": "",
    "ic": -1
   },
+  "227010": {
+   "n": "Sash of The Five Thunders",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    18,
+    13,
+    12,
+    0,
+    0.5,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "227011": {
+   "n": "Mantle of The Five Thunders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    22,
+    13,
+    12,
+    0,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "227012": {
+   "n": "Leggings of The Five Thunders",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    31,
+    16,
+    18,
+    0,
+    0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 66,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "227013": {
+   "n": "Crown of The Five Thunders",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    33,
+    17,
+    16,
+    0,
+    1.0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "227014": {
+   "n": "Grasp of The Five Thunders",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    24,
+    11,
+    18,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "227015": {
+   "n": "Greaves of The Five Thunders",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    20,
+    13,
+    20,
+    2,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "227016": {
+   "n": "Tunic of The Five Thunders",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    37,
+    16,
+    15,
+    0,
+    1.0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
   "252486": {
    "n": "Ironfeather Leggings",
    "q": 4,
@@ -4803,6 +6315,30 @@
     0,
     0,
     1.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "252561": {
+   "n": "Living Crown",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    73,
+    18,
+    14,
+    0,
+    0,
     0
    ],
    "cm": 0,
@@ -4888,6 +6424,54 @@
    "set": "",
    "ic": -1
   },
+  "272398": {
+   "n": "Caretaker's Cord",
+   "q": 4,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    23,
+    0,
+    24,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "272407": {
+   "n": "Blessed Band of Light",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    31,
+    0,
+    8,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
   "272413": {
    "n": "Drape of Recovery",
    "q": 3,
@@ -4900,6 +6484,30 @@
     4,
     0,
     8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "272429": {
+   "n": "Idol of Synthesis",
+   "q": 3,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
    ],
    "cm": 0,
    "ef": "",
@@ -4960,6 +6568,54 @@
    "set": "",
    "ic": -1
   },
+  "272464": {
+   "n": "Premier Kodohide Gauntlets",
+   "q": 3,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    11,
+    10,
+    7,
+    0,
+    0,
+    19
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "272642": {
+   "n": "Premier Kodohide Shoulders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    15,
+    8,
+    4,
+    0,
+    0,
+    20
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
   "272681": {
    "n": "Premier High Warlord's Battle Mace",
    "q": 4,
@@ -4972,6 +6628,102 @@
     5,
     0,
     12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "273363": {
+   "n": "Premier Luminous Gauntlets",
+   "q": 3,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    18,
+    9,
+    0,
+    0,
+    0,
+    20
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "273365": {
+   "n": "Premier Luminous Sabatons",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    22,
+    10,
+    0,
+    0,
+    0,
+    19
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "273417": {
+   "n": "Premier Legionnaire's Kodohide Bracers",
+   "q": 4,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    18,
+    12,
+    0,
+    0,
+    0,
+    20
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "273420": {
+   "n": "Premier Legionnaire's Kodohide Belt",
+   "q": 4,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    18,
+    12,
+    12,
+    0,
+    0,
+    26
    ],
    "cm": 0,
    "ef": "",
