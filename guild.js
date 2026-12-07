@@ -43,12 +43,12 @@
       .sort((a, b) => b.updated.localeCompare(a.updated));
     for (const s of newest) {
       const name = s.character.trim().toLowerCase(), first = name.split(/\s+/)[0];
-      const key = s.class + '|' + name;
+      const i = players.findIndex(p => p.cls === s.class && [name, first].includes(p.name.toLowerCase()));
+      const key = s.class + '|' + (i >= 0 ? players[i].name.toLowerCase() : name);
       if (done.has(key)) continue; // un set por personaje: el último que tocó
       done.add(key);
       const mine = {gear: toGear(s, site.bis[s.class]), planner: s.wowhead,
         stats: {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
-      const i = players.findIndex(p => p.cls === s.class && [name, first].includes(p.name.toLowerCase()));
       if (i >= 0) players[i] = {...players[i], ...mine};
       else players.push({name: s.character, cls: s.class, ...mine});
     }
