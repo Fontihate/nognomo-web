@@ -44,7 +44,7 @@ const rows=SLOTS.filter(n=>s.slots[n]);if(!rows.length){d.append(el('p','El bot 
 d.append(el('table','',...rows.map(n=>{const x=s.slots[n],e=el('td');
 if(x.enchant){const m=/^spell:(\d+)$/.exec(x.enchant_id);e.append(m?link(BASE+'spell='+m[1],x.enchant):x.enchant)}
 return el('tr','',el('td',n),el('td','',link(BASE+'item='+x.id,x.name)),e)})));return d}
-function card(s){const d=el('details'),c=CL[s.class];if(c)d.style.setProperty('--c',c[1]);
+function card(s){const d=el('details'),c=CL[s.class];d.id='set-'+s.id;if(c)d.style.setProperty('--c',c[1]);
 d.append(el('summary','',el('b',s.character),' · '+s.spec+(s.tag?' · '+s.tag:'')+' ',el('small',s.updated.slice(0,10))));
 d.addEventListener('toggle',()=>{if(d.open&&d.children.length===1){d.append(body(s));window.$WowheadPower?.refreshLinks?.()}});return d}
 fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(({sets})=>{
@@ -52,5 +52,6 @@ for(const k of Object.keys(CL))if(sets.some(s=>s.class===k)){const o=el('option'
 const draw=()=>{const q=$('q').value.trim().toLowerCase(),c=$('cls').value;
 const l=sets.filter(s=>(!c||s.class===c)&&(!q||[s.character,s.spec,s.tag,...Object.values(s.slots).map(x=>x.name)].join('\n').toLowerCase().includes(q)));
 $('list').replaceChildren(...l.map(card));$('count').textContent=l.length+(l.length===1?' set':' sets')};
-$('q').oninput=$('cls').onchange=draw;draw()}).catch(()=>{$('count').textContent='No se han podido cargar los sets.'});
+$('q').oninput=$('cls').onchange=draw;draw();
+const t=location.hash&&$(location.hash.slice(1));if(t?.matches('details')){t.open=true;t.scrollIntoView({block:'center'})}}).catch(()=>{$('count').textContent='No se han podido cargar los sets.'});
 </script></body></html>

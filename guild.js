@@ -58,13 +58,70 @@
       events: [...(site.events || []), ...(bot.events || [])]};
   }
 
+  // ---- portada. Los textos vienen de Discord: siempre con append, nunca como HTML
+  const COLOR = {druid: '#FF7C0A', hunter: '#AAD372', mage: '#3FC7EB', paladin: '#F48CBA', priest: '#FFFFFF',
+    rogue: '#FFF468', shaman: '#0070DD', warlock: '#8788EE', warrior: '#C69B6D'};
+  function el(tag, cls, ...kids) {
+    const e = document.createElement(tag);
+    e.className = cls;
+    e.append(...kids);
+    return e;
+  }
+  function go(href, cls, ...kids) {
+    const a = el('a', cls, ...kids);
+    a.href = href;
+    return a;
+  }
+  const day = d => new Date(d + 'T12:00').toLocaleDateString('es-ES', {weekday: 'short', day: 'numeric', month: 'short'});
+  const when = e => day(e.d) + (e.t ? ' · ' + e.t : '');
+  const going = e => Object.values(e.asis || {}).filter(x => /dispon|confirm/i.test(x)).length;
+
+  function home(site, bot) {
+    const view = document.getElementById('v-inicio');
+    if (!view) return;
+    const now = new Date().toLocaleString('sv-SE', {timeZone: 'Europe/Madrid'}); // «2026-12-07 21:00:00», como los eventos
+    const next = site.events.filter(e => e.d && `${e.d} ${e.t || '23:59'}` >= now.slice(0, 16))
+      .sort((a, b) => (a.d + (a.t || '')).localeCompare(b.d + (b.t || '')));
+    const people = role => new Set(bot.sets.filter(s => s.role === role).map(s => s.character)).size;
+    const kpi = (n, text, href) => go(href, 'card kpi', el('b', '', n), el('span', '', text));
+    const card = (title, text, href) => go(href, 'card', el('b', '', title), el('span', '', text));
+    const kpis = el('div', 'kpis', kpi(site.players.length, 'healers', '#healers-guild'), kpi(people('tank'), 'tanks', 'roles.html#tank'),
+      kpi(people('dps'), 'DPS', 'roles.html#dps'), kpi(bot.sets.length, 'sets subidos', 'sets.html'));
+    const left = el('div', '', el('h1', '', 'NO GNOMO'),
+      el('p', 'lead', 'La web de la guild en WoW Forever: el equipo de cada jugador, las listas BIS y el calendario de raids.'));
+    if (next[0]) {
+      const c = card('Próximo evento: ' + next[0].n, `${when(next[0])} · ${going(next[0])} apuntados`, '#calendario');
+      c.style.display = 'inline-block';
+      left.append(c);
+    }
+    const events = next.slice(1, 6).map(e => go('#calendario', 'ev', el('span', 'ed', el('i', 'k-' + e.k), '\u00a0 ' + when(e)),
+      el('span', '', el('span', 'evn', e.n), ' ', el('span', 'cnt', going(e) + '\u00a0apuntados'))));
+    const sets = bot.sets.slice().sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 5).map(s => {
+      const name = el('span', 'evn', s.character);
+      name.style.color = COLOR[s.class] || '';
+      return go('sets.html#set-' + s.id, 'ev', el('span', 'ed', day(s.updated.slice(0, 10))),
+        el('span', '', name, ' ', el('span', 'lead', `${s.spec} · ${s.tag}`)));
+    });
+    const old = el('div', '');
+    old.id = 'kpis'; // index.html escribe aquí sus contadores
+    old.hidden = true;
+    view.replaceChildren(el('div', 'hero', left, kpis), old,
+      el('div', 'cards', card('Healers', 'Equipo, listas BIS, stats, hechizos y consumibles', '#healers-guild'),
+        card('Tanks', 'Equipo de cada tank y listas BIS', 'roles.html#tank'), card('DPS', 'Equipo de cada DPS y listas BIS', 'roles.html#dps'),
+        card('Calendario', 'Raids de 10, 20 y 40 con los apuntados', '#calendario')),
+      el('div', 'two', el('div', '', el('h2', '', 'Siguientes eventos'), ...(events.length ? events : [el('p', 'muted', 'No hay más eventos.')])),
+        el('div', '', el('h2', '', 'Últimos sets'), ...sets)));
+  }
+
   window.fetch = async (url, ...rest) => {
     const res = await realFetch(url, ...rest);
     if (url !== 'site.json') return res;
     const site = await res.json();
     let out = site;
     try {
-      out = merge(site, await (await realFetch('players.json', {cache: 'no-cache'})).json());
+      const bot = await (await realFetch('players.json', {cache: 'no-cache'})).json();
+      out = merge(site, bot);
+      home(out, bot);
     } catch (e) {
       console.error('Sin los sets del bot:', e); // la web original sigue funcionando
     }
