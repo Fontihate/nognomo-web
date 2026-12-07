@@ -52,7 +52,8 @@
       if (i >= 0) players[i] = {...players[i], ...mine};
       else players.push({name: s.character, cls: s.class, ...mine});
     }
-    return {...site, players, items: {...bot.items, ...site.items}};
+    return {...site, players, items: {...bot.items, ...site.items},
+      events: [...(site.events || []), ...(bot.events || [])]};
   }
 
   window.fetch = async (url, ...rest) => {
