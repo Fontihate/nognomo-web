@@ -1609,25 +1609,25 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJi1UcAI4vJoAJ4vJlAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQASzJS"
   },
   {
-   "id": 60,
+   "id": 61,
    "character": "Delicious Seed",
    "spec": "Warrior Arms",
    "tag": "pre-bis",
-   "url": "https://sixtyupgrades.com/forever/set/ob72VywHzsSkxmaz67eJeY",
-   "updated": "2026-12-07T16:04:01+00:00",
+   "url": "https://sixtyupgrades.com/forever/set/mGpjgVRZhami6bUJj64nRf",
+   "updated": "2026-12-07T16:12:29+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
      "id": 20521,
      "name": "Fury Visor",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15397",
+     "enchant": "Lesser Arcanum of Voracity"
     },
     "Neck": {
      "id": 15411,
      "name": "Mark of Fordring",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
      "id": 12927,
@@ -1644,20 +1644,20 @@
     "Chest": {
      "id": 272479,
      "name": "Premier Mortarplate Armor",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
     },
     "Wrist": {
      "id": 280061,
      "name": "Spike Crested Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
     },
     "Hands": {
      "id": 15063,
      "name": "Devilsaur Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Waist": {
      "id": 13959,
@@ -1668,14 +1668,14 @@
     "Legs": {
      "id": 15062,
      "name": "Devilsaur Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15397",
+     "enchant": "Lesser Arcanum of Voracity"
     },
     "Feet": {
      "id": 13070,
      "name": "Sapphiron's Scale Boots",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
     },
     "Ring 1": {
      "id": 260219,
@@ -1704,8 +1704,8 @@
     "Main Hand": {
      "id": 19106,
      "name": "Ice Barbed Spear",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 12651,
@@ -1716,7 +1716,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQAB0wJACzgTADy5fAF46Q_AGzJnAHza2AIy7uAJ48HdAKza3AL43RbAM0ERAN0aQAOzJtAP0N4AQ0aCASy1L"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB0wJzgFBCzgT8AorbADy5fBF46Q_0oZAGzJnBHza2zgFBIy7u0oXBJ48Hd0oKBKza30oNAL43RbAM0ERAN0aQAOzJtAP0N4BQ0aC0oiASy1L"
   },
   {
    "id": 38,
