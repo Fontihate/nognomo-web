@@ -6675,12 +6675,12 @@
    }
   },
   {
-   "id": 42,
+   "id": 46,
    "class": "druid",
    "spec": "Druid Feral Tank",
    "role": "tank",
    "name": "Lista Prebis - Addon NG - Druid Feral Tank - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AosEAD4vHOBF4vHU8A2z7AG4vHNBH4vHP0ZRBI4vHTzIiBJ4vHM8Aol5BKy-q0ZRAL43RYAMznPAN0FOAO46QVBP46P_0oPBQ0RD2idAS1Z-",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AosEAD4vHOBF4vHU8A2z7AG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BKy-q0ZRAL43RYAMznPAN0FOAO46QVBP46P_0oPBQ0RD2idAS1Z-",
    "slots": {
     "Head": {
      "id": 226801,
@@ -6721,8 +6721,8 @@
     "Feet": {
      "id": 226803,
      "name": "Feralheart Treads",
-     "enchant_id": "spell:13890",
-     "enchant": "Enchant Boots - Minor Speed"
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226796,
@@ -9061,12 +9061,12 @@
    }
   },
   {
-   "id": 30,
+   "id": 45,
    "class": "warrior",
    "spec": "Warrior Protection",
    "role": "tank",
    "name": "Lista Prebis - Addon NG - Warrior Protection - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB4vIVzgIBC47D48AorbAD46LMBF4vIY0ZRAG4vISBH4vIU0ZRBI4vIXzIiBJ4vIR8Aol5BK46K_0ZRAL46P5AM1MbAN0FOAO46QVBP46P_13eBQy0O0oiBRy0a8AhfdASz5E",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB4vIVzgIBC47D48AorbAD46LMBF4vIY0ZRAG4vISBH4vIU0ZRBI4vIX8A8MUBJ4vIR8Aol5BK46K_0ZRAL46P5AM1MbAN0FOAO46QVBP46P_13eBQy0O0oiBRy0a8AhfdASz5E",
    "slots": {
     "Head": {
      "id": 226869,
@@ -9107,8 +9107,8 @@
     "Feet": {
      "id": 226871,
      "name": "Sabatons of Heroism",
-     "enchant_id": "spell:13890",
-     "enchant": "Enchant Boots - Minor Speed"
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226865,
