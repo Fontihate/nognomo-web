@@ -1241,6 +1241,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJzgFBCzgT8AorbAD46TdBFzJY0oZAG46PzBHza2zgFBI46Q98A8MUBJy5o0oKBKza30oNAL0ddAM46P4ANzJtAO1MRBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz"
   },
   {
+   "id": 54,
+   "character": "Dama Conrama",
+   "spec": "Warrior Fury",
+   "tag": "Prebis",
+   "url": "https://www.wowsims.com/forever/warrior/dps/#eJyrYOHilWBUYExgzGAsYFzAyOjEZcBowejA6MEYwCjEIHWAdwMzyyxmtoCcxMrUIg42AUapOC4WjpULGLmYOTZXcDFz/E/hYuaYk8HFwrHuDS8XM0dHKhcLx9o3vFwsHJMvCHAxc+zKBGkAC/z+wM/FwjEDLNyby8XCsRXM7EnlYuboBulbPJVRSUnjyXxGi3Nf+QO+JER8SZjFyLE4cU3iNY1bjqsYmXoyHzA2ZWp1sEqwcB1gYhgFFAGh0SCkFFitZeViIASFRtMrVcBoeqUYOLFwMAowrmIS4xLhEuJgFoSIejpIMGowGvxi3MUkZ2xgbGBsZGhsYGCka2BqYGpsYGBiamhkZGhgYGRseIKJ8wIT0y0mhkdMUxglmJT6Gbl6GKuVigtSk5WslFwKisMTi4oy84uCC1KT3UqLKpV0lEqLU/3LUosK8stTi5SsSopKU3WUikvzUlKLHIty84uUrJRgesCCHqk5BRBdQal5KTANpcWpwSWJecmpLiACSdQjMbe4pCgzLx0iVvuCKaWRGeIrS4cuZgalBcweLJxgfkOaA9S/Ig6Ss2aCwEl7xTQwuGZv9J2pYNVnxiruoMTMFIWQxKL01BIFe62BSnIlDtQ1zxu7eWprUcSXnDV1pK69DAyWYDJoicNMRojAA3uYHQ4JjB2MjLMYmQS4AC79mkQ=",
+   "updated": "2026-12-07T15:03:35+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 20521,
+     "name": "Fury Visor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 12927,
+     "name": "Truestrike Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226862,
+     "name": "Breastplate of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 12936,
+     "name": "Battleborn Armbraces",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226861,
+     "name": "Gauntlets of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13498,
+     "name": "Handcrafted Mastersmith Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226857,
+     "name": "Battleboots of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 260219,
+     "name": "Engraved Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 12939,
+     "name": "Dal'Rend's Tribal Guardian",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJACzgTADy5fAF4vIOAG46PzAHzCaAI4vIJAJy5oAK4vINAL43RbAM46P4ANzJtAO46QVAPy_8AQy5sARy5rAS0aD"
+  },
+  {
    "id": 10,
    "character": "Dayn Spain",
    "spec": "Priest Holy",
