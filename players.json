@@ -1819,6 +1819,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAFzACAG46PuAH4vHDAI4vG9AJ4vG-AK4vHAAL46P3AM1MeANy95AO46QXAP0QuAQzAQARzmdAS46QN"
   },
   {
+   "id": 51,
+   "character": "Fu Ladin",
+   "spec": "Paladin Holy",
+   "tag": "Preraid",
+   "url": "https://sixtyupgrades.com/forever/set/kNKrWZgJp55fkJrzY5u9TS",
+   "updated": "2026-12-07T13:06:11+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 252561,
+     "name": "Living Crown",
+     "enchant_id": "spell:15404",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Neck": {
+     "id": 13141,
+     "name": "Tooth of Gnarr",
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
+    },
+    "Shoulders": {
+     "id": 22234,
+     "name": "Mantle of Lost Hope",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280027,
+     "name": "Crownroar Chestplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 13969,
+     "name": "Loomguard Armbraces",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 274256,
+     "name": "Premier Lamellar Gauntlets",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 18391,
+     "name": "Eyestalk Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:15404",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Feet": {
+     "id": 274258,
+     "name": "Premier Lamellar Sabatons",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22334,
+     "name": "Band of Mending",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 18472,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 22315,
+     "name": "Hammer of Revitalization",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 19312,
+     "name": "Lei of the Lifegiver",
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
+    },
+    "Ranged": {
+     "id": 272436,
+     "name": "Libram of Economy",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": true,
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB41ZxzgMBCy818AosCAD1K6AF48G7AG0O3BH41YmzgMBI46sy8AqFSBJzJx1jaBK46sw8AqFSALzqaAM1MeAN46QXAO0QIAP0QuBQ1ML8AooFBR0dQ8AhfbAS46QU"
+  },
+  {
    "id": 45,
    "character": "Fu Ladin",
    "spec": "Paladin Holy",
@@ -9689,6 +9805,54 @@
    "rl": 0,
    "b": "",
    "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "274256": {
+   "n": "Premier Lamellar Gauntlets",
+   "q": 3,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    18,
+    9,
+    0,
+    0,
+    0,
+    20
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "274258": {
+   "n": "Premier Lamellar Sabatons",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    22,
+    10,
+    0,
+    0,
+    0,
+    19
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
    "u": 0,
    "dps": 0,
    "set": "",
