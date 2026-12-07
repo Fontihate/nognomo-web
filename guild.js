@@ -44,15 +44,6 @@
     return [slot, !g.ench.id && m?.ench.id && m.item.id === g.item.id ? {...g, ench: m.ench} : g];
   }));
 
-  // shortcut: enchants.json es una foto de la armería (2026-12-07) para los healers. Sobra en cuanto el bot se reinicie
-  // con armory.py, que ya los pone en players.json: borrar entonces el archivo y esta función
-  function addEnchants(sets, extra) {
-    for (const s of sets) for (const [slot, e] of Object.entries(extra[s.id] || {})) {
-      const x = s.slots[slot];
-      if (x && x.id === e.id && !x.enchant_id) Object.assign(x, e);
-    }
-  }
-
   function merge(site, bot) {
     const players = site.players.slice(), old = site.players, done = new Set();
     const newest = bot.sets.filter(s => s.healer && s.wowhead && site.bis[s.class])
@@ -136,7 +127,6 @@
     let out = site;
     try {
       const bot = await (await realFetch('players.json', {cache: 'no-cache'})).json();
-      addEnchants(bot.sets, await realFetch('enchants.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})));
       out = merge(site, bot);
       home(out, bot);
     } catch (e) {
