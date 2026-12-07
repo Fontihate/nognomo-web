@@ -1247,6 +1247,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKN1UcBC47D48AosEADzS4BF4vKQ0ZRAG4vKKBH4vKM0ZRBI4vKP0ZRBJ4vKJ8Aol5BK4vKO0ZRALz51AM46P5AN0lEAOzJuBP0Qf8AhfjBQ0Jg8AonYBRy0a0oRAS1aB"
   },
   {
+   "id": 139,
+   "character": "Berengario Tractorista",
+   "spec": "Paladin Protection",
+   "tag": "Def capped",
+   "url": "https://sixtyupgrades.com/forever/set/2mnCaXPm16oWkaSRzTGAKr",
+   "updated": "2026-12-07T20:50:18+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 226989,
+     "name": "Soulforge Faceguard",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
+    },
+    "Shoulders": {
+     "id": 14552,
+     "name": "Stockade Pauldrons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18495,
+     "name": "Redoubt Cloak",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Chest": {
+     "id": 226992,
+     "name": "Soulforge Chestguards",
+     "enchant_id": "spell:13858",
+     "enchant": "Enchant Chest - Superior Stamina"
+    },
+    "Wrist": {
+     "id": 226985,
+     "name": "Soulforge Wristguards",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 14622,
+     "name": "Deathbone Gauntlets",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 14620,
+     "name": "Deathbone Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226988,
+     "name": "Soulforge Legguards",
+     "enchant_id": "spell:15400",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Feet": {
+     "id": 14621,
+     "name": "Deathbone Sabatons",
+     "enchant_id": "spell:20020",
+     "enchant": "Enchant Boots - Greater Stamina"
+    },
+    "Ring 1": {
+     "id": 272409,
+     "name": "Ring of Awareness",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22331,
+     "name": "Band of the Steadfast Hero",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272440,
+     "name": "Defender's Grip Stabilizer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 18048,
+     "name": "Mastersmith's Hammer",
+     "enchant_id": "spell:1248760",
+     "enchant": "Enchant Weapon - Recovery"
+    },
+    "Off Hand": {
+     "id": 12602,
+     "name": "Draconian Deflector",
+     "enchant_id": "spell:20017",
+     "enchant": "Enchant Shield - Greater Stamina"
+    },
+    "Ranged": {
+     "id": 272435,
+     "name": "Libram of Law",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "tank",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKN1UcBC47D48AosEADzS4BF4vKQzICAGzT8BH4vKMzgIBIzT90oUBJ4vKJ8Aol5BKzT-0ZRAL46P5AM1MbAN46QYAOzJwBP0Qf8AhfjBQ0Jg8AonYBRy0a0oRAS46QT"
+  },
+  {
    "id": 40,
    "character": "Bily Dákid",
    "spec": "Priest Holy",
