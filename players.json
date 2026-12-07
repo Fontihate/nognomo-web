@@ -453,6 +453,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO"
   },
   {
+   "id": 58,
+   "character": "Bladorz Almight",
+   "spec": "Paladin Protection",
+   "tag": "Test",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB464eAC47D4AD490GBFy008AqFSAG47TmBH490F8AqFSBI4vKP8AqFSAJ4vKJBK490E8AqFSALyl1AMz51ANyoCAO46QYAPy6HBQ4vY_0oiBRzAfzzPAS1aD",
+   "updated": "2026-12-07T15:18:06+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 275006,
+     "name": "Krol'dok Warplate Helmet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 287014,
+     "name": "Krol'dok Warplate Pauldrons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 12628,
+     "name": "Demon Forged Breastplate",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 276742,
+     "name": "Girdle of Extracted Answers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 287013,
+     "name": "Krol'dok Warplate Legplates",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226991,
+     "name": "Soulforge Sabatons",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226985,
+     "name": "Soulforge Wristguards",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 287012,
+     "name": "Krol'dok Warplate Gauntlets",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 11669,
+     "name": "Naglering",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17045,
+     "name": "Blood of the Martyr",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11810,
+     "name": "Force of Will",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272440,
+     "name": "Defender's Grip Stabilizer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 12967,
+     "name": "Bloodmoon Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 227935,
+     "name": "Hammer of the Fallen Thane",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 13375,
+     "name": "Crest of Retribution",
+     "enchant_id": "spell:16623",
+     "enchant": "Thorium Shield Spike"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "tank",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB464eAC47D4AD490GBFy008AqFSAG47TmBH490F8AqFSBI4vKP8AqFSAJ4vKJBK490E8AqFSALyl1AMz51ANyoCAO46QYAPy6HBQ4vY_0oiBRzAfzzPAS1aD"
+  },
+  {
    "id": 5,
    "character": "Bladorz Almighty",
    "spec": "Paladin Retribution",
