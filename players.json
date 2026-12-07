@@ -1048,8 +1048,8 @@
      "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
-     "id": 272640,
-     "name": "Premier Chain Shoulders",
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
      "enchant_id": null,
      "enchant": null
     },
@@ -1078,8 +1078,8 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Waist": {
-     "id": 22232,
-     "name": "Marksman's Girdle",
+     "id": 272397,
+     "name": "Ranger's Belt",
      "enchant_id": null,
      "enchant": null
     },
@@ -1090,8 +1090,8 @@
      "enchant": "Lesser Arcanum of Voracity"
     },
     "Feet": {
-     "id": 272496,
-     "name": "Premier Chain Boots",
+     "id": 13967,
+     "name": "Windreaver Greaves",
      "enchant_id": "spell:20023",
      "enchant": "Enchant Boots - Greater Agility"
     },
@@ -1108,8 +1108,8 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 18473,
-     "name": "Royal Seal of Eldre'Thalas",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
@@ -1134,7 +1134,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD46TgBF41YjzJVAG1K4BHza2zgKBI46RQ0oXBJ4vIl8Ag6TBKza30oMAL0ddAM46P4AN0QJAOzJtBPy_88AhfjBQ48FG2idBS0aDyyM"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41YjzJVAG46PtBHza2zgKBIzJv0oXBJ4vIl8Ag6TBKza30oMAL0ddAM46P4AN1MRAOzJtBPy_88AhfjBQ48FG2idBS0aDyyM"
   },
   {
    "id": 22,
@@ -2182,14 +2182,14 @@
     "Head": {
      "id": 227013,
      "name": "Crown of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15340",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 13141,
      "name": "Tooth of Gnarr",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
      "id": 227011,
@@ -2212,26 +2212,26 @@
     "Legs": {
      "id": 227012,
      "name": "Leggings of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Feet": {
      "id": 227015,
      "name": "Greaves of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 13969,
      "name": "Loomguard Armbraces",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 227014,
      "name": "Grasp of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 22334,
@@ -2266,14 +2266,14 @@
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 17718,
      "name": "Gizlock's Hypertech Buckler",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20016",
+     "enchant": "Enchant Shield - Superior Spirit"
     },
     "Ranged": {
      "id": 23200,
@@ -2284,7 +2284,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjBF4vKo0ocAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKlzfMBCy818AosCAD4vKjBF4vKo0ocAG4vKiBH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKm8AqFSAL1MeAMzqaAN46QXAO0QHAP0QuBQzAQ8AonVBR0EW0oQAS1aA"
   },
   {
    "id": 41,
@@ -2316,8 +2316,8 @@
     "Chest": {
      "id": 13346,
      "name": "Robes of the Exalted",
-     "enchant_id": "spell:13941",
-     "enchant": "Enchant Chest - Stats"
+     "enchant_id": null,
+     "enchant": null
     },
     "Waist": {
      "id": 272398,
@@ -2400,7 +2400,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBFzACzJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeANy95AO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBAFzACAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeANy95AO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 59,
@@ -2436,8 +2436,8 @@
      "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Chest": {
-     "id": 13346,
-     "name": "Robes of the Exalted",
+     "id": 226783,
+     "name": "Feralheart Embrace",
      "enchant_id": "spell:13941",
      "enchant": "Enchant Chest - Stats"
     },
@@ -2516,7 +2516,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBFzACzJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 51,
@@ -3400,14 +3400,8 @@
      "enchant": null
     },
     "Main Hand": {
-     "id": 13964,
-     "name": "Witchblade",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Off Hand": {
-     "id": 18316,
-     "name": "Obsidian Bauble",
+     "id": 13937,
+     "name": "Headmaster's Charge",
      "enchant_id": null,
      "enchant": null
     },
@@ -3420,7 +3414,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB1LbAC1NjAD4vJYBFzMo8AqFSAG4vJWAH4vJVAI4vJTBJ4vJRzE9BK4vJSzHXAL46P2AMyzhANzJwAO46QWBP46P7zGSAQzJsAR0NsAS0OC"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQAB1LbAC1NjAD4vJYBFzMo8AqFSAG4vJWAH4vJVAI4vJTBJ4vJRzE9BK4vJSzHXAL46P2AMyzhANzJwAO46QWBP46P7zGSAQzJRAS0OC"
   },
   {
    "id": 63,
@@ -3554,8 +3548,8 @@
      "enchant": "Lesser Arcanum of Voracity"
     },
     "Neck": {
-     "id": 1443,
-     "name": "Jeweled Amulet of Cainwyn",
+     "id": 18723,
+     "name": "Animated Chain Necklace",
      "enchant_id": "spell:1249058",
      "enchant": "Enchant Necklace - Healing Power"
     },
@@ -3652,7 +3646,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBCwGD8AosCAD4vHBBF4vG_0oZAGzS5BH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA13XALzqaAM1MeAN46QXAO0QGBP0Qu0oOBQzAQ1S-BR0dQ8AhfbAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_0oZAGzS5BH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA13XALzqaAM1MeAN46QXAO0QGBP0Qu0oOBQzAQ1S-BR0dQ8AhfbAS46QN"
   },
   {
    "id": 42,
@@ -4142,8 +4136,8 @@
     "Chest": {
      "id": 280057,
      "name": "Robes of Dark Summons",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Wrist": {
      "id": 226953,
@@ -4166,8 +4160,8 @@
     "Legs": {
      "id": 280066,
      "name": "Trousers of the Ebon Giant",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Feet": {
      "id": 22231,
@@ -4202,8 +4196,8 @@
     "Main Hand": {
      "id": 13349,
      "name": "Scepter of the Unholy",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
     },
     "Off Hand": {
      "id": 279912,
@@ -4220,7 +4214,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHACy5hAD1NsAF48HZAGyluAH48HiAI1K3AJ4vJpBK4vJu8AqFSALyzhAM46P2ANzJwAO46QWAP0aRAQzAFAR48FIASzA0"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHACy5hAD1NsBF48HZ8AqFSAGyluBH48Hi8AqFSAI1K3AJ4vJpBK4vJu8AqFSALyzhAM46P2ANzJwAO46QWAP0aRBQzAF8AooFAR48FIASzA0"
   },
   {
    "id": 8,
@@ -5136,8 +5130,8 @@
    "class": "mage",
    "slots": {
     "Head": {
-     "id": 11839,
-     "name": "Chief Architect's Monocle",
+     "id": 226935,
+     "name": "Sorcerer's Crown",
      "enchant_id": null,
      "enchant": null
     },
@@ -5160,16 +5154,16 @@
      "enchant": null
     },
     "Chest": {
-     "id": 16688,
-     "name": "Magister's Robes",
+     "id": 226932,
+     "name": "Sorcerer's Robes",
      "enchant_id": null,
      "enchant": null
     },
     "Wrist": {
-     "id": 226929,
-     "name": "Sorcerer's Bindings",
-     "enchant_id": null,
-     "enchant": null
+     "id": 272503,
+     "name": "Premier Legionnaire's Magus Cuffs",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
      "id": 226930,
@@ -5178,8 +5172,8 @@
      "enchant": null
     },
     "Waist": {
-     "id": 226934,
-     "name": "Sorcerer's Belt",
+     "id": 272502,
+     "name": "Premier Legionnaire's Magus Sash",
      "enchant_id": null,
      "enchant": null
     },
@@ -5196,8 +5190,8 @@
      "enchant": null
     },
     "Ring 1": {
-     "id": 18314,
-     "name": "Ring of Demonic Guile",
+     "id": 13345,
+     "name": "Seal of Rivendare",
      "enchant_id": null,
      "enchant": null
     },
@@ -5234,7 +5228,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAByofBC1Nj8AosBAD4vJYAFz0QAG4vJWAH4vJVAI4vJTAJ4vJRAK4vJSAL0NqAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB4vJXBC1Nj8AosBAD4vJYAF4vJUAG46RWAH4vJVAI4vJTBJ46RX8AhvwAK4vJSALzABAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS"
   },
   {
    "id": 50,
@@ -9525,30 +9519,6 @@
    "rl": 0,
    "b": "",
    "il": 47,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
-  "1443": {
-   "n": "Jeweled Amulet of Cainwyn",
-   "q": 4,
-   "sl": "Neck",
-   "sub": "",
-   "v": [
-    18,
-    18,
-    10,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 60,
    "u": 0,
    "dps": 0,
    "set": "",
