@@ -5693,15 +5693,15 @@
    "character": "Thila Astralweaver",
    "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
-   "url": "https://sixtyupgrades.com/forever/set/4zcYxnQM2pZpmBjuvUfbuD",
-   "updated": "2026-12-07T21:48:43+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-",
+   "updated": "2026-12-07T22:11:31+00:00",
    "class": "druid",
    "slots": {
     "Head": {
      "id": 226801,
      "name": "Feralheart Faceguard",
-     "enchant_id": "spell:15400",
-     "enchant": "Lesser Arcanum of Voracity"
+     "enchant_id": null,
+     "enchant": null
     },
     "Neck": {
      "id": 275736,
@@ -5712,30 +5712,12 @@
     "Shoulders": {
      "id": 226798,
      "name": "Feralheart Pauldrons",
-     "enchant_id": "spell:22599",
-     "enchant": "Chromatic Mantle of the Dawn"
-    },
-    "Back": {
-     "id": 12551,
-     "name": "Stoneshield Cloak",
-     "enchant_id": "spell:20015",
-     "enchant": "Enchant Cloak - Superior Defense"
+     "enchant_id": null,
+     "enchant": null
     },
     "Chest": {
      "id": 226804,
      "name": "Feralheart Armor",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 226796,
-     "name": "Feralheart Wristguards",
-     "enchant_id": "spell:1248665",
-     "enchant": "Enchant Bracer - Superior Deflection"
-    },
-    "Hands": {
-     "id": 226802,
-     "name": "Feralheart Grips",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
@@ -5754,8 +5736,20 @@
     "Feet": {
      "id": 226803,
      "name": "Feralheart Treads",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226796,
+     "name": "Feralheart Wristguards",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 226802,
+     "name": "Feralheart Grips",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 13373,
@@ -5781,6 +5775,12 @@
      "enchant_id": null,
      "enchant": null
     },
+    "Back": {
+     "id": 12551,
+     "name": "Stoneshield Cloak",
+     "enchant_id": "spell:13635",
+     "enchant": "Enchant Cloak - Defense"
+    },
     "Main Hand": {
      "id": 280059,
      "name": "Tuskblade Halberd",
@@ -5796,7 +5796,7 @@
    },
    "healer": false,
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyzn0oPBQ48Hb8AonYAS1Z-"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-"
   },
   {
    "id": 24,
