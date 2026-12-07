@@ -93,7 +93,7 @@
     const kpi = (n, text, href) => go(href, 'card kpi', el('b', '', n), el('span', '', text));
     const card = (title, text, href) => go(href, 'card', el('b', '', title), el('span', '', text));
     const kpis = el('div', 'kpis', kpi(site.players.length, 'healers', '#healers-guild'), kpi(people('tank'), 'tanks', 'roles.html#tank'),
-      kpi(people('dps'), 'DPS', 'roles.html#dps'), kpi(bot.sets.length, 'sets subidos', 'sets.html'));
+      kpi(people('dps'), 'DPS', 'roles.html#dps'), kpi(bot.sets.length, 'sets', 'sets.html'));
     const left = el('div', '', el('h1', '', 'NO GNOMO'),
       el('p', 'lead', 'La web de la guild en WoW Forever: el equipo de cada jugador, las listas BIS y el calendario de raids.'));
     if (next[0]) {
@@ -103,7 +103,7 @@
     }
     const events = next.slice(1, 6).map(e => go('#calendario', 'ev', el('span', 'ed', el('i', 'k-' + e.k), '\u00a0 ' + when(e)),
       el('span', '', el('span', 'evn', e.n), ' ', el('span', 'cnt', going(e) + '\u00a0apuntados'))));
-    const sets = bot.sets.slice().sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 5).map(s => {
+    const sets = bot.sets.filter(s => s.tag !== 'Armería').sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 5).map(s => {
       const name = el('span', 'evn', s.character);
       name.style.color = COLOR[s.class] || '';
       return go('sets.html#set-' + s.id, 'ev', el('span', 'ed', day(s.updated.slice(0, 10))),
