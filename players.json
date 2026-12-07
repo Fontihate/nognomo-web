@@ -113,6 +113,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARABzA8BCzgT8AosDAD4vHqBF41YjzJVAG46PrAHza2BIy960oXBJ4vHu8Ag6TBKza30oMAL0ddAMy8KAN48HhAO1MRBP46P-8AhfjBQwSk0oiBRxBzzIqASy1L"
   },
   {
@@ -222,6 +223,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcAAAAAQAB1LbBCy5h8AosBAD4vJrBF48HZ8AqFSAG4vJqBH4vJs8AqFSBI4vJv8AqFSBJ41xT8AhvwBK0PH8AqFUAL46P2AMz51ANzJwAO46QWAP0OOBQ0OR8AhfcASzJS"
   },
   {
@@ -331,6 +333,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAByU8BC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH4vJ88AqFSBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
   },
   {
@@ -446,6 +449,7 @@
     }
    },
    "healer": true,
+   "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG4vKCBH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKG13XALzqaAM1MWAN45txAO46QXBP0Qu0oOBQ46UJ8AonVARyp4AS46QU"
   },
   {
@@ -561,6 +565,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcAAAAARAB48HoAC0TjAD0UABF48HZ8AqFSAGzJkBH1Mm1UcBI0KW8AqFSBJ41xT8AhvwBK0PH8AqFSAL1OBAM46P2ANzJwAO46QWAP46P9BQzAF8AooFARzAJAS0pS"
   },
   {
@@ -670,6 +675,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD46TgBF41YjzJVAG1K4BHza2zgKBI46RQ0oXBJ4vIl8Ag6TBKza30oMAL0ddAM46P4AN0QJAOzJtBPy_88AhfjBQ48FG2idAS0aD"
   },
   {
@@ -779,6 +785,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBCzgT8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM46P2AN1MRAO46QVBP46P78AhfjBQ0db0oiAS46QT"
   },
   {
@@ -894,6 +901,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJzgFBCzgT8AorbAD46TdBFzJY0oZAG46PzBHza2zgFBI46Q98A8MUBJy5o0oKBKza30oNAL0ddAM46P4ANzJtAO1MRBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz"
   },
   {
@@ -1009,6 +1017,7 @@
     }
    },
    "healer": true,
+   "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJi1UcAI4vJoAJ4vJlAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQASzJS"
   },
   {
@@ -1118,6 +1127,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBCysn8AosBBD0UA1QnBF48HZ8AqFSAG46PpBH4vI-1UcBIyoO8A8MUBJ0Qh8AhvwBK4vI_8AqFSAL46P2AMyzhAN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS"
   },
   {
@@ -1237,6 +1247,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcAAAAAQAB41adACzgTADzSHAF41YjAG46PtAHza2AIzJvAJ4vIlAKza3AL43RZAM46P4AN0aQAOzJtAPy_8AQ48FGAS0aD"
   },
   {
@@ -1346,6 +1357,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBADzSqBF48HZ8AqFSAG46PpBH1Mm8AqFSBI0KW8A8MUBJ0Qh8AhvwBK0PH8AqFSAL1MjAM1OBAN46QWAOzJwAP46P7BQzJR8AhfcASzJS"
   },
   {
@@ -1449,6 +1461,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAPBB4vKAzgFBCzgT8AorbAD4vJ5BF4vJ9zJVAG4vJ7BH41aezgFBI4vJ-0oXBK4vJ_0oNAL46P2AM0ddAN0aQAOyoHBP46P78AhfjBQ0db0oiAS1aD"
   },
   {
@@ -1564,6 +1577,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIO0oZAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy0O0oiAS0Nz"
   },
   {
@@ -1679,6 +1693,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB1LbAC1NjADzSqAFzMoAG4vJWAHy9SAIzUHAJ4vJRAK4vJSAL46P2AMyzhANzJwAO46QWAP46P7AQzJsAR0NsAS0OC"
   },
   {
@@ -1794,6 +1809,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtACz50AD4vHqAF41YjAG46PrAHza2AI4vHvAJ4vHuAKza3AL0ddAM46P4ANyoHAO1MRAP46P-AQy0OAR0O4AS0Nz"
   },
   {
@@ -1903,6 +1919,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABy0LAC0gDAD46Q1AF41YkAG46PsAHza2AI46QuAJ46RmAKza3AL46P4AM0ddAN1MRAOzJtAPy_8AQ0dbAS1Nd"
   },
   {
@@ -2012,6 +2029,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBBy0LzgKBC0a38AosDADy5fBF1LizJVAG46PsBHza5zgKBIyl70oXBJ1Kc8Aok3BK43RT0oMAL0NeAM46P4ANzJtAO48HhBPy_88AhfjBQ0PU0oiAS4tme"
   },
   {
@@ -2121,6 +2139,7 @@
     }
    },
    "healer": false,
+   "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrACynLADyPUAFyX9AGzJqAH45sDAI1OoAJy6GAK43RTAL1MbAMyYLAN48HhAOzJtAPy6HAQ48HbAS1Z-"
   },
   {
@@ -2230,6 +2249,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI1IQ8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No"
   },
   {
@@ -2345,6 +2365,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QkBF4vHp0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4AN48HhAOy9MBPy_88AhfjBQy5s0oiBRy5r0oiBS0Nz1Tb"
   },
   {
@@ -2460,6 +2481,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYACzgTADy5fAFz06AGzJnBHza21UYAIz0-AJy5oAKza3AL0QkAM46P4AN1MRAOzJtAP46P-AQ0Z_AR48G9AS0aD"
   },
   {
@@ -2575,6 +2597,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB4vJXAC1NjAD4vJYBF4vJUzI9AG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcAP46P7BQzJs8AooFAR0NsASzJS"
   },
   {
@@ -2684,6 +2707,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAByofAC1NjAD4vJYAFz0QAG4vJWAH4vJVAI4vJTAJ4vJRAK4vJSAL0NqAM46P2ANzJwAO1LcAP46P7AQ1MfASzJS"
   },
   {
@@ -2799,6 +2823,7 @@
     }
    },
    "healer": false,
+   "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEBDzS41QnBFzUA0oaAGzT8BHzT_8AqFSBIzT90oUBJ4vKJ8Aol5BKzT-8AqFSAL1OBAM1MjAN47TnAO46QYBP46P_0oOBQ0Jg0oiBRy0a8AhfdAS46QT"
   },
   {
@@ -2914,6 +2939,7 @@
     }
    },
    "healer": false,
+   "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKNzgIBC47D48AosEBDzS41QnBF4vKQ0oZAG4vKKBH4vKM8AqFSBI4vKP0oUBJ4vKJzJLBK4vKO8AqFSALyl1AM1MjANzJuAO46QYBP0Qf0oOBQ0Jg0oiBR1MgzzPAS46QT"
   },
   {
@@ -3029,6 +3055,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB4vG1AC1NjAD4vG6BF4vG48AqFSAG4vG0BH41Ym8AqFSBI4vG28AqFSBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO45txAP46P7AQzJsAR1LNAS46QO"
   },
   {
@@ -3138,6 +3165,7 @@
     }
    },
    "healer": false,
+   "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyzn0oPBQ48Hb8AonYAS1Z-"
   },
   {
@@ -3247,6 +3275,7 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vG6BF48HZ8AqFSAG4vG0BH4vG78AqFSBI4vG28AqFSBJ4vG38AhvwBK4vG58AgCaAL46P2AM1MjAN45txAOzJwAP46P7BQ1Mf8AhfcAS46QO"
   },
   {
@@ -3362,9 +3391,11 @@
     }
    },
    "healer": false,
+   "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtACzgTAD4vHqAF4vHpAG46PrAH4vHrAI4vHvAJ4vHuAK4vHsAL0ddAM46P4ANyoHAO1MRAPy_8AQy0OAR0O4AS0Nz"
   }
  ],
+ "prebis": [],
  "items": {
   "11928": {
    "n": "Thaurissan's Royal Scepter",
