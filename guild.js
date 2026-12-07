@@ -38,6 +38,12 @@
     return gear;
   }
 
+  // Encantamientos del bot donde la web no tiene ninguno («sin datos»), solo si la pieza es la misma
+  const fill = (gear, mine) => Object.fromEntries(Object.entries(gear).map(([slot, g]) => {
+    const m = mine[slot];
+    return [slot, !g.ench.id && m?.ench.id && m.item.id === g.item.id ? {...g, ench: m.ench} : g];
+  }));
+
   function merge(site, bot) {
     const players = site.players.slice(), old = site.players, done = new Set();
     const newest = bot.sets.filter(s => s.healer && s.wowhead && site.bis[s.class])
@@ -50,8 +56,8 @@
       done.add(key);
       const mine = {gear: toGear(s, site.bis[s.class]), planner: s.wowhead,
         stats: {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
-      // Mismo enlace que en site.json: se quedan sus datos (hoja de stats, encantamientos) y solo cambia el nombre
-      if (i >= 0) players[i] = {...players[i], ...(s.url === players[i].planner ? {} : mine), name: s.character,
+      // Mismo enlace que en site.json: se quedan sus datos (hoja de stats, encantamientos); cambia el nombre y se rellenan los encantamientos que faltan
+      if (i >= 0) players[i] = {...players[i], ...(s.url === players[i].planner ? {gear: fill(players[i].gear, mine.gear)} : mine), name: s.character,
         short: old[i].name}; // el calendario reconoce a los healers por el nombre corto
       else players.push({name: s.character, cls: s.class, ...mine});
     }
