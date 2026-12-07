@@ -75,7 +75,7 @@
     const a = document.createElement('a');
     a.href = 'sets.html';
     a.textContent = 'Todos los sets';
-    nav.insertBefore(a, nav.querySelector('.soon'));
+    nav.append(a);
     for (const x of nav.querySelectorAll('.soon')) { // «Tanks · pronto» y «DPS · pronto»
       const role = /tank/i.test(x.textContent) ? 'tank' : /dps/i.test(x.textContent) ? 'dps' : '';
       if (!role) continue;
@@ -83,6 +83,7 @@
       x.textContent = role === 'tank' ? 'Tanks' : 'DPS';
       x.classList.remove('soon');
       x.removeAttribute('aria-disabled');
+      nav.insertBefore(x, nav.querySelector('[data-sec="calendario"]')); // seguidos de Healers
     }
   });
 })();
