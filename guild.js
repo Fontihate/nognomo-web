@@ -132,7 +132,7 @@
   // Evento elegido en el calendario: con una regla de estilo sigue marcado aunque se redibuje al cambiar de mes
   const picked = document.createElement('style');
   function pick(e) {
-    if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+    if (e.type === 'keydown' && e.key !== 'Enter') return;
     const ev = e.target.closest('#v-calendario [data-ev]');
     if (ev) {
       const me = `#v-calendario [data-ev="${CSS.escape(ev.dataset.ev)}"]`;

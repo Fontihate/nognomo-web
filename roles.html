@@ -73,17 +73,19 @@ table.t{border-collapse:collapse;width:100%;font-size:14px;background:var(--bg2)
 const SLOTS=['Head','Neck','Shoulders','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Ring 1','Ring 2','Trinket 1','Trinket 2','Main Hand','Off Hand','Ranged'];
 // Los anillos y los abalorios valen en cualquiera de sus dos huecos
 const pair=slot=>SLOTS.filter(n=>n.replace(/ [12]$/,'')===slot.replace(/ [12]$/,''));
-const has=(gear,slot,id)=>pair(slot).some(n=>gear.slots[n]?.id===id);
-const inList=(set,list)=>Object.entries(list.slots).filter(([slot,x])=>has(set,slot,x.id)).length;
+// Forever tiene ítems en dos versiones, con el mismo nombre y otro número: valen las dos, como en el addon
+const eq=(a,b)=>a.id===b.id||!!a.name&&a.name===b.name;
+const has=(gear,slot,x)=>pair(slot).some(n=>gear.slots[n]&&eq(gear.slots[n],x));
+const inList=(set,list)=>Object.entries(list.slots).filter(([slot,x])=>has(set,slot,x)).length;
 // Estado de un hueco frente a las listas de su spec: ok (la pieza está en cualquiera) | bad | '' (no cuenta).
 // want: la pieza que falta, de la primera lista que diga algo de ese hueco
 function check(set,slot,lists){
-  const x=set.slots[slot],any=n=>set.slots[n]&&lists.some(l=>has(l,n,set.slots[n].id));
+  const x=set.slots[slot],any=n=>set.slots[n]&&lists.some(l=>has(l,n,set.slots[n]));
   if(any(slot))return{st:'ok'};
   const src=lists.find(l=>pair(slot).some(n=>l.slots[n]));
   // Con una lista de arma a dos manos, la mano izquierda vacía no es un fallo
   if(!src||!x&&slot==='Off Hand'&&lists.some(l=>!l.slots[slot]))return{st:''};
-  const todo=pair(slot).map(n=>src.slots[n]).filter(w=>w&&!has(set,slot,w.id));
+  const todo=pair(slot).map(n=>src.slots[n]).filter(w=>w&&!has(set,slot,w));
   const want=todo[pair(slot).filter(n=>!any(n)).indexOf(slot)];
   return x||want?{st:'bad',want}:{st:''};
 }
@@ -91,11 +93,14 @@ function total(set,lists){const all=SLOTS.map(n=>check(set,n,lists).st);return[a
 // Ítems y encantamientos de las listas y los sets de una spec, de más a menos usados: [{slot,items:[{x,n,who}],ench:[…]}]
 // n: en cuántas listas sale; who: personajes que lo llevan (una vez cada uno, aunque tengan varios sets). Los dos anillos van juntos, y los dos abalorios
 function usage(lists,sets){
-  const rank=(slots,key)=>{const m=new Map();
+  const ench=(a,b)=>a.enchant_id===b.enchant_id;
+  const rank=(slots,same)=>{const m=[];
     for(const l of [...lists,...sets]){const seen=new Set();
-      for(const n of slots){const x=l.slots[n],k=x&&x[key];if(!k||seen.has(k))continue;seen.add(k);const r=m.get(k)||{x,n:0,who:new Set()};l.character?r.who.add(l.character):r.n++;m.set(k,r)}}
-    return[...m.values()].sort((a,b)=>b.n+b.who.size-a.n-a.who.size)};
-  return SLOTS.filter(n=>!n.endsWith(' 2')).map(n=>({slot:n.replace(/ 1$/,'s'),items:rank(pair(n),'id'),ench:rank(pair(n),'enchant_id')})).filter(r=>r.items.length);
+      for(const n of slots){const x=l.slots[n];if(!x||same===ench&&!x.enchant_id)continue;
+        let r=m.find(r=>same(r.x,x));if(!r)m.push(r={x,n:0,who:new Set()});
+        if(seen.has(r))continue;seen.add(r);l.character?r.who.add(l.character):r.n++}}
+    return m.sort((a,b)=>b.n+b.who.size-a.n-a.who.size)};
+  return SLOTS.filter(n=>!n.endsWith(' 2')).map(n=>({slot:n.replace(/ 1$/,'s'),items:rank(pair(n),eq),ench:rank(pair(n),ench)})).filter(r=>r.items.length);
 }
 // ---- página
 const CL={druid:['Druid','#FF7C0A','#000'],hunter:['Hunter','#AAD372','#000'],mage:['Mage','#3FC7EB','#000'],paladin:['Paladin','#F48CBA','#000'],priest:['Priest','#FFFFFF','#000'],rogue:['Rogue','#FFF468','#000'],shaman:['Shaman','#0070DD','#fff'],warlock:['Warlock','#8788EE','#000'],warrior:['Warrior','#C69B6D','#000']};
@@ -115,7 +120,7 @@ function slot(gear,n,lists){const x=gear.slots[n],c=check(gear,n,lists),we=lists
 const dot=el('i','d-'+state);dot.title=DOT[state];
 const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
 if(x?.enchant)si.append(ench(x,'en'));else if(x&&we)si.append(el('span','en miss','— sin encantar —'));
-if(x&&we&&!lists.some(l=>l.slots[n]?.enchant&&l.slots[n].enchant_id===x.enchant_id))si.append(el('div','sv','Lista: ',ench(we)));
+if(x&&!x.enchant&&we)si.append(el('div','sv','Lista: ',ench(we)));
 if(c.want)si.append(el('div','sv','Lista: ',link(BASE+'item='+c.want.id,c.want.name)));
 return el('div','slot',el('div','ic',...(x?[icon(x.id)]:[]),dot),si)}
 function box(title,rows){return el('div','stbox',el('h4','',title),...rows.map(([a,b])=>el('div','',el('span','',a),el('b','',b))))}
