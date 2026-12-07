@@ -50,14 +50,15 @@ footer.site{border-top:1px solid var(--line);color:var(--dim);font-size:13px;pad
 .ic ins{background-size:cover!important;background-position:center!important}.ic del{display:none!important}.ic i{z-index:1}
 .ic:has(.q2){--qc:#1eff00}.ic:has(.q3){--qc:#0070dd}.ic:has(.q4){--qc:#a335ee}
 .si a.q1{color:#fff!important}.si a.q2{color:#1eff00!important}.si a.q3{color:#4a9eff!important}.si a.q4{color:#b36cff!important}
-.si .en,.si .sv a{font-weight:600;font-size:12px}.muted{color:var(--dim)}.chip small{font-size:inherit;font-weight:400;opacity:.7}.stbox div{gap:12px}.stbox b{white-space:nowrap}
+.si .en,.si .sv a{font-weight:600;font-size:12px}.muted{color:var(--dim)}
+.tipped{position:relative;cursor:help;padding:0 14px}.tipped>b{text-decoration:underline dotted var(--dim) 2px;text-underline-offset:6px}.tipped .stbox{display:none;position:absolute;z-index:5;top:100%;left:50%;transform:translateX(-50%);width:300px;max-width:80vw;margin-top:8px;background:#070a12;border-color:#5b6070;box-shadow:0 6px 24px #000a}.tipped:hover .stbox,.tipped:focus .stbox{display:block}.tipped .stbox b{display:inline;font-size:inherit;line-height:inherit;margin:0}.pick{display:inline-flex;align-items:center;gap:8px;max-width:100%}.pick select{max-width:260px}.chip small{font-size:inherit;font-weight:400;opacity:.7}.stbox div{gap:12px}.stbox b{white-space:nowrap}
 </style></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html">Todos los sets</a></nav></div>
 <nav class="sub" aria-label="Apartados"><a id="tGuild">Guild</a><a id="tBis">BIS</a></nav></div></header>
 <main class="wrap"><h1 id="title"></h1><p class="lead" id="lead"></p>
 <div class="bar" id="classes"></div><div class="roster" id="roster"></div><div id="panel" role="status">Cargando…</div>
-<div class="legend"><span><span class="dot d-ok"></span>En la lista</span><span><span class="dot d-mid"></span>En otra lista de su spec</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div></main>
+<div class="legend"><span><span class="dot d-ok"></span>BIS (en cualquier lista de su spec)</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div></main>
 <footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 <template id="sil"><svg class="sil" viewBox="0 0 120 160" aria-hidden="true"><defs><radialGradient id="sg" cx="50%" cy="35%" r="60%"><stop offset="0" stop-color="var(--c)" stop-opacity=".35"/><stop offset="1" stop-color="var(--c)" stop-opacity="0"/></radialGradient></defs><ellipse cx="60" cy="70" rx="58" ry="78" fill="url(#sg)"/><circle cx="60" cy="30" r="15" fill="#1b2232" stroke="var(--c)" stroke-opacity=".5"/><path d="M33 58q27-14 54 0l8 46-12 3-3 50H40l-3-50-12-3z" fill="#1b2232" stroke="var(--c)" stroke-opacity=".5"/><path d="M25 104l-7 30M95 104l7 30" stroke="var(--c)" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/></svg></template>
 <script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
@@ -68,22 +69,24 @@ const SLOTS=['Head','Neck','Shoulders','Back','Chest','Wrist','Hands','Waist','L
 const pair=slot=>SLOTS.filter(n=>n.replace(/ [12]$/,'')===slot.replace(/ [12]$/,''));
 const has=(gear,slot,id)=>pair(slot).some(n=>gear.slots[n]?.id===id);
 const inList=(set,list)=>Object.entries(list.slots).filter(([slot,x])=>has(set,slot,x.id)).length;
-// Estado de un hueco: st ok (en la lista) | mid (en otra lista de su spec) | bad; want: lo que pide la lista
-function check(set,slot,list,all){
-  const x=set.slots[slot];
-  if(!list||!pair(slot).some(n=>list.slots[n]))return{st:''}; // la lista no dice nada de este hueco
-  if(x&&has(list,slot,x.id))return{st:'ok'};
-  const todo=pair(slot).map(n=>list.slots[n]).filter(w=>w&&!has(set,slot,w.id));
-  const free=pair(slot).filter(n=>!(set.slots[n]&&has(list,n,set.slots[n].id)));
-  const want=todo[free.indexOf(slot)];
-  if(!x&&!want)return{st:''};
-  return{st:x&&all.some(l=>has(l,slot,x.id))?'mid':'bad',want};
+// Estado de un hueco frente a las listas de su spec: ok (la pieza está en cualquiera) | bad | '' (no cuenta).
+// want: la pieza que falta, de la primera lista que diga algo de ese hueco
+function check(set,slot,lists){
+  const x=set.slots[slot],any=n=>set.slots[n]&&lists.some(l=>has(l,n,set.slots[n].id));
+  if(any(slot))return{st:'ok'};
+  const src=lists.find(l=>pair(slot).some(n=>l.slots[n]));
+  // Con una lista de arma a dos manos, la mano izquierda vacía no es un fallo
+  if(!src||!x&&slot==='Off Hand'&&lists.some(l=>!l.slots[slot]))return{st:''};
+  const todo=pair(slot).map(n=>src.slots[n]).filter(w=>w&&!has(set,slot,w.id));
+  const want=todo[pair(slot).filter(n=>!any(n)).indexOf(slot)];
+  return x||want?{st:'bad',want}:{st:''};
 }
+function total(set,lists){const all=SLOTS.map(n=>check(set,n,lists).st);return[all.filter(x=>x==='ok').length,all.filter(Boolean).length]}
 // ---- página
 const CL={druid:['Druid','#FF7C0A','#000'],hunter:['Hunter','#AAD372','#000'],mage:['Mage','#3FC7EB','#000'],paladin:['Paladin','#F48CBA','#000'],priest:['Priest','#FFFFFF','#000'],rogue:['Rogue','#FFF468','#000'],shaman:['Shaman','#0070DD','#fff'],warlock:['Warlock','#8788EE','#000'],warrior:['Warrior','#C69B6D','#000']};
 const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DPS',tank:'Tanks'};
 const LEFT=SLOTS.slice(0,6),RIGHT=SLOTS.slice(6,14),WEAPONS=SLOTS.slice(14);
-const DOT={ok:'En la lista',mid:'En otra lista de su spec',bad:'Cambiar',nd:'Sin lista para comparar'};
+const DOT={ok:'BIS: está en alguna lista de su spec',bad:'Cambiar',nd:'Sin lista para comparar'};
 const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id); // ni WH ni otra global de tooltips.js
 const st={cls:'',id:null,list:null};let D={sets:[],prebis:[]};
 // Los textos los escriben los jugadores: siempre con textContent, nunca como HTML
@@ -93,16 +96,17 @@ function chip(text,small,on,cls,go){const b=el('button','chip'+(on?' on':''),tex
 b.setAttribute('aria-pressed',on);if(cls){b.style.setProperty('--c',CL[cls][1]);b.style.setProperty('--f',CL[cls][2])}b.onclick=()=>{go();draw()};return b}
 function ench(x,cls){const m=/^spell:(\d+)$/.exec(x.enchant_id||'');return m?link(BASE+'spell='+m[1],x.enchant,cls):el('span',cls,x.enchant)}
 function icon(id){const a=link(BASE+'item='+id,'');a.dataset.whIconizeLink='true';a.dataset.whIconSize='large';a.tabIndex=-1;a.setAttribute('aria-hidden','true');return a}
-function slot(gear,n,list,all){const x=gear.slots[n],c=check(gear,n,list,all),we=list?.slots[n],state=c.st||'nd';
+function slot(gear,n,lists){const x=gear.slots[n],c=check(gear,n,lists),we=lists.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
 const dot=el('i','d-'+state);dot.title=DOT[state];
 const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
-if(x?.enchant)si.append(ench(x,'en'));else if(x&&we?.enchant)si.append(el('span','en miss','— sin encantar —'));
-if(x&&we?.enchant&&we.enchant_id!==x.enchant_id)si.append(el('div','sv','Lista: ',ench(we)));
+if(x?.enchant)si.append(ench(x,'en'));else if(x&&we)si.append(el('span','en miss','— sin encantar —'));
+if(x&&we&&!lists.some(l=>l.slots[n]?.enchant&&l.slots[n].enchant_id===x.enchant_id))si.append(el('div','sv','Lista: ',ench(we)));
 if(c.want)si.append(el('div','sv','Lista: ',link(BASE+'item='+c.want.id,c.want.name)));
 return el('div','slot',el('div','ic',...(x?[icon(x.id)]:[]),dot),si)}
 function box(title,rows){return el('div','stbox',el('h4','',title),...rows.map(([a,b])=>el('div','',el('span','',a),el('b','',b))))}
-function score(text,value){return el('div','score',text,el('b','',value))}
-function panel(gear,title,sub,list,all,...mid){const col=(cls,L)=>el('div',cls,...L.map(n=>slot(gear,n,list,all)));
+// El desglose por lista sale al pasar el ratón, con el teclado o al tocar
+function score([n,of],rows){const d=el('div','score tipped','Piezas BIS',el('b','',`${n}/${of}`),box('Recuento por lista',rows));d.tabIndex=0;return d}
+function panel(gear,title,sub,lists,...mid){const col=(cls,L)=>el('div',cls,...L.map(n=>slot(gear,n,lists)));
 const p=el('div','gp',col('col l',LEFT),el('div','mid',el('h2','',title),el('div','sub2',sub),$('sil').content.cloneNode(true),...mid),col('col r',RIGHT),col('wpn',WEAPONS));
 p.style.setProperty('--c',CL[gear.class][1]);$('panel').replaceChildren(p)}
 function draw(){
@@ -119,17 +123,18 @@ const s=sets.find(x=>x.id===st.id)||sets[0],twice=x=>sets.filter(y=>y.character=
 $('roster').replaceChildren(...sets.map(x=>chip(x.character,short(x)+(twice(x)?' · '+x.tag:''),x===s,x.class,()=>{st.id=x.id;st.list=null})));
 if(!s){$('panel').replaceChildren(el('p','muted','Nadie ha subido todavía un set de este tipo.'));return}
 const all=D.prebis.filter(l=>same(l,s)),list=all.find(l=>l.id===st.list)||all.slice().sort((a,b)=>inList(s,b)/size(b)-inList(s,a)/size(a))[0];
-if(list){const sel=el('select','',...all.map(l=>{const o=el('option','',l.name);o.value=l.id;o.selected=l===list;return o}));
-sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};const lb=el('label','ft','Comparar con');lb.htmlFor='cmp';$('classes').append(lb,sel)}
-panel(s,s.character,`${s.spec} · ${s.tag}`,list,all,
-...(list?[score(`Piezas de la lista (${list.name})`,`${inList(s,list)}/${size(list)}`),box('Frente a las listas de '+s.spec,all.map(l=>[l.name,`${inList(s,l)}/${size(l)}`]))]:[el('p','muted',`Aún no hay lista pre-BIS de ${s.spec} para comparar.`)]),
+if(all.length>1){const sel=el('select','',...all.map(l=>{const o=el('option','',l.name);o.value=l.id;o.selected=l===list;return o}));
+sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};$('classes').append(el('label','ft pick','Sugerir piezas de',sel))}
+const lists=list?[list,...all.filter(l=>l!==list)]:[]; // la elegida primero: de ella salen las sugerencias
+panel(s,s.character,`${s.spec} · ${s.tag}`,lists,
+list?score(total(s,lists),all.map(l=>[l.name,`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista pre-BIS de ${s.spec} para comparar.`),
 ...(s.wowhead?[link(s.wowhead,'Abrir en el gear planner de Wowhead →')]:[]),link(s.url,'Set original →'));
 }else{
 const l=lists.find(x=>x.id===st.list)||lists[0];
 $('roster').replaceChildren(...lists.map(x=>chip(x.name,x.spec,x===l,x.class,()=>st.list=x.id)));
 if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas pre-BIS aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
 const who=D.sets.filter(x=>same(x,l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
-panel(l,l.name,'Pre-BIS · '+l.spec,l,[],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
+panel(l,l.name,'Pre-BIS · '+l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
 link(l.wowhead,'Abrir en el gear planner de Wowhead →'));
 }
 window.$WowheadPower?.refreshLinks?.()}
