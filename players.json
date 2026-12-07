@@ -2404,26 +2404,26 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "enchant:884_15",
-     "enchant": "enchant:884_15"
+     "enchant_id": "spell:13746",
+     "enchant": "Enchant Cloak - Greater Defense"
     },
     "Chest": {
      "id": 14152,
      "name": "Robe of the Archmage",
-     "enchant_id": "enchant:8492_5",
-     "enchant": "enchant:8492_5"
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Wrist": {
      "id": 226929,
      "name": "Sorcerer's Bindings",
-     "enchant_id": "enchant:856_9",
-     "enchant": "enchant:856_9"
+     "enchant_id": "spell:13661",
+     "enchant": "Enchant Bracer - Strength"
     },
     "Hands": {
      "id": 226930,
      "name": "Sorcerer's Gauntlets",
-     "enchant_id": "enchant:1887_10",
-     "enchant": "enchant:1887_10"
+     "enchant_id": "spell:13815",
+     "enchant": "Enchant Gloves - Agility"
     },
     "Waist": {
      "id": 226934,
@@ -2488,7 +2488,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB1LbAC1NjADzSqAFzMoAG4vJWAHy9SAIzUHAJ4vJRAK4vJSAL46P2AMyzhANzJwAO46QWAP46P7AQzJsAR0NsAS0OC"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB1LbAC1NjADzSqBFzMo8AqFSAG4vJWAHy9SAIzUHBJ4vJRzE9BK4vJSzHXAL46P2AMyzhANzJwAO46QWBP46P7zGSAQzJsAR0NsAS0OC"
   },
   {
    "id": 42,
