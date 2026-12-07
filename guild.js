@@ -103,7 +103,7 @@
     }
     const events = next.slice(1, 6).map(e => go('#calendario', 'ev', el('span', 'ed', el('i', 'k-' + e.k), '\u00a0 ' + when(e)),
       el('span', '', el('span', 'evn', e.n), ' ', el('span', 'cnt', going(e) + '\u00a0apuntados'))));
-    const sets = bot.sets.filter(s => s.tag !== 'Armería').sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 5).map(s => {
+    const sets = bot.sets.slice().sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 5).map(s => {
       const name = el('span', 'evn', s.character);
       name.style.color = COLOR[s.class] || '';
       return go('sets.html#set-' + s.id, 'ev', el('span', 'ed', day(s.updated.slice(0, 10))),
