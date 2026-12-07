@@ -15,7 +15,7 @@ a{color:var(--lk);text-decoration:none}a:hover{text-decoration:underline}
 .calbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 14px}.calbar h2{margin:0;min-width:200px;text-align:center}
 .cbtn{background:var(--bg3);color:var(--ink);border:1px solid #2a3142;border-radius:6px;min-height:40px;min-width:40px;padding:0 12px;font:inherit;font-weight:600;cursor:pointer}.cbtn:hover{color:var(--gold)}
 .calleg{margin-left:auto;display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;font-size:13px;color:#9aa4b5}.calleg i,.ev i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:-6px}
-.k-raid{background:#ff8000}.k-speed{background:#ffd100}.k-dung{background:#1eff00}.k-reunion{background:#c069ff}.k-otro{background:#3fc7eb}
+.k-raid{background:#9a7b5f}.k-raid10{background:#3d7bff}.k-raid20{background:#ff8000}.k-raid40{background:#e5342b}.k-speed{background:#ffd100}.k-dung{background:#1eff00}.k-reunion{background:#c069ff}.k-otro{background:#3fc7eb}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal .dh{font-size:12px;color:#9aa4b5;text-transform:uppercase;padding:4px 6px;font-weight:600}
 .cal .dc{background:var(--bg2);border:1px solid #1f2533;border-radius:6px;min-height:96px;padding:6px;display:flex;flex-direction:column;gap:3px}.cal .dc.out{opacity:.35}.cal .dc.today{border-color:var(--gold)}
 .cal .dn{font-size:12px;color:#9aa4b5;font-weight:600}.cal .dc.today .dn{color:var(--gold)}
@@ -120,7 +120,7 @@ label.ck{display:flex;gap:6px;align-items:center;color:var(--dim)}label.ck input
 @media(max-width:560px){.trees{grid-template-columns:1fr}}
 </style>
 <section class="view" id="v-calendario"><h1>Calendario</h1><p class="lead">Raids, speed runs y eventos de la guild. Hora de España.</p>
-<div class="calbar"><button class="cbtn" id="calPrev" aria-label="Mes anterior">‹</button><h2 id="calT"></h2><button class="cbtn" id="calNext" aria-label="Mes siguiente">›</button><button class="cbtn" id="calHoy">Hoy</button><span class="calleg"><i class="k-raid"></i>Raid <i class="k-speed"></i>Speed run <i class="k-dung"></i>Mazmorra <i class="k-reunion"></i>Reunión <i class="k-otro"></i>Otro</span></div>
+<div class="calbar"><button class="cbtn" id="calPrev" aria-label="Mes anterior">‹</button><h2 id="calT"></h2><button class="cbtn" id="calNext" aria-label="Mes siguiente">›</button><button class="cbtn" id="calHoy">Hoy</button><span class="calleg"><i class="k-raid10"></i>Raid 10 <i class="k-raid20"></i>Raid 20 <i class="k-raid40"></i>Raid 40 <i class="k-raid"></i>Raid sin tamaño <i class="k-speed"></i>Speed run <i class="k-dung"></i>Mazmorra <i class="k-reunion"></i>Reunión <i class="k-otro"></i>Otro</span></div>
 <div class="cal" id="cal"></div><div id="calDet"></div><h2 class="calh">Próximos eventos</h2><div id="calList"></div></section>
 <section class="view" id="v-healers-consumibles"><h1>Preparación para raid</h1><p class="lead">Lo que cada healer tiene que llevar preparado antes de entrar. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.</p>
 <div class="prep"><div class="pc"><h3>¿Qué spells usar?</h3><p>Calculadora de HPS y HPM actualizada.</p><p><a href="https://foreverchanges.pro/es/downrank-calculator?class=druid&amp;level=60&amp;healing=545&amp;more=10&amp;faster=0.5&amp;spell=wild-growth" target="_blank" rel="noopener">Abrir la calculadora de downrank →</a></p></div></div>
@@ -308,7 +308,7 @@ $('wT').innerHTML=h+'</tbody>';$('wT').querySelectorAll('input').forEach(i=>i.on
 $('wReset').onclick=()=>{W=JSON.parse(JSON.stringify(WD));save();renderW();renderAll(false)};
 
 function renderAll(){renderGuild();renderBis();renderItems()}
-const KC={raid:'#ff8000',speed:'#ffd100',dung:'#1eff00',reunion:'#c069ff',otro:'#3fc7eb'};let calM=null;
+const KC={raid:'#9a7b5f',raid10:'#3d7bff',raid20:'#ff8000',raid40:'#e5342b',speed:'#ffd100',dung:'#1eff00',reunion:'#c069ff',otro:'#3fc7eb'};let calM=null;
 function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function evCnt(e){const v=Object.values(e.asis||{});return v.length?v.filter(x=>/dispon|sí|si|confirm/i.test(x)).length:0}
 function evRow(e){const n=evCnt(e);return `<div class="ev" data-ev="${esc(e.id)}" role="button" tabindex="0"><span class="ed"><i class="k-${KC[e.k]?e.k:'otro'}"></i>&nbsp; ${e.d?new Date(e.d+'T12:00').toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short',year:'numeric'}):'Sin fecha'}${e.t?' · '+esc(e.t):''}</span><span><span class="evn">${esc(e.n)}</span>${n?` <span class="cnt">${n} disponibles</span>`:''}${e.note?`<br><span class="eo">${esc(e.note)}</span>`:''}</span></div>`}
