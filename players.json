@@ -1357,6 +1357,26 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJACzgTADy5fAF4vIOAG46PzAHzCaAI4vIJAJy5oAK4vINAL43RbAM46P4ANzJtAO46QVAPy_8AQy5sARy5rAS0aD"
   },
   {
+   "id": 56,
+   "character": "Dama Conrama",
+   "spec": "Warrior Fury",
+   "tag": "prebis fury",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQCgcAAAAASAB0wJACzgTADy5fAF1HNAG46PzAHzCaBI4vIJ0oXBJy5o0oKBK1HO0oNAL49GmAM43RbAN46QVAO0aQAPy_8BQy5s0oiBRy5r0oiAS0NzAYy1O",
+   "updated": "2026-12-07T15:12:12+00:00",
+   "class": null,
+   "slots": {}
+  },
+  {
+   "id": 55,
+   "character": "Dama Conrama",
+   "spec": "Warrior Protection",
+   "tag": "Prebis tank",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQCgcAAAAASAB4vIVAC47ayAD4vITBFy4_8A2z7AG4vISBH4vIU8A2z7BI4vIX8A8MUBJ1HM8Aol5BK4vIW8A2z7AL46P4AMzAdAN46QVAO0FOAP47ThBQzme0oiARy0aASz5EAYy1O",
+   "updated": "2026-12-07T15:11:30+00:00",
+   "class": null,
+   "slots": {}
+  },
+  {
    "id": 10,
    "character": "Dayn Spain",
    "spec": "Priest Holy",
