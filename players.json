@@ -337,6 +337,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBCzgT8AosDAD0TeBF41YjzJVAG46PtBHza28AqFUBIzJv0oXBJ4vIl8Ag6TBKza30oMAL46P4AM0ERAN1MRAOzJtBPy_88AhfjBQ48FG2idBS0aDyyM"
   },
   {
+   "id": 142,
+   "character": "Anuth Bonkseeker",
+   "spec": "Shaman Elemental",
+   "tag": "Current",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL1OBAMyzhAN0QHAO46QWAP46P7BQzJs8AooFBR1Mg0oQAS1Z_A",
+   "updated": "2026-12-07T22:39:32+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 227002,
+     "name": "Coif of The Five Thunders",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 227003,
+     "name": "Pauldrons of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280057,
+     "name": "Robes of Dark Summons",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 227008,
+     "name": "Cord of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 227007,
+     "name": "Slippers of The Five Thunders",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 227001,
+     "name": "Bindings of The Five Thunders",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 227006,
+     "name": "Gauntlets of The Five Thunders",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 22433,
+     "name": "Don Mauricio's Band of Domination",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18471,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13964,
+     "name": "Witchblade",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 22336,
+     "name": "Draconian Aegis of the Legion",
+     "enchant_id": "spell:20016",
+     "enchant": "Enchant Shield - Superior Spirit"
+    },
+    "Ranged": {
+     "id": 23199,
+     "name": "Totem of the Storm",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL1OBAMyzhAN0QHAO46QWAP46P7BQzJs8AooFBR1Mg0oQAS1Z_A"
+  },
+  {
    "id": 141,
    "character": "Ardi Beltza",
    "spec": "Warlock Affliction",
@@ -6581,6 +6697,112 @@
    }
   },
   {
+   "id": 47,
+   "class": "druid",
+   "spec": "Druid Feral DPS",
+   "role": "dps",
+   "name": "Feral DPS WoWSims",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHIzgKBC0gD8AosDBD4vHG1QnBF41Yk0oZAG46PsBHza5zgKBI4vHK0oXBJ4vHE8Ag6TBK0ZJ0oMAL0ddAM46P4ANzJtAO48HhBPy_88AhfjBQ0db0oeAS4tme",
+   "slots": {
+    "Head": {
+     "id": 226792,
+     "name": "Feralheart Cap",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 19491,
+     "name": "Amulet of the Darkmoon",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 226790,
+     "name": "Feralheart Epaulets",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Chest": {
+     "id": 252484,
+     "name": "Timbermaw Tunic",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Wrist": {
+     "id": 226788,
+     "name": "Feralheart Bands",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 19049,
+     "name": "Timbermaw Brawlers",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Waist": {
+     "id": 272396,
+     "name": "Shifter's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15065,
+     "name": "Warbear Woolies",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 226794,
+     "name": "Feralheart Walkers",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 19323,
+     "name": "The Unstoppable Force",
+     "enchant_id": "spell:20030",
+     "enchant": "Enchant 2H Weapon - Superior Impact"
+    },
+    "Ranged": {
+     "id": 220606,
+     "name": "Idol of the Dream",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 43,
    "class": "druid",
    "spec": "Druid Feral DPS",
@@ -11901,6 +12123,7 @@
     "Squalol": 53,
     "Dormamu": 2,
     "Kay": 23,
+    "Anuth": 142,
     "sneats": 39,
     "Lenaoxton": 63,
     "TeHacheCe": 50,
@@ -12016,6 +12239,7 @@
     "Grem": 31,
     "Yykk": 44,
     "sneats": 39,
+    "Anuth": 142,
     "Squalol": 53,
     "Arcash/Deadkel": 62,
     "TeHacheCe": 50,
@@ -12123,9 +12347,11 @@
     "Kay": "Confirmados"
    },
    "sets": {
+    "Axx": 141,
     "HEREJE": 27,
     "Gangalee": 29,
     "AdrUinO": 25,
+    "Anuth": 142,
     "Meuca": 57,
     "Beren 🥔": 139,
     "Alejandro Sombritas": 35,
@@ -12192,6 +12418,7 @@
     "Morge Simpson": "Tarde"
    },
    "sets": {
+    "Axx": 141,
     "Alejandro Sombritas": 35,
     "Grem": 31,
     "HEREJE": 27,
@@ -12423,11 +12650,13 @@
     "Critikarrier": "Confirmados"
    },
    "sets": {
+    "Axx": 141,
     "Alejandro Sombritas": 35,
     "HEREJE": 27,
     "Gangalee": 29,
     "AdrUinO": 25,
     "DeliciouSeed": 61,
+    "Anuth": 142,
     "Meuca": 57,
     "Yykk": 44,
     "Corle": 37,
@@ -12489,6 +12718,7 @@
    },
    "sets": {
     "Faletelol": 59,
+    "Anuth": 142,
     "DeliciouSeed": 61,
     "Squalol": 53,
     "Dayn": 10,
