@@ -1609,6 +1609,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJi1UcAI4vJoAJ4vJlAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQASzJS"
   },
   {
+   "id": 62,
+   "character": "Deadkel Betrayer",
+   "spec": "Warrior Protection",
+   "tag": "Equipo Tank",
+   "url": "https://sixtyupgrades.com/forever/set/7na199HLMa9R3Fvd1BWYZW",
+   "updated": "2026-12-07T17:54:14+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 16731,
+     "name": "Helm of Valor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226867,
+     "name": "Pauldrons of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18734,
+     "name": "Pale Moon Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13067,
+     "name": "Hydralick Armor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226865,
+     "name": "Wristguards of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226870,
+     "name": "Handguards of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 13142,
+     "name": "Brigam Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13498,
+     "name": "Handcrafted Mastersmith Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226871,
+     "name": "Sabatons of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 280015,
+     "name": "Venomvessel Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 21563,
+     "name": "Don Rodrigo's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12590,
+     "name": "Felstriker",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 19321,
+     "name": "The Immovable Object",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 12651,
+     "name": "Blackcrow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "tank",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/undead/FQBgcAAAAARABz07AC47D4AD4vITAFy7rAGy82AHzCaAI4vIXAJ4vIRAK4vIWAL48GvAM1AbAN46QVAOzJtAP0UOAQy0OAR0dZASy1L"
+  },
+  {
    "id": 61,
    "character": "Delicious Seed",
    "spec": "Warrior Arms",
