@@ -348,14 +348,14 @@
     "Head": {
      "id": 226947,
      "name": "Virtuous Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 18723,
      "name": "Animated Chain Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
      "id": 14139,
@@ -366,8 +366,8 @@
     "Chest": {
      "id": 226945,
      "name": "Virtuous Robe",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
      "id": 272394,
@@ -378,26 +378,26 @@
     "Legs": {
      "id": 226946,
      "name": "Virtuous Skirt",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Feet": {
      "id": 226952,
      "name": "Virtuous Sandals",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226949,
      "name": "Virtuous Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 226950,
      "name": "Virtuous Mitts",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 22334,
@@ -426,20 +426,20 @@
     "Back": {
      "id": 18510,
      "name": "Hide of the Wild",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 15805,
      "name": "Penelope's Rose",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 22254,
@@ -450,7 +450,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJj1UcBC0UD8AosCADzMbBF4vJh0oZAG46PqBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaBK4vJmzJcAL1MeAM46P3AN46QXAO0QFBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS1LO"
   },
   {
    "id": 58,
@@ -1012,13 +1012,13 @@
     "Ranged": {
      "id": 19107,
      "name": "Bloodseeker",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
     }
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD46TgBF41YjzJVAG1K4BHza2zgKBI46RQ0oXBJ4vIl8Ag6TBKza30oMAL0ddAM46P4AN0QJAOzJtBPy_88AhfjBQ48FG2idAS0aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD46TgBF41YjzJVAG1K4BHza2zgKBI46RQ0oXBJ4vIl8Ag6TBKza30oMAL0ddAM46P4AN0QJAOzJtBPy_88AhfjBQ48FG2idBS0aDyyM"
   },
   {
    "id": 22,
@@ -1534,8 +1534,8 @@
     "Wrist": {
      "id": 226949,
      "name": "Virtuous Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 226950,
@@ -1558,8 +1558,8 @@
     "Feet": {
      "id": 226952,
      "name": "Virtuous Sandals",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Ring 1": {
      "id": 22334,
@@ -1606,7 +1606,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJi1UcAI4vJoAJ4vJlAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQASzJS"
   },
   {
    "id": 62,
@@ -2094,8 +2094,8 @@
     "Chest": {
      "id": 227016,
      "name": "Tunic of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20028",
+     "enchant": "Enchant Chest - Major Intellect"
     },
     "Waist": {
      "id": 227010,
@@ -2178,7 +2178,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjAF4vKoAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjBF4vKo0ocAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA"
   },
   {
    "id": 41,
@@ -2192,14 +2192,14 @@
     "Head": {
      "id": 252561,
      "name": "Living Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 18723,
      "name": "Animated Chain Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
      "id": 226785,
@@ -2210,8 +2210,8 @@
     "Chest": {
      "id": 13346,
      "name": "Robes of the Exalted",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
     },
     "Waist": {
      "id": 272398,
@@ -2222,26 +2222,26 @@
     "Legs": {
      "id": 226787,
      "name": "Feralheart Pants",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
      "id": 226781,
      "name": "Feralheart Sandals",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226782,
      "name": "Feralheart Bindings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 226784,
      "name": "Feralheart Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 272407,
@@ -2270,20 +2270,20 @@
     "Back": {
      "id": 18510,
      "name": "Hide of the Wild",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 15805,
      "name": "Penelope's Rose",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 272429,
@@ -2294,7 +2294,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAFzACAG46PuAH4vHDAI4vG9AJ4vG-AK4vHAAL46P3AM1MeANy95AO46QXAP0QuAQzAQARzmdAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBFzACzJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeANy95AO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 59,
@@ -2308,14 +2308,14 @@
     "Head": {
      "id": 252561,
      "name": "Living Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 18723,
      "name": "Animated Chain Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
      "id": 226785,
@@ -2326,26 +2326,26 @@
     "Back": {
      "id": 18510,
      "name": "Hide of the Wild",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Chest": {
      "id": 13346,
      "name": "Robes of the Exalted",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
     },
     "Wrist": {
      "id": 226782,
      "name": "Feralheart Bindings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 226784,
      "name": "Feralheart Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 272398,
@@ -2356,14 +2356,14 @@
     "Legs": {
      "id": 226787,
      "name": "Feralheart Pants",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
      "id": 226781,
      "name": "Feralheart Sandals",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Ring 1": {
      "id": 272407,
@@ -2392,14 +2392,14 @@
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 15805,
      "name": "Penelope's Rose",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 272429,
@@ -2410,7 +2410,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAFzACAG46PuAH4vHDAI4vG9AJ4vG-AK4vHAAL46P3AM1MeAN0QGAO46QXAP0QuAQzAQARzmdAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBFzACzJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 51,
@@ -2656,8 +2656,8 @@
     "Head": {
      "id": 252605,
      "name": "Black Dragonscale Helm",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 15411,
@@ -2704,8 +2704,8 @@
     "Legs": {
      "id": 15062,
      "name": "Devilsaur Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
      "id": 13967,
@@ -2752,7 +2752,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcAAAAAQAB41adACzgTADzSHAF41YjAG46PtAHza2AIzJvAJ4vIlAKza3AL43RZAM46P4AN0aQAOzJtAPy_8AQ48FGAS0aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcAAAAAQBB41adzgKACzgTADzSHAF41YjAG46PtBHza2zgKAIzJvAJ4vIlAKza3AL43RZAM46P4AN0aQAOzJtAPy_8AQ48FGAS0aD"
   },
   {
    "id": 23,
@@ -3120,8 +3120,8 @@
     "Chest": {
      "id": 226945,
      "name": "Virtuous Robe",
-     "enchant_id": "spell:13941",
-     "enchant": "Enchant Chest - Stats"
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
     },
     "Wrist": {
      "id": 226949,
@@ -3198,7 +3198,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJizgOBI4vJo8A8MUBJ4vJl1jaAK4vJmAL46P3AMzqaAN0QFAO46QXAP0QuBQzAQ8AonVAR0dQAS1No"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJh0oZAG46PqBH4vJizgOBI4vJo8A8MUBJ4vJl1jaAK4vJmAL46P3AMzqaAN0QFAO46QXAP0QuBQzAQ8AonVAR0dQAS1No"
   },
   {
    "id": 33,
@@ -3222,8 +3222,8 @@
      "enchant": null
     },
     "Shoulders": {
-     "id": 14538,
-     "name": "Deadwalker Mantle",
+     "id": 226936,
+     "name": "Sorcerer's Mantle",
      "enchant_id": null,
      "enchant": null
     },
@@ -3258,14 +3258,14 @@
      "enchant": null
     },
     "Legs": {
-     "id": 13170,
-     "name": "Skyshroud Leggings",
+     "id": 226933,
+     "name": "Sorcerer's Leggings",
      "enchant_id": null,
      "enchant": null
     },
     "Feet": {
-     "id": 14631,
-     "name": "Necropile Boots",
+     "id": 226931,
+     "name": "Sorcerer's Sandals",
      "enchant_id": null,
      "enchant": null
     },
@@ -3314,7 +3314,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB1LbAC1NjADzSqBFzMo8AqFSAG4vJWAHy9SAIzUHBJ4vJRzE9BK4vJSzHXAL46P2AMyzhANzJwAO46QWBP46P7zGSAQzJsAR0NsAS0OC"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB1LbAC1NjAD4vJYBFzMo8AqFSAG4vJWAH4vJVAI4vJTBJ4vJRzE9BK4vJSzHXAL46P2AMyzhANzJwAO46QWBP46P7zGSAQzJsAR0NsAS0OC"
   },
   {
    "id": 63,
@@ -3352,8 +3352,8 @@
     "Chest": {
      "id": 9469,
      "name": "Gahz'rilla Scale Armor",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:10344",
+     "enchant": "Thick Armor Kit"
     },
     "Wrist": {
      "id": 13969,
@@ -3382,8 +3382,8 @@
     "Feet": {
      "id": 17748,
      "name": "Vinerot Sandals",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 270081,
@@ -3430,7 +3430,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/high-order-skyborne/FQBgcAAAAARABy6AACy81ADz0uAFyDdAG4vKiAH0TaAI0E0AJzJxAK4vKmAL45rhAMzqaANyoLAO46QXAP0QuAQypzAR1MPAS46QP"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/high-order-skyborne/FQBgcAAAAARABy6AACy81ADz0uBFyDdyRIAG4vKiAH0TaBI0E00ZRAJzJxAK4vKmAL45rhAMzqaANyoLAO46QXAP0QuAQypzAR1MPAS46QP"
   },
   {
    "id": 42,
@@ -3444,14 +3444,14 @@
     "Head": {
      "id": 252561,
      "name": "Living Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 18723,
      "name": "Animated Chain Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
      "id": 226785,
@@ -3462,8 +3462,8 @@
     "Chest": {
      "id": 226783,
      "name": "Feralheart Embrace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
      "id": 14553,
@@ -3474,26 +3474,26 @@
     "Legs": {
      "id": 226787,
      "name": "Feralheart Pants",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
      "id": 226781,
      "name": "Feralheart Sandals",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226782,
      "name": "Feralheart Bindings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 226784,
      "name": "Feralheart Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 22334,
@@ -3522,20 +3522,20 @@
     "Back": {
      "id": 18510,
      "name": "Hide of the Wild",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 19312,
      "name": "Lei of the Lifegiver",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 272429,
@@ -3546,7 +3546,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAF4vG_AGzS5AH4vHDAI4vG9AJ4vG-AK4vHAAL1MeAM46P3AN0c4AO46QXAP0QuAQzAQAR0dQAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_0oZAGzS5BH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHAzJcAL1MeAM46P3AN0c4AO46QXBP0Qu0oOBQzAQ8AonVBR0dQ8AhfbAS46QN"
   },
   {
    "id": 29,
@@ -3578,8 +3578,8 @@
     "Back": {
      "id": 272414,
      "name": "Howler's Furs",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Chest": {
      "id": 252483,
@@ -3590,14 +3590,14 @@
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
     },
     "Hands": {
      "id": 15063,
      "name": "Devilsaur Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Waist": {
      "id": 272395,
@@ -3614,8 +3614,8 @@
     "Feet": {
      "id": 226831,
      "name": "Darkmantle Footpads",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Ring 1": {
      "id": 19325,
@@ -3644,14 +3644,14 @@
     "Main Hand": {
      "id": 12590,
      "name": "Felstriker",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
      "id": 18392,
      "name": "Distracting Dagger",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 18323,
@@ -3662,7 +3662,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtACz50AD4vHqAF41YjAG46PrAHza2AI4vHvAJ4vHuAKza3AL0ddAM46P4ANyoHAO1MRAP46P-AQy0OAR0O4AS0Nz"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtACz50AD4vHqAF41YjAG46PrAHza2BI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz"
   },
   {
    "id": 27,
@@ -3706,8 +3706,8 @@
     "Wrist": {
      "id": 272518,
      "name": "Premier Legionnaire's Dragonhide Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
     },
     "Hands": {
      "id": 15063,
@@ -3730,8 +3730,8 @@
     "Feet": {
      "id": 272462,
      "name": "Premier Dragonhide Boots",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:10344",
+     "enchant": "Thick Armor Kit"
     },
     "Ring 1": {
      "id": 272408,
@@ -3760,8 +3760,8 @@
     "Main Hand": {
      "id": 19323,
      "name": "The Unstoppable Force",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
      "id": 22397,
@@ -3772,7 +3772,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABy0LAC0gDAD46Q1AF41YkAG46PsAHza2AI46QuAJ46RmAKza3AL46P4AM0ddAN1MRAOzJtAPy_8AQ0dbAS1Nd"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABy0LAC0gDAD46Q1AF41YkAG46PsAHza2BI46QuyRIBJ46Rm8Ag6TAKza3AL46P4AM0ddAN1MRAOzJtAPy_8BQ0db2idAS1Nd"
   },
   {
    "id": 47,
@@ -3822,8 +3822,8 @@
     "Hands": {
      "id": 226958,
      "name": "Virtuous Hands",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 11662,
@@ -3888,7 +3888,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHACy5hAD1NsAF48HZAGyluAH48HiAI1K3AJ4vJpAK4vJuALyzhAM46P2ANzJwAO46QWAP0aRAQzAFAR48FIASzA0"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHACy5hAD1NsAF48HZAGyluAH48HiAI1K3AJ4vJpBK4vJu8AqFSALyzhAM46P2ANzJwAO46QWAP0aRAQzAFAR48FIASzA0"
   },
   {
    "id": 8,
@@ -4048,8 +4048,8 @@
     "Hands": {
      "id": 260211,
      "name": "Panic Hands",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Waist": {
      "id": 13962,
@@ -4108,7 +4108,7 @@
    },
    "healer": false,
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrACynLADyPUAFyX9AGzJqAH45sDAI1OoAJy6GAK43RTAL1MbAMyYLAN48HhAOzJtAPy6HAQ48HbAS1Z-"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrACynLhgDyPU1-CAFyX9AGzJqAH45sDAI1OoAJy6GBK43RT0oMAL1MbhgMyYL2GOAN48HhAOzJtAPy6HAQ48HbAS1Z-"
   },
   {
    "id": 64,
@@ -4384,8 +4384,8 @@
     "Hands": {
      "id": 15063,
      "name": "Devilsaur Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Waist": {
      "id": 13959,
@@ -4450,7 +4450,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYACzgTADy5fAFz06AGzJnBHza21UYAIz0-AJy5oAKza3AL0QkAM46P4AN1MRAOzJtAP46P-AQ0Z_AR48G9AS0aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYACzgTADy5fAFz06AGzJnBHza21UYAIz0-AJy5oBKza30oNAL0QkAM46P4AN1MRAOzJtAP46P-AQ0Z_AR48G9AS0aD"
   },
   {
    "id": 3,
@@ -4464,14 +4464,14 @@
     "Head": {
      "id": 226935,
      "name": "Sorcerer's Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 22403,
      "name": "Nacreous Shell Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
      "id": 226936,
@@ -4554,8 +4554,8 @@
     "Off Hand": {
      "id": 18316,
      "name": "Obsidian Bauble",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 13938,
@@ -4566,7 +4566,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB4vJXAC1NjAD4vJYBF4vJUzI9AG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcAP46P7BQzJs8AooFAR0NsASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBF4vJUzI9AG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcAP46P7BQzJs8AooFBR0Ns8AhfbASzJS"
   },
   {
    "id": 39,
@@ -4812,8 +4812,8 @@
     "Neck": {
      "id": 22403,
      "name": "Nacreous Shell Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
      "id": 226936,
@@ -4890,8 +4890,8 @@
     "Main Hand": {
      "id": 22335,
      "name": "Lord Valthalak's Staff of Command",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
     },
     "Ranged": {
      "id": 13938,
@@ -4902,7 +4902,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAByofAC1NjAD4vJYAFz0QAG4vJWAH4vJVAI4vJTAJ4vJRAK4vJSAL0NqAM46P2ANzJwAO1LcAP46P7AQ1MfASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAByofBC1Nj8AosBAD4vJYAFz0QAG4vJWAH4vJVAI4vJTAJ4vJRAK4vJSAL0NqAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS"
   },
   {
    "id": 50,
@@ -5758,8 +5758,8 @@
     "Hands": {
      "id": 272464,
      "name": "Premier Kodohide Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13947",
+     "enchant": "Enchant Gloves - Riding Skill"
     },
     "Ring 1": {
      "id": 22339,
@@ -5812,7 +5812,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLAK46QwAL1MjAMzqaAN46QXAO0c4AP0QuBQ0FU8AonVAR0dQAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLBK46QwzJbAL1MjAMzqaAN46QXAO0c4AP0QuBQ0FU8AonVAR0dQAS46QN"
   },
   {
    "id": 15,
@@ -5826,14 +5826,14 @@
     "Head": {
      "id": 226829,
      "name": "Darkmantle Cap",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcanum of Voracity"
     },
     "Neck": {
      "id": 15411,
      "name": "Mark of Fordring",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
      "id": 226826,
@@ -5844,26 +5844,26 @@
     "Back": {
      "id": 13340,
      "name": "Cape of the Black Baron",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Chest": {
      "id": 226825,
      "name": "Darkmantle Tunic",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
     },
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 226828,
      "name": "Darkmantle Grips",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Waist": {
      "id": 272395,
@@ -5874,14 +5874,14 @@
     "Legs": {
      "id": 226827,
      "name": "Darkmantle Pants",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254772",
+     "enchant": "Forceful Rugged Armor Kit"
     },
     "Feet": {
      "id": 226831,
      "name": "Darkmantle Footpads",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Ring 1": {
      "id": 19325,
@@ -5910,14 +5910,14 @@
     "Main Hand": {
      "id": 12590,
      "name": "Felstriker",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
      "id": 18392,
      "name": "Distracting Dagger",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 18323,
@@ -5928,7 +5928,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtACzgTAD4vHqAF4vHpAG46PrAH4vHrAI4vHvAJ4vHuAK4vHsAL0ddAM46P4ANyoHAO1MRAPy_8AQy0OAR0O4AS0Nz"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4ANyoHAO1MRBPy_88AhfjBQy0O0oiBR0O40oiAS0Nz"
   }
  ],
  "prebis": [
@@ -5938,7 +5938,7 @@
    "spec": "Druid Balance",
    "role": "dps",
    "name": "Balance + 2h epic staff",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/windshaper-skyborne/FQBgcAAAAAQBB4vG11UcBC0fC8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28AqFSBJyPw8AhvwBK4vG58AgCaAL46P2AM1MjAN46QWAOzJwBP46P713cBQzJR8AhfcAS46QO",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/windshaper-skyborne/FQBgcAAAAAQBB4vG11UcBC0fC8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28AqFShhJyPw19c8AhvwBK4vG58AgCaAL46P2AM1MjAN46QWAOzJwBP46P713cBQzJR8AhfcAS46QO",
    "slots": {
     "Head": {
      "id": 226773,
@@ -6262,7 +6262,7 @@
    "spec": "Druid Feral Tank",
    "role": "tank",
    "name": "Bear - WoWSism alternativa",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG490gBH4vHP0ZRBI4vHTzIiBJ4vHM0oLBKy-q0ZRALznPAM43RYAN48HcAO47TnBP46P_0oPBQ48Hb8AonYAS1Z-",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG490gBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRALznPAM43RYAN48HcAO47TnBP46P_0oPBQ48Hb8AonYAS1Z-",
    "slots": {
     "Head": {
      "id": 226801,
@@ -6368,7 +6368,7 @@
    "spec": "Druid Feral Tank",
    "role": "tank",
    "name": "Bear - WoWSisms",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG490gBH4vHP0ZRBI4vHTzIiBJ4vHM0oLBKy-q0ZRALznPAM43RYANySSAOzS9BP46P_0oPBQ0RD8AonYAS1Z-",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG490gBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRALznPAM43RYANySSAOzS9BP46P_0oPBQ0RD8AonYAS1Z-",
    "slots": {
     "Head": {
      "id": 226801,
@@ -6580,7 +6580,7 @@
    "spec": "Druid Feral Tank",
    "role": "tank",
    "name": "Hybrid Bear - WoWSims",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC0gD8AosDBD4vHO1QnBF4vHU0ZRAG46PsBH4vHP0ZRBI4vHTzIiBJ4vHM0oLBKy-q0ZRAL0ddAM43RYANySSAO46QVBP46P_0oPBQ0RD8AonYAS1Z-",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC0gD8AosDBD4vHO1QnBF4vHU0ZRAG46PsBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRAL0ddAM43RYANySSAO46QVBP46P_0oPBQ0RD8AonYAS1Z-",
    "slots": {
     "Head": {
      "id": 226801,
