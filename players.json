@@ -2,7 +2,7 @@
  "sets": [
   {
    "id": 25,
-   "character": "Adruino",
+   "character": "Adruino Pvpesp",
    "spec": "Rogue Combat",
    "tag": "Pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/bsySYECBL4u52MdLz5sTGb",
@@ -118,7 +118,7 @@
   {
    "id": 35,
    "character": "Alejandro Sombritas",
-   "spec": "Shadow priest",
+   "spec": "Priest Shadow",
    "tag": "Pre-Bis",
    "url": "https://sixtyupgrades.com/forever/set/3BdSTW6HSqReae4rd7T7Z2",
    "updated": "2026-12-07T09:21:43+00:00",
@@ -227,7 +227,7 @@
   {
    "id": 5,
    "character": "Bladorz Almighty",
-   "spec": "Retribution",
+   "spec": "Paladin Retribution",
    "tag": "",
    "url": "https://sixtyupgrades.com/forever/set/aQYxK7nd8vDpx2aKTUBmjp",
    "updated": "2026-12-06T17:45:16+00:00",
@@ -335,7 +335,7 @@
   },
   {
    "id": 26,
-   "character": "Brencor",
+   "character": "Brencor Grewerd",
    "spec": "Paladin Holy",
    "tag": "Bis",
    "url": "https://sixtyupgrades.com/forever/set/8wvgSEpGU2DgPS6icguT2G",
@@ -451,7 +451,7 @@
   {
    "id": 28,
    "character": "calentito chill",
-   "spec": "priest / shadow",
+   "spec": "Priest Shadow",
    "tag": "pre bis",
    "url": "https://sixtyupgrades.com/forever/set/eijwVzHycnaQ3gST7Ac4Eu",
    "updated": "2026-12-06T23:37:42+00:00",
@@ -566,7 +566,7 @@
   {
    "id": 19,
    "character": "Cicladosano forever",
-   "spec": "Hunter MM",
+   "spec": "Hunter Marksmanship",
    "tag": "",
    "url": "https://sixtyupgrades.com/forever/set/mAQRGENe6ii9Wtj1cz1aXq",
    "updated": "2026-12-06T19:53:36+00:00",
@@ -675,7 +675,7 @@
   {
    "id": 22,
    "character": "Cille Pala",
-   "spec": "Pala Retri",
+   "spec": "Paladin Retribution",
    "tag": "Pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/2LEcfXGEsJDjwudM7Hcpu3",
    "updated": "2026-12-06T20:01:57+00:00",
@@ -784,7 +784,7 @@
   {
    "id": 34,
    "character": "critika chonda",
-   "spec": "warrior fury",
+   "spec": "Warrior Fury",
    "tag": "fury pve prebis p1",
    "url": "https://sixtyupgrades.com/forever/set/qrbMQ91tExdToRWZt8DWRr",
    "updated": "2026-12-07T09:20:00+00:00",
@@ -899,7 +899,7 @@
   {
    "id": 10,
    "character": "Dayn Spain",
-   "spec": "Priest Healer",
+   "spec": "Priest Holy",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/dBWiUXdBv4LFCNz2rjvW1M",
    "updated": "2026-12-06T18:47:19+00:00",
@@ -1014,7 +1014,7 @@
   {
    "id": 2,
    "character": "Dormamu Lock",
-   "spec": "Warlock DPS",
+   "spec": "Warlock Destruction",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/rNP79CbDKwLqQiQ7ydF7Y1",
    "updated": "2026-12-06T17:31:19+00:00",
@@ -1123,7 +1123,7 @@
   {
    "id": 30,
    "character": "Emsis Main",
-   "spec": "Elemental Shaman",
+   "spec": "Shaman Elemental",
    "tag": "Offspec",
    "url": "https://sixtyupgrades.com/forever",
    "updated": "2026-12-07T07:49:18+00:00",
@@ -1133,7 +1133,7 @@
   {
    "id": 31,
    "character": "Grem Hunt",
-   "spec": "Hunter",
+   "spec": "Hunter Marksmanship",
    "tag": "prebis fk mm",
    "url": "https://sixtyupgrades.com/forever/set/ay6n5GxwrAW9WqTgA4oQjW",
    "updated": "2026-12-07T08:25:15+00:00",
@@ -1242,7 +1242,7 @@
   {
    "id": 23,
    "character": "Kay Lock",
-   "spec": "Warlock DPS",
+   "spec": "Warlock Affliction",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/f9eatQumioL3VguDqP99oT",
    "updated": "2026-12-06T20:19:53+00:00",
@@ -1454,7 +1454,7 @@
   {
    "id": 16,
    "character": "Kuku Chad",
-   "spec": "Warrior DPS",
+   "spec": "Warrior Fury",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/ko9TrxyMNtCr2rcKHEHhQa",
    "updated": "2026-12-06T18:53:04+00:00",
@@ -1569,7 +1569,7 @@
   {
    "id": 33,
    "character": "Mommy Issu",
-   "spec": "Mago Arcano",
+   "spec": "Mage Arcane",
    "tag": "",
    "url": "https://sixtyupgrades.com/forever/set/a1vBfJt3rTTSHvimjPXJ6r",
    "updated": "2026-12-07T08:47:31+00:00",
@@ -1684,7 +1684,7 @@
   {
    "id": 29,
    "character": "Not Gangalee",
-   "spec": "Rogue - Sub",
+   "spec": "Rogue Combat",
    "tag": "PreBis",
    "url": "https://sixtyupgrades.com/forever/set/skAbBn5Qx9kt9Aqnr2UBZs",
    "updated": "2026-12-06T23:42:26+00:00",
@@ -1799,7 +1799,7 @@
   {
    "id": 27,
    "character": "Not Hereje",
-   "spec": "Druida Feral",
+   "spec": "Druid Feral DPS",
    "tag": "pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/bZ4QZpDFdYA4QcVAxf3z9r",
    "updated": "2026-12-06T23:16:41+00:00",
@@ -1906,118 +1906,9 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABy0LAC0gDAD46Q1AF41YkAG46PsAHza2AI46QuAJ46RmAKza3AL46P4AM0ddAN1MRAOzJtAPy_8AQ0dbAS1Nd"
   },
   {
-   "id": 9,
-   "character": "Robuyo Moo",
-   "spec": "Druida Feral",
-   "tag": "Feral Tank",
-   "url": "https://sixtyupgrades.com/forever/set/w94ybCqz7Y5oSh8Bh3u86D",
-   "updated": "2026-12-06T18:46:18+00:00",
-   "class": "druid",
-   "slots": {
-    "Head": {
-     "id": 14539,
-     "name": "Bone Ring Helm",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Neck": {
-     "id": 11755,
-     "name": "Verek's Collar",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Shoulders": {
-     "id": 10228,
-     "name": "Nightshade Spaulders of the Champion",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 12967,
-     "name": "Bloodmoon Cloak",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 10781,
-     "name": "Hakkari Breastplate",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Wrist": {
-     "id": 12966,
-     "name": "Blackmist Armguards",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Hands": {
-     "id": 260211,
-     "name": "Panic Hands",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Waist": {
-     "id": 13962,
-     "name": "Vosh'gajin's Strand",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 270115,
-     "name": "Leggings of Freedom and Sorrow",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Feet": {
-     "id": 22472,
-     "name": "Boots of Ferocity",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 1": {
-     "id": 22331,
-     "name": "Band of the Steadfast Hero",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 10795,
-     "name": "Drakeclaw Band of the Bear",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 280065,
-     "name": "Behemoth Bones",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 280059,
-     "name": "Tuskblade Halberd",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ranged": {
-     "id": 23198,
-     "name": "Idol of Brutality",
-     "enchant_id": null,
-     "enchant": null
-    }
-   },
-   "healer": false,
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrACynLADyPUAFyX9AGzJqAH45sDAI1OoAJy6GAK43RTAL1MbAMyYLAN48HhAOzJtAPy6HAQ48HbAS1Z-"
-  },
-  {
    "id": 8,
    "character": "Robuyo Moo",
-   "spec": "Druida Feral",
+   "spec": "Druid Feral DPS",
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/89ppaFJmZ2hEh9kRSnAzUm",
    "updated": "2026-12-06T18:45:48+00:00",
@@ -2124,9 +2015,118 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBBy0LzgKBC0a38AosDADy5fBF1LizJVAG46PsBHza5zgKBIyl70oXBJ1Kc8Aok3BK43RT0oMAL0NeAM46P4ANzJtAO48HhBPy_88AhfjBQ0PU0oiAS4tme"
   },
   {
+   "id": 9,
+   "character": "Robuyo Moo",
+   "spec": "Druid Feral Tank",
+   "tag": "Feral Tank",
+   "url": "https://sixtyupgrades.com/forever/set/w94ybCqz7Y5oSh8Bh3u86D",
+   "updated": "2026-12-06T18:46:18+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 14539,
+     "name": "Bone Ring Helm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 11755,
+     "name": "Verek's Collar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 10228,
+     "name": "Nightshade Spaulders of the Champion",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 12967,
+     "name": "Bloodmoon Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 10781,
+     "name": "Hakkari Breastplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 12966,
+     "name": "Blackmist Armguards",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 260211,
+     "name": "Panic Hands",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 13962,
+     "name": "Vosh'gajin's Strand",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 270115,
+     "name": "Leggings of Freedom and Sorrow",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 22472,
+     "name": "Boots of Ferocity",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 22331,
+     "name": "Band of the Steadfast Hero",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 10795,
+     "name": "Drakeclaw Band of the Bear",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 280059,
+     "name": "Tuskblade Halberd",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 23198,
+     "name": "Idol of Brutality",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrACynLADyPUAFyX9AGzJqAH45sDAI1OoAJy6GAK43RTAL1MbAMyYLAN48HhAOzJtAPy6HAQ48HbAS1Z-"
+  },
+  {
    "id": 1,
    "character": "Ruba xd",
-   "spec": "Mago",
+   "spec": "Mage Arcane",
    "tag": "Prebis",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcN4gAKniR8A8v45Kw7g5DDGvgakgdAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI1IQ8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No",
    "updated": "2026-12-06T17:25:28+00:00",
@@ -2235,7 +2235,7 @@
   {
    "id": 17,
    "character": "Saco Tico",
-   "spec": "Rogue DPS",
+   "spec": "Rogue Combat",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/86GW8vFMfZHTEMMoTUQ7yr",
    "updated": "2026-12-06T18:58:10+00:00",
@@ -2350,7 +2350,7 @@
   {
    "id": 13,
    "character": "Señor Caramba",
-   "spec": "Warrior DPS",
+   "spec": "Warrior Fury",
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/1FVN4xbCAAxNBpeVkdtWBT",
    "updated": "2026-12-06T18:50:03+00:00",
@@ -2465,7 +2465,7 @@
   {
    "id": 3,
    "character": "Sneat Poty",
-   "spec": "Mago Arcano",
+   "spec": "Mage Arcane",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/wu7dKeeUt5bQbe1PhU14f2",
    "updated": "2026-12-06T17:31:56+00:00",
@@ -2925,7 +2925,7 @@
   {
    "id": 18,
    "character": "Thila Astralweaver",
-   "spec": "Druida / Feral",
+   "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
    "url": "https://sixtyupgrades.com/forever/set/4zcYxnQM2pZpmBjuvUfbuD",
    "updated": "2026-12-06T19:24:40+00:00",
@@ -3034,7 +3034,7 @@
   {
    "id": 24,
    "character": "Vakero Lechero",
-   "spec": "Druida Equilibrio",
+   "spec": "Druid Balance",
    "tag": "pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/gZKaMghw6D3qkQxJrVsrbG",
    "updated": "2026-12-06T20:22:49+00:00",
@@ -3143,7 +3143,7 @@
   {
    "id": 15,
    "character": "Zeon zz",
-   "spec": "Rogue DPS",
+   "spec": "Rogue Combat",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/dAhWWKf4Yj1BkZm5BKtxXb",
    "updated": "2026-12-06T18:52:11+00:00",
