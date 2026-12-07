@@ -1343,6 +1343,121 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIO0oZAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy0O0oiAS0Nz"
   },
   {
+   "id": 33,
+   "character": "Mommy Issu",
+   "spec": "Mago Arcano",
+   "tag": "",
+   "url": "https://sixtyupgrades.com/forever/set/a1vBfJt3rTTSHvimjPXJ6r",
+   "updated": "2026-12-07T08:47:31+00:00",
+   "class": "mage",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 14538,
+     "name": "Deadwalker Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "enchant:884_15",
+     "enchant": "enchant:884_15"
+    },
+    "Chest": {
+     "id": 14152,
+     "name": "Robe of the Archmage",
+     "enchant_id": "enchant:8492_5",
+     "enchant": "enchant:8492_5"
+    },
+    "Wrist": {
+     "id": 226929,
+     "name": "Sorcerer's Bindings",
+     "enchant_id": "enchant:856_9",
+     "enchant": "enchant:856_9"
+    },
+    "Hands": {
+     "id": 226930,
+     "name": "Sorcerer's Gauntlets",
+     "enchant_id": "enchant:1887_10",
+     "enchant": "enchant:1887_10"
+    },
+    "Waist": {
+     "id": 226934,
+     "name": "Sorcerer's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13170,
+     "name": "Skyshroud Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 14631,
+     "name": "Necropile Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13964,
+     "name": "Witchblade",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 18316,
+     "name": "Obsidian Bauble",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 18338,
+     "name": "Wand of Arcane Potency",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB1LbAC1NjADzSqAFzMoAG4vJWAHy9SAIzUHAJ4vJRAK4vJSAL46P2AMyzhANzJwAO46QWAP46P7AQzJsAR0NsAS0OC"
+  },
+  {
    "id": 29,
    "character": "Not Gangalee",
    "spec": "Rogue - Sub",
@@ -2467,6 +2582,120 @@
    },
    "healer": false,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKNzgIBC47D48AosEBDzS41QnBF4vKQ0oZAG4vKKBH4vKM8AqFSBI4vKP0oUBJ4vKJzJLBK4vKO8AqFSALyl1AM1MjANzJuAO46QYBP0Qf0oOBQ0Jg0oiBR1MgzzPAS46QT"
+  },
+  {
+   "id": 32,
+   "character": "Thila Astralweaver",
+   "spec": "Druid Balance",
+   "tag": "Equipado / release",
+   "url": "https://www.wowsims.com/forever/druid/balance/?i=gt#eJyrYJE6z72BmUWAW6qEi4Xj6mteLhaO5vWMXCwct8Ds2RcEuNg5brzmlVjjxMXOcf01r0QnOxc7x83XvBIrnbhYOK685uVi5zi2hR+i4BpEJQvHtAsCXCwcC8FG/VkLIifuF+Bi5ujJ5WLheAsWWHdBQKuDVYKF6wATwyigCAiNBiGlwGotKxcDISg0ml6pAkbTK8VgF5OYqamxkZGRgaGhqYGBobGRoa6uqampMQADki9o",
+   "updated": "2026-12-07T08:43:54+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 226773,
+     "name": "Feralheart Cowl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226778,
+     "name": "Feralheart Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226776,
+     "name": "Feralheart Vest",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226775,
+     "name": "Feralheart Wraps",
+     "enchant_id": "spell:13822",
+     "enchant": "Enchant Bracer - Intellect"
+    },
+    "Hands": {
+     "id": 226777,
+     "name": "Feralheart Hands",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Waist": {
+     "id": 226772,
+     "name": "Feralheart Sash",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226774,
+     "name": "Feralheart Galoshes",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22433,
+     "name": "Don Mauricio's Band of Domination",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 270225,
+     "name": "Jewel of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13964,
+     "name": "Witchblade",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 22253,
+     "name": "Tome of the Lost",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272430,
+     "name": "Swarming Idol",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false
   },
   {
    "id": 18,
