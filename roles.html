@@ -62,11 +62,13 @@ table.t{border-collapse:collapse;width:100%;font-size:14px;background:var(--bg2)
 .dash{columns:340px;column-gap:14px}.cls{break-inside:avoid;margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;padding:10px 8px 8px}.cls h2{margin:0 8px 6px;display:flex;justify-content:space-between;align-items:baseline;color:var(--c)}.cls h2 small{font-size:13px;font-weight:400;color:var(--dim)}
 .pl{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:2px 12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);color:var(--ink);font:inherit;padding:8px;cursor:pointer}.pl:hover{background:var(--bg3)}.pl b,.pl small{overflow-wrap:anywhere}.pl small{font-size:12.5px;color:var(--dim)}.pl .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.pl .n small{font-weight:400}.pl .miss{text-align:right;font-size:12px;color:var(--bad)}
 .pb{grid-column:1/-1;height:5px;border-radius:3px;background:#0b0d12;overflow:hidden}.pb i{display:block;height:100%;background:var(--c)}
+.roster{--c:var(--gold);--f:#000}.cg{margin:18px 0 6px}.cg h3{margin:0 0 2px;font-size:17px}.cg .muted{margin:0 0 8px;font-size:14px}.cr{display:flex;align-items:center;gap:12px;padding:8px 10px;background:var(--bg2);border:1px solid #1f2533;border-radius:6px;margin-bottom:6px}.cr .cn{min-width:240px;font-weight:600}.cr a.q1{color:#fff!important}.cr a.q2{color:#1eff00!important}.cr a.q3{color:#4a9eff!important}.cr .ce2{color:#1eff00;font-size:14px}.cr .cx{color:#9aa4b5;font-size:13px;margin-left:auto;text-align:right}.cr .ic.sm{width:36px;height:36px}
+@media(max-width:700px){.cr{flex-wrap:wrap}.cr .cn{min-width:0}.cr .cx{margin-left:48px;text-align:left}}
 [hidden]{display:none!important}
 </style></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html">Todos los sets</a></nav></div>
-<nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a></nav></div></header>
+<nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tCons">Consumibles</a></nav></div></header>
 <main class="wrap"><h1 id="title"></h1><p class="lead" id="lead"></p>
 <div class="bar" id="classes"></div><div class="roster" id="roster"></div><div id="panel" role="status">Cargando…</div>
 <div class="legend" id="legend"><span><span class="dot d-ok"></span>BIS (en cualquier lista de su spec)</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div><div id="usage"></div></main>
@@ -115,7 +117,7 @@ const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DP
 const LEFT=SLOTS.slice(0,6),RIGHT=SLOTS.slice(6,14),WEAPONS=SLOTS.slice(14);
 const DOT={ok:'BIS: está en alguna lista de su spec',bad:'Cambiar',nd:'Sin lista para comparar'};
 const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id); // ni WH ni otra global de tooltips.js
-const st={cls:'',id:null,list:null};let D={sets:[],prebis:[]};
+const st={cls:'',id:null,list:null};let D={sets:[],prebis:[],cons:{lists:[]}};
 // Los textos los escriben los jugadores: siempre con textContent, nunca como HTML
 function el(tag,cls,...kids){const e=document.createElement(tag);if(cls)e.className=cls;e.append(...kids);return e}
 function link(href,text,cls){const a=el('a',cls,text);if(/^https?:\/\//.test(href))a.href=href;a.target='_blank';a.rel='noopener';return a}
@@ -144,6 +146,10 @@ const cell=(rows,f)=>el('td','',...(rows.length?rows.map(f):['—'])),head=el('t
 return[h,el('p','muted',`Cuántas listas y cuántos jugadores de ${spec} usan cada ítem, según los sets subidos. Anillos y abalorios van juntos.`),
 el('div','scroll',el('table','t',el('thead','',head),el('tbody','',...usage(lists,sets).map(r=>el('tr','',el('th','',r.slot),
 cell(r.items.slice(0,1),item),cell(r.items.slice(1,2),item),cell(r.items.slice(2),item),cell(r.ench,e=>el('div','bi',el('span','',ench(e.x,'en'),count(e)))))))))]}
+// Consumibles de una lista, por tipo y en el orden de consumibles.json
+function consView(l){const{groups,items}=D.cons;
+const row=id=>{const x=items[id];return el('div','cr',el('span','ic sm',icon(id)),link(BASE+'item='+id,x.name,'cn'),el('span','ce2',x.effect),...(l.notes[id]?[el('span','cx',l.notes[id])]:[]))};
+$('panel').replaceChildren(...groups.map(([g,note])=>[g,note,l.items.filter(id=>items[id].group===g)]).filter(x=>x[2].length).map(([g,note,ids])=>el('div','cg',el('h3','',g),...(note?[el('p','muted',note)]:[]),...ids.map(row))))}
 const same=(a,b)=>a.class===b.class&&a.spec===b.spec,short=x=>x.spec.replace(/^\w+ /,'');
 // Resumen de «Todos»: un bloque por clase, con sus jugadores por spec y de más a menos piezas BIS
 function dash(sets,label){
@@ -165,6 +171,14 @@ document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.datas
 $('tGuild').href='#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis);$('tBis').classList.toggle('on',bis);
 $('title').textContent=bis?'Listas pre-BIS · '+NAME[role]:NAME[role]+' de la guild';document.title='NO GNOMO · '+NAME[role];
 $('lead').textContent=bis?'Listas de la guild para cada spec, con su encantamiento y lo que lleva cada jugador.':st.cls?'Elige un jugador para ver su equipo como en el gear planner de Wowhead. Pasa el ratón por cada pieza para ver el tooltip.':'Resumen por clase. Pulsa un jugador para ver su equipo, o una clase para ver solo la suya.';
+const cons=location.hash.endsWith('-cons'),cl=D.cons.lists.filter(l=>l.role===role);
+$('tCons').hidden=!cl.length;$('tCons').href='#'+role+'-cons';$('tCons').classList.toggle('on',cons);
+if(cons){const l=cl.find(x=>x.id===st.list)||cl.find(x=>x.class===st.cls)||cl[0];
+$('tGuild').classList.remove('on');$('legend').hidden=true;$('classes').replaceChildren();$('title').textContent='Consumibles · '+NAME[role];
+$('lead').textContent='Lo que cada uno tiene que llevar preparado a raid. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.';
+$('roster').replaceChildren(...cl.map(x=>chip(x.id,'',x===l,x.class,()=>{st.cls=x.class;st.list=x.id})));
+if(l)consView(l);else $('panel').replaceChildren(el('p','muted','Aún no hay lista de consumibles aquí.'));
+window.$WowheadPower?.refreshLinks?.();return}
 $('classes').replaceChildren(chip('Todos','',!st.cls,'',()=>st.cls=''),...CAN[role].map(c=>chip(CL[c][0],'',st.cls===c,c,()=>st.cls=c)));
 const mine=a=>a.filter(x=>x.role===role&&CL[x.class]&&(!st.cls||x.class===st.cls)),size=l=>Object.keys(l.slots).length;
 const sets=mine(D.sets),lists=mine(D.prebis),resume=!bis&&!st.cls&&sets.length>0;
@@ -195,5 +209,6 @@ window.$WowheadPower?.refreshLinks?.()}
 // Al pasar de Guild a BIS se conserva la clase; en otro caso, sin estado guardado, se vuelve al resumen
 let last=location.hash;addEventListener('popstate',e=>{const h=location.hash,tab=h!==last&&h.slice(0,4)===last.slice(0,4);last=h;
 Object.assign(st,e.state||{cls:tab?st.cls:'',id:null,list:null});draw()});Object.assign(st,history.state);
-fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{D={sets:d.sets,prebis:d.prebis||[]};draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
+const cons=fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lists:[]}).catch(()=>({lists:[]})); // sin él, la página sigue igual
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons};draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
 </script></body></html>
