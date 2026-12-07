@@ -76,5 +76,13 @@
     a.href = 'sets.html';
     a.textContent = 'Todos los sets';
     nav.insertBefore(a, nav.querySelector('.soon'));
+    for (const x of nav.querySelectorAll('.soon')) { // «Tanks · pronto» y «DPS · pronto»
+      const role = /tank/i.test(x.textContent) ? 'tank' : /dps/i.test(x.textContent) ? 'dps' : '';
+      if (!role) continue;
+      x.href = 'roles.html#' + role;
+      x.textContent = role === 'tank' ? 'Tanks' : 'DPS';
+      x.classList.remove('soon');
+      x.removeAttribute('aria-disabled');
+    }
   });
 })();

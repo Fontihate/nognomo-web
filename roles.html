@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NO GNOMO · DPS y Tanks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0f14;--bg2:#151922;--bg3:#1d2330;--line:#2b3343;--ink:#e6e8ec;--dim:#9aa3b2;--gold:#ffd100;--lk:#5ab4ff;--ok:#3fbf6f;--mid:#e5b13a;--bad:#e5534b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Open Sans",system-ui,sans-serif}
+a{color:var(--lk);text-decoration:none}a:hover{text-decoration:underline}:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(3vw,14px)}
+header{background:linear-gradient(#1a1f2b,#10131a);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{font:700 26px/1 Cinzel,serif;color:var(--gold)}.brand small{display:block;font:600 11px "Open Sans";color:var(--dim)}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav a{color:var(--ink);padding:10px 14px;border-radius:6px;font-weight:600}nav a.on{background:var(--bg3);color:var(--gold)}
+main{padding-top:26px!important;padding-bottom:60px!important}h1{font-size:clamp(26px,3.4vw,40px);line-height:1.1;margin:0 0 6px}.dim{color:var(--dim)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.chip{background:var(--bg2);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:600 14px "Open Sans";cursor:pointer;min-height:40px}
+.chip.c{border-left:4px solid var(--c)}.chip.on{background:var(--c,var(--gold));color:#000;border-color:transparent}.chip small{font-weight:400;opacity:.8}
+select{background:#0b0d12;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:16px "Open Sans";min-height:40px;max-width:100%}
+.gp{background:radial-gradient(ellipse at 50% 0,#1f2a3f,transparent 65%),#0b0e15;border:1px solid var(--line);border-radius:10px;padding:16px}
+.gp h2{margin:0;font-size:28px;color:var(--c)}.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:8px;margin-top:14px}
+.slot{background:#0e121bcc;border:1px solid #232b3a;border-left:4px solid var(--s,#555);border-radius:6px;padding:8px 10px;line-height:1.4}
+.slot>small{display:block;color:var(--dim)}.slot div{font-size:13px;color:#8fd18f}.slot div.no{color:#f08a84}.slot div.mid{color:var(--mid)}
+.ok{--s:var(--ok)}.mid{--s:var(--mid)}.bad{--s:var(--bad)}
+.rank{list-style:none;padding:0;max-width:520px}.rank li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #222a38;padding:6px 0}
+</style></head><body>
+<header><div class="wrap"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a><nav aria-label="Secciones">
+<a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="./#calendario">Calendario</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="sets.html">Todos los sets</a></nav></div></header>
+<main class="wrap"><h1 id="title"></h1><p class="dim">Equipo de cada jugador y listas pre-BIS de la guild. Los sets se suben con el bot de Discord. Todo enlazado a Wowhead.</p>
+<div class="bar" id="tabs"></div><div class="bar" id="classes"></div><div class="bar" id="roster"></div><div id="panel" role="status">Cargando…</div></main>
+<script>const whTooltips={colorLinks:true,iconizeLinks:true,renameLinks:false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" async></script>
+<script>
+const SLOTS=['Head','Neck','Shoulders','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Ring 1','Ring 2','Trinket 1','Trinket 2','Main Hand','Off Hand','Ranged'];
+// Los anillos y los abalorios valen en cualquiera de sus dos huecos
+const pair=slot=>SLOTS.filter(n=>n.replace(/ [12]$/,'')===slot.replace(/ [12]$/,''));
+const has=(gear,slot,id)=>pair(slot).some(n=>gear.slots[n]?.id===id);
+const inList=(set,list)=>Object.entries(list.slots).filter(([slot,x])=>has(set,slot,x.id)).length;
+// Estado de un hueco: st ok (en la lista) | mid (en otra lista de su clase y rol) | bad; want: lo que pide la lista
+function check(set,slot,list,all){
+  const x=set.slots[slot];
+  if(!list||!pair(slot).some(n=>list.slots[n]))return{st:''}; // la lista no dice nada de este hueco
+  if(x&&has(list,slot,x.id))return{st:'ok'};
+  const todo=pair(slot).map(n=>list.slots[n]).filter(w=>w&&!has(set,slot,w.id));
+  const free=pair(slot).filter(n=>!(set.slots[n]&&has(list,n,set.slots[n].id)));
+  const want=todo[free.indexOf(slot)];
+  if(!x&&!want)return{st:''};
+  return{st:x&&all.some(l=>has(l,slot,x.id))?'mid':'bad',want};
+}
+// ---- página
+const CL={druid:['Druid','#FF7C0A'],hunter:['Hunter','#AAD372'],mage:['Mage','#3FC7EB'],paladin:['Paladin','#F48CBA'],priest:['Priest','#FFFFFF'],rogue:['Rogue','#FFF468'],shaman:['Shaman','#4a9eff'],warlock:['Warlock','#a5a6f6'],warrior:['Warrior','#C69B6D']};
+const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DPS',tank:'Tanks'};
+const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id);
+const st={tab:'guild',cls:'',id:null,list:null};let D={sets:[],prebis:[]};
+// Los textos los escriben los jugadores: siempre con textContent, nunca como HTML
+function el(tag,text,...kids){const e=document.createElement(tag);if(text)e.textContent=text;e.append(...kids);return e}
+function link(href,text){const a=el('a',text);if(/^https?:\/\//.test(href))a.href=href;a.target='_blank';a.rel='noopener';return a}
+function chip(text,small,on,cls,go){const b=el('button',text,...(small?[el('small','',' '+small)]:[]));b.className='chip'+(cls?' c':'')+(on?' on':'');
+b.setAttribute('aria-pressed',on);if(cls)b.style.setProperty('--c',CL[cls][1]);b.onclick=()=>{go();draw()};return b}
+function ench(x){const m=/^spell:(\d+)$/.exec(x.enchant_id||'');return m?link(BASE+'spell='+m[1],x.enchant):x.enchant||''}
+function note(cls,...kids){const d=el('div','',...kids);d.className=cls;return d}
+function slots(gear,list,all){const g=el('div');g.className='slots';
+for(const n of SLOTS){const x=gear.slots[n],c=check(gear,n,list,all);if(!x&&!c.want)continue;
+const d=el('div','',el('small',n),x?link(BASE+'item='+x.id,x.name):'— vacío —');d.className='slot '+c.st;
+if(x?.enchant)d.append(note('',ench(x)));
+const we=list?.slots[n];if(x&&we?.enchant&&we.enchant_id!==x.enchant_id)d.append(note('no',x.enchant?'Encantamiento de la lista: ':'Sin encantar. La lista pone: ',ench(we)));
+if(c.st==='mid')d.append(note('mid','Está en otra lista de su clase'));
+if(c.want)d.append(note('no','En la lista: ',link(BASE+'item='+c.want.id,c.want.name)));
+g.append(d)}return g}
+function panel(title,cls,...kids){const p=el('div','',el('h2',title),...kids);p.className='gp';p.style.setProperty('--c',CL[cls][1]);return p}
+function draw(){
+const role=location.hash==='#tank'?'tank':'dps';
+document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===role));
+$('title').textContent=NAME[role]+' de la guild';document.title='NO GNOMO · '+NAME[role];
+if(!CAN[role].includes(st.cls))st.cls='';
+$('tabs').replaceChildren(chip('Guild','',st.tab==='guild','',()=>st.tab='guild'),chip('Pre-BIS','',st.tab==='bis','',()=>st.tab='bis'));
+$('classes').replaceChildren(chip('Todos','',!st.cls,'',()=>st.cls=''),...CAN[role].map(c=>chip(CL[c][0],'',st.cls===c,c,()=>st.cls=c)));
+const mine=a=>a.filter(x=>x.role===role&&CL[x.class]&&(!st.cls||x.class===st.cls));
+const sets=mine(D.sets),lists=mine(D.prebis),from=x=>D.prebis.filter(l=>l.role===role&&l.class===x.class);
+if(st.tab==='guild'){
+const s=sets.find(x=>x.id===st.id)||sets[0];
+$('roster').replaceChildren(...sets.map(x=>chip(x.character,x.spec.replace(/^\w+ /,'')+' · '+x.tag,x===s,x.class,()=>{st.id=x.id;st.list=null})));
+if(!s){$('panel').replaceChildren(el('p','Nadie ha subido todavía un set de este tipo.'));return}
+const all=from(s),list=all.find(l=>l.id===st.list)||all.slice().sort((a,b)=>inList(s,b)/Object.keys(b.slots).length-inList(s,a)/Object.keys(a.slots).length)[0];
+const links=el('p','',link(s.url,'Set original'));if(s.wowhead)links.append(' · ',link(s.wowhead,'Abrir en el gear planner de Wowhead'));
+const cmp=el('p');if(list){const sel=el('select','',...all.map(l=>{const o=el('option',l.name);o.value=l.id;o.selected=l===list;return o}));
+sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};cmp.append(el('label','Comparar con: ',sel),` Lleva ${inList(s,list)} de ${Object.keys(list.slots).length} piezas de la lista.`)}
+else{cmp.className='dim';cmp.textContent=`Aún no hay lista pre-BIS de ${CL[s.class][0]} ${role==='tank'?'Tank':'DPS'} para comparar.`}
+$('panel').replaceChildren(panel(s.character,s.class,el('div',`${s.spec} · ${s.tag} · ${s.updated.slice(0,10)}`),links,cmp,slots(s,list,all)));
+}else{
+const l=lists.find(x=>x.id===st.list)||lists[0];
+$('roster').replaceChildren(...lists.map(x=>chip(x.name,CL[x.class][0],x===l,x.class,()=>st.list=x.id)));
+if(!l){$('panel').replaceChildren(el('p','Aún no hay listas pre-BIS aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
+const n=Object.keys(l.slots).length,who=D.sets.filter(x=>x.role===role&&x.class===l.class).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
+const rank=el('ol','',...who.map(([x,k])=>el('li','',el('span',`${x.character} · ${x.spec.replace(/^\w+ /,'')} · ${x.tag}`),el('b',`${k}/${n}`))));rank.className='rank';
+$('panel').replaceChildren(panel(l.name,l.class,el('div',`Pre-BIS · ${CL[l.class][0]} ${role==='tank'?'Tank':'DPS'}`),el('p','',link(l.wowhead,'Abrir en el gear planner de Wowhead')),slots(l,null,[]),...(who.length?[el('h3','Jugadores frente a esta lista'),rank]:[])));
+}
+window.$WowheadPower?.refreshLinks?.()}
+addEventListener('hashchange',()=>{st.id=st.list=null;st.cls='';draw()});
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{D={sets:d.sets,prebis:d.prebis||[]};draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
+</script></body></html>
