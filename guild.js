@@ -5,6 +5,7 @@
   const ITEM_OF_SPELL = {15406: 11649, 1254770: 252487, 22844: 18330, 22599: 18182};
   const SLOTS = ['Head', 'Neck', 'Shoulders', 'Back', 'Chest', 'Wrist', 'Hands', 'Waist', 'Legs',
     'Feet', 'Ring 1', 'Ring 2', 'Trinket 1', 'Trinket 2', 'Main Hand', 'Off Hand', 'Ranged'];
+  const ALIAS = {'fu ladin': 'fuwar'}; // personaje en el bot: nombre en site.json, si no se parecen
   const realFetch = window.fetch.bind(window);
 
   const enchKey = e => !e || !e.id ? '' :
@@ -38,18 +39,19 @@
   }
 
   function merge(site, bot) {
-    const players = site.players.slice(), done = new Set();
+    const players = site.players.slice(), old = site.players, done = new Set();
     const newest = bot.sets.filter(s => s.healer && s.wowhead && site.bis[s.class])
       .sort((a, b) => b.updated.localeCompare(a.updated));
     for (const s of newest) {
       const name = s.character.trim().toLowerCase(), first = name.split(/\s+/)[0];
-      const i = players.findIndex(p => p.cls === s.class && [name, first].includes(p.name.toLowerCase()));
-      const key = s.class + '|' + (i >= 0 ? players[i].name.toLowerCase() : name);
+      const i = old.findIndex(p => p.cls === s.class && [name, first, name.replace(/\s+/g, ''), ALIAS[name]].includes(p.name.toLowerCase()));
+      const key = i >= 0 ? i : s.class + '|' + name;
       if (done.has(key)) continue; // un set por personaje: el último que tocó
       done.add(key);
       const mine = {gear: toGear(s, site.bis[s.class]), planner: s.wowhead,
         stats: {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
-      if (i >= 0) players[i] = {...players[i], ...mine};
+      // Mismo enlace que en site.json: se quedan sus datos (hoja de stats, encantamientos) y solo cambia el nombre
+      if (i >= 0) players[i] = {...players[i], ...(s.url === players[i].planner ? {} : mine), name: s.character};
       else players.push({name: s.character, cls: s.class, ...mine});
     }
     return {...site, players, items: {...bot.items, ...site.items},
