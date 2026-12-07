@@ -563,122 +563,6 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAByU8BC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH4vJ88AqFSBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
   },
   {
-   "id": 26,
-   "character": "Brencor Grewerd",
-   "spec": "Paladin Holy",
-   "tag": "Bis",
-   "url": "https://sixtyupgrades.com/forever/set/8wvgSEpGU2DgPS6icguT2G",
-   "updated": "2026-12-06T22:01:59+00:00",
-   "class": "paladin",
-   "slots": {
-    "Head": {
-     "id": 260212,
-     "name": "Bad Hat",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Neck": {
-     "id": 18723,
-     "name": "Animated Chain Necklace",
-     "enchant_id": "spell:1249058",
-     "enchant": "Enchant Necklace - Healing Power"
-    },
-    "Shoulders": {
-     "id": 226979,
-     "name": "Soulforge Epaulets",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 18510,
-     "name": "Hide of the Wild",
-     "enchant_id": "spell:20014",
-     "enchant": "Enchant Cloak - Greater Resistance"
-    },
-    "Chest": {
-     "id": 280027,
-     "name": "Crownroar Chestplate",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Wrist": {
-     "id": 13969,
-     "name": "Loomguard Armbraces",
-     "enchant_id": "spell:23802",
-     "enchant": "Enchant Bracer - Healing Power"
-    },
-    "Hands": {
-     "id": 226982,
-     "name": "Soulforge Fists",
-     "enchant_id": "spell:25079",
-     "enchant": "Enchant Gloves - Healing Power"
-    },
-    "Waist": {
-     "id": 226978,
-     "name": "Soulforge Cord",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 252486,
-     "name": "Ironfeather Leggings",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
-    },
-    "Feet": {
-     "id": 226983,
-     "name": "Soulforge Treads",
-     "enchant_id": "spell:20024",
-     "enchant": "Enchant Boots - Spirit"
-    },
-    "Ring 1": {
-     "id": 16058,
-     "name": "Fordring's Seal",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 22326,
-     "name": "Amalgam's Band",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 270225,
-     "name": "Jewel of the Guard Captain",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 272439,
-     "name": "Serenity Field",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 272681,
-     "name": "Premier High Warlord's Battle Mace",
-     "enchant_id": "spell:1248757",
-     "enchant": "Enchant Weapon - Insight"
-    },
-    "Off Hand": {
-     "id": 11928,
-     "name": "Thaurissan's Royal Scepter",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ranged": {
-     "id": 272436,
-     "name": "Libram of Economy",
-     "enchant_id": null,
-     "enchant": null
-    }
-   },
-   "healer": true,
-   "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG4vKCBH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKG13XALzqaAM1MWAN45txAO46QXBP0Qu0oOBQ46UJ8AonVARyp4AS46QU"
-  },
-  {
    "id": 28,
    "character": "Calentito Chill",
    "spec": "Priest Shadow",
@@ -5210,30 +5094,6 @@
    "set": "",
    "ic": -1
   },
-  "11928": {
-   "n": "Thaurissan's Royal Scepter",
-   "q": 3,
-   "sl": "Held In Off-hand",
-   "sub": "",
-   "v": [
-    22,
-    6,
-    10,
-    0,
-    0,
-    7
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 60,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
   "13141": {
    "n": "Tooth of Gnarr",
    "q": 3,
@@ -5834,30 +5694,6 @@
    "set": "",
    "ic": -1
   },
-  "22326": {
-   "n": "Amalgam's Band",
-   "q": 3,
-   "sl": "Finger",
-   "sub": "",
-   "v": [
-    0,
-    6,
-    0,
-    3,
-    1.0,
-    5
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 63,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
   "22334": {
    "n": "Band of Mending",
    "q": 3,
@@ -6266,102 +6102,6 @@
    "set": "",
    "ic": -1
   },
-  "226978": {
-   "n": "Soulforge Cord",
-   "q": 3,
-   "sl": "Waist",
-   "sub": "",
-   "v": [
-    18,
-    13,
-    12,
-    0,
-    0.5,
-    12
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 65,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
-  "226979": {
-   "n": "Soulforge Epaulets",
-   "q": 3,
-   "sl": "Shoulder",
-   "sub": "",
-   "v": [
-    22,
-    13,
-    12,
-    0,
-    0,
-    12
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 65,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
-  "226982": {
-   "n": "Soulforge Fists",
-   "q": 4,
-   "sl": "Hands",
-   "sub": "",
-   "v": [
-    24,
-    11,
-    18,
-    0,
-    0,
-    10
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 55,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
-  "226983": {
-   "n": "Soulforge Treads",
-   "q": 4,
-   "sl": "Feet",
-   "sub": "",
-   "v": [
-    20,
-    13,
-    20,
-    2,
-    0,
-    11
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 60,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
   "227010": {
    "n": "Sash of The Five Thunders",
    "q": 3,
@@ -6578,54 +6318,6 @@
    "set": "",
    "ic": -1
   },
-  "260212": {
-   "n": "Bad Hat",
-   "q": 3,
-   "sl": "Head",
-   "sub": "",
-   "v": [
-    37,
-    17,
-    17,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 56,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
-  "270225": {
-   "n": "Jewel of the Guard Captain",
-   "q": 2,
-   "sl": "Trinket",
-   "sub": "",
-   "v": [
-    8,
-    0,
-    0,
-    0,
-    0.5,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 51,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
   "272394": {
    "n": "Penitent's Cinch",
    "q": 4,
@@ -6837,30 +6529,6 @@
    "rl": 0,
    "b": "",
    "il": 60,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
-  "272681": {
-   "n": "Premier High Warlord's Battle Mace",
-   "q": 4,
-   "sl": "Main Hand",
-   "sub": "",
-   "v": [
-    176,
-    7,
-    0,
-    5,
-    0,
-    12
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 65,
    "u": 0,
    "dps": 0,
    "set": "",
