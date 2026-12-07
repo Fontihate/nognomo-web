@@ -4210,8 +4210,8 @@
    "class": "druid",
    "slots": {
     "Head": {
-     "id": 226801,
-     "name": "Feralheart Faceguard",
+     "id": 279253,
+     "name": "Outlaw's Collar",
      "enchant_id": "spell:15400",
      "enchant": "Lesser Arcanum of Voracity"
     },
@@ -4308,7 +4308,7 @@
    },
    "healer": false,
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyzn0oPBQ48Hb8AonYAS1Z-"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4761zgIBC47D48AosDBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyzn0oPBQ48Hb8AonYAS1Z-"
   },
   {
    "id": 24,
