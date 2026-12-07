@@ -1131,6 +1131,116 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJi1UcAI4vJoAJ4vJlAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQASzJS"
   },
   {
+   "id": 38,
+   "character": "Docma Orange",
+   "spec": "Druid Feral DPS",
+   "tag": "Prebis Feral Gato",
+   "url": "https://sixtyupgrades.com/forever/set/7rZWoyu6BYMoYhbsGXZHuJ",
+   "updated": "2026-12-07T10:37:36+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 226792,
+     "name": "Feralheart Cap",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 14503,
+     "name": "Death's Clutch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252484,
+     "name": "Timbermaw Tunic",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226788,
+     "name": "Feralheart Bands",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 19049,
+     "name": "Timbermaw Brawlers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272396,
+     "name": "Shifter's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15065,
+     "name": "Warbear Woolies",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226794,
+     "name": "Feralheart Walkers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13098,
+     "name": "Painweaver Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 18420,
+     "name": "Bonecrusher",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272427,
+     "name": "Howling Idol",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHIACzgTADzSHAF41YkAG46PsAHza5AI4vHKAJ4vHEAK0ZJAL46P4AMy8KAN48HhAOzJtAPy_8AQ0PUAS46QL"
+  },
+  {
    "id": 2,
    "character": "Dormamu Lock",
    "spec": "Warlock Destruction",
