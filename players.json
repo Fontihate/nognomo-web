@@ -4111,12 +4111,12 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrACynLADyPUAFyX9AGzJqAH45sDAI1OoAJy6GAK43RTAL1MbAMyYLAN48HhAOzJtAPy6HAQ48HbAS1Z-"
   },
   {
-   "id": 1,
+   "id": 64,
    "character": "Ruba Xd",
-   "spec": "Mage Arcane",
-   "tag": "Prebis",
-   "url": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcN4gAKniR8A8v45Kw7g5DDGvgakgdAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI1IQ8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No",
-   "updated": "2026-12-06T17:25:28+00:00",
+   "spec": "Mage Fire",
+   "tag": "PreRaid Fire",
+   "url": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcN4gAKniR8A8v45Kw7g5DDGvgakgdAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI4vJT8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No",
+   "updated": "2026-12-07T18:40:31+00:00",
    "class": "mage",
    "slots": {
     "Head": {
@@ -4156,8 +4156,8 @@
      "enchant": "Arcanum of Focus"
     },
     "Feet": {
-     "id": 22064,
-     "name": "Sorcerer's Boots",
+     "id": 226931,
+     "name": "Sorcerer's Sandals",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
@@ -4218,7 +4218,7 @@
    },
    "healer": false,
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI1IQ8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI4vJT8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No"
   },
   {
    "id": 17,
