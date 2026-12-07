@@ -2627,6 +2627,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIO0oZAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy0O0oiAS0Nz"
   },
   {
+   "id": 57,
+   "character": "Meuca Fillde",
+   "spec": "Priest Holy",
+   "tag": "Pre-raid bis",
+   "url": "https://sixtyupgrades.com/forever/set/7zNNWb7wRAFNg4DiRLz2GK",
+   "updated": "2026-12-07T15:14:31+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 226947,
+     "name": "Virtuous Crown",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Neck": {
+     "id": 18723,
+     "name": "Animated Chain Necklace",
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
+    },
+    "Shoulders": {
+     "id": 226951,
+     "name": "Virtuous Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226945,
+     "name": "Virtuous Robe",
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
+    },
+    "Wrist": {
+     "id": 226949,
+     "name": "Virtuous Bracers",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 226950,
+     "name": "Virtuous Mitts",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272394,
+     "name": "Penitent's Cinch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226946,
+     "name": "Virtuous Skirt",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Feet": {
+     "id": 226952,
+     "name": "Virtuous Sandals",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Ring 1": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18469,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 19312,
+     "name": "Lei of the Lifegiver",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 22408,
+     "name": "Ritssyn's Wand of Bad Mojo",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": true,
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJizgOBI4vJo8A8MUBJ4vJl1jaAK4vJmAL46P3AMzqaAN0QFAO46QXAP0QuBQzAQ8AonVAR0dQAS1No"
+  },
+  {
    "id": 33,
    "character": "Mommy Issu",
    "spec": "Mage Arcane",
@@ -9128,6 +9244,30 @@
     0,
     0,
     7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
+  "22408": {
+   "n": "Ritssyn's Wand of Bad Mojo",
+   "q": 3,
+   "sl": "Ranged",
+   "sub": "",
+   "v": [
+    11,
+    0,
+    0,
+    0,
+    0,
+    5
    ],
    "cm": 0,
    "ef": "",
