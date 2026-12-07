@@ -239,6 +239,9 @@ window.$WowheadPower?.refreshLinks?.()}
 // Al pasar de Guild a BIS se conserva la clase; en otro caso, sin estado guardado, se vuelve al resumen
 let last=location.hash;addEventListener('popstate',e=>{const h=location.hash,tab=h!==last&&h.slice(0,4)===last.slice(0,4);last=h;
 Object.assign(st,e.state||{cls:tab?st.cls:'',id:null,list:null});draw()});Object.assign(st,history.state);
+// Enlace directo a un set desde el calendario: roles.html?set=18#tank
+const wanted=+new URLSearchParams(location.search).get('set');
 const cons=fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lists:[]}).catch(()=>({lists:[]})); // sin él, la página sigue igual
-fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons};draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons};const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
+if(wanted)history.replaceState({...st},'',location.pathname+location.hash);draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
 </script></body></html>

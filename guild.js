@@ -120,6 +120,30 @@
         el('div', '', el('h2', '', 'Últimos sets'), ...sets)));
   }
 
+  // Calendario: los apuntados que tienen set llevan a su equipo. index.html pinta los nombres; aquí se convierten en enlaces
+  let data = null, shown = '';
+  const gearHref = (s, players) => s.healer && players.some(p => p.name === s.character && p.cls === s.class) ? '#healers-guild' :
+    !s.healer && s.role && s.class ? `roles.html?set=${s.id}#${s.role}` : 'sets.html#set-' + s.id;
+  function linkNames(box) {
+    const event = data?.site.events.find(e => e.id === shown);
+    if (!event?.sets) return;
+    let any = false;
+    for (const span of box.querySelectorAll('.rost > span')) {
+      const s = data.bot.sets.find(x => x.id === event.sets[span.textContent]);
+      if (!s) continue;
+      const href = gearHref(s, data.site.players), a = go(href, '', span.textContent);
+      a.style.cssText = `color:${COLOR[s.class] || 'inherit'};font-weight:600`;
+      a.title = `Ver su equipo: ${s.character} · ${s.spec}`;
+      // El healer se elige pulsando los botones de su roster: «Todos» y su nombre
+      if (href === '#healers-guild') a.onclick = () => {
+        for (const b of ['[data-gc="all"]', `[data-gp="${CSS.escape(s.character)}"]`]) document.querySelector('#v-healers-guild ' + b)?.click();
+      };
+      span.replaceWith(a);
+      any = true;
+    }
+    if (any) box.querySelector('h4')?.before(el('p', 'muted', 'Pulsa un nombre en negrita para ver su equipo.'));
+  }
+
   window.fetch = async (url, ...rest) => {
     const res = await realFetch(url, ...rest);
     if (url !== 'site.json') return res;
@@ -128,6 +152,7 @@
     try {
       const bot = await (await realFetch('players.json', {cache: 'no-cache'})).json();
       out = merge(site, bot);
+      data = {site: out, bot};
       home(out, bot);
     } catch (e) {
       console.error('Sin los sets del bot:', e); // la web original sigue funcionando
@@ -141,6 +166,7 @@
     if (e.type === 'keydown' && e.key !== 'Enter') return;
     const ev = e.target.closest('#v-calendario [data-ev]');
     if (ev) {
+      shown = ev.dataset.ev;
       const me = `#v-calendario [data-ev="${CSS.escape(ev.dataset.ev)}"]`;
       picked.textContent = `${me}{background:#3a3212;box-shadow:0 0 0 2px #ffd100;border-radius:3px}`;
       document.head.append(picked);
@@ -150,6 +176,10 @@
   document.addEventListener('keydown', pick, true);
 
   document.addEventListener('DOMContentLoaded', () => {
+    const box = document.getElementById('calDet');
+    if (box) new MutationObserver(list => {
+      if (list.some(m => [...m.addedNodes].some(n => n.className === 'evd'))) linkNames(box);
+    }).observe(box, {childList: true});
     const nav = document.querySelector('nav.main');
     if (!nav) return;
     const a = document.createElement('a');
