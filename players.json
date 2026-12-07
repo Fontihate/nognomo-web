@@ -1609,6 +1609,116 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJi1UcAI4vJoAJ4vJlAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQASzJS"
   },
   {
+   "id": 60,
+   "character": "Delicious Seed",
+   "spec": "Warrior Arms",
+   "tag": "pre-bis",
+   "url": "https://sixtyupgrades.com/forever/set/ob72VywHzsSkxmaz67eJeY",
+   "updated": "2026-12-07T16:04:01+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 20521,
+     "name": "Fury Visor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 12927,
+     "name": "Truestrike Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18328,
+     "name": "Shadewood Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 272479,
+     "name": "Premier Mortarplate Armor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 280061,
+     "name": "Spike Crested Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 13959,
+     "name": "Omokk's Girth Restrainer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 13070,
+     "name": "Sapphiron's Scale Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 260219,
+     "name": "Engraved Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 19106,
+     "name": "Ice Barbed Spear",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 12651,
+     "name": "Blackcrow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQAB0wJACzgTADy5fAF46Q_AGzJnAHza2AIy7uAJ48HdAKza3AL43RbAM0ERAN0aQAOzJtAP0N4AQ0aCASy1L"
+  },
+  {
    "id": 38,
    "character": "Docma Orange",
    "spec": "Druid Feral DPS",
