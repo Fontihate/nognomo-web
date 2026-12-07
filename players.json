@@ -2578,6 +2578,115 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB4vJXAC1NjAD4vJYBF4vJUzI9AG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcAP46P7BQzJs8AooFAR0NsASzJS"
   },
   {
+   "id": 36,
+   "character": "Súper stenald",
+   "spec": "Mage Arcane",
+   "tag": "Prebis dps - release",
+   "url": "https://sixtyupgrades.com/forever/set/tE57uR9dihAKsJ7vFXqS2Z",
+   "updated": "2026-12-07T09:42:33+00:00",
+   "class": "mage",
+   "slots": {
+    "Head": {
+     "id": 11839,
+     "name": "Chief Architect's Monocle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226936,
+     "name": "Sorcerer's Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 16688,
+     "name": "Magister's Robes",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226929,
+     "name": "Sorcerer's Bindings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226930,
+     "name": "Sorcerer's Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 226934,
+     "name": "Sorcerer's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226933,
+     "name": "Sorcerer's Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226931,
+     "name": "Sorcerer's Sandals",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 18314,
+     "name": "Ring of Demonic Guile",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 22335,
+     "name": "Lord Valthalak's Staff of Command",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAByofAC1NjAD4vJYAFz0QAG4vJWAH4vJVAI4vJTAJ4vJRAK4vJSAL0NqAM46P2ANzJwAO1LcAP46P7AQ1MfASzJS"
+  },
+  {
    "id": 21,
    "character": "Terrak Verdugofiel",
    "spec": "Paladin Protection",
@@ -4326,6 +4435,7 @@
    "k": "raid",
    "note": "Lidera Cille · Raid 10 - Viernes 21:00",
    "asis": {
+    "Alejandro Sombritas": "Confirmados",
     "Grem": "Confirmados",
     "HEREJE": "Confirmados",
     "Elkelalia / magopajax": "Confirmados",
@@ -4350,6 +4460,7 @@
    "k": "raid",
    "note": "Lidera Vicentarro · COMANDANTE CRAZY RUSIAN FELICIDAD ITEMS ALLG SABADO 20:00",
    "asis": {
+    "Alejandro Sombritas": "Confirmados",
     "DeliciouSeed": "Confirmados",
     "Porco": "Confirmados",
     "Bily": "Confirmados",
@@ -4449,6 +4560,7 @@
    "k": "raid",
    "note": "Lidera Thila · PRIMERA RAID DOS, FUERA DEL HORARIO HABITUAL",
    "asis": {
+    "Alejandro Sombritas": "Confirmados",
     "HEREJE": "Confirmados",
     "Gangalee": "Confirmados",
     "AdrUinO": "Confirmados",
@@ -4466,7 +4578,6 @@
     "Yykk": "Confirmados",
     "Muu Soliny": "Confirmados",
     "Apokka": "Confirmados",
-    "Alejandro Sombritas": "Confirmados",
     "Zera": "Confirmados",
     "Corle": "Confirmados",
     "caRmo": "Confirmados",
