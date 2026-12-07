@@ -3997,6 +3997,116 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABy0LAC0gDAD46Q1AF41YkAG46PsAHza2BI46QuyRIBJ46Rm8Ag6TAKza3AL46P4AM0ddAN1MRAOzJtAPy_8BQ0db2idAS1Nd"
   },
   {
+   "id": 140,
+   "character": "Paris Healton",
+   "spec": "Paladin Retribution",
+   "tag": "Pre raid gear",
+   "url": "https://sixtyupgrades.com/forever/set/1kzte9LvQQb334Q7CScxZ2",
+   "updated": "2026-12-07T21:18:35+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 226976,
+     "name": "Soulforge Greathelm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226969,
+     "name": "Soulforge Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226973,
+     "name": "Soulforge Breastplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226970,
+     "name": "Soulforge Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226975,
+     "name": "Soulforge Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 226971,
+     "name": "Soulforge Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252606,
+     "name": "Pristine Scorpid Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226974,
+     "name": "Soulforge Warboots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 13098,
+     "name": "Painweaver Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13285,
+     "name": "The Blackrock Slicer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB4vKAAC1NjAD4vJ5AF4vJ9AG4vJ7AH41aeAI4vJ-AJ4vJ6AK4vJ_ALy8KAM46P2AN1MRAOzJtAP46P7AQy_FAS1aD"
+  },
+  {
    "id": 47,
    "character": "Rata Chetuda",
    "spec": "Priest Shadow",
