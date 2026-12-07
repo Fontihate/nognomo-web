@@ -116,6 +116,115 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARABzA8BCzgT8AosDAD4vHqBF41YjzJVAG46PrAHza2BIy960oXBJ4vHu8Ag6TBKza30oMAL0ddAMy8KAN48HhAO1MRBP46P-8AhfjBQwSk0oiBRxBzzIqASy1L"
   },
   {
+   "id": 35,
+   "character": "Alejandro Sombritas",
+   "spec": "Shadow priest",
+   "tag": "Pre-Bis",
+   "url": "https://sixtyupgrades.com/forever/set/3BdSTW6HSqReae4rd7T7Z2",
+   "updated": "2026-12-07T09:21:43+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12929,
+     "name": "Emberfury Talisman",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226955,
+     "name": "Virtuous Epaulets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18350,
+     "name": "Amplifying Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280057,
+     "name": "Robes of Dark Summons",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 254067,
+     "name": "Netherpearl Cuffs",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 18407,
+     "name": "Felcloth Gloves",
+     "enchant_id": "spell:1254772",
+     "enchant": "Forceful Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226954,
+     "name": "Virtuous Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226956,
+     "name": "Virtuous Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226959,
+     "name": "Virtuous Slippers",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17045,
+     "name": "Blood of the Martyr",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 18353,
+     "name": "Stoneflower Staff",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
+    },
+    "Ranged": {
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcAAAAAQAB1LbBCy5h8AosBAD4vJrBF48HZ8AqFSAG4vJqBH4vJs8AqFSBI4vJv8AqFSBJ41xT8AhvwBK0PH8AqFUAL46P2AMz51ANzJwAO46QWAP0OOBQ0OR8AhfcASzJS"
+  },
+  {
    "id": 5,
    "character": "Bladorz Almighty",
    "spec": "Retribution",
@@ -671,6 +780,121 @@
    },
    "healer": false,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBCzgT8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM46P2AN1MRAO46QVBP46P78AhfjBQ0db0oiAS46QT"
+  },
+  {
+   "id": 34,
+   "character": "critika chonda",
+   "spec": "warrior fury",
+   "tag": "fury pve prebis p1",
+   "url": "https://sixtyupgrades.com/forever/set/qrbMQ91tExdToRWZt8DWRr",
+   "updated": "2026-12-07T09:20:00+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 20521,
+     "name": "Fury Visor",
+     "enchant_id": "spell:15397",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 272637,
+     "name": "Premier Mortarplate Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272414,
+     "name": "Howler's Furs",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Chest": {
+     "id": 13944,
+     "name": "Tombstone Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Wrist": {
+     "id": 12936,
+     "name": "Battleborn Armbraces",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15397",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Feet": {
+     "id": 272477,
+     "name": "Premier Mortarplate Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 12939,
+     "name": "Dal'Rend's Tribal Guardian",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 18323,
+     "name": "Satyr's Bow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJzgFBCzgT8AorbAD46TdBFzJY0oZAG46PzBHza2zgFBI46Q98A8MUBJy5o0oKBKza30oNAL0ddAM46P4ANzJtAO1MRBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz"
   },
   {
    "id": 10,
