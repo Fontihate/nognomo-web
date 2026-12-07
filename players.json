@@ -563,12 +563,12 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAByU8BC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH4vJ88AqFSBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
   },
   {
-   "id": 48,
+   "id": 49,
    "character": "Brencor Grewerd",
    "spec": "Paladin Holy",
-   "tag": "Pre-RAid",
-   "url": "https://sixtyupgrades.com/forever/set/98FPZWpy1iAC26Rv2ZLeXA",
-   "updated": "2026-12-07T11:50:11+00:00",
+   "tag": "Pre-Bis",
+   "url": "https://sixtyupgrades.com/forever/set/ckmcUTqbbqNnSdEfsknA3C",
+   "updated": "2026-12-07T12:17:28+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -662,8 +662,8 @@
      "enchant": "Enchant Weapon - Revelation"
     },
     "Off Hand": {
-     "id": 22329,
-     "name": "Scepter of Interminable Focus",
+     "id": 13205,
+     "name": "Rhombeard Protector",
      "enchant_id": null,
      "enchant": null
     },
@@ -676,7 +676,7 @@
    },
    "healer": true,
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG4vKCBH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcALzqaAM1MWAN45txAO46QXBP0Qu0oOBQ1ML8AooFAR1MZAS46QU"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG4vKCBH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcALzqaAM1MWAN45txAO46QXBP0Qu0oOBQ1ML8AooFARy91AS46QU"
   },
   {
    "id": 28,
@@ -7880,6 +7880,30 @@
    "set": "",
    "ic": -1
   },
+  "13205": {
+   "n": "Rhombeard Protector",
+   "q": 3,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    12,
+    14,
+    7,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1
+  },
   "13209": {
    "n": "Seal of the Dawn",
    "q": 3,
@@ -8468,30 +8492,6 @@
     3,
     1.0,
     5
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 63,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1
-  },
-  "22329": {
-   "n": "Scepter of Interminable Focus",
-   "q": 3,
-   "sl": "Held In Off-hand",
-   "sub": "",
-   "v": [
-    0,
-    8,
-    8,
-    0,
-    1.0,
-    0
    ],
    "cm": 0,
    "ef": "",
