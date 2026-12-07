@@ -51,7 +51,8 @@
       const mine = {gear: toGear(s, site.bis[s.class]), planner: s.wowhead,
         stats: {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
       // Mismo enlace que en site.json: se quedan sus datos (hoja de stats, encantamientos) y solo cambia el nombre
-      if (i >= 0) players[i] = {...players[i], ...(s.url === players[i].planner ? {} : mine), name: s.character};
+      if (i >= 0) players[i] = {...players[i], ...(s.url === players[i].planner ? {} : mine), name: s.character,
+        short: old[i].name}; // el calendario reconoce a los healers por el nombre corto
       else players.push({name: s.character, cls: s.class, ...mine});
     }
     return {...site, players, items: {...bot.items, ...site.items},
@@ -127,6 +128,20 @@
     }
     return new Response(JSON.stringify(out), {headers: {'Content-Type': 'application/json'}});
   };
+
+  // Evento elegido en el calendario: con una regla de estilo sigue marcado aunque se redibuje al cambiar de mes
+  const picked = document.createElement('style');
+  function pick(e) {
+    if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+    const ev = e.target.closest('#v-calendario [data-ev]');
+    if (ev) {
+      const me = `#v-calendario [data-ev="${CSS.escape(ev.dataset.ev)}"]`;
+      picked.textContent = `${me}{background:#3a3212;box-shadow:0 0 0 2px #ffd100;border-radius:3px}`;
+      document.head.append(picked);
+    } else if (e.target.closest('.evx')) picked.textContent = ''; // al cerrar el detalle
+  }
+  document.addEventListener('click', pick, true);
+  document.addEventListener('keydown', pick, true);
 
   document.addEventListener('DOMContentLoaded', () => {
     const nav = document.querySelector('nav.main');

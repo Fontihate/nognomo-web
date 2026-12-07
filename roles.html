@@ -45,10 +45,16 @@ select,input.in{background:#0b0d12;color:var(--ink);border:1px solid var(--line)
 .en{display:block;font-size:12px;color:#8fd18f}.en.miss{color:var(--bad)}.en.nd{color:#666}
 .ft{font-weight:600;color:#9aa4b5;margin-left:auto;margin-right:-2px;align-self:center}.hgo{display:block;margin:4px 0 10px;font-weight:600}.hsp{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.hsp button{display:flex;align-items:center;gap:8px;background:var(--bg3);border:1px solid #2a3142;color:var(--ink);border-radius:6px;padding:4px 12px 4px 4px;font:inherit;font-weight:600;cursor:pointer;min-height:40px}.hsp button.on{border-color:var(--gold);color:var(--gold)}
 footer.site{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding:18px 0 30px}
+.scroll{overflow-x:auto}
+table.t{border-collapse:collapse;width:100%;font-size:14px;background:var(--bg2);border:1px solid var(--line);border-radius:8px}
+.t th{background:var(--bg3);text-align:left;padding:8px 10px;font-size:13px;color:var(--dim);white-space:nowrap;border-bottom:1px solid var(--line)}.t th.s{cursor:pointer}.t th.s:hover{color:var(--ink)}
+.t td{padding:7px 10px;border-top:1px solid var(--line);vertical-align:top}.t td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.t td.v{font-weight:700;color:var(--gold);text-align:right}
+.bi{display:flex;gap:8px;align-items:center}.ic.sm{width:30px;height:30px;border-width:2px;font-size:0}.bi .sv{display:block;font-size:12px;color:var(--gold)}.t.bis td{vertical-align:middle}.t.bis th{vertical-align:middle}
 /* Nuestro: iconos y colores que pone el script de Wowhead */
 .ic a,.ic a span,.ic ins{position:absolute!important;inset:0!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;border-radius:3px}
 .ic ins{background-size:cover!important;background-position:center!important}.ic del{display:none!important}.ic i{z-index:1}
 .ic:has(.q2){--qc:#1eff00}.ic:has(.q3){--qc:#0070dd}.ic:has(.q4){--qc:#a335ee}
+.t a.q1{color:#fff!important}.t a.q2{color:#1eff00!important}.t a.q3{color:#4a9eff!important}.t a.q4{color:#b36cff!important}.t .bi+.bi{margin-top:8px}.t .en{font-size:12.5px}
 .si a.q1{color:#fff!important}.si a.q2{color:#1eff00!important}.si a.q3{color:#4a9eff!important}.si a.q4{color:#b36cff!important}
 .si .en,.si .sv a{font-weight:600;font-size:12px}.muted{color:var(--dim)}
 .tipped{position:relative;cursor:help;padding:0 14px}.tipped>b{text-decoration:underline dotted var(--dim) 2px;text-underline-offset:6px}.tipped .stbox{display:none;position:absolute;z-index:5;top:100%;left:50%;transform:translateX(-50%);width:300px;max-width:80vw;margin-top:8px;background:#070a12;border-color:#5b6070;box-shadow:0 6px 24px #000a}.tipped:hover .stbox,.tipped:focus .stbox{display:block}.tipped .stbox b{display:inline;font-size:inherit;line-height:inherit;margin:0}.pick{display:inline-flex;align-items:center;gap:8px;max-width:100%}.pick select{max-width:260px}.chip small{font-size:inherit;font-weight:400;opacity:.7}.stbox div{gap:12px}.stbox b{white-space:nowrap}
@@ -58,7 +64,7 @@ footer.site{border-top:1px solid var(--line);color:var(--dim);font-size:13px;pad
 <nav class="sub" aria-label="Apartados"><a id="tGuild">Guild</a><a id="tBis">BIS</a></nav></div></header>
 <main class="wrap"><h1 id="title"></h1><p class="lead" id="lead"></p>
 <div class="bar" id="classes"></div><div class="roster" id="roster"></div><div id="panel" role="status">Cargando…</div>
-<div class="legend"><span><span class="dot d-ok"></span>BIS (en cualquier lista de su spec)</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div></main>
+<div class="legend"><span><span class="dot d-ok"></span>BIS (en cualquier lista de su spec)</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div><div id="usage"></div></main>
 <footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 <template id="sil"><svg class="sil" viewBox="0 0 120 160" aria-hidden="true"><defs><radialGradient id="sg" cx="50%" cy="35%" r="60%"><stop offset="0" stop-color="var(--c)" stop-opacity=".35"/><stop offset="1" stop-color="var(--c)" stop-opacity="0"/></radialGradient></defs><ellipse cx="60" cy="70" rx="58" ry="78" fill="url(#sg)"/><circle cx="60" cy="30" r="15" fill="#1b2232" stroke="var(--c)" stroke-opacity=".5"/><path d="M33 58q27-14 54 0l8 46-12 3-3 50H40l-3-50-12-3z" fill="#1b2232" stroke="var(--c)" stroke-opacity=".5"/><path d="M25 104l-7 30M95 104l7 30" stroke="var(--c)" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/></svg></template>
 <script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
@@ -82,6 +88,15 @@ function check(set,slot,lists){
   return x||want?{st:'bad',want}:{st:''};
 }
 function total(set,lists){const all=SLOTS.map(n=>check(set,n,lists).st);return[all.filter(x=>x==='ok').length,all.filter(Boolean).length]}
+// Ítems y encantamientos de varias listas por hueco, de más a menos usados: [{slot,items:[{x,n}],ench:[{x,n}]}]
+// n: en cuántas listas sale. Los dos anillos van juntos, y los dos abalorios
+function usage(lists){
+  const rank=(slots,key)=>{const m=new Map();
+    for(const l of lists){const seen=new Set();
+      for(const n of slots){const x=l.slots[n],k=x&&x[key];if(!k||seen.has(k))continue;seen.add(k);const r=m.get(k)||{x,n:0};r.n++;m.set(k,r)}}
+    return[...m.values()].sort((a,b)=>b.n-a.n)};
+  return SLOTS.filter(n=>!n.endsWith(' 2')).map(n=>({slot:n.replace(/ 1$/,'s'),items:rank(pair(n),'id'),ench:rank(pair(n),'enchant_id')})).filter(r=>r.items.length);
+}
 // ---- página
 const CL={druid:['Druid','#FF7C0A','#000'],hunter:['Hunter','#AAD372','#000'],mage:['Mage','#3FC7EB','#000'],paladin:['Paladin','#F48CBA','#000'],priest:['Priest','#FFFFFF','#000'],rogue:['Rogue','#FFF468','#000'],shaman:['Shaman','#0070DD','#fff'],warlock:['Warlock','#8788EE','#000'],warrior:['Warrior','#C69B6D','#000']};
 const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DPS',tank:'Tanks'};
@@ -109,7 +124,15 @@ function score([n,of],rows){const d=el('div','score tipped','Piezas BIS',el('b',
 function panel(gear,title,sub,lists,...mid){const col=(cls,L)=>el('div',cls,...L.map(n=>slot(gear,n,lists)));
 const p=el('div','gp',col('col l',LEFT),el('div','mid',el('h2','',title),el('div','sub2',sub),$('sil').content.cloneNode(true),...mid),col('col r',RIGHT),col('wpn',WEAPONS));
 p.style.setProperty('--c',CL[gear.class][1]);$('panel').replaceChildren(p)}
+function usageTable(spec,lists){const h=el('h2','','Ítems más usados · '+spec);
+if(lists.length<2)return[h,el('p','muted',`Solo hay una lista de ${spec}. Con dos o más saldrán aquí los ítems que más se repiten.`)];
+const count=n=>el('span','sv',`${n} de ${lists.length} listas`),item=({x,n})=>el('div','bi',el('span','ic sm',icon(x.id)),el('span','',link(BASE+'item='+x.id,x.name),count(n)));
+const cell=(rows,f)=>el('td','',...(rows.length?rows.map(f):['—'])),head=el('tr','',...['Slot','Más usado','2º más usado','Otras opciones','Encantamientos'].map(t=>el('th','',t)));
+return[h,el('p','muted',`Cuántas de las ${lists.length} listas de ${spec} llevan cada ítem. Anillos y abalorios van juntos.`),
+el('div','scroll',el('table','t',el('thead','',head),el('tbody','',...usage(lists).map(r=>el('tr','',el('th','',r.slot),
+cell(r.items.slice(0,1),item),cell(r.items.slice(1,2),item),cell(r.items.slice(2),item),cell(r.ench,({x,n})=>el('div','bi',el('span','',ench(x,'en'),count(n)))))))))]}
 function draw(){
+$('usage').replaceChildren();
 const role=location.hash.startsWith('#tank')?'tank':'dps',bis=location.hash.endsWith('-bis');
 document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===role));
 $('tGuild').href='#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis);$('tBis').classList.toggle('on',bis);
@@ -136,6 +159,7 @@ if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas pre-BIS aqu
 const who=D.sets.filter(x=>same(x,l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
 panel(l,l.name,'Pre-BIS · '+l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
 link(l.wowhead,'Abrir en el gear planner de Wowhead →'));
+$('usage').replaceChildren(...usageTable(l.spec,D.prebis.filter(x=>same(x,l))));
 }
 window.$WowheadPower?.refreshLinks?.()}
 let last='';addEventListener('hashchange',()=>{const r=location.hash.slice(0,4);if(r!==last)st.cls='';last=r;st.id=st.list=null;draw()});last=location.hash.slice(0,4);
