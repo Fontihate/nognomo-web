@@ -37,7 +37,7 @@ const SLOTS=['Head','Neck','Shoulders','Back','Chest','Wrist','Hands','Waist','L
 const pair=slot=>SLOTS.filter(n=>n.replace(/ [12]$/,'')===slot.replace(/ [12]$/,''));
 const has=(gear,slot,id)=>pair(slot).some(n=>gear.slots[n]?.id===id);
 const inList=(set,list)=>Object.entries(list.slots).filter(([slot,x])=>has(set,slot,x.id)).length;
-// Estado de un hueco: st ok (en la lista) | mid (en otra lista de su clase y rol) | bad; want: lo que pide la lista
+// Estado de un hueco: st ok (en la lista) | mid (en otra lista de su spec) | bad; want: lo que pide la lista
 function check(set,slot,list,all){
   const x=set.slots[slot];
   if(!list||!pair(slot).some(n=>list.slots[n]))return{st:''}; // la lista no dice nada de este hueco
@@ -65,7 +65,7 @@ for(const n of SLOTS){const x=gear.slots[n],c=check(gear,n,list,all);if(!x&&!c.w
 const d=el('div','',el('small',n),x?link(BASE+'item='+x.id,x.name):'— vacío —');d.className='slot '+c.st;
 if(x?.enchant)d.append(note('',ench(x)));
 const we=list?.slots[n];if(x&&we?.enchant&&we.enchant_id!==x.enchant_id)d.append(note('no',x.enchant?'Encantamiento de la lista: ':'Sin encantar. La lista pone: ',ench(we)));
-if(c.st==='mid')d.append(note('mid','Está en otra lista de su clase'));
+if(c.st==='mid')d.append(note('mid','Está en otra lista de su spec'));
 if(c.want)d.append(note('no','En la lista: ',link(BASE+'item='+c.want.id,c.want.name)));
 g.append(d)}return g}
 function panel(title,cls,...kids){const p=el('div','',el('h2',title),...kids);p.className='gp';p.style.setProperty('--c',CL[cls][1]);return p}
@@ -77,24 +77,24 @@ if(!CAN[role].includes(st.cls))st.cls='';
 $('tabs').replaceChildren(chip('Guild','',st.tab==='guild','',()=>st.tab='guild'),chip('Pre-BIS','',st.tab==='bis','',()=>st.tab='bis'));
 $('classes').replaceChildren(chip('Todos','',!st.cls,'',()=>st.cls=''),...CAN[role].map(c=>chip(CL[c][0],'',st.cls===c,c,()=>st.cls=c)));
 const mine=a=>a.filter(x=>x.role===role&&CL[x.class]&&(!st.cls||x.class===st.cls));
-const sets=mine(D.sets),lists=mine(D.prebis),from=x=>D.prebis.filter(l=>l.role===role&&l.class===x.class);
+const sets=mine(D.sets),lists=mine(D.prebis),same=(a,b)=>a.class===b.class&&a.spec===b.spec;
 if(st.tab==='guild'){
 const s=sets.find(x=>x.id===st.id)||sets[0];
 $('roster').replaceChildren(...sets.map(x=>chip(x.character,x.spec.replace(/^\w+ /,'')+' · '+x.tag,x===s,x.class,()=>{st.id=x.id;st.list=null})));
 if(!s){$('panel').replaceChildren(el('p','Nadie ha subido todavía un set de este tipo.'));return}
-const all=from(s),list=all.find(l=>l.id===st.list)||all.slice().sort((a,b)=>inList(s,b)/Object.keys(b.slots).length-inList(s,a)/Object.keys(a.slots).length)[0];
+const all=D.prebis.filter(l=>same(l,s)),list=all.find(l=>l.id===st.list)||all.slice().sort((a,b)=>inList(s,b)/Object.keys(b.slots).length-inList(s,a)/Object.keys(a.slots).length)[0];
 const links=el('p','',link(s.url,'Set original'));if(s.wowhead)links.append(' · ',link(s.wowhead,'Abrir en el gear planner de Wowhead'));
 const cmp=el('p');if(list){const sel=el('select','',...all.map(l=>{const o=el('option',l.name);o.value=l.id;o.selected=l===list;return o}));
 sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};cmp.append(el('label','Comparar con: ',sel),` Lleva ${inList(s,list)} de ${Object.keys(list.slots).length} piezas de la lista.`)}
-else{cmp.className='dim';cmp.textContent=`Aún no hay lista pre-BIS de ${CL[s.class][0]} ${role==='tank'?'Tank':'DPS'} para comparar.`}
+else{cmp.className='dim';cmp.textContent=`Aún no hay lista pre-BIS de ${s.spec} para comparar.`}
 $('panel').replaceChildren(panel(s.character,s.class,el('div',`${s.spec} · ${s.tag} · ${s.updated.slice(0,10)}`),links,cmp,slots(s,list,all)));
 }else{
 const l=lists.find(x=>x.id===st.list)||lists[0];
-$('roster').replaceChildren(...lists.map(x=>chip(x.name,CL[x.class][0],x===l,x.class,()=>st.list=x.id)));
+$('roster').replaceChildren(...lists.map(x=>chip(x.name,x.spec,x===l,x.class,()=>st.list=x.id)));
 if(!l){$('panel').replaceChildren(el('p','Aún no hay listas pre-BIS aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
-const n=Object.keys(l.slots).length,who=D.sets.filter(x=>x.role===role&&x.class===l.class).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
-const rank=el('ol','',...who.map(([x,k])=>el('li','',el('span',`${x.character} · ${x.spec.replace(/^\w+ /,'')} · ${x.tag}`),el('b',`${k}/${n}`))));rank.className='rank';
-$('panel').replaceChildren(panel(l.name,l.class,el('div',`Pre-BIS · ${CL[l.class][0]} ${role==='tank'?'Tank':'DPS'}`),el('p','',link(l.wowhead,'Abrir en el gear planner de Wowhead')),slots(l,null,[]),...(who.length?[el('h3','Jugadores frente a esta lista'),rank]:[])));
+const n=Object.keys(l.slots).length,who=D.sets.filter(x=>same(x,l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
+const rank=el('ol','',...who.map(([x,k])=>el('li','',el('span',`${x.character} · ${x.tag}`),el('b',`${k}/${n}`))));rank.className='rank';
+$('panel').replaceChildren(panel(l.name,l.class,el('div',`Pre-BIS · ${l.spec}`),el('p','',link(l.wowhead,'Abrir en el gear planner de Wowhead')),slots(l,null,[]),...(who.length?[el('h3','Jugadores frente a esta lista'),rank]:[])));
 }
 window.$WowheadPower?.refreshLinks?.()}
 addEventListener('hashchange',()=>{st.id=st.list=null;st.cls='';draw()});
