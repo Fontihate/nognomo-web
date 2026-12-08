@@ -84,10 +84,7 @@
       return go('sets.html#set-' + s.id, 'ev', el('span', 'ed', day(s.updated.slice(0, 10))),
         el('span', '', name, ' ', el('span', 'lead', `${s.spec} · ${s.tag}`)));
     });
-    const old = el('div', '');
-    old.id = 'kpis'; // index.html escribe aquí sus contadores
-    old.hidden = true;
-    view.replaceChildren(el('div', 'hero', left, kpis), old,
+    view.replaceChildren(el('div', 'hero', left, kpis),
       el('div', 'cards', card('Healers', 'Equipo, listas BIS, stats, hechizos y consumibles', '#healers-guild'),
         card('Tanks', 'Equipo de cada tank y listas BIS', 'roles.html#tank'), card('DPS', 'Equipo de cada DPS y listas BIS', 'roles.html#dps'),
         card('Calendario', 'Raids de 10, 20 y 40 con los apuntados', '#calendario')),

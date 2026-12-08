@@ -20,24 +20,17 @@ details.set{background:var(--bg2);border:1px solid var(--line);border-left:4px s
 <script>const whTooltips={colorLinks:true,iconizeLinks:true,renameLinks:false};</script>
 <script src="https://wow.zamimg.com/js/tooltips.js" async></script>
 <script>
-const {SLOTS,CL,fecha}=Comun;
+const {SLOTS,CL,fecha,el,link}=Comun;
 const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id);
-// Los textos los escriben los jugadores: siempre con textContent, nunca como HTML
-function el(tag,text,...kids){const e=document.createElement(tag);if(text)e.textContent=text;e.append(...kids);return e}
-function link(href,text){const a=el('a',text);if(/^https?:\/\//.test(href))a.href=href;a.target='_blank';a.rel='noopener';return a}
-function body(s){const d=el('div');d.className='in2';const p=el('p','',link(s.url,'Set original'));
-if(s.wowhead)p.append(' · ',link(s.wowhead,'Ver en Wowhead'));d.append(p);
-const rows=SLOTS.filter(n=>s.slots[n]);if(!rows.length){d.append(el('p','El bot no puede leer los ítems de este enlace.'));return d}
-const t=el('table','',...rows.map(n=>{const x=s.slots[n],e=el('td');
-if(x.enchant){const m=/^spell:(\d+)$/.exec(x.enchant_id),a=m?link(BASE+'spell='+m[1],x.enchant):el('span',x.enchant);a.className='en';e.append(a)}
-return el('tr','',el('td',n),el('td','',link(BASE+'item='+x.id,x.name)),e)}));t.className='t';const w=el('div','',t);w.className='scroll';d.append(w);return d}
-function card(s){const d=el('details'),c=CL[s.class];d.className='set';d.id='set-'+s.id;if(c)d.style.setProperty('--c',c[1]);
-d.append(el('summary','',el('b',s.character),el('span',s.spec),el('small',s.tag),el('small',fecha(s.updated))));
+function body(s){const p=el('p','',link(s.url,'Set original'));if(s.wowhead)p.append(' · ',link(s.wowhead,'Ver en Wowhead'));
+const rows=SLOTS.filter(n=>s.slots[n]);if(!rows.length)return el('div','in2',p,el('p','','El bot no puede leer los ítems de este enlace.'));
+const ench=x=>{const m=/^spell:(\d+)$/.exec(x.enchant_id);return m?link(BASE+'spell='+m[1],x.enchant,'en'):el('span','en',x.enchant)};
+return el('div','in2',p,el('div','scroll',el('table','t',...rows.map(n=>{const x=s.slots[n];return el('tr','',el('td','',n),el('td','',link(BASE+'item='+x.id,x.name)),el('td','',...(x.enchant?[ench(x)]:[])))}))))}
+function card(s){const c=CL[s.class],d=el('details','set',el('summary','',el('b','',s.character),el('span','',s.spec),el('small','',s.tag),el('small','',fecha(s.updated))));d.id='set-'+s.id;if(c)d.style.setProperty('--c',c[1]);
 d.addEventListener('toggle',()=>{if(d.open&&d.children.length===1){d.append(body(s));window.$WowheadPower?.refreshLinks?.()}});return d}
 fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(({sets})=>{
 let cls='';
-const chip=(k,text)=>{const b=el('button',text);b.className='chip'+(k===cls?' on':'');b.setAttribute('aria-pressed',k===cls);if(k){b.style.setProperty('--c',CL[k][1]);b.style.setProperty('--f',k==='shaman'?'#fff':'#000')}
-b.onclick=()=>{cls=k;draw();$('classes').querySelector('.on').focus()};return b};
+const chip=(k,text)=>Comun.chip(text,'',k===cls,k,()=>{cls=k;draw();$('classes').querySelector('.on').focus()});
 const draw=()=>{const q=$('f').value.trim().toLowerCase();$('classes').replaceChildren(chip('','Todos'),...Object.keys(CL).filter(k=>sets.some(s=>s.class===k)).map(k=>chip(k,CL[k][0])));
 const l=sets.filter(s=>(!cls||s.class===cls)&&(!q||[s.character,s.spec,s.tag,...Object.values(s.slots).map(x=>x.name)].join('\n').toLowerCase().includes(q)));
 $('list').replaceChildren(...l.map(card));$('count').textContent=l.length+(l.length===1?' set':' sets')};

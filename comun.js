@@ -6,6 +6,7 @@ const Comun = (() => {
   const CL = {druid: ['Druid', '#FF7C0A', '#000'], hunter: ['Hunter', '#AAD372', '#000'], mage: ['Mage', '#3FC7EB', '#000'],
     paladin: ['Paladin', '#F48CBA', '#000'], priest: ['Priest', '#FFFFFF', '#000'], rogue: ['Rogue', '#FFF468', '#000'],
     shaman: ['Shaman', '#0070DD', '#fff'], warlock: ['Warlock', '#8788EE', '#000'], warrior: ['Warrior', '#C69B6D', '#000']};
+  // El id del degradado (sg) cambia con la clase: con uno repetido, el navegador usa el color del primero
   const SIL = '<svg class="sil" viewBox="0 0 120 160" aria-hidden="true"><defs><radialGradient id="sg" cx="50%" cy="35%" r="60%"><stop offset="0" stop-color="var(--c)" stop-opacity=".35"/><stop offset="1" stop-color="var(--c)" stop-opacity="0"/></radialGradient></defs><ellipse cx="60" cy="70" rx="58" ry="78" fill="url(#sg)"/><circle cx="60" cy="30" r="15" fill="#1b2232" stroke="var(--c)" stroke-opacity=".5"/><path d="M33 58q27-14 54 0l8 46-12 3-3 50H40l-3-50-12-3z" fill="#1b2232" stroke="var(--c)" stroke-opacity=".5"/><path d="M25 104l-7 30M95 104l7 30" stroke="var(--c)" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/></svg>';
 
   // Los textos los escriben los jugadores: siempre con append, nunca como HTML
@@ -52,7 +53,7 @@ const Comun = (() => {
   function sheet(cls, title, sub, slot, ...mid) {
     const col = (c, L) => el('div', c, ...L.map(slot).filter(Boolean));
     const p = el('div', 'gp', col('col l', SLOTS.slice(0, 6)),
-      el('div', 'mid', el('h2', '', title), el('div', 'sub2', ...sub), ...html(SIL), ...mid),
+      el('div', 'mid', el('h2', '', title), el('div', 'sub2', ...sub), ...html(SIL.replaceAll('sg', 'sg-' + cls)), ...mid),
       col('col r', SLOTS.slice(6, 14)), col('wpn', SLOTS.slice(14)));
     p.style.setProperty('--c', CL[cls][1]);
     return p;
