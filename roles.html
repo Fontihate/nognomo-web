@@ -8,7 +8,7 @@
 <nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tCons">Consumibles</a></nav></div></header>
 <main class="wrap"><h1 id="title"></h1><p class="lead" id="lead"></p>
 <div class="bar" id="classes"></div><div class="roster" id="roster"></div><div id="panel" role="status">Cargando…</div>
-<div class="legend" id="legend"><span><span class="dot d-ok"></span>BIS (en cualquier lista de su spec)</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div><div id="usage"></div></main>
+<div class="legend" id="legend"><span><span class="dot d-ok"></span>BIS (en cualquier lista de su spec; en Hunter, Mage, Rogue y Warlock, de su clase)</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div><div id="usage"></div></main>
 <footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 <script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
 <script src="https://wow.zamimg.com/js/tooltips.js" async></script>
@@ -20,7 +20,16 @@ const pair=slot=>SLOTS.filter(n=>n.replace(/ [12]$/,'')===slot.replace(/ [12]$/,
 const eq=(a,b)=>a.id===b.id||!!a.name&&a.name===b.name;
 const has=(gear,slot,x)=>pair(slot).some(n=>gear.slots[n]&&eq(gear.slots[n],x));
 const inList=(set,list)=>Object.entries(list.slots).filter(([slot,x])=>has(set,slot,x)).length;
-// Estado de un hueco frente a las listas de su spec: ok (la pieza está en cualquiera) | bad | '' (no cuenta).
+// Las listas que valen para un set: las de su spec. En las clases que solo hacen DPS, todas las de la clase, con las suyas
+// delante y sin repetir equipo; en Hunter, melee y ranged por separado (Weave es ranged: dispara desde lejos y solo entra a ratos)
+const PURE=['hunter','mage','rogue','warlock'],gearKey=l=>JSON.stringify(SLOTS.map(n=>[l.slots[n]?.id,l.slots[n]?.enchant_id]));
+// shortcut: las listas melee se reconocen por el nombre, el de wowsims; si un oficial sube otra, tiene que empezar por «Melee»
+const melee=l=>l.class==='hunter'&&l.name.startsWith('Melee');
+function closest(s,lists){const p=l=>inList(s,l)/Object.keys(l.slots).length;return lists.slice().sort((a,b)=>p(b)-p(a))[0]}
+function listsFor(s,all){const own=all.filter(l=>same(l,s));if(!PURE.includes(s.class))return own;
+const near=own.length?closest(s,own):null,L=[...own,...all.filter(l=>l.class===s.class&&!same(l,s))].filter(l=>melee(l)===(!!near&&melee(near))),seen=new Set();
+return L.filter(l=>{const k=gearKey(l);return!seen.has(k)&&seen.add(k)})}
+// Estado de un hueco frente a esas listas: ok (la pieza está en cualquiera) | bad | '' (no cuenta).
 // want: la pieza que falta, de la primera lista que diga algo de ese hueco
 function check(set,slot,lists){
   const x=set.slots[slot],any=n=>set.slots[n]&&lists.some(l=>has(l,n,set.slots[n]));
@@ -54,7 +63,7 @@ function upgrades(sim){const up=r=>Math.max(r.tps,-r.dtps),down=r=>Math.max(-r.t
 const t=L.filter(r=>down(r)>LOSS);return[L.filter(r=>down(r)<=LOSS),t.filter(r=>r.tps>0),t.filter(r=>r.tps<=0)]}
 // ---- página
 const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DPS',tank:'Tanks'};
-const DOT={ok:'BIS: está en alguna lista de su spec',bad:'Cambiar',nd:'Sin lista para comparar'};
+const DOT={ok:'BIS: está en alguna de sus listas',bad:'Cambiar',nd:'Sin lista para comparar'};
 const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id); // ni WH ni otra global de tooltips.js
 const st={cls:'',id:null,list:null};let D={sets:[],prebis:[],cons:{lists:[]},sims:{}};
 const chip=(text,small,on,cls,pick)=>Comun.chip(text,small,on,cls,()=>{pick();go()});
@@ -141,17 +150,17 @@ $('classes').replaceChildren(...cs.map(k=>chip(CL[k][0],'',k===c,k,()=>st.cls=k)
 $('roster').replaceChildren(...specs.map(s=>chip(short({spec:s}),'',s===spec,c,()=>{st.cls=c;st.spec=s})));
 if(spec)itemsView(of(D.prebis),of(D.sets));else $('panel').replaceChildren(el('p','muted','Aún no hay listas ni sets aquí.'));
 return}
-const size=l=>Object.keys(l.slots).length,of=s=>D.prebis.filter(l=>same(l,s));
+const size=l=>Object.keys(l.slots).length,of=s=>listsFor(s,D.prebis),named=l=>PURE.includes(l.class)?short(l)+' · '+l.name:l.name;
 if(!bis){
-// La lista elegida primero: de ella salen las sugerencias. Por defecto, la que más se parece
-const order=s=>{const all=of(s),list=all.find(l=>l.id===st.list)||all.slice().sort((a,b)=>inList(s,b)/size(b)-inList(s,a)/size(a))[0];return list?[list,...all.filter(l=>l!==list)]:[]};
+// La lista elegida primero: de ella salen las sugerencias. Por defecto, la de su spec que más se parece
+const order=s=>{const all=of(s),own=all.filter(l=>same(l,s)),list=all.find(l=>l.id===st.list)||closest(s,own.length?own:all);return list?[list,...all.filter(l=>l!==list)]:[]};
 Comun.roster({sets:D.sets.filter(x=>x.role===role&&CL[x.class]),classes:CAN[role],cls:st.cls,id:st.id,
 box:{lead:$('lead'),classes:$('classes'),roster:$('roster'),panel:$('panel'),legend:$('legend')},
 pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},average:'piezas BIS de media',
 rate:s=>{const L=of(s),[n,m]=total(s,L);return{p:m?n/m:null,n:m?`${n}/${m}`:'',unit:m?'BIS':'sin lista',bare:SLOTS.filter(k=>bare(s,k,L)).length}},
 slot:(s,n)=>slot(s,n,order(s)),after:simView,
-mid:s=>[of(s).length?score(total(s,of(s)),of(s).map(l=>[l.name,`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista pre-BIS de ${s.spec} para comparar.`)],
-tools:s=>{if(!s||of(s).length<2)return[];const sel=el('select','',...of(s).map(l=>{const o=el('option','',l.name);o.value=l.id;o.selected=l===order(s)[0];return o}));
+mid:s=>[of(s).length?score(total(s,of(s)),of(s).map(l=>[named(l),`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista pre-BIS de ${s.spec} para comparar.`)],
+tools:s=>{if(!s||of(s).length<2)return[];const sel=el('select','',...of(s).map(l=>{const o=el('option','',named(l));o.value=l.id;o.selected=l===order(s)[0];return o}));
 sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};return[el('label','ft pick','Sugerir piezas de',sel)]}});
 }else{
 $('legend').hidden=false;
@@ -160,7 +169,7 @@ const lists=D.prebis.filter(x=>x.role===role&&CL[x.class]&&(!st.cls||x.class===s
 const l=lists.find(x=>x.id===st.list)||lists[0];
 $('roster').replaceChildren(...lists.map(x=>chip(x.name,x.spec,x===l,x.class,()=>st.list=x.id)));
 if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas pre-BIS aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
-const who=D.sets.filter(x=>same(x,l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
+const who=D.sets.filter(x=>x.role===role&&of(x).includes(l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
 panel(l,l.name,'Pre-BIS · '+l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
 link(l.wowhead,'Abrir en el gear planner de Wowhead →'));
 const more=el('a','hgo',`Ver los ítems más usados de ${l.spec} →`);more.href=`#${role}-items`;more.onclick=()=>{st.cls=l.class;st.spec=l.spec};$('usage').replaceChildren(more);
