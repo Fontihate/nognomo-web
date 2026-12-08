@@ -14182,6 +14182,8 @@
     "Morcillita": "Banquillo",
     "Kolmor": "Banquillo"
    },
+   "closes": 1793833140,
+   "roster": false,
    "sets": {
     "Txojanba": 55,
     "Stenald": 36,
@@ -14300,6 +14302,8 @@
     "Vicentarro": "Banquillo",
     "Gyoon": "Tarde"
    },
+   "closes": 1796857140,
+   "roster": true,
    "sets": {
     "Txojanba": 54,
     "Thila": 32,
@@ -14422,6 +14426,8 @@
     "Docma": "Confirmados",
     "Kay": "Confirmados"
    },
+   "closes": 1796932860,
+   "roster": false,
    "sets": {
     "Axx": 141,
     "HEREJE": 27,
@@ -14498,6 +14504,8 @@
     "Apokka": "Tarde",
     "Morge Simpson": "Tarde"
    },
+   "closes": 1796932800,
+   "roster": true,
    "sets": {
     "Axx": 141,
     "Alejandro Sombritas": 35,
@@ -14537,6 +14545,8 @@
     "Arcash/Deadkel": "Confirmados",
     "Vicentarro": "Confirmados"
    },
+   "closes": 1797102000,
+   "roster": true,
    "sets": {
     "Alejandro Sombritas": 35,
     "DeliciouSeed": 61,
@@ -14566,6 +14576,8 @@
     "Gyoon": "Confirmados",
     "Varannis": "Confirmados"
    },
+   "closes": 1797105600,
+   "roster": false,
    "sets": {}
   },
   {
@@ -14591,6 +14603,8 @@
     "Dormamu": "Confirmados",
     "Nardur": "Confirmados"
    },
+   "closes": 1797181200,
+   "roster": true,
    "sets": {
     "robuyo": 9,
     "sneats": 39,
@@ -14628,6 +14642,8 @@
     "Caramba": "Confirmados",
     "xhe": "Duda"
    },
+   "closes": 1797181200,
+   "roster": true,
    "sets": {
     "AdrUinO": 25,
     "Corle": 37,
@@ -14657,6 +14673,8 @@
     "Guiko": "Confirmados",
     "Pendregon": "Confirmados"
    },
+   "closes": 1797184800,
+   "roster": false,
    "sets": {
     "AdrUinO": 25,
     "Grem": 31
@@ -14684,6 +14702,8 @@
     "Terrak": "Confirmados",
     "Thila": "Confirmados"
    },
+   "closes": 1797193800,
+   "roster": true,
    "sets": {
     "Brencor": 49,
     "Txojanba": 54,
@@ -14766,6 +14786,8 @@
     "Terrak": "Confirmados",
     "Critikarrier": "Confirmados"
    },
+   "closes": 1797278400,
+   "roster": true,
    "sets": {
     "Axx": 141,
     "Alejandro Sombritas": 35,
@@ -14836,6 +14858,8 @@
     "Fuwar": "Confirmados",
     "chechu": "Confirmados"
    },
+   "closes": 1797357600,
+   "roster": true,
    "sets": {
     "Faletelol": 59,
     "Anuth": 142,
