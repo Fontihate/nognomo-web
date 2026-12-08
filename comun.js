@@ -45,6 +45,13 @@ const Comun = (() => {
     requestAnimationFrame(() => { d.scrollLeft = (d.querySelector('.on')?.offsetLeft || 0) - d.offsetLeft - 40; });
     return d;
   }
+  // Las otras piezas de un hueco: salen al pasar el ratón, con el teclado o al tocar. rows: [[pieza, valor]]
+  function options(rows) {
+    const d = el('div', 'alts tipped', '+' + rows.length + (rows.length === 1 ? ' opción' : ' opciones'),
+      el('div', 'stbox', el('h4', '', 'También tiene'), ...rows.map(([a, b]) => el('div', '', a, el('b', '', b)))));
+    d.tabIndex = 0;
+    return d;
+  }
   // Última vez que cambió el set, en hora de España
   const fecha = iso => new Date(iso).toLocaleString('es-ES', {timeZone: 'Europe/Madrid', day: 'numeric', month: 'short',
     year: 'numeric', hour: '2-digit', minute: '2-digit'});
@@ -136,12 +143,13 @@ const Comun = (() => {
     const ficha = () => {
       const [score, ...more] = o.mid(s);
       const p = sheet(s.class, s.character, [`${s.spec} · ${s.tag}`, el('br'), 'Actualizado: ' + fecha(s.updated)], n => o.slot(s, n), score, ...more,
-        ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), link(s.url, 'Set original →'));
+        ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), link(s.url, 'Set original →'),
+        ...(s.log ? [link('https://forever.warcraftlogs.com/reports/' + s.log, 'Último log (Warcraft Logs) →')] : []));
       score.after(todo(p, o.rate(s), o.best?.(s) || []), ...(tools.length ? [el('div', 'tools', ...tools)] : []));
       return p;
     };
     o.box.panel.replaceChildren(...(all ? dash(sets, o) : !s ? [el('p', 'muted', 'Nadie ha subido todavía un set de este tipo.')] :
       [ficha(), ...(o.after?.(s) || [])]));
   }
-  return {SLOTS, CL, el, link, html, icon, chip, chips, fecha, same, short, people, sheet, roster};
+  return {SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();

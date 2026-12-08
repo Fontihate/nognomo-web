@@ -199,6 +199,17 @@ let h=`<span class="tic" style="${TIC(x.i,52)}"></span><div class="nm" style="co
 if(r>0)h+=`<div class="y" style="margin-top:4px">${esc(x.d[r-1])}</div>`;
 if(r<x.m)h+=`${r>0?'<hr><div class="d">Siguiente rango:</div>':''}<div class="${r>0?'g':'y'}" style="margin-top:4px">${esc(x.d[r])}</div>`;
 return h+`<hr><div class="d" style="font-size:11.5px">${TAL[cls][+ti].name} · fila ${x.r+1}</div>`}
+// De las piezas que tiene (la del set y las de sus logs), equipa las de más puntos en 5 min. Las demás quedan en p.alts.
+// Sin contar el encantamiento, que se puede poner en cualquiera
+function equip(p){const pts=g=>g&&g.item.t==='item'?valW(IT[g.item.id],p.W.m5):-1,kind=n=>n.replace(/ [12]$/,''),none={item:{st:'',txt:'—'},ench:{st:'',txt:''}};
+const pool=names=>names.flatMap(n=>[p.gear[n],...(p.alts[n]||[])]).filter(g=>g&&g.item.t==='item').sort((a,b)=>pts(b)-pts(a)),alts={},rest=(n,L)=>{if(L.length)alts[n]=L};
+for(const k of new Set(Object.keys(p.alts).map(kind))){if(/Hand$/.test(k))continue;
+const names=Object.keys(p.gear).filter(n=>kind(n)===k),all=pool(names),win=all.slice(0,names.length),left=win.filter(g=>!names.some(n=>p.gear[n]===g));
+for(const n of names)if(!win.includes(p.gear[n])&&left.length)p.gear[n]=left.shift();
+rest(names.at(-1),all.slice(names.length))}
+const M='Main Hand',O='Off Hand';if(p.alts[M]||p.alts[O]){const two=g=>IT[g.item.id]?.sl==='Two-Hand',m=pool([M]),o=pool([O]),one=m.find(g=>!two(g)),big=m.find(two);
+const w=big&&(!one||pts(big)>pts(one)+Math.max(0,pts(o[0])))?[big,none]:[one||none,o[0]||none];[p.gear[M],p.gear[O]]=w;rest(M,m.filter(g=>g!==w[0]));rest(O,o.filter(g=>g!==w[1]))}
+p.alts=alts;p.C=calcP(p);p.W=p.C.W}
 // El set BIS de una clase y su puntuación; el % de cada healer se mide contra ella
 function bisSet(c){const p={name:'BIS '+CL[c][0],cls:c,gear:{}};for(const r of D.bis[c])p.gear[r.slot]={item:Object.assign({},r.opts[0]||{},{st:'ok'}),ench:r.ench||{}};return p}
 const hgo=x=>'#healers-guild'+(x?'/'+x:'');
@@ -208,7 +219,7 @@ Comun.roster({sets:D.players,classes:Object.keys(CL),cls:st.gc,id:st.gp,
 box:{lead:$('gLead'),classes:$('gbar'),roster:$('roster'),panel:$('players'),legend:$('gLeg')},
 pick:(c,id)=>{history.pushState(null,'',hgo(id||c));route()},average:'de la puntuación BIS de media',
 rate:p=>{const n=score(p,s),k=n/top[p.cls];return{p:k,n:f0(n),unit:`pts · ${Math.round(k*100)}%`,of:Math.round(k*100)+' % del BIS',bad:Object.values(p.gear).filter(g=>g.item.st==='bad').length,bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length}},
-slot:(p,n)=>Comun.html(slotHTML(p,n))[0],mid:p=>Comun.html(midHTML(p)),after:p=>Comun.html(talHTML(p)),tools:()=>Comun.html(scSel('gSc',s))});
+slot:(p,n)=>{const e=Comun.html(slotHTML(p,n))[0],L=p.alts[n];if(L)e.querySelector('.si').append(Comun.options(L.map(g=>[Comun.html(ilink(g.item.id,g.item.n))[0],f0(valW(IT[g.item.id],p.W[s]))+' pts'])));return e},mid:p=>Comun.html(midHTML(p)),after:p=>Comun.html(talHTML(p)),tools:()=>Comun.html(scSel('gSc',s))});
 $('gSc').onchange=e=>{st.gsc=e.target.value;renderGuild();$('gSc').focus()}}
 function midHTML(p){const S=p.stats,C=p.C,rn=C.race.split('-').map(w=>w[0].toUpperCase()+w.slice(1)).join(' ');
 return `<div class="score">Puntuación del equipo (${SC[st.gsc]})<b>${f0(score(p,st.gsc))}</b></div>
@@ -302,7 +313,7 @@ $('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAl
 document.title='NO GNOMO · '+{healers:'Healers',calendario:'Calendario',inicio:'WoW Forever'}[sec];const now=h+(arg?'/':'');if(now!==seen)scrollTo(0,0);seen=now}
 addEventListener('hashchange',route);
 
-Promise.all([fetch('site.json').then(r=>r.json()),fetch('talents.json').then(r=>r.json()).catch(()=>null)]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.C=calcP(p);p.W=p.C.W};window.NG=d;
+Promise.all([fetch('site.json').then(r=>r.json()),fetch('talents.json').then(r=>r.json()).catch(()=>null)]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
 for(const p of d.players)for(const g of Object.values(p.gear))if(g.item.t==='item')(who[g.item.id]=who[g.item.id]||[]).some(x=>x.name===p.name)||(who[g.item.id]=who[g.item.id]||[]).push(p);
 $('iSlot').innerHTML='<option value="">Todos los slots</option>'+[...new Set(SO.map(x=>SN[x]))].map(x=>`<option>${x}</option>`).join('');
 ['iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};

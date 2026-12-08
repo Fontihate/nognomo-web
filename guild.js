@@ -41,7 +41,9 @@
   function merge(site, bot) {
     const players = bot.sets.filter(s => s.role === 'healer' && s.wowhead && site.bis[s.class]).map(s => {
       const own = site.players.find(p => p.name === s.character) || {};
-      return {...s, name: s.character, cls: s.class, planner: s.wowhead, gear: toGear(s, site.bis[s.class]), short: own.short, talents: own.talents,
+      // Las otras piezas que tiene, vistas en sus logs. index.html decide cuál va equipada
+      const alts = Object.fromEntries(Object.entries(s.alts || {}).map(([n, L]) => [n, L.map(x => toGear({slots: {[n]: x}}, site.bis[s.class])[n])]));
+      return {...s, alts, name: s.character, cls: s.class, planner: s.wowhead, gear: toGear(s, site.bis[s.class]), short: own.short, talents: own.talents,
         stats: own.planner === s.url ? own.stats : {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
     });
     return {...site, players, items: {...bot.items, ...site.items},

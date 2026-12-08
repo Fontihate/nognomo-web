@@ -25,7 +25,7 @@ const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id);
 function body(s){const p=el('p','',link(s.url,'Set original'));if(s.wowhead)p.append(' · ',link(s.wowhead,'Ver en Wowhead'));
 const rows=SLOTS.filter(n=>s.slots[n]);if(!rows.length)return el('div','in2',p,el('p','','El bot no puede leer los ítems de este enlace.'));
 const ench=x=>{const m=/^spell:(\d+)$/.exec(x.enchant_id);return m?link(BASE+'spell='+m[1],x.enchant,'en'):el('span','en',x.enchant)};
-return el('div','in2',p,el('div','scroll',el('table','t',...rows.map(n=>{const x=s.slots[n];return el('tr','',el('td','',n),el('td','',link(BASE+'item='+x.id,x.name)),el('td','',...(x.enchant?[ench(x)]:[])))}))))}
+return el('div','in2',p,el('div','scroll',el('table','t',...rows.map(n=>{const x=s.slots[n];return el('tr','',el('td','',n),el('td','',link(BASE+'item='+x.id,x.name),...(s.alts?.[n]||[]).map(y=>el('div','',el('small','muted','También tiene: '),link(BASE+'item='+y.id,y.name)))),el('td','',...(x.enchant?[ench(x)]:[])))}))))}
 function card(s){const c=CL[s.class],d=el('details','set',el('summary','',el('b','',s.character),el('span','',s.spec),el('small','',s.tag),el('small','',fecha(s.updated))));d.id='set-'+s.id;if(c)d.style.setProperty('--c',c[1]);
 d.addEventListener('toggle',()=>{if(d.open&&d.children.length===1){d.append(body(s));window.$WowheadPower?.refreshLinks?.()}});return d}
 fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(({sets})=>{
