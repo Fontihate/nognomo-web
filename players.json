@@ -3967,6 +3967,144 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/high-order-skyborne/FQBgcAAAAARABy6AACy81ADz0uAFyDdAG4vKiAH0TaAI0E0AJzJxAK4vKmAL45rhAMzqaANyoLAO46QXAP0QuAQypzAR1MPAS46QP"
   },
   {
+   "id": 153,
+   "character": "Muitox Gorditox",
+   "spec": "Shaman Elemental",
+   "tag": "PRO",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcACysnAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8A8MUBJ4vKZ8AhvwBK4vKe8AollAL46P2AM1MjAN46QWAO0lEAP46P7BQ0Jg8AooFAR1MgAS1Z_A",
+   "updated": "2026-12-08T22:11:51+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 227002,
+     "name": "Coif of The Five Thunders",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 12103,
+     "name": "Star of Mystaria",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 227003,
+     "name": "Pauldrons of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280057,
+     "name": "Robes of Dark Summons",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 227008,
+     "name": "Cord of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 227007,
+     "name": "Slippers of The Five Thunders",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 227001,
+     "name": "Bindings of The Five Thunders",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 227006,
+     "name": "Gauntlets of The Five Thunders",
+     "enchant_id": "spell:1248645",
+     "enchant": "Enchant Gloves - Natural Power"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19812,
+     "name": "Rune of the Dawn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 18048,
+     "name": "Mastersmith's Hammer",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 22336,
+     "name": "Draconian Aegis of the Legion",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 23199,
+     "name": "Totem of the Storm",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796767911,
+    "source": "addon",
+    "points": {
+     "s16166": 1,
+     "s408438": 3,
+     "s16120": 1,
+     "s1222988": 1,
+     "s29062": 3,
+     "s16086": 2,
+     "s16089": 5,
+     "s16164": 1,
+     "s16038": 3,
+     "s16578": 3,
+     "s16035": 5,
+     "s16039": 4,
+     "s1223030": 1,
+     "s16255": 5,
+     "s17485": 5,
+     "s16179": 5,
+     "s1223033": 3
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcACysnAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8A8MUBJ4vKZ8AhvwBK4vKe8AollAL46P2AM1MjAN46QWAO0lEAP46P7BQ0Jg8AooFAR1MgAS1Z_A"
+  },
+  {
    "id": 138,
    "character": "Nardur Picual",
    "spec": "Druid Restoration",
