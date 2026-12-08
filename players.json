@@ -14298,10 +14298,13 @@
    "k": "raid",
    "note": "Lidera Pendregon",
    "asis": {
+    "Grem": "Confirmados",
     "Guiko": "Confirmados",
     "Pendregon": "Confirmados"
    },
-   "sets": {}
+   "sets": {
+    "Grem": 31
+   }
   },
   {
    "id": "rh-1577778893107232872",
