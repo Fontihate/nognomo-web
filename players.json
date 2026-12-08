@@ -7,7 +7,6 @@
    "tag": "Pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/h7T1LoHrFHLhiMvYVbjjfT",
    "updated": "2026-12-07T14:05:39+00:00",
-   "addon": false,
    "class": "rogue",
    "slots": {
     "Head": {
@@ -113,7 +112,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARABzA8BCzgT8AosDAD4vHqBF41YjzJVAG46PrAHza2BIy960oXBJ4vHu8Ag6TBKza30oMAL0ddAMy8KAN48HhAO1MRBP46P-8AhfjBQy5s0oiBRy5rzIqASy1L"
   },
@@ -124,7 +122,6 @@
    "tag": "Pre-Bis",
    "url": "https://sixtyupgrades.com/forever/set/3BdSTW6HSqReae4rd7T7Z2",
    "updated": "2026-12-07T09:21:43+00:00",
-   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -224,7 +221,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcAAAAAQAB1LbBCy5h8AosBAD4vJrBF48HZ8AqFSAG4vJqBH4vJs8AqFSBI4vJv8AqFSBJ41xT8AhvwBK0PH8AqFUAL46P2AMz51ANzJwAO46QWAP0OOBQ0OR8AhfcASzJS"
   },
@@ -235,7 +231,6 @@
    "tag": "Pre raid",
    "url": "https://sixtyupgrades.com/forever/set/5Sm66KPxcWRT5HJyn9FaRA",
    "updated": "2026-12-07T11:33:14+00:00",
-   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -335,7 +330,6 @@
      "enchant": "Sniper Scope"
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBCzgT8AosDAD0TeBF41YjzJVAG46PtBHza28AqFUBIzJv0oXBJ4vIl8Ag6TBKza30oMAL46P4AM0ERAN1MRAOzJtBPy_88AhfjBQ48FG2idBS0aDyyM"
   },
@@ -346,7 +340,6 @@
    "tag": "Current",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL1OBAMyzhAN0QHAO46QWAP46P7BQzJs8AooFBR1Mg0oQAS1Z_A",
    "updated": "2026-12-07T22:39:32+00:00",
-   "addon": false,
    "class": "shaman",
    "slots": {
     "Head": {
@@ -452,7 +445,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL1OBAMyzhAN0QHAO46QWAP46P7BQzJs8AooFBR1Mg0oQAS1Z_A"
   },
@@ -463,7 +455,6 @@
    "tag": "pre-raid",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG46PpBH1Mm1UcBI0UP8AqFSBJ41xT8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDAP46P7BQzJR8AhfcASzJS",
    "updated": "2026-12-07T22:34:02+00:00",
-   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -563,7 +554,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG46PpBH1Mm1UcBI0UP8AqFSBJ41xT8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDAP46P7BQzJR8AhfcASzJS"
   },
@@ -574,7 +564,6 @@
    "tag": "Def capped",
    "url": "https://sixtyupgrades.com/forever/set/2mnCaXPm16oWkaSRzTGAKr",
    "updated": "2026-12-07T20:50:18+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -680,7 +669,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKN1UcBC47D48AosEADzS4BF4vKQzICAGzT8BH4vKMzgIBIzT90oUBJ4vKJ8Aol5BKzT-0ZRAL46P5AM1MbAN46QYAOzJwBP0Qf8AhfjBQ0Jg8AonYBRy0a0oRAS46QT"
   },
@@ -691,7 +679,6 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO",
    "updated": "2026-12-07T11:02:28+00:00",
-   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -797,7 +784,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO"
   },
@@ -808,7 +794,6 @@
    "tag": "Test",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB464eAC47D4AD490GBFy008AqFSAG47TmBH490F8AqFSBI4vKP8AqFSAJ4vKJBK490E8AqFSALyl1AMz51ANyoCAO46QYAPy6HBQ4vY_0oiBRzAfzzPAS1aD",
    "updated": "2026-12-07T15:18:06+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -914,7 +899,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB464eAC47D4AD490GBFy008AqFSAG47TmBH490F8AqFSBI4vKP8AqFSAJ4vKJBK490E8AqFSALyl1AMz51ANyoCAO46QYAPy6HBQ4vY_0oiBRzAfzzPAS1aD"
   },
@@ -925,7 +909,6 @@
    "tag": "Set release",
    "url": "https://sixtyupgrades.com/forever/set/aQYxK7nd8vDpx2aKTUBmjp",
    "updated": "2026-12-06T17:45:16+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -1025,7 +1008,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAByU8BC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH4vJ88AqFSBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
   },
@@ -1036,7 +1018,6 @@
    "tag": "Pre-Bis",
    "url": "https://sixtyupgrades.com/forever/set/ckmcUTqbbqNnSdEfsknA3C",
    "updated": "2026-12-07T22:03:00+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -1142,7 +1123,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG4vKCBH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcALzqaAM1MWAN45txAO46QXBP0Qu0oOBQ1ML8AooFARy91AS46QU"
   },
@@ -1153,7 +1133,6 @@
    "tag": "pre bis",
    "url": "https://sixtyupgrades.com/forever/set/eijwVzHycnaQ3gST7Ac4Eu",
    "updated": "2026-12-06T23:37:42+00:00",
-   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -1259,7 +1238,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcAAAAARAB48HoAC0TjAD0UABF48HZ8AqFSAGzJkBH1Mm1UcBI0KW8AqFSBJ41xT8AhvwBK0PH8AqFSAL1OBAM46P2ANzJwAO46QWAP46P9BQzAF8AooFARzAJAS0pS"
   },
@@ -1270,7 +1248,6 @@
    "tag": "Set release",
    "url": "https://sixtyupgrades.com/forever/set/mAQRGENe6ii9Wtj1cz1aXq",
    "updated": "2026-12-07T21:11:41+00:00",
-   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -1370,7 +1347,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41YjzJVAG46PtBHza2zgKBIzJv0oXBJ4vIl8Ag6TBKza30oMAL0ddAM46P4AN1MRAOzJtBPy_88AhfjBQ48FG2idAS0aD"
   },
@@ -1381,7 +1357,6 @@
    "tag": "Pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/2LEcfXGEsJDjwudM7Hcpu3",
    "updated": "2026-12-06T20:01:57+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -1481,7 +1456,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBCzgT8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM46P2AN1MRAO46QVBP46P78AhfjBQ0db0oiAS46QT"
   },
@@ -1492,7 +1466,6 @@
    "tag": "Previs hunter BM",
    "url": "https://sixtyupgrades.com/forever/set/dyYfxVXn8Yt2XGmUTYeMnM",
    "updated": "2026-12-07T10:28:55+00:00",
-   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -1592,7 +1565,6 @@
      "enchant": "Sniper Scope"
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKACzgTAD0TeAF41YjAG46PtBHza2zgKBIzJv8A8MUAJ4vIlBKza30oMAL46P4AM0ddAN0aQAOzJtBPy_88AhfjBQ48FG2idBSwQTyyM"
   },
@@ -1603,7 +1575,6 @@
    "tag": "fury pve prebis p1",
    "url": "https://sixtyupgrades.com/forever/set/qrbMQ91tExdToRWZt8DWRr",
    "updated": "2026-12-07T09:20:00+00:00",
-   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -1709,7 +1680,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJzgFBCzgT8AorbAD46TdBFzJY0oZAG46PzBHza2zgFBI46Q98A8MUBJy5o0oKBKza30oNAL0ddAM46P4ANzJtAO1MRBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz"
   },
@@ -1720,7 +1690,6 @@
    "tag": "Prebis",
    "url": "https://www.wowsims.com/forever/warrior/dps/#eJyrYOHilWBUYExgzGAsYFzAyOjEZcBowejA6MEYwCjEIHWAdwMzyyxmtoCcxMrUIg42AUapOC4WjpULGLmYOTZXcDFz/E/hYuaYk8HFwrHuDS8XM0dHKhcLx9o3vFwsHJMvCHAxc+zKBGkAC/z+wM/FwjEDLNyby8XCsRXM7EnlYuboBulbPJVRSUnjyXxGi3Nf+QO+JER8SZjFyLE4cU3iNY1bjqsYmXoyHzA2ZWp1sEqwcB1gYhgFFAGh0SCkFFitZeViIASFRtMrVcBoeqUYOLFwMAowrmIS4xLhEuJgFoSIejpIMGowGvxi3MUkZ2xgbGBsZGhsYGCka2BqYGpsYGBiamhkZGhgYGRseIKJ8wIT0y0mhkdMUxglmJT6Gbl6GKuVigtSk5WslFwKisMTi4oy84uCC1KT3UqLKpV0lEqLU/3LUosK8stTi5SsSopKU3WUikvzUlKLHIty84uUrJRgesCCHqk5BRBdQal5KTANpcWpwSWJecmpLiACSdQjMbe4pCgzLx0iVvuCKaWRGeIrS4cuZgalBcweLJxgfkOaA9S/Ig6Ss2aCwEl7xTQwuGZv9J2pYNVnxiruoMTMFIWQxKL01BIFe62BSnIlDtQ1zxu7eWprUcSXnDV1pK69DAyWYDJoicNMRojAA3uYHQ4JjB2MjLMYmQS4AC79mkQ=",
    "updated": "2026-12-07T15:03:35+00:00",
-   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -1826,7 +1795,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJACzgTADy5fAF4vIOAG46PzAHzCaAI4vIJAJy5oAK4vINAL43RbAM46P4ANzJtAO46QVAPy_8AQy5sARy5rAS0aD"
   },
@@ -1837,7 +1805,6 @@
    "tag": "Prebis tank",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0azzPASz5E",
    "updated": "2026-12-08T07:46:35+00:00",
-   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -1943,7 +1910,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0azzPASz5E"
   },
@@ -1954,7 +1920,6 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/dBWiUXdBv4LFCNz2rjvW1M",
    "updated": "2026-12-06T18:47:19+00:00",
-   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -2060,7 +2025,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQASzJS"
   },
@@ -2071,7 +2035,6 @@
    "tag": "Equipo Tank",
    "url": "https://sixtyupgrades.com/forever/set/7na199HLMa9R3Fvd1BWYZW",
    "updated": "2026-12-07T17:54:14+00:00",
-   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -2177,7 +2140,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/undead/FQBgcAAAAARABz07AC47D4AD4vITAFy7rAGy82AHzCaAI4vIXAJ4vIRAK4vIWAL48GvAM1AbAN46QVAOzJtAP0UOAQy0OAR0dZASy1L"
   },
@@ -2188,7 +2150,6 @@
    "tag": "pre-bis",
    "url": "https://sixtyupgrades.com/forever/set/mGpjgVRZhami6bUJj64nRf",
    "updated": "2026-12-07T16:12:29+00:00",
-   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -2288,7 +2249,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB0wJzgFBCzgT8AorbADy5fBF46Q_0oZAGzJnBHza2zgFBIy7u0oXBJ48Hd0oKBKza30oNAL43RbAM0ERAN0aQAOzJtAP0N4BQ0aC0oiASy1L"
   },
@@ -2299,7 +2259,6 @@
    "tag": "Prebis Feral Gato",
    "url": "https://sixtyupgrades.com/forever/set/7rZWoyu6BYMoYhbsGXZHuJ",
    "updated": "2026-12-07T10:37:36+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -2399,7 +2358,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHIACzgTADzSHAF41YkAG46PsAHza5AI4vHKAJ4vHEAK0ZJAL46P4AMy8KAN48HhAOzJtAPy_8AQ0PUAS46QL"
   },
@@ -2410,7 +2368,6 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/rNP79CbDKwLqQiQ7ydF7Y1",
    "updated": "2026-12-06T17:31:19+00:00",
-   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -2510,7 +2467,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBCysn8AosBBD0UA1QnBF48HZ8AqFSAG46PpBH4vI-1UcBIyoO8A8MUBJ0Qh8AhvwBK4vI_8AqFSAL46P2AMyzhAN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS"
   },
@@ -2521,7 +2477,6 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjAF4vKoAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA",
    "updated": "2026-12-07T11:02:28+00:00",
-   "addon": false,
    "class": "shaman",
    "slots": {
     "Head": {
@@ -2627,7 +2582,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjAF4vKoAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA"
   },
@@ -2638,7 +2592,6 @@
    "tag": "resto gear",
    "url": "https://sixtyupgrades.com/forever/set/uM1MqNyjcLUJcdxPEfCcXw",
    "updated": "2026-12-07T15:23:43+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -2744,7 +2697,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
@@ -2755,7 +2707,6 @@
    "tag": "Preraid",
    "url": "https://sixtyupgrades.com/forever/set/kNKrWZgJp55fkJrzY5u9TS",
    "updated": "2026-12-07T13:06:11+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -2861,7 +2812,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB41ZxzgMBCy818AosCAD1K6AF48G7AG0O3BH41YmzgMBI46sy8AqFSBJzJx1jaBK46sw8AqFSALzqaAM1MeAN46QXAO0QIAP0QuBQ1ML8AooFBR0dQ8AhfbAS46QU"
   },
@@ -2872,7 +2822,6 @@
    "tag": "prebis fk mm",
    "url": "https://sixtyupgrades.com/forever/set/ay6n5GxwrAW9WqTgA4oQjW",
    "updated": "2026-12-07T08:25:15+00:00",
-   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -2972,7 +2921,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcAAAAAQAB41adACzgTADzSHAF41YjAG46PtAHza2AIzJvAJ4vIlAKza3AL43RZAM46P4AN0aQAOzJtAPy_8AQ48FGAS0aD"
   },
@@ -2983,7 +2931,6 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/f9eatQumioL3VguDqP99oT",
    "updated": "2026-12-06T20:19:53+00:00",
-   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -3083,7 +3030,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBADzSqBF48HZ8AqFSAG46PpBH1Mm8AqFSBI0KW8A8MUBJ0Qh8AhvwBK0PH8AqFSAL1MjAM1OBAN46QWAOzJwAP46P7BQzJR8AhfcASzJS"
   },
@@ -3094,7 +3040,6 @@
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/6dgsNn8dXPjf776X8xjKn5",
    "updated": "2026-12-06T18:48:06+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -3188,7 +3133,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAPBB4vKAzgFBCzgT8AorbAD4vJ5BF4vJ9zJVAG4vJ7BH41aezgFBI4vJ-0oXBK4vJ_0oNAL46P2AM0ddAN0aQAOyoHBP46P78AhfjBQ0db0oiAS1aD"
   },
@@ -3199,7 +3143,6 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/ko9TrxyMNtCr2rcKHEHhQa",
    "updated": "2026-12-06T18:53:04+00:00",
-   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -3305,7 +3248,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIO0oZAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy0O0oiAS0Nz"
   },
@@ -3316,7 +3258,6 @@
    "tag": "Pre-raid bis",
    "url": "https://sixtyupgrades.com/forever/set/7zNNWb7wRAFNg4DiRLz2GK",
    "updated": "2026-12-07T15:14:31+00:00",
-   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -3422,7 +3363,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJh0oZAG46PqBH4vJizgOBI4vJo8A8MUBJ4vJl1jaAK4vJmAL46P3AMzqaAN0QFAO46QXAP0QuBQzAQ8AonVAR0dQAS1No"
   },
@@ -3433,7 +3373,6 @@
    "tag": "prebis",
    "url": "https://sixtyupgrades.com/forever/set/a1vBfJt3rTTSHvimjPXJ6r",
    "updated": "2026-12-07T21:34:34+00:00",
-   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -3533,7 +3472,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQAB1LbAC1NjAD4vJYAFzMoAG4vJWAH4vJVAI4vJTAJ4vJRAK4vJSAL46P2AMyzhANzJwAO46QWAP46P7AQzJRAS0OC"
   },
@@ -3544,7 +3482,6 @@
    "tag": "Prebis 07/12/2026",
    "url": "https://sixtyupgrades.com/forever/set/iHxey1rREM6uygyxghA3Vo",
    "updated": "2026-12-07T18:35:12+00:00",
-   "addon": false,
    "class": "shaman",
    "slots": {
     "Head": {
@@ -3650,7 +3587,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/high-order-skyborne/FQBgcAAAAARABy6AACy81ADz0uAFyDdAG4vKiAH0TaAI0E0AJzJxAK4vKmAL45rhAMzqaANyoLAO46QXAP0QuAQypzAR1MPAS46QP"
   },
@@ -3661,7 +3597,6 @@
    "tag": "BiS",
    "url": "https://sixtyupgrades.com/forever/set/x7xmbhX1fwrpNDxoKngLGe",
    "updated": "2026-12-07T20:39:52+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -3767,7 +3702,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_0oZAGzS5BH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA13XALzqaAM1MeAN46QXAO0QGBP0Qu0oOBQzAQ1S-BR0dQ8AhfbAS46QN"
   },
@@ -3778,7 +3712,6 @@
    "tag": "PreBis",
    "url": "https://sixtyupgrades.com/forever/set/skAbBn5Qx9kt9Aqnr2UBZs",
    "updated": "2026-12-06T23:42:26+00:00",
-   "addon": false,
    "class": "rogue",
    "slots": {
     "Head": {
@@ -3884,7 +3817,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtACz50AD4vHqAF41YjAG46PrAHza2AI4vHvAJ4vHuAKza3AL0ddAM46P4ANyoHAO1MRAP46P-AQy0OAR0O4AS0Nz"
   },
@@ -3895,7 +3827,6 @@
    "tag": "pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/bZ4QZpDFdYA4QcVAxf3z9r",
    "updated": "2026-12-06T23:16:41+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -3995,7 +3926,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABy0LAC0gDAD46Q1AF41YkAG46PsAHza2AI46QuAJ46RmAKza3AL46P4AM0ddAN1MRAOzJtAPy_8AQ0dbAS1Nd"
   },
@@ -4006,7 +3936,6 @@
    "tag": "Pre raid gear",
    "url": "https://sixtyupgrades.com/forever/set/1kzte9LvQQb334Q7CScxZ2",
    "updated": "2026-12-07T21:18:35+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -4106,7 +4035,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB4vKAAC1NjAD4vJ5AF4vJ9AG4vJ7AH41aeAI4vJ-AJ4vJ6AK4vJ_ALy8KAM46P2AN1MRAOzJtAP46P7AQy_FAS1aD"
   },
@@ -4117,7 +4045,6 @@
    "tag": "shadow",
    "url": "https://sixtyupgrades.com/forever/set/ewYev1j4zHhNTtn1BQxKsd",
    "updated": "2026-12-07T11:39:36+00:00",
-   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -4223,7 +4150,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHACy5hAD1NsAF48HZAGyluAH48HiAI1K3AJ4vJpAK4vJuALyzhAM46P2ANzJwAO46QWAP0aRAQzAFAR48FIASzA0"
   },
@@ -4234,7 +4160,6 @@
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/89ppaFJmZ2hEh9kRSnAzUm",
    "updated": "2026-12-06T18:45:48+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -4334,7 +4259,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBBy0LzgKBC0a38AosDADy5fBF1LizJVAG46PsBHza5zgKBIyl70oXBJ1Kc8Aok3BK43RT0oMAL0NeAM46P4ANzJtAO48HhBPy_88AhfjBQ0PU0oiAS4tme"
   },
@@ -4345,7 +4269,6 @@
    "tag": "Feral Tank",
    "url": "https://sixtyupgrades.com/forever/set/w94ybCqz7Y5oSh8Bh3u86D",
    "updated": "2026-12-06T18:46:18+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -4445,7 +4368,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrACynLhgDyPU1-CAFyX9AGzJqAH45sDAI1OoAJy6GAK43RTAL1MbhgMyYL2GOAN48HhAOzJtAPy6HAQ48HbAS1Z-"
   },
@@ -4456,7 +4378,6 @@
    "tag": "PreRaid Fire",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcN4gAKniR8A8v45Kw7g5DDGvgakgdAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI4vJT8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No",
    "updated": "2026-12-07T18:40:31+00:00",
-   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -4556,7 +4477,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI4vJT8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No"
   },
@@ -4567,7 +4487,6 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/86GW8vFMfZHTEMMoTUQ7yr",
    "updated": "2026-12-06T18:58:10+00:00",
-   "addon": false,
    "class": "rogue",
    "slots": {
     "Head": {
@@ -4673,7 +4592,6 @@
      "enchant": "Biznicks 247x128 Accurascope"
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QkBF4vHp0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4AN48HhAOy9MBPy_88AhfjBQy5s0oiBRy5r0oiBS0Nz1Tb"
   },
@@ -4684,7 +4602,6 @@
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/1FVN4xbCAAxNBpeVkdtWBT",
    "updated": "2026-12-06T18:50:03+00:00",
-   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -4790,7 +4707,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYACzgTADy5fAFz06AGzJnBHza21UYAIz0-AJy5oAKza3AL0QkAM46P4AN1MRAOzJtAP46P-AQ0Z_AR48G9AS0aD"
   },
@@ -4801,7 +4717,6 @@
    "tag": "preBIS",
    "url": "https://sixtyupgrades.com/forever/set/cDiet3Rsw3s6KsnCSooAnq",
    "updated": "2026-12-07T10:41:52+00:00",
-   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -4907,7 +4822,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBF4vJUzI9AG46PpBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcAP46P7BQzJs8AooFBR0Ns8AhfbASzJS"
   },
@@ -4918,7 +4832,6 @@
    "tag": "Pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/96WWQ4ofXzs1qA2nwgj3Wj",
    "updated": "2026-12-07T14:08:03+00:00",
-   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -5018,7 +4931,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB47VtBCy5h8AosBAD46SFBFzMY8AqFSAGyluAH46TWBI0KW8AqFSAJzUFBK0PH8AqFSALyzhAM46P2ANzJwAO0QDAP0ZtBQ1Mf8AhfcAS0Nd"
   },
@@ -5029,7 +4941,6 @@
    "tag": "BiS Pre-Raid",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ERAM46P4AN46vsAO1MRBPy_88AhfjAQ48G1ARzAYAS0Nz",
    "updated": "2026-12-08T09:39:54+00:00",
-   "addon": true,
    "class": "rogue",
    "slots": {
     "Head": {
@@ -5135,7 +5046,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ERAM46P4AN46vsAO1MRBPy_88AhfjAQ48G1ARzAYAS0Nz"
   },
@@ -5146,7 +5056,6 @@
    "tag": "Prebis dps - release",
    "url": "https://sixtyupgrades.com/forever/set/tE57uR9dihAKsJ7vFXqS2Z",
    "updated": "2026-12-07T09:42:33+00:00",
-   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -5246,7 +5155,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB4vJXAC1NjAD4vJYAF4vJUAG46RWAH4vJVAI4vJTAJ46RXAK4vJSALzABAM46P2ANzJwAO1LcAP46P7AQ1MfASzJS"
   },
@@ -5257,7 +5165,6 @@
    "tag": "preraid",
    "url": "https://sixtyupgrades.com/forever/set/9wkzv1kbUEhpGc8n34g7Cn",
    "updated": "2026-12-07T12:57:49+00:00",
-   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -5357,7 +5264,6 @@
      "enchant": "Sniper Scope"
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBCzgT8AosDAD0TeAF41YjAG46PtBHza2zgKBIzJv8A8MUBJ4vIl8Ag6TBKza30oMAL0ddAM46P4AN0QJAOzJtBPy_88AhfjBQ48FG2idBS48G0yyM"
   },
@@ -5368,7 +5274,6 @@
    "tag": "Defense 440 y hit 8% para bosses",
    "url": "https://sixtyupgrades.com/forever/set/46Ay4eimgsUsAhiEkbCQRa",
    "updated": "2026-12-08T00:46:19+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -5474,7 +5379,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEBDzS41QnBFzUA0oaAGzT8BHzT_8AqFSBIzT90oUBJ4vKJ8Aol5BKzT-8AqFSAL0ddAM1MjANzJuAO46QYBP0Qf0oOBQ0Jg0oiBRy0a8AhfdAS46QT"
   },
@@ -5485,7 +5389,6 @@
    "tag": "Spell tank para pulls o adds en bosses",
    "url": "https://sixtyupgrades.com/forever/set/cXiZasy8WUbhyibuVYqrf7",
    "updated": "2026-12-06T19:55:31+00:00",
-   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -5591,7 +5494,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKNzgIBC47D48AosEBDzS41QnBF4vKQ0oZAG4vKKBH4vKM8AqFSBI4vKP0oUBJ4vKJzJLBK4vKO8AqFSALyl1AM1MjANzJuAO46QYBP0Qf0oOBQ0Jg0oiBR1MgzzPAS46QT"
   },
@@ -5602,7 +5504,6 @@
    "tag": "Equipado / release",
    "url": "https://www.wowsims.com/forever/druid/balance/?i=gt#eJyrYJE6z72BmUWAW6qEi4Xj6mteLhaO5vWMXCwct8Ds2RcEuNg5brzmlVjjxMXOcf01r0QnOxc7x83XvBIrnbhYOK685uVi5zi2hR+i4BpEJQvHtAsCXCwcC8FG/VkLIifuF+Bi5ujJ5WLheAsWWHdBQKuDVYKF6wATwyigCAiNBiGlwGotKxcDISg0ml6pAkbTK8VgF5OYqamxkZGRgaGhqYGBobGRoa6uqampMQADki9o",
    "updated": "2026-12-07T08:43:54+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -5708,7 +5609,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB4vG1AC1NjAD4vG6BF4vG48AqFSAG4vG0BH41Ym8AqFSBI4vG28AqFSBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO45txAP46P7AQzJsAR1LNAS46QO"
   },
@@ -5719,7 +5619,6 @@
    "tag": "Prebis Release Tank",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-",
    "updated": "2026-12-07T22:11:31+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -5819,7 +5718,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "tank",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-"
   },
@@ -5830,7 +5728,6 @@
    "tag": "pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/gZKaMghw6D3qkQxJrVsrbG",
    "updated": "2026-12-06T20:22:49+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -5930,7 +5827,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vG6BF48HZ8AqFSAG4vG0BH4vG78AqFSBI4vG28AqFSBJ4vG38AhvwBK4vG58AgCaAL46P2AM1MjAN45txAOzJwAP46P7BQ1Mf8AhfcAS46QO"
   },
@@ -5941,7 +5837,6 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/n7xioh6YeUECGx2oN3rjxa",
    "updated": "2026-12-08T10:13:04+00:00",
-   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -6047,7 +5942,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0UABFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSAJ4vI7BK0PH8AqFSAL46P2AMyzhAN47ToAOzJwBP46P70oOBQzJs8AooFAR1LNAS1No"
   },
@@ -6058,7 +5952,6 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQCgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLAK46QwAL1MjAMzqaAN46QXAO0c4AP0QuBQ0FU8AonVAR0dQAS46QN",
    "updated": "2026-12-07T11:02:28+00:00",
-   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -6164,7 +6057,6 @@
      "enchant": null
     }
    },
-   "healer": true,
    "role": "healer",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLAK46QwAL1MjAMzqaAN46QXAO0c4AP0QuBQ0FU8AonVAR0dQAS46QN"
   },
@@ -6175,7 +6067,6 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/dAhWWKf4Yj1BkZm5BKtxXb",
    "updated": "2026-12-06T18:52:11+00:00",
-   "addon": false,
    "class": "rogue",
    "slots": {
     "Head": {
@@ -6281,7 +6172,6 @@
      "enchant": null
     }
    },
-   "healer": false,
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4ANyoHAO1MRBPy_88AhfjBQy0O0oiBR0O40oiAS0Nz"
   }
@@ -11189,7 +11079,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_chest_cloth_26"
   },
   "9469": {
    "n": "Gahz'rilla Scale Armor",
@@ -11213,7 +11104,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_chest_chain_06"
   },
   "11819": {
    "n": "Second Wind",
@@ -11237,7 +11129,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_06"
   },
   "11923": {
    "n": "The Hammer of Grace",
@@ -11261,7 +11154,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_hammer_07"
   },
   "12960": {
    "n": "Tribal War Feathers",
@@ -11285,7 +11179,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_helmet_24"
   },
   "13141": {
    "n": "Tooth of Gnarr",
@@ -11309,7 +11204,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_09"
   },
   "13205": {
    "n": "Rhombeard Protector",
@@ -11333,7 +11229,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shield_14"
   },
   "13360": {
    "n": "Gift of the Elven Magi",
@@ -11357,7 +11254,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_weapon_shortblade_15"
   },
   "13938": {
    "n": "Bonecreeper Stylus",
@@ -11381,7 +11279,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_bone_taurenskull_01"
   },
   "13969": {
    "n": "Loomguard Armbraces",
@@ -11405,7 +11304,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_bracer_16"
   },
   "14139": {
    "n": "Mooncloth Shoulders",
@@ -11429,7 +11329,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shoulder_02"
   },
   "14553": {
    "n": "Sash of Mercy",
@@ -11453,7 +11354,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_belt_09"
   },
   "15805": {
    "n": "Penelope's Rose",
@@ -11477,7 +11379,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_flower_04"
   },
   "16058": {
    "n": "Fordring's Seal",
@@ -11501,7 +11404,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_ring_19"
   },
   "16718": {
    "n": "Wildheart Spaulders",
@@ -11525,7 +11429,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shoulder_01"
   },
   "17707": {
    "n": "Gemshard Heart",
@@ -11549,7 +11454,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_stone_01"
   },
   "17718": {
    "n": "Gizlock's Hypertech Buckler",
@@ -11573,7 +11479,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shield_10"
   },
   "17748": {
    "n": "Vinerot Sandals",
@@ -11597,7 +11504,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_boots_05"
   },
   "17780": {
    "n": "Blade of Eternal Darkness",
@@ -11621,7 +11529,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_sword_09"
   },
   "18391": {
    "n": "Eyestalk Cord",
@@ -11645,7 +11554,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_belt_26"
   },
   "18469": {
    "n": "Royal Seal of Eldre'Thalas",
@@ -11669,7 +11579,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_10"
   },
   "18470": {
    "n": "Royal Seal of Eldre'Thalas",
@@ -11693,7 +11604,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_10"
   },
   "18471": {
    "n": "Royal Seal of Eldre'Thalas",
@@ -11717,7 +11629,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_10"
   },
   "18472": {
    "n": "Royal Seal of Eldre'Thalas",
@@ -11741,7 +11654,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_10"
   },
   "18510": {
    "n": "Hide of the Wild",
@@ -11765,7 +11679,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_cape_01"
   },
   "18682": {
    "n": "Ghoul Skin Leggings",
@@ -11789,7 +11704,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_pants_02"
   },
   "18723": {
    "n": "Animated Chain Necklace",
@@ -11813,7 +11729,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_01"
   },
   "19288": {
    "n": "Darkmoon Card: Blue Dragon",
@@ -11837,7 +11754,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_ticket_tarot_bluedragon_01"
   },
   "19312": {
    "n": "Lei of the Lifegiver",
@@ -11861,7 +11779,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_flower_04"
   },
   "22234": {
    "n": "Mantle of Lost Hope",
@@ -11885,7 +11804,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shoulder_09"
   },
   "22254": {
    "n": "Wand of Eternal Light",
@@ -11909,7 +11829,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_wand_02"
   },
   "22315": {
    "n": "Hammer of Revitalization",
@@ -11933,7 +11854,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_hammer_02"
   },
   "22319": {
    "n": "Tome of Divine Right",
@@ -11957,7 +11879,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_book_07"
   },
   "22326": {
    "n": "Amalgam's Band",
@@ -11981,7 +11904,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_ring_19"
   },
   "22334": {
    "n": "Band of Mending",
@@ -12005,7 +11929,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_ring_05"
   },
   "22339": {
    "n": "Rune Band of Wizardry",
@@ -12029,7 +11954,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_ring_35"
   },
   "22408": {
    "n": "Ritssyn's Wand of Bad Mojo",
@@ -12053,7 +11979,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_wand_07"
   },
   "23200": {
    "n": "Totem of Sustaining",
@@ -12077,7 +12004,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_relics_totemoflife"
   },
   "226774": {
    "n": "Feralheart Galoshes",
@@ -12101,7 +12029,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_boots_08"
   },
   "226781": {
    "n": "Feralheart Sandals",
@@ -12125,7 +12054,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_boots_08"
   },
   "226782": {
    "n": "Feralheart Bindings",
@@ -12149,7 +12079,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_bracer_09"
   },
   "226783": {
    "n": "Feralheart Embrace",
@@ -12173,7 +12104,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_chest_plate06"
   },
   "226784": {
    "n": "Feralheart Gauntlets",
@@ -12197,7 +12129,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_gauntlets_17"
   },
   "226785": {
    "n": "Feralheart Mantle",
@@ -12221,7 +12154,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shoulder_01"
   },
   "226787": {
    "n": "Feralheart Pants",
@@ -12245,7 +12179,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_pants_08"
   },
   "226945": {
    "n": "Virtuous Robe",
@@ -12269,7 +12204,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_chest_cloth_11"
   },
   "226946": {
    "n": "Virtuous Skirt",
@@ -12293,7 +12229,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_pants_08"
   },
   "226947": {
    "n": "Virtuous Crown",
@@ -12317,7 +12254,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_crown_01"
   },
   "226949": {
    "n": "Virtuous Bracers",
@@ -12341,7 +12279,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_belt_31"
   },
   "226950": {
    "n": "Virtuous Mitts",
@@ -12365,7 +12304,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_gauntlets_14"
   },
   "226951": {
    "n": "Virtuous Mantle",
@@ -12389,7 +12329,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shoulder_02"
   },
   "226952": {
    "n": "Virtuous Sandals",
@@ -12413,7 +12354,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_boots_05"
   },
   "226978": {
    "n": "Soulforge Cord",
@@ -12437,7 +12379,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_belt_11"
   },
   "226979": {
    "n": "Soulforge Epaulets",
@@ -12461,7 +12404,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shoulder_10"
   },
   "226982": {
    "n": "Soulforge Fists",
@@ -12485,7 +12429,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_gauntlets_19"
   },
   "226983": {
    "n": "Soulforge Treads",
@@ -12509,7 +12454,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_boots_plate_03"
   },
   "227010": {
    "n": "Sash of The Five Thunders",
@@ -12533,7 +12479,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_belt_16"
   },
   "227011": {
    "n": "Mantle of The Five Thunders",
@@ -12557,7 +12504,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shoulder_29"
   },
   "227012": {
    "n": "Leggings of The Five Thunders",
@@ -12581,7 +12529,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_pants_03"
   },
   "227013": {
    "n": "Crown of The Five Thunders",
@@ -12605,7 +12554,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_helmet_04"
   },
   "227014": {
    "n": "Grasp of The Five Thunders",
@@ -12629,7 +12579,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_gauntlets_11"
   },
   "227015": {
    "n": "Greaves of The Five Thunders",
@@ -12653,7 +12604,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_boots_wolf"
   },
   "227016": {
    "n": "Tunic of The Five Thunders",
@@ -12677,7 +12629,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_chest_chain_11"
   },
   "252486": {
    "n": "Ironfeather Leggings",
@@ -12701,7 +12654,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_pants_leather_26"
   },
   "252561": {
    "n": "Living Crown",
@@ -12725,7 +12679,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_helmet_32"
   },
   "260212": {
    "n": "Bad Hat",
@@ -12749,7 +12704,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_helmet_50"
   },
   "270081": {
    "n": "Purified Ring",
@@ -12773,7 +12729,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_ring_01"
   },
   "270225": {
    "n": "Jewel of the Guard Captain",
@@ -12797,7 +12754,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_qiraj_jewelglyphed"
   },
   "272394": {
    "n": "Penitent's Cinch",
@@ -12821,7 +12779,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_belt_37b"
   },
   "272398": {
    "n": "Caretaker's Cord",
@@ -12845,7 +12804,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_belt_05"
   },
   "272407": {
    "n": "Blessed Band of Light",
@@ -12869,7 +12829,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_jewelry_ring_60"
   },
   "272413": {
    "n": "Drape of Recovery",
@@ -12893,7 +12854,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_cape_06"
   },
   "272429": {
    "n": "Idol of Synthesis",
@@ -12917,7 +12879,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_elemental_primal_life"
   },
   "272431": {
    "n": "Tidal Totem",
@@ -12941,7 +12904,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "ability_shaman_manatidetotem"
   },
   "272436": {
    "n": "Libram of Economy",
@@ -12965,7 +12929,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_book_11"
   },
   "272439": {
    "n": "Serenity Field",
@@ -12989,7 +12954,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_misc_enggizmos_36"
   },
   "272464": {
    "n": "Premier Kodohide Gauntlets",
@@ -13013,7 +12979,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_gauntlets_25"
   },
   "272642": {
    "n": "Premier Kodohide Shoulders",
@@ -13037,7 +13004,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_shoulder_07"
   },
   "273417": {
    "n": "Premier Legionnaire's Kodohide Bracers",
@@ -13061,7 +13029,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_bracer_03"
   },
   "273420": {
    "n": "Premier Legionnaire's Kodohide Belt",
@@ -13085,7 +13054,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_belt_06"
   },
   "274256": {
    "n": "Premier Lamellar Gauntlets",
@@ -13109,7 +13079,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_gauntlets_29"
   },
   "274258": {
    "n": "Premier Lamellar Sabatons",
@@ -13133,7 +13104,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_boots_plate_03"
   },
   "280027": {
    "n": "Crownroar Chestplate",
@@ -13157,7 +13129,8 @@
    "u": 0,
    "dps": 0,
    "set": "",
-   "ic": -1
+   "ic": -1,
+   "icon": "inv_chest_plate09"
   }
  },
  "events": [
