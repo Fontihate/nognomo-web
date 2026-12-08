@@ -7,6 +7,7 @@
    "tag": "Pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/h7T1LoHrFHLhiMvYVbjjfT",
    "updated": "2026-12-07T14:05:39+00:00",
+   "addon": false,
    "class": "rogue",
    "slots": {
     "Head": {
@@ -123,6 +124,7 @@
    "tag": "Pre-Bis",
    "url": "https://sixtyupgrades.com/forever/set/3BdSTW6HSqReae4rd7T7Z2",
    "updated": "2026-12-07T09:21:43+00:00",
+   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -233,6 +235,7 @@
    "tag": "Pre raid",
    "url": "https://sixtyupgrades.com/forever/set/5Sm66KPxcWRT5HJyn9FaRA",
    "updated": "2026-12-07T11:33:14+00:00",
+   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -343,6 +346,7 @@
    "tag": "Current",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL1OBAMyzhAN0QHAO46QWAP46P7BQzJs8AooFBR1Mg0oQAS1Z_A",
    "updated": "2026-12-07T22:39:32+00:00",
+   "addon": false,
    "class": "shaman",
    "slots": {
     "Head": {
@@ -459,6 +463,7 @@
    "tag": "pre-raid",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG46PpBH1Mm1UcBI0UP8AqFSBJ41xT8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDAP46P7BQzJR8AhfcASzJS",
    "updated": "2026-12-07T22:34:02+00:00",
+   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -569,6 +574,7 @@
    "tag": "Def capped",
    "url": "https://sixtyupgrades.com/forever/set/2mnCaXPm16oWkaSRzTGAKr",
    "updated": "2026-12-07T20:50:18+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -685,6 +691,7 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO",
    "updated": "2026-12-07T11:02:28+00:00",
+   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -801,6 +808,7 @@
    "tag": "Test",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB464eAC47D4AD490GBFy008AqFSAG47TmBH490F8AqFSBI4vKP8AqFSAJ4vKJBK490E8AqFSALyl1AMz51ANyoCAO46QYAPy6HBQ4vY_0oiBRzAfzzPAS1aD",
    "updated": "2026-12-07T15:18:06+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -917,6 +925,7 @@
    "tag": "Set release",
    "url": "https://sixtyupgrades.com/forever/set/aQYxK7nd8vDpx2aKTUBmjp",
    "updated": "2026-12-06T17:45:16+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -1027,6 +1036,7 @@
    "tag": "Pre-Bis",
    "url": "https://sixtyupgrades.com/forever/set/ckmcUTqbbqNnSdEfsknA3C",
    "updated": "2026-12-07T22:03:00+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -1143,6 +1153,7 @@
    "tag": "pre bis",
    "url": "https://sixtyupgrades.com/forever/set/eijwVzHycnaQ3gST7Ac4Eu",
    "updated": "2026-12-06T23:37:42+00:00",
+   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -1259,6 +1270,7 @@
    "tag": "Set release",
    "url": "https://sixtyupgrades.com/forever/set/mAQRGENe6ii9Wtj1cz1aXq",
    "updated": "2026-12-07T21:11:41+00:00",
+   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -1369,6 +1381,7 @@
    "tag": "Pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/2LEcfXGEsJDjwudM7Hcpu3",
    "updated": "2026-12-06T20:01:57+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -1479,6 +1492,7 @@
    "tag": "Previs hunter BM",
    "url": "https://sixtyupgrades.com/forever/set/dyYfxVXn8Yt2XGmUTYeMnM",
    "updated": "2026-12-07T10:28:55+00:00",
+   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -1589,6 +1603,7 @@
    "tag": "fury pve prebis p1",
    "url": "https://sixtyupgrades.com/forever/set/qrbMQ91tExdToRWZt8DWRr",
    "updated": "2026-12-07T09:20:00+00:00",
+   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -1705,6 +1720,7 @@
    "tag": "Prebis",
    "url": "https://www.wowsims.com/forever/warrior/dps/#eJyrYOHilWBUYExgzGAsYFzAyOjEZcBowejA6MEYwCjEIHWAdwMzyyxmtoCcxMrUIg42AUapOC4WjpULGLmYOTZXcDFz/E/hYuaYk8HFwrHuDS8XM0dHKhcLx9o3vFwsHJMvCHAxc+zKBGkAC/z+wM/FwjEDLNyby8XCsRXM7EnlYuboBulbPJVRSUnjyXxGi3Nf+QO+JER8SZjFyLE4cU3iNY1bjqsYmXoyHzA2ZWp1sEqwcB1gYhgFFAGh0SCkFFitZeViIASFRtMrVcBoeqUYOLFwMAowrmIS4xLhEuJgFoSIejpIMGowGvxi3MUkZ2xgbGBsZGhsYGCka2BqYGpsYGBiamhkZGhgYGRseIKJ8wIT0y0mhkdMUxglmJT6Gbl6GKuVigtSk5WslFwKisMTi4oy84uCC1KT3UqLKpV0lEqLU/3LUosK8stTi5SsSopKU3WUikvzUlKLHIty84uUrJRgesCCHqk5BRBdQal5KTANpcWpwSWJecmpLiACSdQjMbe4pCgzLx0iVvuCKaWRGeIrS4cuZgalBcweLJxgfkOaA9S/Ig6Ss2aCwEl7xTQwuGZv9J2pYNVnxiruoMTMFIWQxKL01BIFe62BSnIlDtQ1zxu7eWprUcSXnDV1pK69DAyWYDJoicNMRojAA3uYHQ4JjB2MjLMYmQS4AC79mkQ=",
    "updated": "2026-12-07T15:03:35+00:00",
+   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -1821,6 +1837,7 @@
    "tag": "Prebis tank",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0azzPASz5E",
    "updated": "2026-12-08T07:46:35+00:00",
+   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -1937,6 +1954,7 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/dBWiUXdBv4LFCNz2rjvW1M",
    "updated": "2026-12-06T18:47:19+00:00",
+   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -2053,6 +2071,7 @@
    "tag": "Equipo Tank",
    "url": "https://sixtyupgrades.com/forever/set/7na199HLMa9R3Fvd1BWYZW",
    "updated": "2026-12-07T17:54:14+00:00",
+   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -2169,6 +2188,7 @@
    "tag": "pre-bis",
    "url": "https://sixtyupgrades.com/forever/set/mGpjgVRZhami6bUJj64nRf",
    "updated": "2026-12-07T16:12:29+00:00",
+   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -2279,6 +2299,7 @@
    "tag": "Prebis Feral Gato",
    "url": "https://sixtyupgrades.com/forever/set/7rZWoyu6BYMoYhbsGXZHuJ",
    "updated": "2026-12-07T10:37:36+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -2389,6 +2410,7 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/rNP79CbDKwLqQiQ7ydF7Y1",
    "updated": "2026-12-06T17:31:19+00:00",
+   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -2499,6 +2521,7 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjAF4vKoAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA",
    "updated": "2026-12-07T11:02:28+00:00",
+   "addon": false,
    "class": "shaman",
    "slots": {
     "Head": {
@@ -2615,6 +2638,7 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAFzACAG46PuAH4vHDAI4vG9AJ4vG-AK4vHAAL46P3AM1MeANy95AO46QXAP0QuAQzAQARzmdAS46QN",
    "updated": "2026-12-07T11:02:28+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -2731,6 +2755,7 @@
    "tag": "resto gear",
    "url": "https://sixtyupgrades.com/forever/set/uM1MqNyjcLUJcdxPEfCcXw",
    "updated": "2026-12-07T15:23:43+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -2847,6 +2872,7 @@
    "tag": "Preraid",
    "url": "https://sixtyupgrades.com/forever/set/kNKrWZgJp55fkJrzY5u9TS",
    "updated": "2026-12-07T13:06:11+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -2963,6 +2989,7 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A5AhiJEwXiJ4gKgCGvgakgdARAB41ZxAC0NtAD1K6AF48G7AG0O3AH41YmAI46e1AJzJxAK46ezALzqaAM1MeAN46QXAO0QIAP0QuAQ1MLAR0dQAS46QU",
    "updated": "2026-12-07T11:02:28+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -3079,6 +3106,7 @@
    "tag": "prebis fk mm",
    "url": "https://sixtyupgrades.com/forever/set/ay6n5GxwrAW9WqTgA4oQjW",
    "updated": "2026-12-07T08:25:15+00:00",
+   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -3189,6 +3217,7 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/f9eatQumioL3VguDqP99oT",
    "updated": "2026-12-06T20:19:53+00:00",
+   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -3299,6 +3328,7 @@
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/6dgsNn8dXPjf776X8xjKn5",
    "updated": "2026-12-06T18:48:06+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -3403,6 +3433,7 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/ko9TrxyMNtCr2rcKHEHhQa",
    "updated": "2026-12-06T18:53:04+00:00",
+   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -3519,6 +3550,7 @@
    "tag": "Pre-raid bis",
    "url": "https://sixtyupgrades.com/forever/set/7zNNWb7wRAFNg4DiRLz2GK",
    "updated": "2026-12-07T15:14:31+00:00",
+   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -3635,6 +3667,7 @@
    "tag": "prebis",
    "url": "https://sixtyupgrades.com/forever/set/a1vBfJt3rTTSHvimjPXJ6r",
    "updated": "2026-12-07T21:34:34+00:00",
+   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -3745,6 +3778,7 @@
    "tag": "Prebis 07/12/2026",
    "url": "https://sixtyupgrades.com/forever/set/iHxey1rREM6uygyxghA3Vo",
    "updated": "2026-12-07T18:35:12+00:00",
+   "addon": false,
    "class": "shaman",
    "slots": {
     "Head": {
@@ -3861,6 +3895,7 @@
    "tag": "BiS",
    "url": "https://sixtyupgrades.com/forever/set/x7xmbhX1fwrpNDxoKngLGe",
    "updated": "2026-12-07T20:39:52+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -3977,6 +4012,7 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB41ZxAC0UDAD4vHBAF4vG_AGzS5AH4vHDAI4vG9AJ4vG-AK4vHAAL1MeAM46P3AN0c4AO46QXAP0QuAQzAQAR0dQAS46QN",
    "updated": "2026-12-07T11:02:28+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -4093,6 +4129,7 @@
    "tag": "PreBis",
    "url": "https://sixtyupgrades.com/forever/set/skAbBn5Qx9kt9Aqnr2UBZs",
    "updated": "2026-12-06T23:42:26+00:00",
+   "addon": false,
    "class": "rogue",
    "slots": {
     "Head": {
@@ -4209,6 +4246,7 @@
    "tag": "pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/bZ4QZpDFdYA4QcVAxf3z9r",
    "updated": "2026-12-06T23:16:41+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -4319,6 +4357,7 @@
    "tag": "Pre raid gear",
    "url": "https://sixtyupgrades.com/forever/set/1kzte9LvQQb334Q7CScxZ2",
    "updated": "2026-12-07T21:18:35+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -4429,6 +4468,7 @@
    "tag": "shadow",
    "url": "https://sixtyupgrades.com/forever/set/ewYev1j4zHhNTtn1BQxKsd",
    "updated": "2026-12-07T11:39:36+00:00",
+   "addon": false,
    "class": "priest",
    "slots": {
     "Head": {
@@ -4545,6 +4585,7 @@
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/89ppaFJmZ2hEh9kRSnAzUm",
    "updated": "2026-12-06T18:45:48+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -4655,6 +4696,7 @@
    "tag": "Feral Tank",
    "url": "https://sixtyupgrades.com/forever/set/w94ybCqz7Y5oSh8Bh3u86D",
    "updated": "2026-12-06T18:46:18+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -4765,6 +4807,7 @@
    "tag": "PreRaid Fire",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/human/FQBgcN4gAKniR8A8v45Kw7g5DDGvgakgdAQBB1Lb1UcBC1Nj8AosBBD1IU1QnBFzMo8AqFSAG1IOBH1IT1UcBI4vJT8AqFSBJ1IP8AhvwBK4vJS8AqFSALyzhAM1MjAN46QWAOzJwBP46P7zHCBQ1Mf8AhfcAS1No",
    "updated": "2026-12-07T18:40:31+00:00",
+   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -4875,6 +4918,7 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/86GW8vFMfZHTEMMoTUQ7yr",
    "updated": "2026-12-06T18:58:10+00:00",
+   "addon": false,
    "class": "rogue",
    "slots": {
     "Head": {
@@ -4991,6 +5035,7 @@
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/1FVN4xbCAAxNBpeVkdtWBT",
    "updated": "2026-12-06T18:50:03+00:00",
+   "addon": false,
    "class": "warrior",
    "slots": {
     "Head": {
@@ -5107,6 +5152,7 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/wu7dKeeUt5bQbe1PhU14f2",
    "updated": "2026-12-06T17:31:56+00:00",
+   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -5223,6 +5269,7 @@
    "tag": "preBIS",
    "url": "https://sixtyupgrades.com/forever/set/cDiet3Rsw3s6KsnCSooAnq",
    "updated": "2026-12-07T10:41:52+00:00",
+   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -5339,6 +5386,7 @@
    "tag": "Pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/96WWQ4ofXzs1qA2nwgj3Wj",
    "updated": "2026-12-07T14:08:03+00:00",
+   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -5449,6 +5497,7 @@
    "tag": "Prebis dps - release",
    "url": "https://sixtyupgrades.com/forever/set/tE57uR9dihAKsJ7vFXqS2Z",
    "updated": "2026-12-07T09:42:33+00:00",
+   "addon": false,
    "class": "mage",
    "slots": {
     "Head": {
@@ -5559,6 +5608,7 @@
    "tag": "preraid",
    "url": "https://sixtyupgrades.com/forever/set/9wkzv1kbUEhpGc8n34g7Cn",
    "updated": "2026-12-07T12:57:49+00:00",
+   "addon": false,
    "class": "hunter",
    "slots": {
     "Head": {
@@ -5669,6 +5719,7 @@
    "tag": "Defense 440 y hit 8% para bosses",
    "url": "https://sixtyupgrades.com/forever/set/46Ay4eimgsUsAhiEkbCQRa",
    "updated": "2026-12-08T00:46:19+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -5785,6 +5836,7 @@
    "tag": "Spell tank para pulls o adds en bosses",
    "url": "https://sixtyupgrades.com/forever/set/cXiZasy8WUbhyibuVYqrf7",
    "updated": "2026-12-06T19:55:31+00:00",
+   "addon": false,
    "class": "paladin",
    "slots": {
     "Head": {
@@ -5901,6 +5953,7 @@
    "tag": "Equipado / release",
    "url": "https://www.wowsims.com/forever/druid/balance/?i=gt#eJyrYJE6z72BmUWAW6qEi4Xj6mteLhaO5vWMXCwct8Ds2RcEuNg5brzmlVjjxMXOcf01r0QnOxc7x83XvBIrnbhYOK685uVi5zi2hR+i4BpEJQvHtAsCXCwcC8FG/VkLIifuF+Bi5ujJ5WLheAsWWHdBQKuDVYKF6wATwyigCAiNBiGlwGotKxcDISg0ml6pAkbTK8VgF5OYqamxkZGRgaGhqYGBobGRoa6uqampMQADki9o",
    "updated": "2026-12-07T08:43:54+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -6017,6 +6070,7 @@
    "tag": "Prebis Release Tank",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-",
    "updated": "2026-12-07T22:11:31+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -6127,6 +6181,7 @@
    "tag": "pre-raid",
    "url": "https://sixtyupgrades.com/forever/set/gZKaMghw6D3qkQxJrVsrbG",
    "updated": "2026-12-06T20:22:49+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -6237,6 +6292,7 @@
    "tag": "Lock intento de prebis",
    "url": "https://sixtyupgrades.com/forever/set/iCJa24vDWHBkmJPc8E9bZJ",
    "updated": "2026-12-07T13:20:37+00:00",
+   "addon": false,
    "class": "warlock",
    "slots": {
     "Head": {
@@ -6353,6 +6409,7 @@
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQCgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLAK46QwAL1MjAMzqaAN46QXAO0c4AP0QuBQ0FU8AonVAR0dQAS46QN",
    "updated": "2026-12-07T11:02:28+00:00",
+   "addon": false,
    "class": "druid",
    "slots": {
     "Head": {
@@ -6469,6 +6526,7 @@
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/dAhWWKf4Yj1BkZm5BKtxXb",
    "updated": "2026-12-06T18:52:11+00:00",
+   "addon": false,
    "class": "rogue",
    "slots": {
     "Head": {
