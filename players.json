@@ -3748,14 +3748,14 @@
    "spec": "Mage Arcane",
    "tag": "prebis",
    "url": "https://sixtyupgrades.com/forever/set/a1vBfJt3rTTSHvimjPXJ6r",
-   "updated": "2026-12-08T18:17:25+00:00",
+   "updated": "2026-12-08T22:48:51+00:00",
    "class": "mage",
    "slots": {
     "Head": {
      "id": 226935,
      "name": "Sorcerer's Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 22403,
@@ -3830,8 +3830,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 272438,
-     "name": "Weakness Analyzer",
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
      "enchant_id": null,
      "enchant": null
     },
@@ -3849,7 +3849,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQAB4vJXAC1NjAD4vJYAFzMoAG46PpAH4vJVAI4vJTAJ4vJRAK4vJSAL46P2AMyzhANzJwAO46QWAP46P7AQzJRAS0OC"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB4vJX1UcAC1NjAD4vJYAFzMoAG46PpAH4vJVAI4vJTAJ4vJRAK4vJSAL46P2AMyzhANzJwAO1LcAP46P7AQzJRAS0OC"
   },
   {
    "id": 63,
