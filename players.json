@@ -6899,6 +6899,218 @@
    }
   },
   {
+   "id": 87,
+   "class": "druid",
+   "spec": "Druid Feral Tank",
+   "role": "tank",
+   "name": "Bear",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG490gBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRALznPAM43RYANySSAOzS9BP46P_0oPBQ0RD8AonYAS1Z-",
+   "slots": {
+    "Head": {
+     "id": 226801,
+     "name": "Feralheart Faceguard",
+     "enchant_id": "spell:15400",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 226798,
+     "name": "Feralheart Pauldrons",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 226804,
+     "name": "Feralheart Armor",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 287040,
+     "name": "Dinosaur Hide Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226799,
+     "name": "Feralheart Legguards",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226803,
+     "name": "Feralheart Treads",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 226796,
+     "name": "Feralheart Wristguards",
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
+    },
+    "Hands": {
+     "id": 13258,
+     "name": "Slaghide Gauntlets of the Bear",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 15855,
+     "name": "Ring of Protection",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 260216,
+     "name": "Ouroboros Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 10418,
+     "name": "Glimmering Mithril Insignia",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 14557,
+     "name": "The Lion Horn of Stormwind",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272415,
+     "name": "Stalwart Cloak",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
+    },
+    "Main Hand": {
+     "id": 18531,
+     "name": "Unyielding Maul",
+     "enchant_id": "spell:1248760",
+     "enchant": "Enchant Weapon - Recovery"
+    },
+    "Ranged": {
+     "id": 23198,
+     "name": "Idol of Brutality",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 88,
+   "class": "druid",
+   "spec": "Druid Feral Tank",
+   "role": "tank",
+   "name": "Hybrid",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC0gD8AosDBD4vHO1QnBF4vHU0ZRAG46PsBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRAL0ddAM43RYANySSAO46QVBP46P_0oPBQ0RD8AonYAS1Z-",
+   "slots": {
+    "Head": {
+     "id": 226801,
+     "name": "Feralheart Faceguard",
+     "enchant_id": "spell:15400",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 19491,
+     "name": "Amulet of the Darkmoon",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 226798,
+     "name": "Feralheart Pauldrons",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 226804,
+     "name": "Feralheart Armor",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 272396,
+     "name": "Shifter's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226799,
+     "name": "Feralheart Legguards",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226803,
+     "name": "Feralheart Treads",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 226796,
+     "name": "Feralheart Wristguards",
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
+    },
+    "Hands": {
+     "id": 13258,
+     "name": "Slaghide Gauntlets of the Bear",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 260216,
+     "name": "Ouroboros Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 10418,
+     "name": "Glimmering Mithril Insignia",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272415,
+     "name": "Stalwart Cloak",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
+    },
+    "Main Hand": {
+     "id": 18531,
+     "name": "Unyielding Maul",
+     "enchant_id": "spell:1248760",
+     "enchant": "Enchant Weapon - Recovery"
+    },
+    "Ranged": {
+     "id": 23198,
+     "name": "Idol of Brutality",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 52,
    "class": "hunter",
    "spec": "Hunter Beast Mastery",
@@ -12976,7 +13188,7 @@
     "Kolmor": "Banquillo"
    },
    "sets": {
-    "Txojanba": 143,
+    "Txojanba": 55,
     "Stenald": 36,
     "Yun Sam": 52,
     "calentitomc": 28,
@@ -13091,7 +13303,7 @@
     "Gyoon": "Tarde"
    },
    "sets": {
-    "Txojanba": 143,
+    "Txojanba": 54,
     "Thila": 32,
     "Caramba": 13,
     "AdrUinO": 25,
@@ -13431,7 +13643,7 @@
    },
    "sets": {
     "Brencor": 49,
-    "Txojanba": 143,
+    "Txojanba": 54,
     "Stenald": 36,
     "TeHacheCe": 50,
     "Emsis": 43,
@@ -13526,7 +13738,7 @@
     "vak3ro": 24,
     "Squalol": 53,
     "Faletelol": 59,
-    "Txojanba": 143,
+    "Txojanba": 54,
     "robuyo": 8,
     "Mommy Issu - Titat": 33,
     "calentito chill": 28,
