@@ -791,14 +791,14 @@
    "id": 58,
    "character": "Bladorz Almighty",
    "spec": "Paladin Protection",
-   "tag": "Test",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB464eAC47D4AD490GBFy008AqFSAG47TmBH490F8AqFSBI4vKP8AqFSAJ4vKJBK490E8AqFSALyl1AMz51ANyoCAO46QYAPy6HBQ4vY_0oiBRzAfzzPAS1aD",
-   "updated": "2026-12-07T15:18:06+00:00",
+   "tag": "Protection OS",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNAC47D4AD4vKLAF4vKQAG4vKKBH4vKM8AqFSBI4vKP8AqFSAJ4vKJAK4vKOAL46P5AMyl1AN0lEAOyoCAPy6HBQ4vY_0oiBRy0azzPAS1aD",
+   "updated": "2026-12-08T10:42:31+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
-     "id": 275006,
-     "name": "Krol'dok Warplate Helmet",
+     "id": 226989,
+     "name": "Soulforge Faceguard",
      "enchant_id": null,
      "enchant": null
     },
@@ -809,26 +809,26 @@
      "enchant": null
     },
     "Shoulders": {
-     "id": 287014,
-     "name": "Krol'dok Warplate Pauldrons",
+     "id": 226987,
+     "name": "Soulforge Pauldrons",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 12628,
-     "name": "Demon Forged Breastplate",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
+     "id": 226992,
+     "name": "Soulforge Chestguards",
+     "enchant_id": null,
+     "enchant": null
     },
     "Waist": {
-     "id": 276742,
-     "name": "Girdle of Extracted Answers",
+     "id": 226986,
+     "name": "Soulforge Waistguard",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 287013,
-     "name": "Krol'dok Warplate Legplates",
+     "id": 226988,
+     "name": "Soulforge Legguards",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
@@ -845,32 +845,32 @@
      "enchant": null
     },
     "Hands": {
-     "id": 287012,
-     "name": "Krol'dok Warplate Gauntlets",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
+     "id": 226990,
+     "name": "Soulforge Handguards",
+     "enchant_id": null,
+     "enchant": null
     },
     "Ring 1": {
+     "id": 272409,
+     "name": "Ring of Awareness",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
      "id": 11669,
      "name": "Naglering",
      "enchant_id": null,
      "enchant": null
     },
-    "Ring 2": {
-     "id": 17045,
-     "name": "Blood of the Martyr",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Trinket 1": {
-     "id": 11810,
-     "name": "Force of Will",
+     "id": 19812,
+     "name": "Rune of the Dawn",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 272440,
-     "name": "Defender's Grip Stabilizer",
+     "id": 11810,
+     "name": "Force of Will",
      "enchant_id": null,
      "enchant": null
     },
@@ -887,8 +887,8 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 13375,
-     "name": "Crest of Retribution",
+     "id": 12602,
+     "name": "Draconian Deflector",
      "enchant_id": "spell:16623",
      "enchant": "Thorium Shield Spike"
     },
@@ -900,7 +900,7 @@
     }
    },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB464eAC47D4AD490GBFy008AqFSAG47TmBH490F8AqFSBI4vKP8AqFSAJ4vKJBK490E8AqFSALyl1AMz51ANyoCAO46QYAPy6HBQ4vY_0oiBRzAfzzPAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNAC47D4AD4vKLAF4vKQAG4vKKBH4vKM8AqFSBI4vKP8AqFSAJ4vKJAK4vKOAL46P5AMyl1AN0lEAOyoCAPy6HBQ4vY_0oiBRy0azzPAS1aD"
   },
   {
    "id": 5,
