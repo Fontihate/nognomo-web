@@ -29,6 +29,8 @@ const Comun = (() => {
     t.innerHTML = text;
     return [...t.content.childNodes];
   }
+  // Icono de wowhead, para los ítems que no están en icons.webp
+  const icon = name => /^[\w-]+$/.test(name || '') ? `background-image:url(https://wow.zamimg.com/images/wow/icons/large/${name}.jpg);background-size:cover;` : '';
   function chip(text, small, on, cls, pick) {
     const b = el('button', 'chip' + (on ? ' on' : ''), text, ...(small ? [' ', el('small', '', small)] : []));
     b.setAttribute('aria-pressed', on);
@@ -104,5 +106,5 @@ const Comun = (() => {
         ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), link(s.url, 'Set original →')),
       ...(o.after?.(s) || [])]));
   }
-  return {SLOTS, CL, el, link, html, chip, fecha, same, short, people, sheet, roster};
+  return {SLOTS, CL, el, link, html, icon, chip, fecha, same, short, people, sheet, roster};
 })();

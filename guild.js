@@ -160,6 +160,7 @@
     for (const [id, x] of [...items].filter(([, x]) => hit(x.n)).slice(0, 14)) {
       const icon = el('span', 'ic sm');
       if (x.ic >= 0) icon.style.background = `url(icons.webp) -${x.ic % 16 * 26}px -${Math.floor(x.ic / 16) * 26}px / 416px auto`;
+      else icon.style.cssText = Comun.icon(x.icon);
       const a = go('https://www.wowhead.com/forever/item=' + id, 'q' + x.q, el('span', 'bi', icon, x.n), el('small', '', SLOT[x.sl] || x.sl));
       a.target = '_blank';
       a.rel = 'noopener';

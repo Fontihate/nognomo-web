@@ -126,7 +126,7 @@ const ilink=(id,n,extra='')=>{const it=IT[id];return `<a href="${WH}item=${id}" 
 const scSel=(id,v)=>`<label class="ft" for="${id}">Fight Time</label><select id="${id}" aria-label="Fight Time">${Object.entries(SC).map(([k,t])=>`<option value="${k}"${k===v?' selected':''}>${t}</option>`).join('')}</select>`;
 
 function tip(id){const it=IT[id];if(!it)return '';const [hl,i,sp,mp,cr,sta]=it.v;
-let h=(it.ic>=0?`<span class="tic" style="${ICS(id,52)}"></span>`:'')+`<div class="nm q${it.q}">${esc(it.n)}</div>`;if(it.il)h+=`<div class="y">Item Level ${it.il}</div>`;
+let h=(ICS(id,52)?`<span class="tic" style="${ICS(id,52)}"></span>`:'')+`<div class="nm q${it.q}">${esc(it.n)}</div>`;if(it.il)h+=`<div class="y">Item Level ${it.il}</div>`;
 if(it.b)h+=`<div>${it.b==='BoP'?'Binds when picked up':'Binds when equipped'}</div>`;if(it.u)h+='<div>Unique</div>';
 h+=`<div class="row"><span>${esc(it.sl)}</span><span>${esc(it.sub.replace(' Armor','').replace('Off-hand Frills','').replace('Amulets','').replace('Rings','').replace('Cloaks','').replace('Trinkets',''))}</span></div>`;
 if(it.dps)h+=`<div>(${f1(it.dps)} damage per second)</div>`;if(it.ar)h+=`<div>${it.ar} Armor</div>`;
@@ -145,7 +145,7 @@ function score(p,s){const w=p.W?p.W[s]:W[p.cls][s];let t=0;for(const g of Object
 // Puntos de un encantamiento; null si no da stats fijos (Insight…)
 const valE=(e,w)=>{const v=e&&e.t&&ENCH[e.t[0]+e.id];return v?valW({v},w):null};
 const enPts=(e,w)=>{const v=valE(e,w);return v===null?'<small class="muted"> · sin valorar</small>':`<small class="ep"> · ${f0(v)} pts</small>`};
-const ICS=(id,s)=>{const it=IT[id];if(!it||it.ic<0)return '';return `background-image:url(icons.webp);background-size:${16*s}px auto;background-position:-${(it.ic%16)*s}px -${Math.floor(it.ic/16)*s}px;`};
+const ICS=(id,s)=>{const it=IT[id];if(!it||it.ic<0)return Comun.icon(it?.icon);return `background-image:url(icons.webp);background-size:${16*s}px auto;background-position:-${(it.ic%16)*s}px -${Math.floor(it.ic/16)*s}px;`};
 const QCOL={1:'#9d9d9d',2:'#1eff00',3:'#0070dd',4:'#a335ee'};
 const AB={Head:'HD',Neck:'NK',Shoulders:'SH',Back:'BK',Chest:'CH',Wrist:'WR',Hands:'HN',Waist:'WA',Legs:'LG',Feet:'FT','Ring 1':'R1','Ring 2':'R2','Trinket 1':'T1','Trinket 2':'T2','Main Hand':'MH','Off Hand':'OH',Ranged:'RG'};
 function slotHTML(p,sl,sc=st.gsc){const g=p.gear[sl];if(!g)return '';const i=g.item,e=g.ench,it=i.t==='item'?IT[i.id]:null;
