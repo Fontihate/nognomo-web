@@ -14336,7 +14336,7 @@
     "vak3ro": 24,
     "Kukucha": 16,
     "Critikarrier": 34,
-    "Dormamu": 2,
+    "Dormamu": 152,
     "Bily": 40,
     "skiizik": 150,
     "robuyo": 8,
@@ -14457,7 +14457,7 @@
     "Yykk": 44,
     "Nardur": 138,
     "Dayn": 10,
-    "Dormamu": 2,
+    "Dormamu": 152,
     "Zeon": 15,
     "cicladosano": 19,
     "Ruba": 64,
@@ -14560,6 +14560,7 @@
    "k": "raid10",
    "note": "Lidera Porco · RAID PUG PARIS",
    "asis": {
+    "Busta Grimes": "Confirmados",
     "Javixo": "Confirmados",
     "_kumai": "Confirmados",
     "Gyoon": "Confirmados",
@@ -14599,7 +14600,7 @@
     "Zeon": 15,
     "bladorz": 147,
     "Typhosy": 148,
-    "Dormamu": 2,
+    "Dormamu": 152,
     "Nardur": 138
    }
   },
@@ -14647,8 +14648,8 @@
    "id": "rh-1579858822850416762",
    "d": "2026-12-13",
    "t": "19:00",
-   "n": "🇧 🇦 🇷 🇷 🇴 🇼 🔥 🇩 🇪 🇪 🇵 🇸",
-   "k": "raid",
+   "n": "10 · Barrow Deeps",
+   "k": "raid10",
    "note": "Lidera Pendregon",
    "asis": {
     "AdrUinO": "Confirmados",
