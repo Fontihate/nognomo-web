@@ -48,11 +48,15 @@ function usage(lists,sets){
     return m.sort((a,b)=>b.n+b.who.size-a.n-a.who.size)};
   return SLOTS.filter(n=>!n.endsWith(' 2')).map(n=>({slot:n.replace(/ 1$/,'s'),items:rank(pair(n),eq),ench:rank(pair(n),ench)})).filter(r=>r.items.length);
 }
+// Mejoras simuladas con wowsims (sims.json). Solo valen para el enlace con el que se calcularon: si el set cambia, no salen
+const GAIN=1,LOSS=.5; // en %: lo que tiene que mejorar una cosa, y lo que puede empeorar la otra sin contar como pega
+function upgrades(sim){const up=r=>Math.max(r.tps,-r.dtps),down=r=>Math.max(-r.tps,r.dtps),L=sim.best.filter(r=>up(r)>=GAIN).sort((a,b)=>(b.tps-b.dtps)-(a.tps-a.dtps));
+const t=L.filter(r=>down(r)>LOSS);return[L.filter(r=>down(r)<=LOSS),t.filter(r=>r.tps>0),t.filter(r=>r.tps<=0)]}
 // ---- página
 const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DPS',tank:'Tanks'};
 const DOT={ok:'BIS: está en alguna lista de su spec',bad:'Cambiar',nd:'Sin lista para comparar'};
 const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id); // ni WH ni otra global de tooltips.js
-const st={cls:'',id:null,list:null};let D={sets:[],prebis:[],cons:{lists:[]}};
+const st={cls:'',id:null,list:null};let D={sets:[],prebis:[],cons:{lists:[]},sims:{}};
 const chip=(text,small,on,cls,pick)=>Comun.chip(text,small,on,cls,()=>{pick();go()});
 function ench(x,cls){const m=/^spell:(\d+)$/.exec(x.enchant_id||'');return m?link(BASE+'spell='+m[1],x.enchant,cls):el('span',cls,x.enchant)}
 function icon(id){const a=link(BASE+'item='+id,'');a.dataset.whIconizeLink='true';a.dataset.whIconSize='large';a.tabIndex=-1;a.setAttribute('aria-hidden','true');return a}
@@ -98,6 +102,19 @@ $('panel').replaceChildren(...(lists.length+total<2?[el('p','muted','Aquí solo 
 function consView(l){const{groups,items}=D.cons;
 const row=id=>{const x=items[id];return el('div','cr',el('span','ic sm',icon(id)),link(BASE+'item='+id,x.name,'cn'),el('span','ce2',x.effect),...(l.notes[id]?[el('span','cx',l.notes[id])]:[]))};
 $('panel').replaceChildren(...groups.map(([g,note])=>[g,note,l.items.filter(id=>items[id].group===g)]).filter(x=>x[2].length).map(([g,note,ids])=>el('div','cg',el('h3','',g),...(note?[el('p','muted',note)]:[]),...ids.map(row))))}
+function simView(s){const sim=D.sims[s.id];if(!sim||sim.url!==s.url)return[];
+const[clear,threat,tough]=upgrades(sim),lists=D.prebis.filter(l=>same(l,s)),mates=D.sets.filter(x=>same(x,s)&&x.id!==s.id),item=x=>x?link(BASE+'item='+x.id,x.name):'nada';
+const pct=(v,good)=>{const t=el('td','v',(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1).replace('.',',')+' %');t.style.color=Math.abs(v)<=LOSS?'var(--dim)':good?'var(--ok)':'var(--bad)';return t};
+// De dónde sale: las listas que la llevan o, si no está en ninguna, los jugadores
+const from=c=>{const all=g=>c.every(([n,x])=>!x||has(g,n,x)),l=lists.filter(all).map(x=>x.name);return l.length?'Lista: '+l.join(', '):'Lo lleva: '+[...new Set(mates.filter(all).map(x=>x.character))].join(', ')};
+const row=r=>{const c=Object.entries(r.change);return el('tr','',el('td','muted',c.map(([n])=>n).join(' + ')),
+el('td','',...c.map(([n,x])=>el('div','',item(s.slots[n]),' → ',item(x))),el('small','muted',from(c))),pct(r.tps,r.tps>0),pct(r.dtps,r.dtps<0))};
+const part=(title,L)=>{const th=el('th','',title);th.colSpan=4;return L.length?[el('tr','grp',th),...L.map(row)]:[]};
+return[el('section','',el('h2','','Mejoras según WoWSims'),el('p','muted','Cada cambio se prueba solo, sobre este set. En daño recibido, menos es mejor.'),
+clear.length+threat.length+tough.length?el('div','scroll',el('table','t',el('thead','',el('tr','',el('th','','Slot'),el('th','','Cambio'),el('th','r','Amenaza'),el('th','r','Daño recibido'))),
+el('tbody','',...part('Mejoran sin perder nada importante',clear),...part('Para ir más ofensivo: más amenaza, menos aguante',threat),...part('Para ir más defensivo: más aguante, menos amenaza',tough)))):el('p','','Ninguna pieza de las listas ni de la guild mejora este set de forma clara.'),
+el('p','muted',`Orientativo: se han probado ${sim.tested} cambios con piezas de las listas y de otros jugadores de su spec, contra un solo boss y con los talentos, la rotación y los buffs estándar.`+
+(sim.blind?` ${sim.blind} no se enseñan porque el simulador aún no calcula el efecto de alguna pieza.`:''),' ',link('https://github.com/wowsims/forever','WoWSims '+sim.version),' · '+sim.date.split('-').reverse().join('/')))]}
 // Cada paso queda en el historial («atrás» vuelve al resumen) y en la dirección, para poder compartirla: ?set=18#tank o ?class=druid#tank
 const here=()=>location.pathname+(st.id?'?set='+st.id:st.cls?'?class='+st.cls:'')+location.hash;
 function go(){history.pushState({...st},'',here());draw()}
@@ -132,7 +149,7 @@ Comun.roster({sets:D.sets.filter(x=>x.role===role&&CL[x.class]),classes:CAN[role
 box:{lead:$('lead'),classes:$('classes'),roster:$('roster'),panel:$('panel'),legend:$('legend')},
 pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},average:'piezas BIS de media',
 rate:s=>{const L=of(s),[n,m]=total(s,L);return{p:m?n/m:null,n:m?`${n}/${m}`:'',unit:m?'BIS':'sin lista',bare:SLOTS.filter(k=>bare(s,k,L)).length}},
-slot:(s,n)=>slot(s,n,order(s)),
+slot:(s,n)=>slot(s,n,order(s)),after:simView,
 mid:s=>[of(s).length?score(total(s,of(s)),of(s).map(l=>[l.name,`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista pre-BIS de ${s.spec} para comparar.`)],
 tools:s=>{if(!s||of(s).length<2)return[];const sel=el('select','',...of(s).map(l=>{const o=el('option','',l.name);o.value=l.id;o.selected=l===order(s)[0];return o}));
 sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};return[el('label','ft pick','Sugerir piezas de',sel)]}});
@@ -154,6 +171,7 @@ let last=location.hash;addEventListener('popstate',e=>{const h=location.hash,tab
 Object.assign(st,e.state||{cls:tab?st.cls:'',id:null,list:null});if(!e.state)history.replaceState({...st},'',here());draw()});Object.assign(st,history.state);
 const url=new URLSearchParams(location.search),wanted=+url.get('set');if(CL[url.get('class')])st.cls=url.get('class');
 const cons=fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lists:[]}).catch(()=>({lists:[]})); // sin él, la página sigue igual
-fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons};const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
+const sims=fetch('sims.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims};const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
 history.replaceState({...st},'',here());draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
 </script></body></html>
