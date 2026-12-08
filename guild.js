@@ -7,6 +7,9 @@
     'Feet', 'Ring 1', 'Ring 2', 'Trinket 1', 'Trinket 2', 'Main Hand', 'Off Hand', 'Ranged'];
   const ALIAS = {'fu ladin': 'fuwar'}; // personaje en el bot: nombre en site.json, si no se parecen
   const realFetch = window.fetch.bind(window);
+  // Última vez que cambió el set, en hora de España; la usan las fichas de las tres páginas
+  window.fecha = iso => new Date(iso).toLocaleString('es-ES', {timeZone: 'Europe/Madrid', day: 'numeric', month: 'short',
+    year: 'numeric', hour: '2-digit', minute: '2-digit'});
 
   const enchKey = e => !e || !e.id ? '' :
     e.t === 'spell' ? (ITEM_OF_SPELL[e.id] ? 'i' + ITEM_OF_SPELL[e.id] : 's' + e.id) : 'i' + e.id;
@@ -57,9 +60,9 @@
       const mine = {gear: toGear(s, site.bis[s.class]), planner: s.wowhead,
         stats: {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
       // Mismo enlace que en site.json: se quedan sus datos (hoja de stats, encantamientos); cambia el nombre y se rellenan los encantamientos que faltan
-      if (i >= 0) players[i] = {...players[i], ...(s.url === players[i].planner ? {gear: fill(players[i].gear, mine.gear)} : mine), name: s.character,
+      if (i >= 0) players[i] = {...players[i], ...(s.url === players[i].planner ? {gear: fill(players[i].gear, mine.gear)} : mine), name: s.character, updated: s.updated,
         short: old[i].name}; // el calendario reconoce a los healers por el nombre corto
-      else players.push({name: s.character, cls: s.class, ...mine});
+      else players.push({name: s.character, cls: s.class, updated: s.updated, ...mine});
     }
     return {...site, players, items: {...bot.items, ...site.items},
       events: [...(site.events || []), ...(bot.events || [])]};

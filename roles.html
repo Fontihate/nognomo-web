@@ -157,7 +157,7 @@ const all=D.prebis.filter(l=>same(l,s)),list=all.find(l=>l.id===st.list)||all.sl
 if(all.length>1){const sel=el('select','',...all.map(l=>{const o=el('option','',l.name);o.value=l.id;o.selected=l===list;return o}));
 sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};$('classes').append(el('label','ft pick','Sugerir piezas de',sel))}
 const lists=list?[list,...all.filter(l=>l!==list)]:[]; // la elegida primero: de ella salen las sugerencias
-panel(s,s.character,`${s.spec} · ${s.tag}`,lists,
+panel(s,s.character,el('span','',`${s.spec} · ${s.tag}`,el('br'),'Actualizado: '+fecha(s.updated)),lists,
 list?score(total(s,lists),all.map(l=>[l.name,`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista pre-BIS de ${s.spec} para comparar.`),
 ...(s.wowhead?[link(s.wowhead,'Abrir en el gear planner de Wowhead →')]:[]),link(s.url,'Set original →'));
 }else{

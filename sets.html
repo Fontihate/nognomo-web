@@ -34,7 +34,7 @@ const t=el('table','',...rows.map(n=>{const x=s.slots[n],e=el('td');
 if(x.enchant){const m=/^spell:(\d+)$/.exec(x.enchant_id),a=m?link(BASE+'spell='+m[1],x.enchant):el('span',x.enchant);a.className='en';e.append(a)}
 return el('tr','',el('td',n),el('td','',link(BASE+'item='+x.id,x.name)),e)}));t.className='t';const w=el('div','',t);w.className='scroll';d.append(w);return d}
 function card(s){const d=el('details'),c=CL[s.class];d.className='set';d.id='set-'+s.id;if(c)d.style.setProperty('--c',c[1]);
-d.append(el('summary','',el('b',s.character),el('span',s.spec),el('small',s.tag),el('small',new Date(s.updated).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'}))));
+d.append(el('summary','',el('b',s.character),el('span',s.spec),el('small',s.tag),el('small',fecha(s.updated))));
 d.addEventListener('toggle',()=>{if(d.open&&d.children.length===1){d.append(body(s));window.$WowheadPower?.refreshLinks?.()}});return d}
 fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(({sets})=>{
 let cls='';
