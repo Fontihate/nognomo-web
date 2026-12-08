@@ -1821,8 +1821,114 @@
    "tag": "prebis fury",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQCgcAAAAASAB0wJACzgTADy5fAF1HNAG46PzAHzCaBI4vIJ0oXBJy5o0oKBK1HO0oNAL49GmAM43RbAN46QVAO0aQAPy_8BQy5s0oiBRy5r0oiAS0NzAYy1O",
    "updated": "2026-12-07T15:12:12+00:00",
-   "class": null,
-   "slots": {}
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 20521,
+     "name": "Fury Visor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 12927,
+     "name": "Truestrike Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 21997,
+     "name": "Breastplate of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13498,
+     "name": "Handcrafted Mastersmith Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226857,
+     "name": "Battleboots of Heroism",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 12936,
+     "name": "Battleborn Armbraces",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 21998,
+     "name": "Gauntlets of Heroism",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 284102,
+     "name": "Signet of the Soulless Rider",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 260219,
+     "name": "Engraved Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 12939,
+     "name": "Dal'Rend's Tribal Guardian",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 18323,
+     "name": "Satyr's Bow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJACzgTADy5fAF1HNAG46PzAHzCaBI4vIJ0oXBJy5o0oKBK1HO0oNAL49GmAM43RbAN46QVAO0aQAPy_8BQy5s0oiBRy5r0oiAS0Nz"
   },
   {
    "id": 55,
@@ -1831,8 +1937,114 @@
    "tag": "Prebis tank",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQCgcAAAAASAB4vIVAC47ayAD4vITBFy4_8A2z7AG4vISBH4vIU8A2z7BI4vIX8A8MUBJ1HM8Aol5BK4vIW8A2z7AL46P4AMzAdAN46QVAO0FOAP47ThBQzme0oiARy0aASz5EAYy1O",
    "updated": "2026-12-07T15:11:30+00:00",
-   "class": null,
-   "slots": {}
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 226869,
+     "name": "Faceguard of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 277202,
+     "name": "Artifact Seeker's Pendant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226867,
+     "name": "Pauldrons of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 12895,
+     "name": "Breastplate of the Chromatic Flight",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Waist": {
+     "id": 226866,
+     "name": "Waistguard of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226868,
+     "name": "Legguards of Heroism",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Feet": {
+     "id": 226871,
+     "name": "Sabatons of Heroism",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 21996,
+     "name": "Bracers of Heroism",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 226870,
+     "name": "Handguards of Heroism",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13373,
+     "name": "Band of Flesh",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 17774,
+     "name": "Mark of the Chosen",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 276737,
+     "name": "Cloak of the Tidemistress",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 15806,
+     "name": "Mirah's Song",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 12602,
+     "name": "Draconian Deflector",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 16996,
+     "name": "Gorewood Bow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "tank",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBFy4_8A2z7AG4vISBH4vIU8A2z7BI4vIX8A8MUBJ1HM8Aol5BK4vIW8A2z7AL46P4AMzAdAN46QVAO0FOAP47ThBQzme0oiARy0aASz5E"
   },
   {
    "id": 10,
@@ -11802,7 +12014,7 @@
     "Kolmor": "Banquillo"
    },
    "sets": {
-    "Txojanba": 54,
+    "Txojanba": 56,
     "Stenald": 36,
     "Yun Sam": 52,
     "calentitomc": 28,
@@ -11917,7 +12129,7 @@
     "Gyoon": "Tarde"
    },
    "sets": {
-    "Txojanba": 54,
+    "Txojanba": 56,
     "Thila": 32,
     "Caramba": 13,
     "AdrUinO": 25,
@@ -12257,7 +12469,7 @@
    },
    "sets": {
     "Brencor": 49,
-    "Txojanba": 54,
+    "Txojanba": 56,
     "Stenald": 36,
     "TeHacheCe": 50,
     "Emsis": 43,
@@ -12352,7 +12564,7 @@
     "vak3ro": 24,
     "Squalol": 53,
     "Faletelol": 59,
-    "Txojanba": 54,
+    "Txojanba": 56,
     "robuyo": 8,
     "Mommy Issu - Titat": 33,
     "calentito chill": 28,
