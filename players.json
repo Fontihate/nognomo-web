@@ -6175,7 +6175,7 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-",
-   "updated": "2026-12-07T22:11:31+00:00",
+   "updated": "2026-12-08T19:13:12+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -6275,7 +6275,34 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796757192,
+    "source": "log",
+    "points": {
+     "e129582": 5,
+     "e129598": 5,
+     "e129600": 3,
+     "e129602": 3,
+     "e129603": 2,
+     "e129604": 1,
+     "e129605": 3,
+     "e129606": 2,
+     "e129608": 2,
+     "e129609": 1,
+     "e129610": 2,
+     "e129611": 1,
+     "e129612": 3,
+     "e129613": 5,
+     "e129614": 5,
+     "e129615": 1,
+     "e129616": 1,
+     "e129618": 5,
+     "e141188": 1
+    }
+   },
    "role": "tank",
+   "alts": {},
+   "log": "PztRhXLj2NxKBdZg",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-"
   },
   {
