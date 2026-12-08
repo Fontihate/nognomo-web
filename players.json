@@ -1819,8 +1819,8 @@
    "character": "Dama Conrama",
    "spec": "Warrior Protection",
    "tag": "Prebis tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQCgcAAAAASAB4vIVAC47ayAD4vITBFy4_8A2z7AG4vISBH4vIU8A2z7BI4vIX8A8MUBJ1HM8Aol5BK4vIW8A2z7AL46P4AMzAdAN46QVAO0FOAP47ThBQzme0oiARy0aASz5EAYy1O",
-   "updated": "2026-12-07T15:11:30+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0azzPASz5E",
+   "updated": "2026-12-08T07:46:35+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -1842,10 +1842,10 @@
      "enchant": null
     },
     "Chest": {
-     "id": 12895,
-     "name": "Breastplate of the Chromatic Flight",
-     "enchant_id": "spell:1306907",
-     "enchant": "Wild Leather Armor Kit"
+     "id": 226872,
+     "name": "Chestguard of Heroism",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Waist": {
      "id": 226866,
@@ -1854,10 +1854,10 @@
      "enchant": null
     },
     "Legs": {
-     "id": 226868,
-     "name": "Legguards of Heroism",
-     "enchant_id": "spell:1306907",
-     "enchant": "Wild Leather Armor Kit"
+     "id": 13498,
+     "name": "Handcrafted Mastersmith Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
      "id": 226871,
@@ -1866,38 +1866,38 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 21996,
-     "name": "Bracers of Heroism",
+     "id": 226865,
+     "name": "Wristguards of Heroism",
      "enchant_id": "spell:1248665",
      "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
      "id": 226870,
      "name": "Handguards of Heroism",
-     "enchant_id": "spell:1306907",
-     "enchant": "Wild Leather Armor Kit"
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
+     "id": 22331,
+     "name": "Band of the Steadfast Hero",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
      "id": 272408,
      "name": "Cutthroat's Signet",
      "enchant_id": null,
      "enchant": null
     },
-    "Ring 2": {
-     "id": 13373,
-     "name": "Band of Flesh",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Trinket 1": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
+     "id": 17774,
+     "name": "Mark of the Chosen",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 17774,
-     "name": "Mark of the Chosen",
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
      "enchant_id": null,
      "enchant": null
     },
@@ -1916,8 +1916,8 @@
     "Off Hand": {
      "id": 12602,
      "name": "Draconian Deflector",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:16623",
+     "enchant": "Thorium Shield Spike"
     },
     "Ranged": {
      "id": 16996,
@@ -1928,7 +1928,7 @@
    },
    "healer": false,
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBFy4_8A2z7AG4vISBH4vIU8A2z7BI4vIX8A8MUBJ1HM8Aol5BK4vIW8A2z7AL46P4AMzAdAN46QVAO0FOAP47ThBQzme0oiARy0aASz5E"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0azzPASz5E"
   },
   {
    "id": 10,
