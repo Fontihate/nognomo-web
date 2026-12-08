@@ -2471,6 +2471,115 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBCysn8AosBBD0UA1QnBF48HZ8AqFSAG46PpBH4vI-1UcBIyoO8A8MUBJ0Qh8AhvwBK4vI_8AqFSAL46P2AMyzhAN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS"
   },
   {
+   "id": 146,
+   "character": "Dreka Dranosh",
+   "spec": "Hunter Marksmanship",
+   "tag": "pre-raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQABz0FACzgTAD47D5BF47Tj0ZRAG46PtAHz0GAIzJvAJz0JAK1MnAL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM",
+   "updated": "2026-12-08T11:49:47+00:00",
+   "class": "hunter",
+   "slots": {
+    "Head": {
+     "id": 16677,
+     "name": "Beaststalker's Cap",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 275737,
+     "name": "Hermit's Pauldron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 276739,
+     "name": "Cutthroat Chestguard",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 16678,
+     "name": "Beaststalker's Pants",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 16681,
+     "name": "Beaststalker's Bindings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 22343,
+     "name": "Handguards of Savagery",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 260217,
+     "name": "Eagle's Head Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 279910,
+     "name": "Beastslayer's Trident",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQABz0FACzgTAD47D5BF47Tj0ZRAG46PtAHz0GAIzJvAJz0JAK1MnAL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM"
+  },
+  {
    "id": 43,
    "character": "Emsis Main",
    "spec": "Shaman Restoration",
