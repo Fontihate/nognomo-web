@@ -1699,6 +1699,122 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJzgFBCzgT8AorbAD46TdBFzJY0oZAG46PzBHza2zgFBI46Q98A8MUBJy5o0oKBKza30oNAL0ddAM46P4ANzJtAO1MRBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz"
   },
   {
+   "id": 143,
+   "character": "Dama Conrama",
+   "spec": "Warrior Fury",
+   "tag": "Fury pre raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJACzgTADy5fAF4vIOAG46PzBHzCa1UYAI4vIJAJy5oBK4vIN0oNAL46P4AM49GmANzJtAO46QVAPy_8BQy5s0oiBRy5r0oiAS0Nz",
+   "updated": "2026-12-08T07:13:04+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 20521,
+     "name": "Fury Visor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 12927,
+     "name": "Truestrike Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226862,
+     "name": "Breastplate of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13498,
+     "name": "Handcrafted Mastersmith Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 226857,
+     "name": "Battleboots of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 12936,
+     "name": "Battleborn Armbraces",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226861,
+     "name": "Gauntlets of Heroism",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 284102,
+     "name": "Signet of the Soulless Rider",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 12939,
+     "name": "Dal'Rend's Tribal Guardian",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 18323,
+     "name": "Satyr's Bow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJACzgTADy5fAF4vIOAG46PzBHzCa1UYAI4vIJAJy5oBK4vIN0oNAL46P4AM49GmANzJtAO46QVAPy_8BQy5s0oiBRy5r0oiAS0Nz"
+  },
+  {
    "id": 54,
    "character": "Dama Conrama",
    "spec": "Warrior Fury",
@@ -12644,7 +12760,7 @@
     "Kolmor": "Banquillo"
    },
    "sets": {
-    "Txojanba": 56,
+    "Txojanba": 143,
     "Stenald": 36,
     "Yun Sam": 52,
     "calentitomc": 28,
@@ -12759,7 +12875,7 @@
     "Gyoon": "Tarde"
    },
    "sets": {
-    "Txojanba": 56,
+    "Txojanba": 143,
     "Thila": 32,
     "Caramba": 13,
     "AdrUinO": 25,
@@ -13099,7 +13215,7 @@
    },
    "sets": {
     "Brencor": 49,
-    "Txojanba": 56,
+    "Txojanba": 143,
     "Stenald": 36,
     "TeHacheCe": 50,
     "Emsis": 43,
@@ -13194,7 +13310,7 @@
     "vak3ro": 24,
     "Squalol": 53,
     "Faletelol": 59,
-    "Txojanba": 56,
+    "Txojanba": 143,
     "robuyo": 8,
     "Mommy Issu - Titat": 33,
     "calentito chill": 28,
