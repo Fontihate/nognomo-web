@@ -89,7 +89,7 @@
         card('Tanks', 'Equipo de cada tank y listas BIS', 'roles.html#tank'), card('DPS', 'Equipo de cada DPS y listas BIS', 'roles.html#dps'),
         card('Calendario', 'Raids de 10, 20 y 40 con los apuntados', '#calendario')),
       el('div', 'two', el('div', '', el('h2', '', 'Siguientes eventos'), ...(events.length ? events : [el('p', 'muted', 'No hay más eventos.')])),
-        el('div', '', el('h2', '', 'Últimos sets'), ...sets)));
+        el('div', '', el('h2', '', 'Últimos sets'), ...sets)), ...view.querySelectorAll('#ayuda'));  // los agradecimientos están en index.html
   }
 
   // Calendario: los apuntados que tienen set llevan a su equipo. index.html pinta los nombres; aquí se convierten en enlaces
