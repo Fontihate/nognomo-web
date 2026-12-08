@@ -50,12 +50,12 @@
   function merge(site, bot) {
     const players = site.players.slice(), old = site.players, done = new Set();
     const newest = bot.sets.filter(s => s.healer && s.wowhead && site.bis[s.class])
-      .sort((a, b) => b.updated.localeCompare(a.updated));
+      .sort((a, b) => !!b.addon - !!a.addon || b.updated.localeCompare(a.updated)); // los del addon mandan
     for (const s of newest) {
       const name = s.character.trim().toLowerCase(), first = name.split(/\s+/)[0];
       const i = old.findIndex(p => p.cls === s.class && [name, first, name.replace(/\s+/g, ''), ALIAS[name]].includes(p.name.toLowerCase()));
       const key = i >= 0 ? i : s.class + '|' + name;
-      if (done.has(key)) continue; // un set por personaje: el último que tocó
+      if (done.has(key)) continue; // un set por personaje: el del addon o, si no hay, el último que tocó
       done.add(key);
       const mine = {gear: toGear(s, site.bis[s.class]), planner: s.wowhead,
         stats: {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
