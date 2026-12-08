@@ -5146,123 +5146,6 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYACzgTADy5fAFz06AGzJnBHza21UYAIz0-AJy5oAKza3AL0QkAM46P4AN1MRAOzJtAP46P-AQ0Z_AR48G9AS0aD"
   },
   {
-   "id": 3,
-   "character": "Sneat Poty",
-   "spec": "Mage Arcane",
-   "tag": "Prebis",
-   "url": "https://sixtyupgrades.com/forever/set/wu7dKeeUt5bQbe1PhU14f2",
-   "updated": "2026-12-06T17:31:56+00:00",
-   "addon": false,
-   "class": "mage",
-   "slots": {
-    "Head": {
-     "id": 226935,
-     "name": "Sorcerer's Crown",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Neck": {
-     "id": 22403,
-     "name": "Nacreous Shell Necklace",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Shoulders": {
-     "id": 226936,
-     "name": "Sorcerer's Mantle",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 226932,
-     "name": "Sorcerer's Robes",
-     "enchant_id": "spell:13917",
-     "enchant": "Enchant Chest - Superior Intellect"
-    },
-    "Wrist": {
-     "id": 226929,
-     "name": "Sorcerer's Bindings",
-     "enchant_id": "spell:1220624",
-     "enchant": "Enchant Bracer - Greater Spellpower"
-    },
-    "Hands": {
-     "id": 226930,
-     "name": "Sorcerer's Gauntlets",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Waist": {
-     "id": 226934,
-     "name": "Sorcerer's Belt",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 226933,
-     "name": "Sorcerer's Leggings",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Feet": {
-     "id": 226931,
-     "name": "Sorcerer's Sandals",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Ring 1": {
-     "id": 272406,
-     "name": "Channeler's Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 12545,
-     "name": "Eye of Orgrimmar",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 13968,
-     "name": "Eye of the Beast",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 22268,
-     "name": "Draconic Infused Emblem",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 13964,
-     "name": "Witchblade",
-     "enchant_id": "spell:1248805",
-     "enchant": "Enchant Weapon - Revelation"
-    },
-    "Off Hand": {
-     "id": 18316,
-     "name": "Obsidian Bauble",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ranged": {
-     "id": 13938,
-     "name": "Bonecreeper Stylus",
-     "enchant_id": null,
-     "enchant": null
-    }
-   },
-   "healer": false,
-   "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB4vJXAC1NjAD4vJYBF4vJUzI9AG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcAP46P7BQzJs8AooFAR0NsASzJS"
-  },
-  {
    "id": 39,
    "character": "Sneat Poty",
    "spec": "Mage Arcane",
@@ -7051,6 +6934,112 @@
     "Main Hand": {
      "id": 18531,
      "name": "Unyielding Maul",
+     "enchant_id": "spell:1248760",
+     "enchant": "Enchant Weapon - Recovery"
+    },
+    "Ranged": {
+     "id": 23198,
+     "name": "Idol of Brutality",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 94,
+   "class": "druid",
+   "spec": "Druid Feral Tank",
+   "role": "tank",
+   "name": "Feralheart",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHTzIiBJ4vHM0oLBK4vHS0ZRALyzgAM43RYAN46QVAO48HcBP46P_0oPBQ48Hb8AonYAS1Z-",
+   "slots": {
+    "Head": {
+     "id": 226801,
+     "name": "Feralheart Faceguard",
+     "enchant_id": "spell:15400",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 226798,
+     "name": "Feralheart Pauldrons",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 226804,
+     "name": "Feralheart Armor",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226797,
+     "name": "Feralheart Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226799,
+     "name": "Feralheart Legguards",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226803,
+     "name": "Feralheart Treads",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 226796,
+     "name": "Feralheart Wristguards",
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
+    },
+    "Hands": {
+     "id": 226802,
+     "name": "Feralheart Grips",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 12544,
+     "name": "Thrall's Resolve",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 260216,
+     "name": "Ouroboros Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280060,
+     "name": "Lucky Shovelnose Tuft",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272415,
+     "name": "Stalwart Cloak",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
+    },
+    "Main Hand": {
+     "id": 280059,
+     "name": "Tuskblade Halberd",
      "enchant_id": "spell:1248760",
      "enchant": "Enchant Weapon - Recovery"
     },
