@@ -117,7 +117,7 @@ const row=id=>{const x=items[id];return el('div','cr',el('span','ic sm',icon(id)
 $('panel').replaceChildren(...groups.map(([g,note])=>[g,note,l.items.filter(id=>items[id].group===g)]).filter(x=>x[2].length).map(([g,note,ids])=>el('div','cg',el('h3','',g),...(note?[el('p','muted',note)]:[]),...ids.map(row))))}
 const named=l=>PURE.includes(l.class)?short(l)+' · '+l.name:l.name;
 // Las specs con varias builds en wowsims: se dice con cuál se ha simulado
-const BUILD={'rogue-combat':'Sinister Strike','rogue-combat-backstab':'Backstab','sm_ruin':'SM/Ruin','aff_wrack':'Wrack','warrior-fury':'dos armas','warrior-fury-2h':'arma a dos manos'};
+const BUILD={'rogue-combat':'Sinister Strike','rogue-combat-backstab':'Backstab','sm_ruin':'SM/Ruin','aff_wrack':'Wrack','warrior-fury':'dos armas','warrior-fury-2h':'arma a dos manos','sv':'Turret','sv_weave':'Weave','sv_melee':'Melee','mage-frost-incin':'Frost Incin','mage-frost-med':'Frost Med','demo_fire_brand':'Fire Brand','demo_shadow_brand':'Shadow Brand'};
 function simView(s){const sim=D.sims[s.id];if(!sim||sim.url!==s.url)return[];
 const owned=ownedBy(s,D.sets),[clear,threat,tough]=upgrades(sim,owned),lists=listsFor(s,D.prebis),pure=PURE.includes(s.class),dps=s.role==='dps';
 const mates=D.sets.filter(x=>x.id!==s.id&&x.role===s.role&&(pure?x.class===s.class:same(x,s))),item=x=>x?link(BASE+'item='+x.id,x.name):'nada';
