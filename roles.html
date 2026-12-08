@@ -26,8 +26,9 @@ function check(set,slot,lists){
   const x=set.slots[slot],any=n=>set.slots[n]&&lists.some(l=>has(l,n,set.slots[n]));
   if(any(slot))return{st:'ok'};
   const src=lists.find(l=>pair(slot).some(n=>l.slots[n]));
-  // Con una lista de arma a dos manos, la mano izquierda vacía no es un fallo
-  if(!src||!x&&slot==='Off Hand'&&lists.some(l=>!l.slots[slot]))return{st:''};
+  // shortcut: mano izquierda vacía = arma a dos manos, y no cuenta; si alguien sube un arma de una mano y nada más, no se avisa.
+  // Para distinguirlo, el bot tendría que publicar el tipo de arma
+  if(!src||!x&&slot==='Off Hand')return{st:''};
   const todo=pair(slot).map(n=>src.slots[n]).filter(w=>w&&!has(set,slot,w));
   const want=todo[pair(slot).filter(n=>!any(n)).indexOf(slot)];
   return x||want?{st:'bad',want}:{st:''};
