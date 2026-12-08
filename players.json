@@ -14453,12 +14453,9 @@
    "asis": {
     "_kumai": "Confirmados",
     "Gyoon": "Confirmados",
-    "Varannis": "Confirmados",
-    "Paris": "Confirmados"
+    "Varannis": "Confirmados"
    },
-   "sets": {
-    "Paris": 140
-   }
+   "sets": {}
   },
   {
    "id": "rh-1578812730159145003",
@@ -14544,11 +14541,13 @@
    "k": "raid",
    "note": "Lidera Pendregon",
    "asis": {
+    "AdrUinO": "Confirmados",
     "Grem": "Confirmados",
     "Guiko": "Confirmados",
     "Pendregon": "Confirmados"
    },
    "sets": {
+    "AdrUinO": 25,
     "Grem": 31
    }
   },
