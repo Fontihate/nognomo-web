@@ -8955,112 +8955,6 @@
    }
   },
   {
-   "id": 66,
-   "class": "paladin",
-   "spec": "Paladin Retribution",
-   "role": "dps",
-   "name": "Holy Shock",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB407H1UcBC1Nj8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UcBI4vJ-8AqFSBJ4vJ68AhvwBK4vJ_8AgCWAL46P2AM0ddANy99AO1MRBP46P78AhfjBQpn8AhfcAS1aD",
-   "slots": {
-    "Head": {
-     "id": 250599,
-     "name": "Stalwart Helm",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
-    },
-    "Neck": {
-     "id": 22403,
-     "name": "Nacreous Shell Necklace",
-     "enchant_id": "spell:1249057",
-     "enchant": "Enchant Necklace - Spell Power"
-    },
-    "Shoulders": {
-     "id": 226969,
-     "name": "Soulforge Spaulders",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 226973,
-     "name": "Soulforge Breastplate",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Waist": {
-     "id": 226971,
-     "name": "Soulforge Belt",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 252606,
-     "name": "Pristine Scorpid Leggings",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
-    },
-    "Feet": {
-     "id": 226974,
-     "name": "Soulforge Warboots",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 226970,
-     "name": "Soulforge Bracers",
-     "enchant_id": "spell:1220624",
-     "enchant": "Enchant Bracer - Greater Spellpower"
-    },
-    "Hands": {
-     "id": 226975,
-     "name": "Soulforge Gauntlets",
-     "enchant_id": "spell:1213622",
-     "enchant": "Enchant Gloves - Holy Power"
-    },
-    "Ring 1": {
-     "id": 272406,
-     "name": "Channeler's Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 19325,
-     "name": "Don Julio's Band",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 13213,
-     "name": "Smolderweb's Eye",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 22321,
-     "name": "Heart of Wyrmthalak",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 647,
-     "name": "Destiny",
-     "enchant_id": "spell:1219580",
-     "enchant": "Enchant 2H Weapon - Spellblasting"
-    },
-    "Ranged": {
-     "id": 23203,
-     "name": "Libram of Fervor",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
    "id": 65,
    "class": "paladin",
    "spec": "Paladin Retribution",
@@ -9157,6 +9051,112 @@
      "name": "Destiny",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 89,
+   "class": "paladin",
+   "spec": "Paladin Shockadin",
+   "role": "dps",
+   "name": "Holy Shock",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB407H1UcBC1Nj8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UcBI4vJ-8AqFSBJ4vJ68AhvwBK4vJ_8AgCWAL46P2AM0ddANy99AO1MRBP46P78AhfjBQpn8AhfcAS1aD",
+   "slots": {
+    "Head": {
+     "id": 250599,
+     "name": "Stalwart Helm",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226969,
+     "name": "Soulforge Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226973,
+     "name": "Soulforge Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 226971,
+     "name": "Soulforge Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252606,
+     "name": "Pristine Scorpid Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 226974,
+     "name": "Soulforge Warboots",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226970,
+     "name": "Soulforge Bracers",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226975,
+     "name": "Soulforge Gauntlets",
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13213,
+     "name": "Smolderweb's Eye",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 647,
+     "name": "Destiny",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
     },
     "Ranged": {
      "id": 23203,
