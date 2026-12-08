@@ -5571,8 +5571,8 @@
    "character": "Terrak Verdugofiel",
    "spec": "Paladin Protection",
    "tag": "Defense 440 y hit 8% para bosses",
-   "url": "https://sixtyupgrades.com/forever/set/hoBZZM84wvyKhTwe3oRpBv",
-   "updated": "2026-12-06T19:57:02+00:00",
+   "url": "https://sixtyupgrades.com/forever/set/46Ay4eimgsUsAhiEkbCQRa",
+   "updated": "2026-12-08T00:46:19+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -5594,8 +5594,8 @@
      "enchant": "Chromatic Mantle of the Dawn"
     },
     "Back": {
-     "id": 272415,
-     "name": "Stalwart Cloak",
+     "id": 18495,
+     "name": "Redoubt Cloak",
      "enchant_id": "spell:20014",
      "enchant": "Enchant Cloak - Greater Resistance"
     },
@@ -5636,8 +5636,8 @@
      "enchant": "Enchant Boots - Greater Stamina"
     },
     "Ring 1": {
-     "id": 22433,
-     "name": "Don Mauricio's Band of Domination",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -5648,8 +5648,8 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 276743,
-     "name": "Fingerbreaker Stamp",
+     "id": 13966,
+     "name": "Mark of Tyranny",
      "enchant_id": null,
      "enchant": null
     },
@@ -5680,7 +5680,7 @@
    },
    "healer": false,
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEBDzS41QnBFzUA0oaAGzT8BHzT_8AqFSBIzT90oUBJ4vKJ8Aol5BKzT-8AqFSAL1OBAM1MjAN47TnAO46QYBP46P_0oOBQ0Jg0oiBRy0a8AhfdAS46QT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEBDzS41QnBFzUA0oaAGzT8BHzT_8AqFSBIzT90oUBJ4vKJ8Aol5BKzT-8AqFSAL0ddAM1MjANzJuAO46QYBP0Qf0oOBQ0Jg0oiBRy0a8AhfdAS46QT"
   },
   {
    "id": 20,
