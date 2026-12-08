@@ -5612,7 +5612,7 @@
    "spec": "Mage Arcane",
    "tag": "Prebis dps - release",
    "url": "https://sixtyupgrades.com/forever/set/tE57uR9dihAKsJ7vFXqS2Z",
-   "updated": "2026-12-07T09:42:33+00:00",
+   "updated": "2026-12-08T19:41:21+00:00",
    "class": "mage",
    "slots": {
     "Head": {
@@ -5658,8 +5658,8 @@
      "enchant": null
     },
     "Waist": {
-     "id": 272502,
-     "name": "Premier Legionnaire's Magus Sash",
+     "id": 272393,
+     "name": "Magician's Cord",
      "enchant_id": null,
      "enchant": null
     },
@@ -5713,7 +5713,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB4vJXAC1NjAD4vJYAF4vJUAG46RWAH4vJVAI4vJTAJ46RXAK4vJSALzABAM46P2ANzJwAO1LcAP46P7AQ1MfASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB4vJXAC1NjAD4vJYAF4vJUAG46PpAH4vJVAI4vJTAJ46RXAK4vJSALzABAM46P2ANzJwAO1LcAP46P7AQ1MfASzJS"
   },
   {
    "id": 50,
