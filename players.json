@@ -6697,12 +6697,12 @@
  ],
  "prebis": [
   {
-   "id": 1,
+   "id": 49,
    "class": "druid",
    "spec": "Druid Balance",
    "role": "dps",
-   "name": "Balance + 2h epic staff",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/windshaper-skyborne/FQBgcAAAAAQBB4vG11UcBC0fC8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28AqFShhJyPw19c8AhvwBK4vG58AgCaAL46P2AM1MjAN46QWAOzJwBP46P713cBQzJR8AhfcAS46QO",
+   "name": "Pre-BiS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vG11UcBC0fC8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28AqFShhJyPw19c8AhvwBK4vG58AgCaAL46P2AM1MjAN46QWAOzJwBP46P713cBQzJR8AhfcAS46QO",
    "slots": {
     "Head": {
      "id": 226773,
@@ -6722,29 +6722,11 @@
      "enchant_id": null,
      "enchant": null
     },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
-    },
     "Chest": {
      "id": 226776,
      "name": "Feralheart Vest",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 10256,
-     "name": "Adventurer's Bracers of Magic",
-     "enchant_id": "spell:1220624",
-     "enchant": "Enchant Bracer - Greater Spellpower"
-    },
-    "Hands": {
-     "id": 226777,
-     "name": "Feralheart Hands",
-     "enchant_id": "spell:1213626",
-     "enchant": "Enchant Gloves - Arcane Power"
     },
     "Waist": {
      "id": 226772,
@@ -6763,6 +6745,18 @@
      "name": "Feralheart Galoshes",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 10256,
+     "name": "Adventurer's Bracers of Magic",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226777,
+     "name": "Feralheart Hands",
+     "enchant_id": "spell:1213626",
+     "enchant": "Enchant Gloves - Arcane Power"
     },
     "Ring 1": {
      "id": 272406,
@@ -6788,6 +6782,12 @@
      "enchant_id": null,
      "enchant": null
     },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:25084",
+     "enchant": "Enchant Cloak - Subtlety"
+    },
     "Main Hand": {
      "id": 13937,
      "name": "Headmaster's Charge",
@@ -6803,11 +6803,11 @@
    }
   },
   {
-   "id": 47,
+   "id": 50,
    "class": "druid",
    "spec": "Druid Feral DPS",
    "role": "dps",
-   "name": "Feral DPS WoWSims",
+   "name": "Cat",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHIzgKBC0gD8AosDBD4vHG1QnBF41Yk0oZAG46PsBHza5zgKBI4vHK0oXBJ4vHE8Ag6TBK0ZJ0oMAL0ddAM46P4ANzJtAO48HhBPy_88AhfjBQ0db0oeAS4tme",
    "slots": {
     "Head": {
@@ -6828,29 +6828,11 @@
      "enchant_id": "spell:22599",
      "enchant": "Chromatic Mantle of the Dawn"
     },
-    "Back": {
-     "id": 13340,
-     "name": "Cape of the Black Baron",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
     "Chest": {
      "id": 252484,
      "name": "Timbermaw Tunic",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Wrist": {
-     "id": 226788,
-     "name": "Feralheart Bands",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
-    },
-    "Hands": {
-     "id": 19049,
-     "name": "Timbermaw Brawlers",
-     "enchant_id": "spell:20012",
-     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Waist": {
      "id": 272396,
@@ -6869,6 +6851,18 @@
      "name": "Feralheart Walkers",
      "enchant_id": "spell:20023",
      "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 226788,
+     "name": "Feralheart Bands",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 19049,
+     "name": "Timbermaw Brawlers",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
      "id": 19325,
@@ -6894,6 +6888,12 @@
      "enchant_id": null,
      "enchant": null
     },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
     "Main Hand": {
      "id": 19323,
      "name": "The Unstoppable Force",
@@ -6909,330 +6909,12 @@
    }
   },
   {
-   "id": 4,
+   "id": 51,
    "class": "druid",
-   "spec": "Druid Feral Tank",
-   "role": "tank",
-   "name": "Bear - WoWSism alternativa",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG490gBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRALznPAM43RYAN48HcAO47TnBP46P_0oPBQ48Hb8AonYAS1Z-",
-   "slots": {
-    "Head": {
-     "id": 226801,
-     "name": "Feralheart Faceguard",
-     "enchant_id": "spell:15400",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 275736,
-     "name": "Horn of Ve'han",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
-    },
-    "Shoulders": {
-     "id": 226798,
-     "name": "Feralheart Pauldrons",
-     "enchant_id": "spell:22599",
-     "enchant": "Chromatic Mantle of the Dawn"
-    },
-    "Back": {
-     "id": 272415,
-     "name": "Stalwart Cloak",
-     "enchant_id": "spell:20015",
-     "enchant": "Enchant Cloak - Superior Defense"
-    },
-    "Chest": {
-     "id": 226804,
-     "name": "Feralheart Armor",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 226796,
-     "name": "Feralheart Wristguards",
-     "enchant_id": "spell:20011",
-     "enchant": "Enchant Bracer - Superior Stamina"
-    },
-    "Hands": {
-     "id": 13258,
-     "name": "Slaghide Gauntlets of the Bear",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Waist": {
-     "id": 287040,
-     "name": "Dinosaur Hide Belt",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 226799,
-     "name": "Feralheart Legguards",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Feet": {
-     "id": 226803,
-     "name": "Feralheart Treads",
-     "enchant_id": "spell:13890",
-     "enchant": "Enchant Boots - Minor Speed"
-    },
-    "Ring 1": {
-     "id": 15855,
-     "name": "Ring of Protection",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 260216,
-     "name": "Ouroboros Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 280060,
-     "name": "Lucky Shovelnose Tuft",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 276743,
-     "name": "Fingerbreaker Stamp",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 280059,
-     "name": "Tuskblade Halberd",
-     "enchant_id": "spell:1248760",
-     "enchant": "Enchant Weapon - Recovery"
-    },
-    "Ranged": {
-     "id": 23198,
-     "name": "Idol of Brutality",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "id": 2,
-   "class": "druid",
-   "spec": "Druid Feral Tank",
-   "role": "tank",
-   "name": "Bear - WoWSisms",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG490gBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRALznPAM43RYANySSAOzS9BP46P_0oPBQ0RD8AonYAS1Z-",
-   "slots": {
-    "Head": {
-     "id": 226801,
-     "name": "Feralheart Faceguard",
-     "enchant_id": "spell:15400",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 275736,
-     "name": "Horn of Ve'han",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
-    },
-    "Shoulders": {
-     "id": 226798,
-     "name": "Feralheart Pauldrons",
-     "enchant_id": "spell:22599",
-     "enchant": "Chromatic Mantle of the Dawn"
-    },
-    "Back": {
-     "id": 272415,
-     "name": "Stalwart Cloak",
-     "enchant_id": "spell:20015",
-     "enchant": "Enchant Cloak - Superior Defense"
-    },
-    "Chest": {
-     "id": 226804,
-     "name": "Feralheart Armor",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 226796,
-     "name": "Feralheart Wristguards",
-     "enchant_id": "spell:20011",
-     "enchant": "Enchant Bracer - Superior Stamina"
-    },
-    "Hands": {
-     "id": 13258,
-     "name": "Slaghide Gauntlets of the Bear",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Waist": {
-     "id": 287040,
-     "name": "Dinosaur Hide Belt",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 226799,
-     "name": "Feralheart Legguards",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Feet": {
-     "id": 226803,
-     "name": "Feralheart Treads",
-     "enchant_id": "spell:13890",
-     "enchant": "Enchant Boots - Minor Speed"
-    },
-    "Ring 1": {
-     "id": 15855,
-     "name": "Ring of Protection",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 260216,
-     "name": "Ouroboros Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 10418,
-     "name": "Glimmering Mithril Insignia",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 14557,
-     "name": "The Lion Horn of Stormwind",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 18531,
-     "name": "Unyielding Maul",
-     "enchant_id": "spell:1248760",
-     "enchant": "Enchant Weapon - Recovery"
-    },
-    "Ranged": {
-     "id": 23198,
-     "name": "Idol of Brutality",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "id": 5,
-   "class": "druid",
-   "spec": "Druid Feral Tank",
-   "role": "tank",
-   "name": "Feralheart alternativo lucky charm",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHTzIiBJ4vHM0oLBK4vHS0ZRALyzgAM43RYAN46QVAO48HcBP46P_0oPBQ0RD8AonYAS1Z-",
-   "slots": {
-    "Head": {
-     "id": 226801,
-     "name": "Feralheart Faceguard",
-     "enchant_id": "spell:15400",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 275736,
-     "name": "Horn of Ve'han",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
-    },
-    "Shoulders": {
-     "id": 226798,
-     "name": "Feralheart Pauldrons",
-     "enchant_id": "spell:22599",
-     "enchant": "Chromatic Mantle of the Dawn"
-    },
-    "Back": {
-     "id": 272415,
-     "name": "Stalwart Cloak",
-     "enchant_id": "spell:20015",
-     "enchant": "Enchant Cloak - Superior Defense"
-    },
-    "Chest": {
-     "id": 226804,
-     "name": "Feralheart Armor",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 226796,
-     "name": "Feralheart Wristguards",
-     "enchant_id": "spell:20011",
-     "enchant": "Enchant Bracer - Superior Stamina"
-    },
-    "Hands": {
-     "id": 226802,
-     "name": "Feralheart Grips",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Waist": {
-     "id": 226797,
-     "name": "Feralheart Waistguard",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 226799,
-     "name": "Feralheart Legguards",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Feet": {
-     "id": 226803,
-     "name": "Feralheart Treads",
-     "enchant_id": "spell:13890",
-     "enchant": "Enchant Boots - Minor Speed"
-    },
-    "Ring 1": {
-     "id": 12544,
-     "name": "Thrall's Resolve",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 260216,
-     "name": "Ouroboros Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 280060,
-     "name": "Lucky Shovelnose Tuft",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 18531,
-     "name": "Unyielding Maul",
-     "enchant_id": "spell:1248760",
-     "enchant": "Enchant Weapon - Recovery"
-    },
-    "Ranged": {
-     "id": 23198,
-     "name": "Idol of Brutality",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "id": 3,
-   "class": "druid",
-   "spec": "Druid Feral Tank",
-   "role": "tank",
-   "name": "Hybrid Bear - WoWSims",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC0gD8AosDBD4vHO1QnBF4vHU0ZRAG46PsBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRAL0ddAM43RYANySSAO46QVBP46P_0oPBQ0RD8AonYAS1Z-",
+   "spec": "Druid Feral DPS",
+   "role": "dps",
+   "name": "Hybrid",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC0gD8AosDBD4vHO1QnBF4vHU0ZRAG46PsBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GO0ZRAL0ddAM43RYANySSAO46QVBP46P_0oPBQ0db0oeAS1Nd",
    "slots": {
     "Head": {
      "id": 226801,
@@ -7252,27 +6934,9 @@
      "enchant_id": "spell:22599",
      "enchant": "Chromatic Mantle of the Dawn"
     },
-    "Back": {
-     "id": 272415,
-     "name": "Stalwart Cloak",
-     "enchant_id": "spell:20015",
-     "enchant": "Enchant Cloak - Superior Defense"
-    },
     "Chest": {
      "id": 226804,
      "name": "Feralheart Armor",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 226796,
-     "name": "Feralheart Wristguards",
-     "enchant_id": "spell:20011",
-     "enchant": "Enchant Bracer - Superior Stamina"
-    },
-    "Hands": {
-     "id": 13258,
-     "name": "Slaghide Gauntlets of the Bear",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
@@ -7293,6 +6957,18 @@
      "name": "Feralheart Treads",
      "enchant_id": "spell:13890",
      "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 226796,
+     "name": "Feralheart Wristguards",
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
+    },
+    "Hands": {
+     "id": 13258,
+     "name": "Slaghide Gauntlets of the Bear",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 19325,
@@ -7318,27 +6994,893 @@
      "enchant_id": null,
      "enchant": null
     },
+    "Back": {
+     "id": 272415,
+     "name": "Stalwart Cloak",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
+    },
     "Main Hand": {
-     "id": 18531,
-     "name": "Unyielding Maul",
-     "enchant_id": "spell:1248760",
-     "enchant": "Enchant Weapon - Recovery"
+     "id": 19323,
+     "name": "The Unstoppable Force",
+     "enchant_id": "spell:20030",
+     "enchant": "Enchant 2H Weapon - Superior Impact"
     },
     "Ranged": {
-     "id": 23198,
-     "name": "Idol of Brutality",
+     "id": 22397,
+     "name": "Idol of Ferocity",
      "enchant_id": null,
      "enchant": null
     }
    }
   },
   {
-   "id": 13,
+   "id": 52,
+   "class": "hunter",
+   "spec": "Hunter Beast Mastery",
+   "role": "dps",
+   "name": "Turret",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Ag6TBKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
+   "slots": {
+    "Head": {
+     "id": 252605,
+     "name": "Black Dragonscale Helm",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 22340,
+     "name": "Pendant of Celerity",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252483,
+     "name": "Dawn Armor",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 226885,
+     "name": "Beastmaster's Bindings",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 250619,
+     "name": "Legionite Glaive",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 53,
+   "class": "hunter",
+   "spec": "Hunter Beast Mastery",
+   "role": "dps",
+   "name": "Turret Cheap",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Ag6TBKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
+   "slots": {
+    "Head": {
+     "id": 18421,
+     "name": "Backwood Helm",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 12103,
+     "name": "Star of Mystaria",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 18530,
+     "name": "Ogre Forged Hauberk",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 270125,
+     "name": "Satyrhide Armbands",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 279910,
+     "name": "Beastslayer's Trident",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 54,
    "class": "hunter",
    "spec": "Hunter Marksmanship",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Hunter Marksmanship - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41adzgKBCzgT8AosDAD46LKBF41Yj0oZAG1K4BHza2zgKBIzJv0oXBJ0On8Aok3BKza313YAL46P4AM0QkANzJtAO48HnBP46P-8AhfjBQ48G11jYBRy3P1jYBS0TY8A22K",
+   "name": "Turret",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Ag6TBKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
+   "slots": {
+    "Head": {
+     "id": 252605,
+     "name": "Black Dragonscale Helm",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 22340,
+     "name": "Pendant of Celerity",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252483,
+     "name": "Dawn Armor",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 226885,
+     "name": "Beastmaster's Bindings",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 250619,
+     "name": "Legionite Glaive",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 55,
+   "class": "hunter",
+   "spec": "Hunter Marksmanship",
+   "role": "dps",
+   "name": "Turret Cheap",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Ag6TBKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
+   "slots": {
+    "Head": {
+     "id": 18421,
+     "name": "Backwood Helm",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 12103,
+     "name": "Star of Mystaria",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 18530,
+     "name": "Ogre Forged Hauberk",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 270125,
+     "name": "Satyrhide Armbands",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 279910,
+     "name": "Beastslayer's Trident",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 60,
+   "class": "hunter",
+   "spec": "Hunter Survival",
+   "role": "dps",
+   "name": "Melee",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41ad1UYBCzgT8AosDAD0TeBF41Yj0oZAG46PtBHza21UYBI4vIhzIiBJ0On8Ag6TBKza3zJcAL46P4AM0ddAN1MRAO43RNBPy_88AhfjBQwKg0oiBR0O41jYBS0NzyyM",
+   "slots": {
+    "Head": {
+     "id": 252605,
+     "name": "Black Dragonscale Helm",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252483,
+     "name": "Dawn Armor",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 226881,
+     "name": "Beastmaster's Treads",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 18375,
+     "name": "Bracers of the Eclipse",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 260205,
+     "name": "Highborne Research Tablet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 1728,
+     "name": "Teebu's Blazing Longsword",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 18392,
+     "name": "Distracting Dagger",
+     "enchant_id": "spell:23800",
+     "enchant": "Enchant Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 18323,
+     "name": "Satyr's Bow",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 61,
+   "class": "hunter",
+   "spec": "Hunter Survival",
+   "role": "dps",
+   "name": "Melee Cheap",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB0PV1UYBCzgT8AosDADy5fBF0RC0oZAG46PtBHza21UYBIzJvzIiBJ0On8Ag6TBKza3zJcAL46P4AMy8KAN1MRAO43RNBPy_88AhfjBQxW-0oiBR0O41jYBSy1NyyM",
+   "slots": {
+    "Head": {
+     "id": 18421,
+     "name": "Backwood Helm",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 12927,
+     "name": "Truestrike Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 18530,
+     "name": "Ogre Forged Hauberk",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 18375,
+     "name": "Bracers of the Eclipse",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13098,
+     "name": "Painweaver Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 260205,
+     "name": "Highborne Research Tablet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 6622,
+     "name": "Sword of Zeal",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 18392,
+     "name": "Distracting Dagger",
+     "enchant_id": "spell:23800",
+     "enchant": "Enchant Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 12653,
+     "name": "Riphook",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 56,
+   "class": "hunter",
+   "spec": "Hunter Survival",
+   "role": "dps",
+   "name": "Turret",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Ag6TBKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
+   "slots": {
+    "Head": {
+     "id": 252605,
+     "name": "Black Dragonscale Helm",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 22340,
+     "name": "Pendant of Celerity",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252483,
+     "name": "Dawn Armor",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 226885,
+     "name": "Beastmaster's Bindings",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 250619,
+     "name": "Legionite Glaive",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 57,
+   "class": "hunter",
+   "spec": "Hunter Survival",
+   "role": "dps",
+   "name": "Turret Cheap",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Ag6TBKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
+   "slots": {
+    "Head": {
+     "id": 18421,
+     "name": "Backwood Helm",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 12103,
+     "name": "Star of Mystaria",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 18530,
+     "name": "Ogre Forged Hauberk",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 270125,
+     "name": "Satyrhide Armbands",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 279910,
+     "name": "Beastslayer's Trident",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 58,
+   "class": "hunter",
+   "spec": "Hunter Survival",
+   "role": "dps",
+   "name": "Weave",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBCzgT8AosDAD46TgBF41Yj0oZAG46PtBHza2zgKBI46RQzIiBJ0On8Ag6TBKza30oMAL46P4AM0ddAN1MRAOzJtBPy_88AhfjBQy3Q2idBS48G0yyM",
    "slots": {
     "Head": {
      "id": 252605,
@@ -7353,8 +7895,8 @@
      "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
-     "id": 272106,
-     "name": "Darkspear Epaulets",
+     "id": 272640,
+     "name": "Premier Chain Shoulders",
      "enchant_id": null,
      "enchant": null
     },
@@ -7365,8 +7907,114 @@
      "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
-     "id": 22232,
-     "name": "Marksman's Girdle",
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 272496,
+     "name": "Premier Chain Boots",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 18375,
+     "name": "Bracers of the Eclipse",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 12784,
+     "name": "Arcanite Reaper",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 280020,
+     "name": "Deep Jungle Rifle",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 59,
+   "class": "hunter",
+   "spec": "Hunter Survival",
+   "role": "dps",
+   "name": "Weave Cheap",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCzgT8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ0On8Ag6TBKza30oMAL46P4AM0QkANzJtAO1MRBPy_88AhfjBQy_F2idBS0aDyyM",
+   "slots": {
+    "Head": {
+     "id": 18421,
+     "name": "Backwood Helm",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 18530,
+     "name": "Ogre Forged Hauberk",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
      "enchant_id": null,
      "enchant": null
     },
@@ -7379,20 +8027,20 @@
     "Feet": {
      "id": 13967,
      "name": "Windreaver Greaves",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
     },
     "Wrist": {
      "id": 18375,
      "name": "Bracers of the Eclipse",
-     "enchant_id": "spell:1248599",
-     "enchant": "Enchant Bracer - Superior Agility"
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
     },
     "Hands": {
      "id": 15063,
      "name": "Devilsaur Gauntlets",
-     "enchant_id": "spell:25080",
-     "enchant": "Enchant Gloves - Superior Agility"
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
      "id": 272408,
@@ -7413,156 +8061,38 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 280071,
-     "name": "Flamebreak Talisman",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272414,
-     "name": "Howler's Furs",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 280021,
-     "name": "Tooth of the Matriarch",
-     "enchant_id": "spell:23800",
-     "enchant": "Enchant Weapon - Agility"
-    },
-    "Off Hand": {
-     "id": 12783,
-     "name": "Heartseeker",
-     "enchant_id": "spell:23800",
-     "enchant": "Enchant Weapon - Agility"
-    },
-    "Ranged": {
-     "id": 18680,
-     "name": "Ancient Bone Bow",
-     "enchant_id": "spell:1307050",
-     "enchant": "SAF-T Ultra Precision Scope"
-    }
-   }
-  },
-  {
-   "id": 14,
-   "class": "hunter",
-   "spec": "Hunter Survival",
-   "role": "dps",
-   "name": "Lista Prebis - Addon NG - Hunter Survival - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41adzgKBCzgT8AosDAD46LKBF41Yj0oZAG1KfBH0E6zgKBIzJv0oXBJ0On8Aok3BKy-n13YAL46P4AM0QkAN1MRAO46QVBP46P-8AhfjBQy3e0oiBR0O41jYBSy1N8A22K",
-   "slots": {
-    "Head": {
-     "id": 252605,
-     "name": "Black Dragonscale Helm",
-     "enchant_id": "spell:15402",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 15411,
-     "name": "Mark of Fordring",
-     "enchant_id": "spell:1249059",
-     "enchant": "Enchant Necklace - Agility"
-    },
-    "Shoulders": {
-     "id": 272106,
-     "name": "Darkspear Epaulets",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 252483,
-     "name": "Dawn Armor",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Waist": {
-     "id": 22207,
-     "name": "Sash of the Grand Hunt",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 17754,
-     "name": "Infernal Trickster Leggings",
-     "enchant_id": "spell:15402",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Feet": {
-     "id": 13967,
-     "name": "Windreaver Greaves",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
-    },
-    "Wrist": {
-     "id": 18375,
-     "name": "Bracers of the Eclipse",
-     "enchant_id": "spell:1248599",
-     "enchant": "Enchant Bracer - Superior Agility"
-    },
-    "Hands": {
-     "id": 13255,
-     "name": "Trueaim Gauntlets",
-     "enchant_id": "spell:25080",
-     "enchant": "Enchant Gloves - Superior Agility"
-    },
-    "Ring 1": {
-     "id": 272408,
-     "name": "Cutthroat's Signet",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 18500,
-     "name": "Tarnished Elven Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
      "id": 22321,
      "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Back": {
-     "id": 272414,
-     "name": "Howler's Furs",
+     "id": 13340,
+     "name": "Cape of the Black Baron",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 12798,
-     "name": "Annihilator",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Off Hand": {
-     "id": 18392,
-     "name": "Distracting Dagger",
-     "enchant_id": "spell:23800",
-     "enchant": "Enchant Weapon - Agility"
+     "id": 13285,
+     "name": "The Blackrock Slicer",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
-     "id": 12653,
-     "name": "Riphook",
-     "enchant_id": "spell:1307050",
-     "enchant": "SAF-T Ultra Precision Scope"
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
     }
    }
   },
   {
-   "id": 35,
+   "id": 62,
    "class": "mage",
    "spec": "Mage Arcane",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Mage Arcane - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzhAN1LcAOzJwAP46P7BQ1NP8AooFAR0dTASzJS",
+   "name": "Pre-BiS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzfAN1LcAOzJwAP46P7BQ1NP8AooFBR0dT8AhfZASzJS",
    "slots": {
     "Head": {
      "id": 226935,
@@ -7625,8 +8155,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 12545,
-     "name": "Eye of Orgrimmar",
+     "id": 12543,
+     "name": "Songstone of Ironforge",
      "enchant_id": null,
      "enchant": null
     },
@@ -7657,8 +8187,8 @@
     "Off Hand": {
      "id": 19315,
      "name": "Therazane's Touch",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219577",
+     "enchant": "Enchant Off-Hand - Superior Intellect"
     },
     "Ranged": {
      "id": 13938,
@@ -7669,11 +8199,11 @@
    }
   },
   {
-   "id": 36,
+   "id": 63,
    "class": "mage",
    "spec": "Mage Fire",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Mage Fire - Principal",
+   "name": "Pre-BiS",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AM1MjAN46QWAOzJwAP46P7BQuQ8AhfcASzJS",
    "slots": {
     "Head": {
@@ -7775,11 +8305,11 @@
    }
   },
   {
-   "id": 37,
+   "id": 64,
    "class": "mage",
    "spec": "Mage Frost",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Mage Frost - Principal",
+   "name": "Pre-BiS",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS13SAL46P2AM1MjAN46QWAOzJwAP46P7BQuQ8AhfcAS0aE",
    "slots": {
     "Head": {
@@ -7881,12 +8411,12 @@
    }
   },
   {
-   "id": 44,
+   "id": 66,
    "class": "paladin",
-   "spec": "Paladin Protection",
-   "role": "tank",
-   "name": "Lista Prebis - Addon NG - Paladin Protection - 440 Defense",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB407H1UcBC47D48AosEADzS4BFzUA0oZAGzT8BHzT_8AqFSBIzT90oUBJ40638Aol5BKzT-8AqFSALyl1AM46P5AN46QVAO0wABP46P78AhfjBQ1NP0oiBRy0azFZAS46QT",
+   "spec": "Paladin Retribution",
+   "role": "dps",
+   "name": "Holy Shock",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB407H1UcBC1Nj8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UcBI4vJ-8AqFSBJ4vJ68AhvwBK4vJ_8AgCWAL46P2AM0ddANy99AO1MRBP46P78AhfjBQpn8AhfcAS1aD",
    "slots": {
     "Head": {
      "id": 250599,
@@ -7895,120 +8425,8 @@
      "enchant": "Arcanum of Focus"
     },
     "Neck": {
-     "id": 275736,
-     "name": "Horn of Ve'han",
-     "enchant_id": "spell:1249060",
-     "enchant": "Enchant Necklace - Deflection"
-    },
-    "Shoulders": {
-     "id": 14552,
-     "name": "Stockade Pauldrons",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 14624,
-     "name": "Deathbone Chestplate",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Waist": {
-     "id": 14620,
-     "name": "Deathbone Girdle",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 14623,
-     "name": "Deathbone Legguards",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Feet": {
-     "id": 14621,
-     "name": "Deathbone Sabatons",
-     "enchant_id": "spell:20020",
-     "enchant": "Enchant Boots - Greater Stamina"
-    },
-    "Wrist": {
-     "id": 250583,
-     "name": "Warder's Wristguards",
-     "enchant_id": "spell:1248665",
-     "enchant": "Enchant Bracer - Superior Deflection"
-    },
-    "Hands": {
-     "id": 14622,
-     "name": "Deathbone Gauntlets",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Ring 1": {
-     "id": 11669,
-     "name": "Naglering",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 272409,
-     "name": "Ring of Awareness",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 20512,
-     "name": "Sanctified Orb",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 22383,
-     "name": "Sageblade",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Off Hand": {
-     "id": 12602,
-     "name": "Draconian Deflector",
-     "enchant_id": "spell:13689",
-     "enchant": "Enchant Shield - Lesser Block"
-    },
-    "Ranged": {
-     "id": 272435,
-     "name": "Libram of Law",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "id": 31,
-   "class": "paladin",
-   "spec": "Paladin Protection",
-   "role": "tank",
-   "name": "Lista Prebis - Addon NG - Paladin Protection - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB407HzgIBC48gE8AosBAD4vJ5BF4vKQ0oZAG4vJ7BH4vKM8AqFSBI4vKP0oUBJ4vKJ8AhvwBK4vKO8AqFSAL0ddAM1MjANzJtAO46QVBP0Qf13eBQ1NP0oiBR0dZ8AhfdAS1aD",
-   "slots": {
-    "Head": {
-     "id": 250599,
-     "name": "Stalwart Helm",
-     "enchant_id": "spell:15400",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 281636,
-     "name": "Museum Keeper's Chain",
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
      "enchant_id": "spell:1249057",
      "enchant": "Enchant Necklace - Spell Power"
     },
@@ -8019,8 +8437,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 226992,
-     "name": "Soulforge Chestguards",
+     "id": 226973,
+     "name": "Soulforge Breastplate",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
@@ -8031,70 +8449,64 @@
      "enchant": null
     },
     "Legs": {
-     "id": 226988,
-     "name": "Soulforge Legguards",
+     "id": 252606,
+     "name": "Pristine Scorpid Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 226974,
+     "name": "Soulforge Warboots",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
-    "Feet": {
-     "id": 226991,
-     "name": "Soulforge Sabatons",
-     "enchant_id": "spell:20020",
-     "enchant": "Enchant Boots - Greater Stamina"
-    },
     "Wrist": {
-     "id": 226985,
-     "name": "Soulforge Wristguards",
+     "id": 226970,
+     "name": "Soulforge Bracers",
      "enchant_id": "spell:1220624",
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
-     "id": 226990,
-     "name": "Soulforge Handguards",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
+     "id": 226975,
+     "name": "Soulforge Gauntlets",
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
     },
     "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
      "id": 19325,
      "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
-    "Ring 2": {
-     "id": 22339,
-     "name": "Rune Band of Wizardry",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Trinket 1": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
+     "id": 13213,
+     "name": "Smolderweb's Eye",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 18495,
-     "name": "Redoubt Cloak",
-     "enchant_id": "spell:25086",
-     "enchant": "Enchant Cloak - Dodge"
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 22383,
-     "name": "Sageblade",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Off Hand": {
-     "id": 19321,
-     "name": "The Immovable Object",
-     "enchant_id": "spell:1219581",
-     "enchant": "Enchant Shield - Excellent Stamina"
+     "id": 647,
+     "name": "Destiny",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
     },
     "Ranged": {
      "id": 23203,
@@ -8105,11 +8517,11 @@
    }
   },
   {
-   "id": 32,
+   "id": 65,
    "class": "paladin",
    "spec": "Paladin Retribution",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Paladin Retribution - Principal",
+   "name": "Unsealed Wrath",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBCzgT8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM46P2AN1MRAO46QVBP46P78AhfjBQpn0oiAS1aD",
    "slots": {
     "Head": {
@@ -8211,118 +8623,12 @@
    }
   },
   {
-   "id": 11,
-   "class": "paladin",
-   "spec": "Paladin Shockadin",
-   "role": "dps",
-   "name": "Lista Prebis - Addon NG - Paladin Shockadin - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB407H1UcBC1Nj8AosBAD4vJ5BF1Ip0oZAG0PFBH407G1UcBI4vJ-8AqFSBJ1Io8AhvwBKy0413XAL46P2AM1OBAN46QWAOy99BP46P78AhfjBQ1Md0oiAS46QT",
-   "slots": {
-    "Head": {
-     "id": 250599,
-     "name": "Stalwart Helm",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
-    },
-    "Neck": {
-     "id": 22403,
-     "name": "Nacreous Shell Necklace",
-     "enchant_id": "spell:1249057",
-     "enchant": "Enchant Necklace - Spell Power"
-    },
-    "Shoulders": {
-     "id": 226969,
-     "name": "Soulforge Spaulders",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 22089,
-     "name": "Soulforge Breastplate",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Waist": {
-     "id": 18405,
-     "name": "Belt of the Archmage",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 250598,
-     "name": "Champion's Legplates",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
-    },
-    "Feet": {
-     "id": 226974,
-     "name": "Soulforge Warboots",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 22088,
-     "name": "Soulforge Bracers",
-     "enchant_id": "spell:1220624",
-     "enchant": "Enchant Bracer - Greater Spellpower"
-    },
-    "Hands": {
-     "id": 12632,
-     "name": "Storm Gauntlets",
-     "enchant_id": "spell:25079",
-     "enchant": "Enchant Gloves - Healing Power"
-    },
-    "Ring 1": {
-     "id": 272406,
-     "name": "Channeler's Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 22433,
-     "name": "Don Mauricio's Band of Domination",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 272438,
-     "name": "Weakness Analyzer",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 13213,
-     "name": "Smolderweb's Eye",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 22333,
-     "name": "Hammer of Divine Might",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Ranged": {
-     "id": 272435,
-     "name": "Libram of Law",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "id": 33,
+   "id": 67,
    "class": "priest",
    "spec": "Priest Shadow",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Priest Shadow - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJrBFzMY8AqFSAG0PFBHyPs1UcBIyPn8AqFSBJzBB8AhvwBKzMi8AqFSALyzhAM1AbAN46QWAOzJwAP46P7BQzJR8AhfcASzA0",
+   "name": "Pre-BiS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJrBFzMY8AqFSAG0PFhhHyPs1-S1UchhIyPn1-S8AqFShhJzBB2Hs8AhvwBKzMi8AqFSALyzfAM1AbAN46QWAOzJwAP46P7BQzJR8AhfcASzA0",
    "slots": {
     "Head": {
      "id": 22267,
@@ -8356,19 +8662,19 @@
     },
     "Legs": {
      "id": 10252,
-     "name": "Master's Leggings",
+     "name": "Master's Leggings of Shadow Wrath",
      "enchant_id": "spell:22844",
      "enchant": "Arcanum of Focus"
     },
     "Feet": {
      "id": 10247,
-     "name": "Master's Boots",
+     "name": "Master's Boots of Shadow Wrath",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Wrist": {
      "id": 13409,
-     "name": "Tearfall Bracers",
+     "name": "Tearfall Bracers of Shadow Wrath",
      "enchant_id": "spell:1220624",
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
@@ -8379,8 +8685,8 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 12545,
-     "name": "Eye of Orgrimmar",
+     "id": 12543,
+     "name": "Songstone of Ironforge",
      "enchant_id": null,
      "enchant": null
     },
@@ -8423,15 +8729,127 @@
    }
   },
   {
-   "id": 15,
+   "id": 68,
    "class": "rogue",
    "spec": "Rogue Assassination",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Rogue Assassination - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB1HVzgKBCzgT8AosDAD4vHqBFzaw0oZAG46PrBHzaxzgKBI4vHv0oXBJ1HU8Aok3BK07-13YAL46P4AMy8KAN1MRAO0RJBPy_88AhfjBQy0O0oiBR0O40oiAS0aD",
+   "name": "Mutilate",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDADzayBFzaw0oZAG46PrBH4vHrzgKBI4vHv8A8MUBJ4vHu8Ag6TBK07-0oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz",
    "slots": {
     "Head": {
-     "id": 22005,
+     "id": 226829,
+     "name": "Darkmantle Cap",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 15058,
+     "name": "Stormshroud Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 15056,
+     "name": "Stormshroud Armor",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272395,
+     "name": "Assassin's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226827,
+     "name": "Darkmantle Pants",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 226831,
+     "name": "Darkmantle Footpads",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226830,
+     "name": "Darkmantle Bracers",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 21278,
+     "name": "Stormshroud Gloves",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11815,
+     "name": "Hand of Justice",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272414,
+     "name": "Howler's Furs",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 12590,
+     "name": "Felstriker",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 18392,
+     "name": "Distracting Dagger",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 18323,
+     "name": "Satyr's Bow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 70,
+   "class": "rogue",
+   "spec": "Rogue Combat",
+   "role": "dps",
+   "name": "Backstab",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz",
+   "slots": {
+    "Head": {
+     "id": 226829,
      "name": "Darkmantle Cap",
      "enchant_id": "spell:15402",
      "enchant": "Lesser Arcane Amalgamation"
@@ -8449,8 +8867,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 15056,
-     "name": "Stormshroud Armor",
+     "id": 252483,
+     "name": "Dawn Armor",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
@@ -8461,56 +8879,56 @@
      "enchant": null
     },
     "Legs": {
-     "id": 15057,
-     "name": "Stormshroud Pants",
+     "id": 15062,
+     "name": "Devilsaur Leggings",
      "enchant_id": "spell:15402",
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
      "id": 226831,
      "name": "Darkmantle Footpads",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 22004,
+     "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": "spell:1248599",
-     "enchant": "Enchant Bracer - Superior Agility"
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
     },
     "Hands": {
-     "id": 21278,
-     "name": "Stormshroud Gloves",
-     "enchant_id": "spell:25080",
-     "enchant": "Enchant Gloves - Superior Agility"
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
      "id": 272408,
      "name": "Cutthroat's Signet",
      "enchant_id": null,
      "enchant": null
     },
-    "Ring 2": {
-     "id": 13098,
-     "name": "Painweaver Band",
+    "Trinket 1": {
+     "id": 11815,
+     "name": "Hand of Justice",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 1": {
+    "Trinket 2": {
      "id": 22321,
      "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 18537,
-     "name": "Counterattack Lodestone",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Back": {
-     "id": 13340,
-     "name": "Cape of the Black Baron",
+     "id": 272414,
+     "name": "Howler's Furs",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
@@ -8527,23 +8945,23 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 19107,
-     "name": "Bloodseeker",
+     "id": 18323,
+     "name": "Satyr's Bow",
      "enchant_id": null,
      "enchant": null
     }
    }
   },
   {
-   "id": 16,
+   "id": 69,
    "class": "rogue",
    "spec": "Rogue Combat",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Rogue Combat - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB1HVzgKBCzgT8AosDADzayBF1HZ0oZAG46PrBHzaxzgKBI4vHv0oXBJ1HU8Aok3BK07-13YAL46P4AMy8KAN1MRAO0RJBPy_88AhfjBQyY_0oiBR0O40oiAS0aD",
+   "name": "Slow Main Hand",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
    "slots": {
     "Head": {
-     "id": 22005,
+     "id": 226829,
      "name": "Darkmantle Cap",
      "enchant_id": "spell:15402",
      "enchant": "Lesser Arcane Amalgamation"
@@ -8555,14 +8973,14 @@
      "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
-     "id": 15058,
-     "name": "Stormshroud Shoulders",
+     "id": 226826,
+     "name": "Darkmantle Spaulders",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 22009,
-     "name": "Darkmantle Tunic",
+     "id": 252483,
+     "name": "Dawn Armor",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
@@ -8573,89 +8991,89 @@
      "enchant": null
     },
     "Legs": {
-     "id": 15057,
-     "name": "Stormshroud Pants",
+     "id": 15062,
+     "name": "Devilsaur Leggings",
      "enchant_id": "spell:15402",
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
      "id": 226831,
      "name": "Darkmantle Footpads",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 22004,
+     "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": "spell:1248599",
-     "enchant": "Enchant Bracer - Superior Agility"
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
     },
     "Hands": {
-     "id": 21278,
-     "name": "Stormshroud Gloves",
-     "enchant_id": "spell:25080",
-     "enchant": "Enchant Gloves - Superior Agility"
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
      "id": 272408,
      "name": "Cutthroat's Signet",
      "enchant_id": null,
      "enchant": null
     },
-    "Ring 2": {
-     "id": 13098,
-     "name": "Painweaver Band",
+    "Trinket 1": {
+     "id": 11815,
+     "name": "Hand of Justice",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 1": {
+    "Trinket 2": {
      "id": 22321,
      "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 18537,
-     "name": "Counterattack Lodestone",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Back": {
-     "id": 13340,
-     "name": "Cape of the Black Baron",
+     "id": 272414,
+     "name": "Howler's Furs",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 10847,
-     "name": "Dragon's Call",
+     "id": 22384,
+     "name": "Persuader",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 18392,
-     "name": "Distracting Dagger",
+     "id": 871,
+     "name": "Flurry Axe",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 19107,
-     "name": "Bloodseeker",
+     "id": 18323,
+     "name": "Satyr's Bow",
      "enchant_id": null,
      "enchant": null
     }
    }
   },
   {
-   "id": 17,
+   "id": 71,
    "class": "rogue",
    "spec": "Rogue Subtlety",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Rogue Subtlety - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB1HVzgKBCzgT8AosDADzayBF1HZ0oZAG46PrBHzaxzgKBI4vHv0oXBJ1HU8Aok3BK07-13YAL46P4AMy8KAN0RJAO48HhBPy_88AhfjBQy0O0oiBR0O40oiAS0aD",
+   "name": "Hemo",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
    "slots": {
     "Head": {
-     "id": 22005,
+     "id": 226829,
      "name": "Darkmantle Cap",
      "enchant_id": "spell:15402",
      "enchant": "Lesser Arcane Amalgamation"
@@ -8667,14 +9085,14 @@
      "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
-     "id": 15058,
-     "name": "Stormshroud Shoulders",
+     "id": 226826,
+     "name": "Darkmantle Spaulders",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 22009,
-     "name": "Darkmantle Tunic",
+     "id": 252483,
+     "name": "Dawn Armor",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
@@ -8685,85 +9103,191 @@
      "enchant": null
     },
     "Legs": {
-     "id": 15057,
-     "name": "Stormshroud Pants",
+     "id": 15062,
+     "name": "Devilsaur Leggings",
      "enchant_id": "spell:15402",
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
      "id": 226831,
      "name": "Darkmantle Footpads",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 22004,
+     "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": "spell:1248599",
-     "enchant": "Enchant Bracer - Superior Agility"
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
     },
     "Hands": {
-     "id": 21278,
-     "name": "Stormshroud Gloves",
-     "enchant_id": "spell:25080",
-     "enchant": "Enchant Gloves - Superior Agility"
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
      "id": 272408,
      "name": "Cutthroat's Signet",
      "enchant_id": null,
      "enchant": null
     },
-    "Ring 2": {
-     "id": 13098,
-     "name": "Painweaver Band",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Trinket 1": {
-     "id": 18537,
-     "name": "Counterattack Lodestone",
+     "id": 11815,
+     "name": "Hand of Justice",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 280065,
-     "name": "Behemoth Bones",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 13340,
-     "name": "Cape of the Black Baron",
+     "id": 272414,
+     "name": "Howler's Furs",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 12590,
-     "name": "Felstriker",
+     "id": 22384,
+     "name": "Persuader",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 18392,
-     "name": "Distracting Dagger",
+     "id": 871,
+     "name": "Flurry Axe",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 19107,
-     "name": "Bloodseeker",
+     "id": 18323,
+     "name": "Satyr's Bow",
      "enchant_id": null,
      "enchant": null
     }
    }
   },
   {
-   "id": 34,
+   "id": 73,
    "class": "shaman",
    "spec": "Shaman Elemental",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Shaman Elemental - Principal",
+   "name": "Budget",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBADza7BFza68AqFSAGyluBH41Ym1UcBI1LA8AqFShhJyP519c8AhvwBK0qF8AollAL46P2AM1MjAN46QWAO0QHBP46P713cBQzJR8AhfcAS1Z_A",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 15067,
+     "name": "Ironfeather Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 15066,
+     "name": "Ironfeather Breastplate",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 11662,
+     "name": "Ban'thok Sash",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 22240,
+     "name": "Greaves of Withering Despair",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 10265,
+     "name": "Masterwork Bracers of Magic",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 20133,
+     "name": "Skyfury Gauntlets",
+     "enchant_id": "spell:1248645",
+     "enchant": "Enchant Gloves - Natural Power"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 18471,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:25084",
+     "enchant": "Enchant Cloak - Subtlety"
+    },
+    "Main Hand": {
+     "id": 13937,
+     "name": "Headmaster's Charge",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
+    },
+    "Ranged": {
+     "id": 23199,
+     "name": "Totem of the Storm",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 72,
+   "class": "shaman",
+   "spec": "Shaman Elemental",
+   "role": "dps",
+   "name": "Pre-BiS",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AollAL46P2AM1MjAN46QWAO0QHBP46P713cBQzJR8AhfcAS1Z_A",
    "slots": {
     "Head": {
@@ -8865,64 +9389,64 @@
    }
   },
   {
-   "id": 20,
+   "id": 74,
    "class": "shaman",
    "spec": "Shaman Enhancement",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Shaman Enhancement - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB41adzgFBCzgT8AorbAD0ZKBF41Yk0oZAG0PFBHza2zgFBIzT40oXBJ47640oKBKza38AolgAL46P2AM46P4AN0RJAO46QVBP46P78AhfjBQy_F0oiAS1Nb",
+   "name": "Pre-BiS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB41ad1UYBC1Nj8AorbAD4vKrBF4vKw0oZAG4vKqBH41Ym1UYBI4vKv8A8MUBJ4vKp8AhvwBK4vKe8AolgAL46P2AM0ddAN1MRAOzJtBP46P78AhfjBQyDJ0oiAS46QQ",
    "slots": {
     "Head": {
      "id": 252605,
      "name": "Black Dragonscale Helm",
-     "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcane Amalgamation"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
-     "id": 15411,
-     "name": "Mark of Fordring",
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
      "enchant_id": "spell:1249019",
      "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
-     "id": 19050,
-     "name": "Mantle of the Timbermaw",
+     "id": 227019,
+     "name": "Spaulders of The Five Thunders",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 252484,
-     "name": "Timbermaw Tunic",
+     "id": 227024,
+     "name": "Chain of The Five Thunders",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
-     "id": 18405,
-     "name": "Belt of the Archmage",
+     "id": 227018,
+     "name": "Girdle of The Five Thunders",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 15062,
-     "name": "Devilsaur Leggings",
-     "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcane Amalgamation"
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
-     "id": 14616,
-     "name": "Bloodmail Boots",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
+     "id": 227023,
+     "name": "Treads of The Five Thunders",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 279256,
-     "name": "Tranquil Wristguards",
-     "enchant_id": "spell:20010",
-     "enchant": "Enchant Bracer - Superior Strength"
+     "id": 227017,
+     "name": "Bands of The Five Thunders",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
-     "id": 15063,
-     "name": "Devilsaur Gauntlets",
+     "id": 227006,
+     "name": "Gauntlets of The Five Thunders",
      "enchant_id": "spell:1248640",
      "enchant": "Enchant Gloves - Superior Strength"
     },
@@ -8933,20 +9457,20 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 272408,
-     "name": "Cutthroat's Signet",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 1": {
-     "id": 18537,
-     "name": "Counterattack Lodestone",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
+     "id": 13965,
+     "name": "Blackhand's Breadth",
      "enchant_id": null,
      "enchant": null
     },
@@ -8957,25 +9481,137 @@
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 13285,
-     "name": "The Blackrock Slicer",
+     "id": 9449,
+     "name": "Manual Crowd Pummeler",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 22395,
-     "name": "Totem of Rage",
+     "id": 272432,
+     "name": "Totem of the Maelstrom",
      "enchant_id": null,
      "enchant": null
     }
    }
   },
   {
-   "id": 38,
+   "id": 75,
    "class": "warlock",
    "spec": "Warlock Affliction",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Warlock Affliction - Principal",
+   "name": "SM/Ruin",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBH1Mm1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjAN46QWAOzJwBP46P713cBQ1NP8AooFAR0dTASzA0",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 18681,
+     "name": "Burial Shawl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14153,
+     "name": "Robe of the Void",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 18405,
+     "name": "Belt of the Archmage",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 22342,
+     "name": "Leggings of Torment",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 11822,
+     "name": "Omnicast Boots",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 18497,
+     "name": "Sublime Wristguards",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 14146,
+     "name": "Gloves of Spell Mastery",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:25084",
+     "enchant": "Enchant Cloak - Subtlety"
+    },
+    "Main Hand": {
+     "id": 22383,
+     "name": "Sageblade",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 19315,
+     "name": "Therazane's Touch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 13396,
+     "name": "Skul's Ghastly Touch",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 76,
+   "class": "warlock",
+   "spec": "Warlock Affliction",
+   "role": "dps",
+   "name": "Wrack",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC0Tj8AosBAD0TZBFzMp8AqFSAG0PFBH1Mm1UcBIyoO8AqFSBJ0Qh8AhvwBK0PH8AqFSAL1OBAMyzhAN0QDAO46QWBP46P713cBQzJR8AhfcASzA0",
    "slots": {
     "Head": {
@@ -9077,11 +9713,11 @@
    }
   },
   {
-   "id": 39,
+   "id": 77,
    "class": "warlock",
    "spec": "Warlock Demonology",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Warlock Demonology - Principal",
+   "name": "Fire Brand",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBHy9S1UcBIyoO8AqFSBJ0Qh8AhvwBK4vI_8AqFSAL46P2AM1MjAN0QDAOzJwBP46P713cBQzJR8AhfcASzJS",
    "slots": {
     "Head": {
@@ -9183,11 +9819,123 @@
    }
   },
   {
-   "id": 40,
+   "id": 78,
+   "class": "warlock",
+   "spec": "Warlock Demonology",
+   "role": "dps",
+   "name": "Shadow Brand",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBH4vI-1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjAN46QWAOzJwBP46P713cBQ1NP8AooFAR0dTASzJS",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 18681,
+     "name": "Burial Shawl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14153,
+     "name": "Robe of the Void",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 18405,
+     "name": "Belt of the Archmage",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226910,
+     "name": "Deathmist Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 11822,
+     "name": "Omnicast Boots",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 18497,
+     "name": "Sublime Wristguards",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 14146,
+     "name": "Gloves of Spell Mastery",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:25084",
+     "enchant": "Enchant Cloak - Subtlety"
+    },
+    "Main Hand": {
+     "id": 22383,
+     "name": "Sageblade",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 19315,
+     "name": "Therazane's Touch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 79,
    "class": "warlock",
    "spec": "Warlock Destruction",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Warlock Destruction - Principal",
+   "name": "Destro",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBHy9S1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjANzJwAO46QWBP46P713cBQzJR8AhfcASzJS",
    "slots": {
     "Head": {
@@ -9289,118 +10037,12 @@
    }
   },
   {
-   "id": 6,
+   "id": 80,
    "class": "warrior",
    "spec": "Warrior Arms",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Warrior Arms - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBBy1AzgFBCzgT8AorbAD46LKBF41Yk0oZAG4vXGBH1NRzgFBI4vIJ0oXBJ4vIP0oKBK4vIN8AolgAL46P4AM0ERAN1MRAOyoHBP46P-8AhfjBQy3W0oiAS0aD",
-   "slots": {
-    "Head": {
-     "id": 12640,
-     "name": "Lionheart Helm",
-     "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 15411,
-     "name": "Mark of Fordring",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
-    },
-    "Shoulders": {
-     "id": 272106,
-     "name": "Darkspear Epaulets",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 252484,
-     "name": "Timbermaw Tunic",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Waist": {
-     "id": 227814,
-     "name": "Radiant Girdle of the Dawn",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 22385,
-     "name": "Titanic Leggings",
-     "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Feet": {
-     "id": 226857,
-     "name": "Battleboots of Heroism",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
-    },
-    "Wrist": {
-     "id": 226863,
-     "name": "Bracers of Heroism",
-     "enchant_id": "spell:20010",
-     "enchant": "Enchant Bracer - Superior Strength"
-    },
-    "Hands": {
-     "id": 226861,
-     "name": "Gauntlets of Heroism",
-     "enchant_id": "spell:1248640",
-     "enchant": "Enchant Gloves - Superior Strength"
-    },
-    "Ring 1": {
-     "id": 272408,
-     "name": "Cutthroat's Signet",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 17713,
-     "name": "Blackstone Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 22321,
-     "name": "Heart of Wyrmthalak",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 11815,
-     "name": "Hand of Justice",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272414,
-     "name": "Howler's Furs",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 12790,
-     "name": "Arcanite Champion",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Ranged": {
-     "id": 19107,
-     "name": "Bloodseeker",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "id": 48,
-   "class": "warrior",
-   "spec": "Warrior Fury",
-   "role": "dps",
-   "name": "Fury WoW Sims",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1A1UYBCzgT8AorbAD1LBBF41Yk0oZAG46PzBHza21UYBI490Z0oXBJy5o0oKBKza30oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0aD",
+   "name": "Pre-BiS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBBy1A1UYBCzgT8AorbAD1LBBF41Yk0oZAG46PzBHza21UYBI4vIJ0oXBJzA40oKBKza30oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQpn0oiAS0aD",
    "slots": {
     "Head": {
      "id": 12640,
@@ -9420,29 +10062,11 @@
      "enchant_id": null,
      "enchant": null
     },
-    "Back": {
-     "id": 272414,
-     "name": "Howler's Furs",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
     "Chest": {
      "id": 252484,
      "name": "Timbermaw Tunic",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Wrist": {
-     "id": 12936,
-     "name": "Battleborn Armbraces",
-     "enchant_id": "spell:20010",
-     "enchant": "Enchant Bracer - Superior Strength"
-    },
-    "Hands": {
-     "id": 15063,
-     "name": "Devilsaur Gauntlets",
-     "enchant_id": "spell:20013",
-     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Waist": {
      "id": 272403,
@@ -9457,10 +10081,22 @@
      "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
-     "id": 287033,
-     "name": "Furbolg Berserker's Boots",
+     "id": 226857,
+     "name": "Battleboots of Heroism",
      "enchant_id": "spell:20023",
      "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 13400,
+     "name": "Vambraces of the Sadist",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Ring 1": {
      "id": 272408,
@@ -9486,6 +10122,118 @@
      "enchant_id": null,
      "enchant": null
     },
+    "Back": {
+     "id": 272414,
+     "name": "Howler's Furs",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 647,
+     "name": "Destiny",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 81,
+   "class": "warrior",
+   "spec": "Warrior Fury",
+   "role": "dps",
+   "name": "Pre-BiS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1A1UYBCzgT8AorbAD1LBBF41Yk0oZAG46PzBHza21UYBI490Z0oXBJy5o0oKBKza30oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0aD",
+   "slots": {
+    "Head": {
+     "id": 12640,
+     "name": "Lionheart Helm",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 22241,
+     "name": "Dark Warder's Pauldrons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252484,
+     "name": "Timbermaw Tunic",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 287033,
+     "name": "Furbolg Berserker's Boots",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 12936,
+     "name": "Battleborn Armbraces",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272414,
+     "name": "Howler's Furs",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
     "Main Hand": {
      "id": 22384,
      "name": "Persuader",
@@ -9507,28 +10255,28 @@
    }
   },
   {
-   "id": 7,
+   "id": 82,
    "class": "warrior",
    "spec": "Warrior Fury",
    "role": "dps",
-   "name": "Lista Prebis - Addon NG - Warrior Fury - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBCzgT8AorbAD46LKBF41Yk0oZAGzJnBH1NRzgFBI4vIJ0oXBJy5o0oKBK0UC8AolgAL46P4AM43RbAN0RJAO1MRBPy_88AhfjBQymE0oiBRyY_0oiASy1L",
+   "name": "Pre-BiS 2H",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBBy1A1UYBCzgT8AosDAD1LBBF41Yk0oZAG46PzBHza21UYBI4vIJ0oXBJzA40oKBKza30oNAL46P4AM0ddAN1MRAOyoHBP46P-8AhfjBQpn0oiAS0aD",
    "slots": {
     "Head": {
      "id": 12640,
      "name": "Lionheart Helm",
-     "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcane Amalgamation"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 15411,
      "name": "Mark of Fordring",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
-     "id": 272106,
-     "name": "Darkspear Epaulets",
+     "id": 22241,
+     "name": "Dark Warder's Pauldrons",
      "enchant_id": null,
      "enchant": null
     },
@@ -9539,16 +10287,16 @@
      "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
-     "id": 13959,
-     "name": "Omokk's Girth Restrainer",
+     "id": 272403,
+     "name": "Valiant's Waistguard",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 22385,
-     "name": "Titanic Leggings",
-     "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcane Amalgamation"
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
      "id": 226857,
@@ -9557,16 +10305,16 @@
      "enchant": "Enchant Boots - Greater Agility"
     },
     "Wrist": {
-     "id": 12936,
-     "name": "Battleborn Armbraces",
+     "id": 13400,
+     "name": "Vambraces of the Sadist",
      "enchant_id": "spell:20010",
      "enchant": "Enchant Bracer - Superior Strength"
     },
     "Hands": {
-     "id": 18722,
-     "name": "Death Grips",
-     "enchant_id": "spell:1248640",
-     "enchant": "Enchant Gloves - Superior Strength"
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Ring 1": {
      "id": 272408,
@@ -9575,156 +10323,38 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 260219,
-     "name": "Engraved Band",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 1": {
-     "id": 18537,
-     "name": "Counterattack Lodestone",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
      "id": 22321,
      "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
+    "Trinket 2": {
+     "id": 11815,
+     "name": "Hand of Justice",
+     "enchant_id": null,
+     "enchant": null
+    },
     "Back": {
-     "id": 13340,
-     "name": "Cape of the Black Baron",
+     "id": 272414,
+     "name": "Howler's Furs",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 11684,
-     "name": "Ironfoe",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Off Hand": {
-     "id": 10847,
-     "name": "Dragon's Call",
+     "id": 647,
+     "name": "Destiny",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 12651,
-     "name": "Blackcrow",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "id": 45,
-   "class": "warrior",
-   "spec": "Warrior Protection",
-   "role": "tank",
-   "name": "Lista Prebis - Addon NG - Warrior Protection - Principal",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB4vIVzgIBC47D48AorbAD46LMBF4vIY0ZRAG4vISBH4vIU0ZRBI4vIX8A8MUBJ4vIR8Aol5BK46K_0ZRAL46P5AM1MbAN0FOAO46QVBP46P_13eBQy0O0oiBRy0a8AhfdASz5E",
-   "slots": {
-    "Head": {
-     "id": 226869,
-     "name": "Faceguard of Heroism",
-     "enchant_id": "spell:15400",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 275736,
-     "name": "Horn of Ve'han",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
-    },
-    "Shoulders": {
-     "id": 272108,
-     "name": "Darkspear Spaulders",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 226872,
-     "name": "Chestguard of Heroism",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Waist": {
-     "id": 226866,
-     "name": "Waistguard of Heroism",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 226868,
-     "name": "Legguards of Heroism",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Feet": {
-     "id": 226871,
-     "name": "Sabatons of Heroism",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
-    },
-    "Wrist": {
-     "id": 226865,
-     "name": "Wristguards of Heroism",
-     "enchant_id": "spell:1248665",
-     "enchant": "Enchant Bracer - Superior Deflection"
-    },
-    "Hands": {
-     "id": 272095,
-     "name": "Raider Gauntlets",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
-    },
-    "Ring 1": {
-     "id": 272409,
-     "name": "Ring of Awareness",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 22331,
-     "name": "Band of the Steadfast Hero",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 17774,
-     "name": "Mark of the Chosen",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272415,
-     "name": "Stalwart Cloak",
-     "enchant_id": "spell:25086",
-     "enchant": "Enchant Cloak - Dodge"
-    },
-    "Main Hand": {
-     "id": 12590,
-     "name": "Felstriker",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Off Hand": {
-     "id": 12602,
-     "name": "Draconian Deflector",
-     "enchant_id": "spell:1219581",
-     "enchant": "Enchant Shield - Excellent Stamina"
-    },
-    "Ranged": {
-     "id": 16996,
-     "name": "Gorewood Bow",
+     "id": 19107,
+     "name": "Bloodseeker",
      "enchant_id": null,
      "enchant": null
     }
