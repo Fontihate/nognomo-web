@@ -126,6 +126,7 @@ const pct=(v,good)=>{const t=el('td','v',(Math.abs(v)<.05?'':v>0?'+':'−')+Math
 const from=c=>{const all=g=>c.every(([n,x])=>!x||has(g,n,x)),l=lists.filter(all).map(named);return l.length?'Lista: '+l.join(', '):'Lo lleva: '+[...new Set(mates.filter(all).map(x=>x.character))].join(', ')};
 const row=r=>{const c=Object.entries(r.change);return el('tr','',el('td','muted',c.map(([n])=>n).join(' + ')),
 el('td','',...c.map(([n,x])=>el('div','',item(s.slots[n]),' → ',item(x),...(x&&owned.has(x.name)?[' ',el('small','muted','(ya la tiene)')]:[]))),el('small','muted',from(c)),
+...(r.enchant?[el('div','',el('small','muted',`Incluye el cambio de encantamiento del arma: ${r.enchant[0]||'ninguno'} → ${r.enchant[1]||'ninguno'}`))]:[]),
 ...Object.entries(r.skipped||{}).map(([n,text])=>el('div','',el('small','muted',`Sin contar el efecto de ${n}${text?': '+text:''}`)))),
 ...(dps?[pct(r.dps,true)]:[pct(r.tps,r.tps>0),pct(r.dtps,r.dtps<0)]))};
 const part=(title,L)=>{const th=el('th','',title);th.colSpan=4;return L.length?[...(title?[el('tr','grp',th)]:[]),...L.map(row)]:[]};
