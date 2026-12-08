@@ -13,6 +13,8 @@
 .cal .dc{background:var(--bg2);border:1px solid var(--line);border-radius:6px;min-height:96px;padding:6px;display:flex;flex-direction:column;gap:3px}.cal .dc.out{opacity:.35}.cal .dc.today{border-color:var(--gold)}
 .cal .dn{font-size:12px;color:var(--dim);font-weight:600}.cal .dc.today .dn{color:var(--gold)}
 .cal .ce{font:inherit;font-size:12px;text-align:left;cursor:pointer;border:0;width:100%;line-height:1.25;border-left:3px solid var(--k);background:#0d1119;padding:3px 5px;border-radius:3px;color:var(--ink)}.cal .ce b{color:var(--k);font-weight:600}
+.est{display:inline-block;font-size:11px;font-weight:700;line-height:1.5;border-radius:3px;padding:0 6px;white-space:nowrap}.est.open{background:var(--ok);color:#000}.est.shut{background:#3a4152;color:#e6e8ec}
+.cal .ce .est{display:table;margin-top:3px}.cal .ce.open{background:color-mix(in srgb,var(--ok) 24%,#0d1119)}.cal .ce.shut{background:#1d2230}
 .calh{margin-top:24px}.ev{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}.ev .ed{color:var(--gold);font-weight:600;min-width:150px}.ev .evn{font-weight:600;color:var(--ink);font-size:15px}.ev{cursor:pointer}.ev:hover .evn{color:var(--gold)}.cnt{color:#1eff00;font-size:13px;margin-left:6px}.cal .ce small{color:var(--dim)}
 .evd{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin-top:16px}.evd h3{margin:0 0 4px}.evd h3 i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:4px}.evd h4{margin:14px 0 8px;color:var(--gold)}.evx{position:absolute;top:10px;right:10px}
 .rost{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 12px;font-size:14px}.ev .eo{color:var(--dim);font-size:14px}
@@ -20,7 +22,7 @@
 @media(max-width:700px){.cal,.calbar>:not(.calleg){display:none}.calleg{margin-left:0}}
 .jump{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px}.jump a{color:var(--ink);background:var(--bg3);border-radius:6px;padding:8px 12px;font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
 #v-healers-pesos h2{margin-top:28px;scroll-margin-top:110px}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:1000px){.two{grid-template-columns:1fr}}
-#wT input.wi{width:64px;padding:8px 4px;text-align:center;-moz-appearance:textfield}#wT input.wi::-webkit-inner-spin-button,#wT input.wi::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}#wT td.c{padding:6px 4px;text-align:center;background:color-mix(in srgb,var(--c) 22%,var(--bg2))}#wT .wc{background:var(--c);color:var(--f);text-align:center;font-size:15px;font-weight:700}#wT .wh{background:color-mix(in srgb,var(--c) 40%,var(--bg2));color:#fff;text-align:center}#wT .wc,#wT .wh:nth-child(3n+1),#wT td.c:nth-child(3n+2){border-left:3px solid var(--bg)}.ep{color:var(--gold)}.en small{font-size:inherit;white-space:nowrap}
+#wT input.wi{width:64px;padding:8px 4px;text-align:center;-moz-appearance:textfield}#wT input.wi::-webkit-inner-spin-button,#wT input.wi::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}#wT td.c{padding:6px 4px;text-align:center;background:color-mix(in srgb,var(--c) 22%,var(--bg2))}#wT .wc{background:var(--c);color:var(--f);text-align:center;font-size:15px;font-weight:700}#wT .wh{background:color-mix(in srgb,var(--c) 40%,var(--bg2));color:#fff;text-align:center}#wT .wc,#wT .wh:nth-child(3n+2),#wT td.c:nth-child(3n+2){border-left:3px solid var(--bg)}.ep{color:var(--gold)}.en small{font-size:inherit;white-space:nowrap}
 .prep{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0 8px}.pc{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:14px 18px}.pc h3{margin:0 0 6px;color:var(--gold)}.pc p{margin:6px 0;font-size:15px}.pc.warn{border-color:#a8551a}.pc.warn h3{color:#ff8000}
 .cic{width:36px;height:36px;flex:none;border:1px solid #444;border-radius:4px;background:url(consicons.webp) no-repeat;background-size:calc(var(--n)*36px) 36px}
 .hinfo{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}.hinfo label{display:flex;gap:8px;align-items:center;font-weight:600}.hinfo input{width:90px}.hinfo .tm{font-size:13px;color:var(--dim);flex-basis:100%}.hinfo .tm b{color:#1eff00;font-weight:600}
@@ -63,10 +65,9 @@
 <div class="pc"><h3>Warcraft Logs</h3><p>Con su API, el bot lee el equipo de los logs públicos. En pruebas.</p><p><a href="https://forever.warcraftlogs.com/" target="_blank" rel="noopener">Warcraft Logs →</a></p></div></div></div></section>
 
 <section class="view" id="v-calendario"><h1>Calendario</h1><p class="lead">Raids, speed runs y eventos de la guild. Hora de España.</p>
-<div class="calbar"><button class="cbtn" id="calPrev" aria-label="Mes anterior">‹</button><h2 id="calT"></h2><button class="cbtn" id="calNext" aria-label="Mes siguiente">›</button><button class="cbtn" id="calHoy">Hoy</button><span class="calleg"><i class="k-raid10"></i>Raid 10 <i class="k-raid20"></i>Raid 20 <i class="k-raid40"></i>Raid 40 <i class="k-raid"></i>Raid sin tamaño <i class="k-speed"></i>Speed run <i class="k-dung"></i>Mazmorra <i class="k-reunion"></i>Reunión <i class="k-otro"></i>Otro</span></div>
+<div class="calbar"><button class="cbtn" id="calPrev" aria-label="Mes anterior">‹</button><h2 id="calT"></h2><button class="cbtn" id="calNext" aria-label="Mes siguiente">›</button><button class="cbtn" id="calHoy">Hoy</button><span class="calleg"><i class="k-raid10"></i>Raid 10 <i class="k-raid20"></i>Raid 20 <i class="k-raid40"></i>Raid 40 <i class="k-raid"></i>Raid sin tamaño <i class="k-speed"></i>Speed run <i class="k-dung"></i>Mazmorra <i class="k-reunion"></i>Reunión <i class="k-otro"></i>Otro <span class="est open">Abierto</span> te puedes apuntar <span class="est shut">🔒</span> roster hecho o cerrado</span></div>
 <div class="cal" id="cal"></div><div id="calDet"></div><h2 class="calh">Próximos eventos</h2><div id="calList"></div></section>
 <section class="view" id="v-healers-consumibles"><h1>Consumibles · Healers</h1><p class="lead">Lo que cada healer tiene que llevar preparado antes de entrar. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.</p>
-<div class="prep"><div class="pc"><h3>¿Qué spells usar?</h3><p>Calculadora de HPS y HPM actualizada.</p><p><a href="https://foreverchanges.pro/es/downrank-calculator?class=druid&amp;level=60&amp;healing=545&amp;more=10&amp;faster=0.5&amp;spell=wild-growth" target="_blank" rel="noopener">Abrir la calculadora de downrank →</a></p></div></div>
 <div id="consL"></div></section>
 <section class="view" id="v-healers-hechizos"><h1>Hechizos y downrank · Healers</h1><p class="lead">Qué rango de cada cura da más por maná y cuál cura más por segundo, con la clase, el healing y los talentos que elijas. Datos de hechizos del cliente de Forever (build 1.60.1) vía <a href="https://foreverchanges.pro/es/downrank-calculator" target="_blank" rel="noopener">ForeverChanges</a>, incluida la penalización de Forever a los rangos bajos.</p>
 <div class="bar" id="hbar"></div><div class="hinfo" id="hinfo"></div><div class="hsp" id="hsp"></div><div id="hres"></div><div class="scroll"><table class="t ht" id="hT"></table></div>
@@ -92,7 +93,7 @@
 <tr><th>Crit</th><td>Improved Regrowth +50% (Regrowth)</td><td>Tidal Mastery +5% · Water Shield 2% maná máx.</td><td>Holy Power +50% bonus · Illumination 50% coste · Boundless Light +30% (HS)</td><td>Holy Specialization +5% · Divine Aegis 15% (Disc)</td></tr>
 <tr><th>Curación</th><td>Gift of Nature +10% · Genesis +10% periódica · Imp. Rejuv +15%</td><td>Purification +10% · Healing Way +25% (HW)</td><td>Healing Light +12%</td><td>Spiritual Healing +10% · Imp. Renew +15%</td></tr>
 <tr><th>Coste</th><td>Tranquil Spirit −10% (HT, Tranq)</td><td>Tidal Focus −5%</td><td>Benediction −10% (instant)</td><td>Improved Healing −15% · Litany of Light 10%</td></tr></tbody></table></div>
-<h2 id="sForm">Fórmulas</h2><p class="muted">Nivel 60. T = minutos de combate. X = 2000 + Healing (valor genérico de cura). M = maná inicial + regen/min × T.</p><div class="scroll"><table class="t"><tbody>
+<h2 id="sForm">Fórmulas</h2><p class="muted">Nivel 60. T = minutos de combate. X = 2000 + Healing (valor genérico de cura) · Paladin 718 + Healing (Flash of Light: 308 de cura base / 0,429 de coeficiente). M = maná inicial + regen/min × T.</p><div class="scroll"><table class="t"><tbody>
 <tr><th>Spirit → MP5</th><td>31,25 + 0,625 × Spirit (12,5 + Spirit/4 cada 2 s, todas las clases · confirmado: 347 Spirit = 248)</td></tr>
 <tr><th>Spirit casteando</th><td>× 50% Druid, Shaman, Priest · × 30% Paladin</td></tr>
 <tr><th>Maná</th><td>base + 20 + (Int − 20) × 15</td></tr><tr><th>Vida</th><td>base + 20 + (Stamina − 20) × 15</td></tr>
@@ -110,7 +111,7 @@
 <script>{
 const CL={druid:['Druid','#FF7C0A','#000',1024,'d','Leather Armor'],shaman:['Shaman','#0070DD','#fff',64,'s','Mail Armor'],paladin:['Paladin','#F48CBA','#000',2,'p','Plate Armor'],priest:['Priest','#FFFFFF','#000',16,'r','Cloth Armor']};
 const SC={m2:'2 min',m5:'5 min',sp:'Speed Run'},ST=['Healing','Int','Spirit','MP5','Crit 1%','Stamina','Haste 1%'];
-const WD={druid:{m2:[1,6.2,4.0,8.6,12.8,2,6.0],m5:[1,4.0,5.8,13.6,12.8,2,3.8],sp:[1,1.5,8.0,14.0,12.8,2,6.2]},shaman:{m2:[1,6.1,2.7,8.5,12.7,2,9.9],m5:[1,4.1,4.3,13.8,12.7,2,6.1],sp:[1,1.7,6.7,15.3,12.7,2,9.1]},paladin:{m2:[1,9.0,2.3,12.1,33.1,2,12.4],m5:[1,6.9,4.2,22.5,33.1,2,6.7],sp:[1,3.0,9.3,25.6,33.1,2,9.8]},priest:{m2:[1,5.8,2.8,8.0,13.0,2,7.0],m5:[1,3.8,4.3,12.8,13.0,2,4.4],sp:[1,1.5,6.1,13.5,13.0,2,6.9]}};
+const WD={druid:{m2:[1,6.2,4.0,8.6,12.8,2,6.0],m5:[1,4.0,5.8,13.6,12.8,2,3.8],sp:[1,1.5,8.0,14.0,12.8,2,6.2]},shaman:{m2:[1,6.1,2.7,8.5,12.7,2,9.9],m5:[1,4.1,4.3,13.8,12.7,2,6.1],sp:[1,1.7,6.7,15.3,12.7,2,9.1]},paladin:{m2:[1,4.6,1.2,6.2,17.1,2,6.4],m5:[1,3.6,2.2,11.6,17.1,2,3.5],sp:[1,1.5,4.8,13.2,17.1,2,5.1]},priest:{m2:[1,5.8,2.8,8.0,13.0,2,7.0],m5:[1,3.8,4.3,12.8,13.0,2,4.4],sp:[1,1.5,6.1,13.5,13.0,2,6.9]}};
 const AR={'Cloth Armor':'dspr','Leather Armor':'dsp','Mail Armor':'sp','Plate Armor':'p','Shields':'sp','Idols':'d','Totems':'s','Librams':'p','Wands':'r','Daggers':'dsr','Staves':'dsr','One-Handed Maces':'dspr','Two-Handed Maces':'dsp','Fist Weapons':'ds'};
 const SO=['Head','Neck','Shoulder','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Finger','Trinket','Main Hand','One-Hand','Two-Hand','Off Hand','Held In Off-hand','Ranged','Relic'];
 const SN={Head:'Head',Neck:'Neck',Shoulder:'Shoulders',Back:'Back',Chest:'Chest',Wrist:'Wrist',Hands:'Hands',Waist:'Waist',Legs:'Legs',Feet:'Feet',Finger:'Ring',Trinket:'Trinket','Main Hand':'Main Hand','One-Hand':'One-Hand','Two-Hand':'Two-Hand','Off Hand':'Off Hand','Held In Off-hand':'Off Hand',Ranged:'Ranged',Relic:'Relic'};
@@ -120,6 +121,9 @@ const f1=x=>(Math.round(x*10)/10).toLocaleString('es-ES');
 const f0=x=>Math.round(x).toLocaleString('es-ES');
 const $=id=>document.getElementById(id);
 const K='nognomo_web_pesos_v1';let W=null;try{W=JSON.parse(localStorage.getItem(K))}catch(e){}if(!W||!W.druid||!W.druid.sp)W=JSON.parse(JSON.stringify(WD));
+// Quien guardó los pesos en su navegador tiene los de paladín de antes del 2026-12-08: si no los tocó, pasan a los nuevos
+const OLDPAL={m2:'1,9,2.3,12.1,33.1,2',m5:'1,6.9,4.2,22.5,33.1,2',sp:'1,3,9.3,25.6,33.1,2'};
+for(const s in OLDPAL)if(W.paladin[s].slice(0,6).join()===OLDPAL[s])W.paladin[s]=[...WD.paladin[s]];
 // Pesos guardados en el navegador antes de existir la haste
 for(const c in WD)for(const s in WD[c])W[c][s][6]??=WD[c][s][6];
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(W))}catch(e){}};
@@ -157,6 +161,8 @@ const en=e.t?`<a class="en" href="${WH}${e.t}=${e.id}" target="_blank" rel="noop
 const nm=i.t==='item'?ilink(i.id,i.n):`<span class="muted">${esc(i.txt||'Vacío')}</span>`;
 return `<div class="slot"><div class="ic" style="--qc:${QCOL[it?it.q:1]};${it?ICS(i.id,42):''}">${it&&it.ic>=0?'':(AB[sl]||'')}<i class="d-${i.st||'nd'}" title="${{ok:'BIS o equivalente',mid:'Mejorable',bad:'Cambiar',nd:'Sin datos'}[i.st||'nd']}"></i></div><div class="si"><div class="sl">${esc(sl)}</div>${nm}${en}${it?`<div class="sv">${f0(p.W?valW(it,p.W[sc]):val(it,p.cls,sc))} pts</div>`:''}</div></div>`}
 const BASE={'druid|high-order-skyborne':{hp:2003,mana:2464,sta:70,int:100,spi:110,crit:3.47},'druid|tauren':{hp:2124,mana:2389,sta:72,int:95,spi:112,crit:3.39,hpm:1.05},'shaman|orc':{hp:2070,mana:2545,sta:97,int:87,spi:103,crit:3.77},'paladin|undead':{hp:2211,mana:2252,sta:101,int:68,spi:80,crit:4.64},'priest|undead':{hp:1727,mana:2866,sta:51,int:118,spi:130,crit:2.78}};
+// Cura base / coeficiente del hechizo de cada clase. El paladín va con Flash of Light (308 / 0,429), que aprovecha más el +Healing
+const XB={druid:2000,shaman:2000,paladin:718,priest:2000};
 const KINT={druid:60,shaman:54,paladin:54,priest:59.2};
 const ENCH={s13948:[0,0,0,0,0,0,1],i11649:[0,0,8,0,0,0],s15404:[0,8,0,0,0,0],i18330:[8,0,0,0,0,0],s22844:[8,0,0,0,0,0],i252487:[6,0,0,0,0,0],s1219579:[0,6,5,0,0,0],s1248636:[100,0,0,0,0,0],s1249058:[11,0,0,0,0,0],s13941:[0,3,3,0,0,3],s20025:[0,4,4,0,0,4],s20028:[0,10,0,0,0,0],s20011:[0,0,0,0,0,9],s20024:[0,0,5,0,0,0],s23802:[24,0,0,0,0,0],s23803:[0,0,22,0,0,0]};
 // Maná por minuto casteando sin parar, con talentos: Healing Touch, Chain Heal, Flash of Light y Greater Heal a rango máximo
@@ -172,7 +178,7 @@ const tcrit=2*t("Nature's Majesty")+t('Tidal Mastery')+t('Holy Specialization');
 const hpB=.1*t('Holy Power'),ill=t('Illumination')/5,aeg=.03*t('Divine Aegis');
 const Int=(B.int+G[1])*(1+intP),Spi=(B.spi+G[2])*(1+spiP),Sta=B.sta+G[5];
 const Heal=G[0]+sg*Spi,Mana=B.mana+(Int-B.int)*15,HP=B.hp+(Sta-B.sta)*15*(B.hpm||1),k=KINT[c],Crit=B.crit+(Int-B.int)/k+G[4]+tcrit;
-const reg5=31.25+.625*Spi,MP5c=G[3]+reg5*reg,X=2000+Heal;
+const reg5=31.25+.625*Spi,MP5c=G[3]+reg5*reg,X=XB[c]+Heal;
 const W={};for(const [s,T2] of [['m2',2],['m5',5],['sp',15]]){const sp=s==='sp',rp=sp?(.6*reg+.4):reg,M=Mana+12*T2*(G[3]+reg5*rp),xm=X/M;
 const cw=X*(.005*(1+hpB+aeg)+.005*ill);W[s]=[1,(1+intP)*(15*xm+cw/k),(1+spiP)*(7.5*rp*T2*xm+bloom+sg),12*T2*xm,cw,2,.01*X*Math.min(1,M/((sp?9:T2)*SPEND[c]))].map(v=>Math.round(v*10)/10)}
 return {race,asum,T,Int,Spi,Sta,Heal,Mana,HP,Crit,MP5c,W,G}}
@@ -236,7 +242,7 @@ h+=`<tr><td class="v">${f0(v)}</td><td><span class="bi"><span class="ic sm" styl
 $('iTab').innerHTML=h+'</tbody>';$('iCnt').textContent=rows.length+' items';
 $('iTab').querySelectorAll('th.s').forEach(th=>th.onclick=()=>{const k=th.dataset.k,kk=['val','n','il'].includes(k)?k:+k;if(st.sortK===kk)st.sortD=-st.sortD;else{st.sortK=kk;st.sortD=kk==='n'?1:-1}renderItems();$('iTab').querySelector(`[data-k="${k}"] button`).focus()})}
 
-function renderW(){let h='<thead><tr><th rowspan="2">Stat</th>'+Object.values(CL).map(c=>`<th colspan="3" class="wc" style="--c:${c[1]};--f:${c[2]}">${c[0]}</th>`).join('')+'</tr><tr>'+Object.values(CL).map(c=>Object.values(SC).map(s=>`<th class="wh" style="--c:${c[1]}">${s}</th>`).join('')).join('')+'</tr></thead><tbody>';
+function renderW(){let h='<thead><tr><th>Stat</th>'+Object.values(CL).map(c=>`<th colspan="3" class="wc" style="--c:${c[1]};--f:${c[2]}">${c[0]}</th>`).join('')+'</tr><tr><th>Fight Time</th>'+Object.values(CL).map(c=>Object.values(SC).map(s=>`<th class="wh" style="--c:${c[1]}">${s}</th>`).join('')).join('')+'</tr></thead><tbody>';
 ST.forEach((n,k)=>{h+=`<tr><th>${n}</th>`+Object.keys(CL).map(c=>Object.keys(SC).map(s=>`<td class="c" style="--c:${CL[c][1]}"><input class="in wi" type="number" step="0.1" data-c="${c}" data-s="${s}" data-k="${k}" value="${W[c][s][k]}" aria-label="${n} ${CL[c][0]} ${SC[s]}"></td>`).join('')).join('')+'</tr>'});
 $('wT').innerHTML=h+'</tbody>';$('wT').querySelectorAll('input').forEach(i=>i.oninput=()=>{const v=parseFloat(String(i.value).replace(',','.'));if(!isNaN(v)){W[i.dataset.c][i.dataset.s][+i.dataset.k]=v;save();renderAll(false)}})}
 $('wReset').onclick=()=>{W=JSON.parse(JSON.stringify(WD));save();renderW();renderAll(false)};
@@ -245,17 +251,20 @@ function renderAll(){renderGuild();renderBis();renderItems()}
 const KC={raid:'#9a7b5f',raid10:'#3d7bff',raid20:'#ff8000',raid40:'#e5342b',speed:'#ffd100',dung:'#1eff00',reunion:'#c069ff',otro:'#3fc7eb'};let calM=null;
 function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function evCnt(e){const v=Object.values(e.asis||{});return v.length?v.filter(x=>/dispon|sí|si|confirm/i.test(x)).length:0}
-function evRow(e){const n=evCnt(e);return `<div class="ev" data-ev="${esc(e.id)}" role="button" tabindex="0"><span class="ed"><i class="k-${KC[e.k]?e.k:'otro'}"></i>&nbsp; ${e.d?new Date(e.d+'T12:00').toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short',year:'numeric'}):'Sin fecha'}${e.t?' · '+esc(e.t):''}</span><span><span class="evn">${esc(e.n)}</span>${n?` <span class="cnt">${n} disponibles</span>`:''}${e.note?`<br><span class="eo">${esc(e.note)}</span>`:''}</span></div>`}
+// Cerrado: ya hay roster o ha pasado la hora de cierre de Raid-Helper. Los que no vienen de ahí, o ya han pasado, no llevan estado
+const evSt=e=>!e.closes||new Date(e.d+'T'+e.t)<new Date()?'':e.roster||e.closes*1000<Date.now()?'shut':'open';
+const evTag=e=>({open:'<span class="est open">Abierto</span>',shut:`<span class="est shut">🔒 ${e.roster?'Roster hecho':'Cerrado'}</span>`})[evSt(e)]||'';
+function evRow(e){const n=evCnt(e);return `<div class="ev ${evSt(e)}" data-ev="${esc(e.id)}" role="button" tabindex="0"><span class="ed"><i class="k-${KC[e.k]?e.k:'otro'}"></i>&nbsp; ${e.d?new Date(e.d+'T12:00').toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short',year:'numeric'}):'Sin fecha'}${e.t?' · '+esc(e.t):''}</span><span><span class="evn">${esc(e.n)}</span> ${evTag(e)}${n?` <span class="cnt">${n} disponibles</span>`:''}${e.note?`<br><span class="eo">${esc(e.note)}</span>`:''}</span></div>`}
 function evDet(id){const e=(D.events||[]).find(x=>x.id===id);if(!e)return;const by={};Object.entries(e.asis||{}).forEach(([n,s])=>(by[s]=by[s]||[]).push(n));
 const pc={};D.players.forEach(p=>pc[(p.short||p.name).toLowerCase()]=CL[p.cls][1]);
-$('calDet').innerHTML=`<div class="evd"><button class="cbtn evx" aria-label="Cerrar">✕</button><h3><i class="k-${KC[e.k]?e.k:'otro'}"></i> ${esc(e.n)}</h3><p class="muted">${e.d?new Date(e.d+'T12:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'Sin fecha'}${e.t?' · '+esc(e.t):''}${e.note?' · '+esc(e.note):''}</p>`+
+$('calDet').innerHTML=`<div class="evd"><button class="cbtn evx" aria-label="Cerrar">✕</button><h3><i class="k-${KC[e.k]?e.k:'otro'}"></i> ${esc(e.n)} ${evTag(e)}</h3><p class="muted">${e.d?new Date(e.d+'T12:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'Sin fecha'}${e.t?' · '+esc(e.t):''}${e.note?' · '+esc(e.note):''}</p>`+
 (Object.keys(by).length?Object.entries(by).map(([s,L])=>`<h4>${esc(s)} · ${L.length}</h4><div class="rost">${L.map(n=>`<span${pc[n.toLowerCase()]?` style="color:${pc[n.toLowerCase()]};font-weight:600" title="Healer de la guild"`:''}>${esc(n)}</span>`).join('')}</div>`).join(''):'<p class="empty">Sin asistencia registrada todavía.</p>')+'</div>';
 $('calDet').querySelector('.evx').onclick=()=>$('calDet').innerHTML='';$('calDet').scrollIntoView({behavior:'smooth',block:'nearest'})}
 function renderCal(){const E=(D.events||[]).slice().sort((a,b)=>(a.d+(a.t||'')).localeCompare(b.d+(b.t||'')));const now=new Date();if(!calM)calM=new Date(now.getFullYear(),now.getMonth(),1);
 {const s=calM.toLocaleDateString('es-ES',{month:'long',year:'numeric'});$('calT').textContent=s[0].toUpperCase()+s.slice(1)}
 const st=new Date(calM);st.setDate(1-((calM.getDay()+6)%7));let g=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(x=>`<div class="dh">${x}</div>`).join('');
 for(let i=0;i<42;i++){const d=new Date(st);d.setDate(st.getDate()+i);if(i>=35&&d.getMonth()!==calM.getMonth())break;const k=ymd(d);
-g+=`<div class="dc${d.getMonth()!==calM.getMonth()?' out':''}${k===ymd(now)?' today':''}"><span class="dn">${d.getDate()}</span>`+E.filter(e=>e.d===k).map(e=>{const n=evCnt(e);return `<button class="ce" data-ev="${esc(e.id)}" style="--k:${KC[e.k]||KC.otro}">${e.t?`<b>${esc(e.t)}</b> `:''}${esc(e.n)}${n?` <small>· ${n}</small>`:''}</button>`}).join('')+'</div>'}
+g+=`<div class="dc${d.getMonth()!==calM.getMonth()?' out':''}${k===ymd(now)?' today':''}"><span class="dn">${d.getDate()}</span>`+E.filter(e=>e.d===k).map(e=>{const n=evCnt(e);return `<button class="ce ${evSt(e)}" data-ev="${esc(e.id)}" style="--k:${KC[e.k]||KC.otro}">${e.t?`<b>${esc(e.t)}</b> `:''}${esc(e.n)}${n?` <small>· ${n}</small>`:''}${evTag(e)}</button>`}).join('')+'</div>'}
 $('cal').innerHTML=g;const td=ymd(now),up=E.filter(e=>e.d&&e.d>=td),nd=E.filter(e=>!e.d),past=E.filter(e=>e.d&&e.d<td).reverse();
 $('calList').innerHTML=(up.length?up.map(evRow).join(''):'<p class="empty">No hay eventos próximos con fecha.</p>')+(nd.length?'<h2 class="calh">Por fechar</h2>'+nd.map(evRow).join(''):'')+(past.length?'<h2 class="calh">Eventos pasados</h2>'+past.map(evRow).join(''):'');
 document.querySelectorAll('#v-calendario [data-ev]').forEach(x=>{x.onclick=()=>evDet(x.dataset.ev);x.onkeydown=ev=>{if(ev.key==='Enter')evDet(x.dataset.ev)}})}
@@ -271,7 +280,7 @@ const hst={c:'druid',s:{},H:500,t:{}};
 function renderHech(){const cls=hst.c,H=hst.H,pts=hst.t,tal=n=>TAL&&TAL[cls].flatMap((t,ti)=>t.t.map((x,k)=>({...x,ti,k}))).find(x=>x.n===n)||{m:5};
 $('hbar').innerHTML=Object.entries(CL).map(([k,c])=>`<button class="chip${cls===k?' on':''}" data-hc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('');
 const S=D.spells[cls];let si=hst.s[cls]||0;if(si>=S.length)si=0;const sp=S[si];const m=smods(cls,pts,sp.n);
-$('hinfo').innerHTML=`<label>Healing <input class="in" id="hH" type="number" min="0" step="1" value="${H}"></label>`+SMOD[cls].map(([n])=>{const x=tal(n);return `<div style="display:flex;gap:8px;align-items:center;font-weight:600"><span style="display:flex;gap:8px;align-items:center;cursor:help"${x.n?` data-tal="${cls}|${x.ti}|${x.k}|${pts[n]||0}" tabindex="0"><i style="width:30px;height:30px;border-radius:4px;flex:none;${TIC(x.i,30)}"></i>`:'>'}${esc(n)}</span><select class="in" aria-label="Puntos en ${esc(n)}" data-ht="${esc(n)}">${Array.from({length:x.m+1},(_,i)=>`<option value="${i}"${i===(pts[n]||0)?' selected':''}>${i}/${x.m}</option>`).join('')}</select></div>`}).join('')+
+$('hinfo').innerHTML=`<label>Healing <input class="in" id="hH" type="number" min="0" step="1" value="${H}"></label>`+SMOD[cls].map(([n])=>{const x=tal(n);return `<div style="display:flex;gap:8px;align-items:center;font-weight:600"><span style="display:flex;gap:8px;align-items:center;cursor:help"${x.n?` data-tal="${cls}|${x.ti}|${x.k}|${pts[n]||0}" tabindex="0"><i style="width:30px;height:30px;border-radius:4px;flex:none;${TIC(x.i,30)}"></i>`:'>'}${esc(n)}</span><select class="in" aria-label="Puntos en ${esc(n)}" data-ht="${esc(n)}">${Array.from({length:x.m+1},(_,i)=>`<option value="${i}"${i===(pts[n]||0)?' selected':''}>${i}/${x.m}</option>`).join('')}</select></div>`}).join('')+'<button class="chip" id="hMax">Todo al máximo</button>'+
 `<span class="tm">Talentos aplicados a ${esc(sp.n)}: ${m.list.length?m.list.map(x=>`<b>${esc(x)}</b>`).join(' · '):'ninguno'}</span>`;
 $('hsp').innerHTML=S.map((s,i)=>`<button class="${i===si?'on':''}" data-hs="${i}"><span class="sic" style="background-position:${-s.ic*30}px 0"></span>${esc(s.n)}</button>`).join('');
 const R=sp.r.map(([rk,lv,b,mana,cast,cf])=>{const heal=(b+cf*H)*(1+m.more/100),mn=mana*(1-m.less/100),ct=cast?Math.max(0,cast-m.faster):0,t=Math.max(ct||0,1.5);return {rk,lv,heal,mn,ct,hpm:heal/mn,hps:heal/t,cf,pen:Math.max(0,60-(lv+17))*5}});
@@ -281,6 +290,7 @@ $('hT').innerHTML=`<thead style="--c:${CL[cls][1]};--f:${CL[cls][2]}">`+'<tr><th
 $('hbar').querySelectorAll('[data-hc]').forEach(b=>b.onclick=()=>{hst.c=b.dataset.hc;renderHech()});
 $('hinfo').querySelectorAll('[data-ht]').forEach((x,i)=>x.onchange=()=>{pts[x.dataset.ht]=+x.value;renderHech();$('hinfo').querySelectorAll('[data-ht]')[i].focus()});
 $('hsp').querySelectorAll('[data-hs]').forEach(b=>b.onclick=()=>{hst.s[cls]=+b.dataset.hs;renderHech()});
+$('hMax').onclick=()=>{for(const [n] of SMOD[cls])pts[n]=tal(n).m;renderHech();$('hMax').focus()};
 $('hH').onchange=e=>{hst.H=Math.max(0,parseInt(e.target.value)||0);renderHech()}}
 let seen='';
 function route(){let[h,arg='']=(location.hash||'#inicio').slice(1).split('/');if(h==='healers')h='healers-guild';if(h==='healers-talentos'||h==='healers-formulas')h='healers-pesos';if(!$('v-'+h))h='inicio';
