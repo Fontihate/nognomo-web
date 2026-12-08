@@ -33,25 +33,10 @@
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
 .card{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:16px;color:var(--ink)}.card:hover{border-color:var(--gold);text-decoration:none}.card b{display:block;font-size:17px;color:var(--gold)}.card span{color:var(--dim);font-size:14px}.card.kpi{background:#0b0d12;padding:14px}.card.kpi b{font-size:30px;color:#fff}.card.kpi span{font-size:13px}
 .hero .kpis{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}@media(max-width:700px){.hero{grid-template-columns:1fr}}
-.tal{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}
-.trees3{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px}
-.tt3{flex:none;width:222px;background:#06080d;border:1px solid #2b3343;border-radius:6px;overflow:hidden}
-.th{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:linear-gradient(#1d2330,#121722);font-weight:700}.th b{color:var(--gold);font-size:18px}
-.tg{position:relative;height:372px;background-size:1200% 100%;padding:0}
-.tg::before{content:"";position:absolute;inset:0;background:#0007}
-.tn{position:absolute;width:40px;height:40px;margin:8px 0 0 10px;border:2px solid #555;border-radius:5px;cursor:help;z-index:2}
-.tn .ti{position:absolute;inset:0;border-radius:3px;filter:grayscale(1) brightness(.55)}.tn.on .ti{filter:none}
-.tn.on{border-color:#3fcf4f}.tn.mx{border-color:var(--gold)}
-.tn b{position:absolute;right:-8px;bottom:-8px;background:#000;border:1px solid #444;border-radius:4px;font-size:10.5px;padding:0 3px;color:#888;line-height:14px}.tn.on b{color:#3fcf4f}.tn.mx b{color:var(--gold)}
-.ar{position:absolute;background:#3a3f4a;z-index:1;margin:8px 0 0 10px}.ar.d{width:4px}.ar.r{height:4px}.ar.on{background:var(--gold)}
-.tal h3{margin:0 0 10px;font-size:18px}
-.empty{color:var(--dim);font-size:14px}
 .t .ef{min-width:220px;max-width:340px;font-size:12.5px;color:var(--dim)}
 .tag{font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;background:#2d3a52;color:#cfe0ff;margin-left:6px;white-space:nowrap}
 .who span{white-space:nowrap}
 .wi{width:66px;text-align:center}
-#tt{position:fixed;z-index:50;pointer-events:none;display:none;max-width:330px;background:#070a12f2;border:1px solid #5b6070;border-radius:4px;padding:8px 10px;font:13px/1.45 "Open Sans";box-shadow:0 6px 24px #000a}
-#tt .tic{position:absolute;left:-62px;top:0;width:56px;height:56px;border:2px solid #5b6070;border-radius:5px;background-color:#000}#tt .nm{font-weight:700;font-size:14.5px}#tt .row{display:flex;justify-content:space-between;gap:12px}#tt .g{color:#1eff00}#tt .y{color:#ffd100}#tt .d{color:#9aa3b2}#tt hr{border:0;border-top:1px solid #333;margin:6px 0}
 </style><script src="comun.js"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="#inicio">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="#healers-guild" data-sec="healers">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="#calendario" data-sec="calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a></nav></div>
@@ -144,9 +129,9 @@ if(hl)h+=`<div class="g">Equip: Increases healing done by up to ${hl}.</div>`;if
 if(it.ef)h+=`<div class="g">${esc(it.ef)}</div>`;if(it.set)h+=`<div class="y">${esc(it.set)}</div>`;
 h+='<hr>'+Object.keys(CL).filter(k=>usable(k,it)).map(k=>`<div class="row"><span style="color:${CL[k][1]}">${CL[k][0]}</span><span class="d">${f0(val(it,k,'m2'))} · ${f0(val(it,k,'m5'))} · <b class="y">${f0(val(it,k,'sp'))}</b></span></div>`).join('')+'<div class="d" style="font-size:11.5px">Valor NO GNOMO: 2 min · 5 min · Speed Run</div>';return h}
 const tt=$('tt');
-document.addEventListener('mouseover',e=>{const tl=e.target.closest('[data-tal]');if(tl){tt.innerHTML=talTip(tl.dataset.tal);tt.style.display='block';return}const cs=e.target.closest('[data-cons]');if(cs){tt.innerHTML=consTip(cs.dataset.cons);tt.style.display='block';return}const a=e.target.closest('[data-item]');if(!a){tt.style.display='none';return}const h=tip(+a.dataset.item);if(!h)return;tt.innerHTML=h;tt.style.display='block'});
+document.addEventListener('mouseover',e=>{if(e.target.closest('[data-tal]'))return;const cs=e.target.closest('[data-cons]');if(cs){tt.innerHTML=consTip(cs.dataset.cons);tt.style.display='block';return}const a=e.target.closest('[data-item]');if(!a){tt.style.display='none';return}const h=tip(+a.dataset.item);if(!h)return;tt.innerHTML=h;tt.style.display='block'});
 document.addEventListener('mousemove',e=>{if(tt.style.display!=='block')return;const w=tt.offsetWidth,hh=tt.offsetHeight;let x=e.clientX+80,y=e.clientY+16;if(x+w>innerWidth-8)x=e.clientX-w-16;if(y+hh>innerHeight-8)y=Math.max(8,innerHeight-hh-8);tt.style.left=x+'px';tt.style.top=y+'px'});
-document.addEventListener('focusin',e=>{const tl=e.target.closest('[data-tal]');if(tl){tt.innerHTML=talTip(tl.dataset.tal);const r=tl.getBoundingClientRect();tt.style.display='block';tt.style.left=Math.min(r.right+70,innerWidth-340)+'px';tt.style.top=r.top+'px';return}const a=e.target.closest('[data-item]');if(a){tt.innerHTML=tip(+a.dataset.item);const r=a.getBoundingClientRect();tt.style.display='block';tt.style.left=Math.min(r.left,innerWidth-340)+'px';tt.style.top=(r.bottom+6)+'px'}});
+document.addEventListener('focusin',e=>{if(e.target.closest('[data-tal]'))return;const a=e.target.closest('[data-item]');if(a){tt.innerHTML=tip(+a.dataset.item);const r=a.getBoundingClientRect();tt.style.display='block';tt.style.left=Math.min(r.left,innerWidth-340)+'px';tt.style.top=(r.bottom+6)+'px'}});
 document.addEventListener('focusout',()=>tt.style.display='none');
 
 function score(p,s){const w=p.W?p.W[s]:W[p.cls][s];let t=0;for(const g of Object.values(p.gear))if(g.item.t==='item')t+=valW(IT[g.item.id],w)+(valE(g.ench,w)||0);return t}
@@ -183,22 +168,7 @@ const W={};for(const [s,T2] of [['m2',2],['m5',5],['sp',15]]){const sp=s==='sp',
 const cw=X*(.005*(1+hpB+aeg)+.005*ill);W[s]=[1,(1+intP)*(15*xm+cw/k),(1+spiP)*(7.5*rp*T2*xm+bloom+sg),12*T2*xm,cw,2,.01*X*Math.min(1,M/((sp?9:T2)*SPEND[c]))].map(v=>Math.round(v*10)/10)}
 return {race,asum,T,Int,Spi,Sta,Heal,Mana,HP,Crit,MP5c,W,G}}
 const valW=(it,w)=>it?it.v.reduce((a,x,k)=>a+x*w[k],0):0;
-const TREES={druid:['Balance','Feral Combat','Restoration'],shaman:['Elemental','Enhancement','Restoration'],paladin:['Holy','Protection','Retribution'],priest:['Discipline','Holy','Shadow']};
-let TAL=null;const CS=52;
-const TIC=(i,s)=>`background-image:url(talicons.webp);background-size:${16*s}px auto;background-position:-${(i%16)*s}px -${Math.floor(i/16)*s}px`;
-function treeHTML(cls,ti,P){const t=TAL[cls][ti];const pts=t.t.reduce((a,x)=>a+(P[x.n]||0),0);
-const ar=t.a.map(a=>{const tgt=t.t.find(x=>a.d==='d'?(x.c===a.c&&x.r===a.r+a.s):(x.r===a.r&&x.c===a.c+a.s));const on=tgt&&P[tgt.n]>0;
-return a.d==='d'?`<i class="ar d${on?' on':''}" style="left:${a.c*CS+19}px;top:${a.r*CS+42}px;height:${a.s*CS-44}px"></i>`:`<i class="ar r${on?' on':''}" style="left:${a.c*CS+42}px;top:${a.r*CS+19}px;width:${a.s*CS-44}px"></i>`}).join('');
-const ts=t.t.map((x,k)=>{const p=P[x.n]||0;return `<div class="tn${p?' on':''}${p===x.m?' mx':''}" style="left:${x.c*CS}px;top:${x.r*CS}px" data-tal="${cls}|${ti}|${k}|${p}" tabindex="0" aria-label="${esc(x.n)} ${p}/${x.m}"><span class="ti" style="${TIC(x.i,36)}"></span><b>${p}/${x.m}</b></div>`}).join('');
-return `<div class="tt3"><div class="th"><span>${esc(t.name)}</span><b>${pts}</b></div><div class="tg" style="background-image:url(talbg.webp);background-position:${t.bg/11*100}% 0">${ar}${ts}</div></div>`}
-function talHTML(p,isBis){const T=p.talents,c=CL[p.cls];if(!T||!TAL)return `<section class="tal" style="--c:${c[1]}"><h3>Talentos</h3><p class="empty">Pendiente: aún no tenemos los talentos de ${esc(p.name)}.</p></section>`;
-const P=T.pts||{};const tot=TAL[p.cls].map(t=>t.t.reduce((a,x)=>a+(P[x.n]||0),0));
-return `<section class="tal" style="--c:${c[1]}"><h3>${isBis?'Talentos BIS':'Talentos'} · ${tot.join('/')}${T.name?` · <span class="muted">${esc(T.name)}</span>`:''}</h3><div class="trees3">${[0,1,2].map(i=>treeHTML(p.cls,i,P)).join('')}</div>${T.note?`<p class="empty">${esc(T.note)} · Pasa el ratón por cada talento para ver qué hace.${T.link?` <a href="${esc(T.link)}" target="_blank" rel="noopener">Abrir en la calculadora de Wowhead →</a>`:''}</p>`:''}</section>`}
-function talTip(key){const [cls,ti,k,p]=key.split('|');const x=TAL[cls][+ti].t[+k],r=+p;
-let h=`<span class="tic" style="${TIC(x.i,52)}"></span><div class="nm" style="color:#fff">${esc(x.n)}</div><div class="d">Rank ${r}/${x.m}</div>`;
-if(r>0)h+=`<div class="y" style="margin-top:4px">${esc(x.d[r-1])}</div>`;
-if(r<x.m)h+=`${r>0?'<hr><div class="d">Siguiente rango:</div>':''}<div class="${r>0?'g':'y'}" style="margin-top:4px">${esc(x.d[r])}</div>`;
-return h+`<hr><div class="d" style="font-size:11.5px">${TAL[cls][+ti].name} · fila ${x.r+1}</div>`}
+let TAL=null;const TIC=Comun.talIcon,talHTML=Comun.talHTML;
 // De las piezas que tiene (la del set y las de sus logs), equipa las de más puntos en 5 min. Las demás quedan en p.alts.
 // Sin contar el encantamiento, que se puede poner en cualquiera
 function equip(p){const pts=g=>g&&g.item.t==='item'?valW(IT[g.item.id],p.W.m5):-1,kind=n=>n.replace(/ [12]$/,''),none={item:{st:'',txt:'—'},ench:{st:'',txt:''}};
@@ -291,7 +261,7 @@ const hst={c:'druid',s:{},H:500,t:{}};
 function renderHech(){const cls=hst.c,H=hst.H,pts=hst.t,tal=n=>TAL&&TAL[cls].flatMap((t,ti)=>t.t.map((x,k)=>({...x,ti,k}))).find(x=>x.n===n)||{m:5};
 $('hbar').innerHTML=Object.entries(CL).map(([k,c])=>`<button class="chip${cls===k?' on':''}" data-hc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('');
 const S=D.spells[cls];let si=hst.s[cls]||0;if(si>=S.length)si=0;const sp=S[si];const m=smods(cls,pts,sp.n);
-$('hinfo').innerHTML=`<label>Healing <input class="in" id="hH" type="number" min="0" step="1" value="${H}"></label>`+SMOD[cls].map(([n])=>{const x=tal(n);return `<div style="display:flex;gap:8px;align-items:center;font-weight:600"><span style="display:flex;gap:8px;align-items:center;cursor:help"${x.n?` data-tal="${cls}|${x.ti}|${x.k}|${pts[n]||0}" tabindex="0"><i style="width:30px;height:30px;border-radius:4px;flex:none;${TIC(x.i,30)}"></i>`:'>'}${esc(n)}</span><select class="in" aria-label="Puntos en ${esc(n)}" data-ht="${esc(n)}">${Array.from({length:x.m+1},(_,i)=>`<option value="${i}"${i===(pts[n]||0)?' selected':''}>${i}/${x.m}</option>`).join('')}</select></div>`}).join('')+'<button class="chip" id="hMax">Todo al máximo</button>'+
+$('hinfo').innerHTML=`<label>Healing <input class="in" id="hH" type="number" min="0" step="1" value="${H}"></label>`+SMOD[cls].map(([n])=>{const x=tal(n);return `<div style="display:flex;gap:8px;align-items:center;font-weight:600"><span style="display:flex;gap:8px;align-items:center;cursor:help"${x.n?` data-tal="${cls}|${x.ti}|${x.k}|${pts[n]||0}" tabindex="0"><i style="width:30px;height:30px;border-radius:4px;flex:none;${TIC(x,30)}"></i>`:'>'}${esc(n)}</span><select class="in" aria-label="Puntos en ${esc(n)}" data-ht="${esc(n)}">${Array.from({length:x.m+1},(_,i)=>`<option value="${i}"${i===(pts[n]||0)?' selected':''}>${i}/${x.m}</option>`).join('')}</select></div>`}).join('')+'<button class="chip" id="hMax">Todo al máximo</button>'+
 `<span class="tm">Talentos aplicados a ${esc(sp.n)}: ${m.list.length?m.list.map(x=>`<b>${esc(x)}</b>`).join(' · '):'ninguno'}</span>`;
 $('hsp').innerHTML=S.map((s,i)=>`<button class="${i===si?'on':''}" data-hs="${i}"><span class="sic" style="background-position:${-s.ic*30}px 0"></span>${esc(s.n)}</button>`).join('');
 const R=sp.r.map(([rk,lv,b,mana,cast,cf])=>{const heal=(b+cf*H)*(1+m.more/100),mn=mana*(1-m.less/100),ct=cast?Math.max(0,cast-m.faster):0,t=Math.max(ct||0,1.5);return {rk,lv,heal,mn,ct,hpm:heal/mn,hps:heal/t,cf,pen:Math.max(0,60-(lv+17))*5}});
@@ -313,7 +283,7 @@ $('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAl
 document.title='NO GNOMO · '+{healers:'Healers',calendario:'Calendario',inicio:'WoW Forever'}[sec];const now=h+(arg?'/':'');if(now!==seen)scrollTo(0,0);seen=now}
 addEventListener('hashchange',route);
 
-Promise.all([fetch('site.json').then(r=>r.json()),fetch('talents.json').then(r=>r.json()).catch(()=>null)]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
+Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents()]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
 for(const p of d.players)for(const g of Object.values(p.gear))if(g.item.t==='item')(who[g.item.id]=who[g.item.id]||[]).some(x=>x.name===p.name)||(who[g.item.id]=who[g.item.id]||[]).push(p);
 $('iSlot').innerHTML='<option value="">Todos los slots</option>'+[...new Set(SO.map(x=>SN[x]))].map(x=>`<option>${x}</option>`).join('');
 ['iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};

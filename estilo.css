@@ -86,3 +86,20 @@ nav.main{gap:0;justify-content:space-between}nav.main a{padding:10px 6px;font-si
 [hidden]{display:none!important}
 .pl .n{white-space:nowrap}
 .alt{margin:12px 0}.alt summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
+/* Árboles de talentos y su tooltip */
+.empty{color:var(--dim);font-size:14px}
+.tal{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}
+.trees3{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px}
+.tt3{flex:none;width:222px;background:#06080d;border:1px solid #2b3343;border-radius:6px;overflow:hidden}
+.th{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:linear-gradient(#1d2330,#121722);font-weight:700}.th b{color:var(--gold);font-size:18px}
+.tg{position:relative;height:372px;background-size:1200% 100%;padding:0}
+.tg::before{content:"";position:absolute;inset:0;background:#0007}
+.tn{position:absolute;width:40px;height:40px;margin:8px 0 0 10px;border:2px solid #555;border-radius:5px;cursor:help;z-index:2}
+.tn .ti{position:absolute;inset:0;border-radius:3px;filter:grayscale(1) brightness(.55)}.tn.on .ti{filter:none}
+.tn.on{border-color:#3fcf4f}.tn.mx{border-color:var(--gold)}
+.tn b{position:absolute;right:-8px;bottom:-8px;background:#000;border:1px solid #444;border-radius:4px;font-size:10.5px;padding:0 3px;color:#888;line-height:14px}.tn.on b{color:#3fcf4f}.tn.mx b{color:var(--gold)}
+.ar{position:absolute;background:#3a3f4a;z-index:1;margin:8px 0 0 10px}.ar.d{width:4px}.ar.r{height:4px}.ar.on{background:var(--gold)}
+.tal h3{margin:0 0 10px;font-size:18px}
+#tt{position:fixed;z-index:50;pointer-events:none;display:none;max-width:330px;background:#070a12f2;border:1px solid #5b6070;border-radius:4px;padding:8px 10px;font:13px/1.45 "Open Sans";box-shadow:0 6px 24px #000a}
+#tt .tic{position:absolute;left:-62px;top:0;width:56px;height:56px;border:2px solid #5b6070;border-radius:5px;background-color:#000}#tt .nm{font-weight:700;font-size:14.5px}#tt .row{display:flex;justify-content:space-between;gap:12px}#tt .g{color:#1eff00}#tt .y{color:#ffd100}#tt .d{color:#9aa3b2}#tt hr{border:0;border-top:1px solid #333;margin:6px 0}
+@media(max-width:700px){[data-tal]{touch-action:manipulation}#tt .tic{display:none}}

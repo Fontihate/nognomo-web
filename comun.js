@@ -151,5 +151,75 @@ const Comun = (() => {
     o.box.panel.replaceChildren(...(all ? dash(sets, o) : !s ? [el('p', 'muted', 'Nadie ha subido todavía un set de este tipo.')] :
       [ficha(), ...(o.after?.(s) || [])]));
   }
-  return {SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  // ---- talentos. Textos y números: talents.json (importar_talentos.py en el bot)
+  let TAL = null;
+  const CELL = 52, esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+  const loadTalents = () => fetch('talents.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => TAL = d);
+  // Los de las clases de healer están en talicons.webp; los demás, en wowhead
+  const talIcon = (x, s) => x.i === undefined ? icon(x.ic) :
+    `background-image:url(talicons.webp);background-size:${16 * s}px auto;background-position:-${x.i % 16 * s}px -${Math.floor(x.i / 16) * s}px`;
+  // Lo que publica el bot ({points: {talento: puntos}, time, source}) como {pts: {nombre: puntos}, note}. Cada talento se reconoce
+  // por su número en los logs (e…) o por su hechizo, como lo da el addon (s…)
+  function talents(cls, tree) {
+    if (!tree || !TAL?.[cls]) return null;
+    const pts = {}, all = Object.values(tree.points).reduce((a, b) => a + b, 0);
+    let seen = 0;
+    for (const x of TAL[cls].flatMap(t => t.t)) {
+      const n = Math.min(x.m, tree.points['e' + x.e] || tree.points['s' + x.sp] || 0);
+      if (n) pts[x.n] = n;
+      seen += n;
+    }
+    if (!seen) return null;
+    const from = tree.source === 'log' ? 'De su log del ' : 'Del addon, ';
+    return {pts, note: from + fecha(tree.time * 1000) + (seen < all ? ` · Faltan ${all - seen} puntos que la web aún no conoce` : '')};
+  }
+  function treeHTML(cls, ti, P) {
+    const t = TAL[cls][ti], pts = t.t.reduce((a, x) => a + (P[x.n] || 0), 0);
+    const arrows = t.a.map(a => {
+      const to = t.t.find(x => a.d === 'd' ? x.c === a.c && x.r === a.r + a.s : x.r === a.r && x.c === a.c + a.s), on = to && P[to.n] > 0 ? ' on' : '';
+      const x = a.c * CELL, y = a.r * CELL, len = a.s * CELL - 44;
+      return a.d === 'd' ? `<i class="ar d${on}" style="left:${x + 19}px;top:${y + 42}px;height:${len}px"></i>` :
+        `<i class="ar r${on}" style="left:${x + 42}px;top:${y + 19}px;width:${len}px"></i>`;
+    }).join('');
+    const cells = t.t.map((x, k) => {
+      const p = P[x.n] || 0;
+      return `<div class="tn${p ? ' on' : ''}${p === x.m ? ' mx' : ''}" style="left:${x.c * CELL}px;top:${x.r * CELL}px" data-tal="${cls}|${ti}|${k}|${p}" tabindex="0" aria-label="${esc(x.n)} ${p}/${x.m}"><span class="ti" style="${talIcon(x, 36)}"></span><b>${p}/${x.m}</b></div>`;
+    }).join('');
+    const bg = t.bg === undefined ? `background-image:url(${esc(t.img)});background-size:cover` : `background-image:url(talbg.webp);background-position:${t.bg / 11 * 100}% 0`;
+    return `<div class="tt3"><div class="th"><span>${esc(t.name)}</span><b>${pts}</b></div><div class="tg" style="${bg}">${arrows}${cells}</div></div>`;
+  }
+  // p: {name, cls, talents: {pts, name, note, link}}
+  function talHTML(p, isBis) {
+    const T = p.talents, box = (title, body) => `<section class="tal" style="--c:${CL[p.cls][1]}"><h3>${title}</h3>${body}</section>`;
+    if (!T || !TAL) return box('Talentos', `<p class="empty">Aún no tenemos los talentos de ${esc(p.name)}. Salen de su próximo log o del código del addon.</p>`);
+    const P = T.pts || {}, spent = TAL[p.cls].map(t => t.t.reduce((a, x) => a + (P[x.n] || 0), 0));
+    return box(`${isBis ? 'Talentos BIS' : 'Talentos'} · ${spent.join('/')}${T.name ? ` · <span class="muted">${esc(T.name)}</span>` : ''}`,
+      `<div class="trees3">${[0, 1, 2].map(i => treeHTML(p.cls, i, P)).join('')}</div>${T.note ? `<p class="empty">${esc(T.note)} · Pasa el ratón por cada talento para ver qué hace.${T.link ? ` <a href="${esc(T.link)}" target="_blank" rel="noopener">Abrir en la calculadora de Wowhead →</a>` : ''}</p>` : ''}`);
+  }
+  function talTip(key) {
+    const [cls, ti, k, p] = key.split('|'), x = TAL[cls][+ti].t[+k], r = +p;
+    return `<span class="tic" style="${talIcon(x, 52)}"></span><div class="nm" style="color:#fff">${esc(x.n)}</div><div class="d">Rank ${r}/${x.m}</div>` +
+      (r > 0 ? `<div class="y" style="margin-top:4px">${esc(x.d[r - 1])}</div>` : '') +
+      (r < x.m ? `${r > 0 ? '<hr><div class="d">Siguiente rango:</div>' : ''}<div class="${r > 0 ? 'g' : 'y'}" style="margin-top:4px">${esc(x.d[r])}</div>` : '') +
+      `<hr><div class="d" style="font-size:11.5px">${esc(TAL[cls][+ti].name)} · fila ${x.r + 1}</div>`;
+  }
+  // Su tooltip, en #tt: al pasar el ratón, con el teclado o al tocar
+  function tip(e) {
+    const n = e.target.closest?.('[data-tal]'), tt = document.getElementById('tt');
+    if (!tt) return;
+    if (!n) {
+      if (tt.dataset.on) tt.style.display = tt.dataset.on = '';
+      return;
+    }
+    tt.innerHTML = talTip(n.dataset.tal);
+    tt.style.display = 'block';
+    tt.dataset.on = 1;
+    const r = n.getBoundingClientRect(), w = tt.offsetWidth, h = tt.offsetHeight, wide = innerWidth > 700;
+    tt.style.left = Math.max(8, Math.min(wide ? r.right + 70 : r.left, innerWidth - w - 8)) + 'px';
+    const y = wide ? r.top : r.bottom + 12 + h > innerHeight ? r.top - h - 8 : r.bottom + 12;
+    tt.style.top = Math.max(8, Math.min(y, innerHeight - h - 8)) + 'px';
+  }
+  if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
+
+  return {loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();
