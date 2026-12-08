@@ -6820,6 +6820,142 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vG6BF48HZ8AqFSAG4vG0BH4vG78AqFSBI4vG28AqFSBJ4vG38AhvwBK4vG58AgCaAL46P2AM1MjAN45txAOzJwAP46P7BQ1Mf8AhfcAS46QO"
   },
   {
+   "id": 154,
+   "character": "Vasilisk Um",
+   "spec": "Shaman Restoration",
+   "tag": "Prebis pocho",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB41ZxAC0UDAD4vKjAF48GtAGzS5AH4vKkAI4vKnAJzJxAK4vKmALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARy91AS1aA",
+   "updated": "2026-12-08T22:37:47+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 252561,
+     "name": "Living Crown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 18723,
+     "name": "Animated Chain Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 227011,
+     "name": "Mantle of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280013,
+     "name": "Frostfang Mail Vest",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 14553,
+     "name": "Sash of Mercy",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 227012,
+     "name": "Leggings of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 227015,
+     "name": "Greaves of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 13969,
+     "name": "Loomguard Armbraces",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 227014,
+     "name": "Grasp of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 18371,
+     "name": "Mindtap Talisman",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 276404,
+     "name": "Masterwork Crimson Hammer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 13205,
+     "name": "Rhombeard Protector",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 23200,
+     "name": "Totem of Sustaining",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796769467,
+    "source": "addon",
+    "points": {
+     "s16255": 5,
+     "s17485": 5,
+     "s408521": 1,
+     "s16178": 5,
+     "s16188": 1,
+     "s29206": 3,
+     "s16190": 1,
+     "s16179": 5,
+     "s16187": 5,
+     "s16176": 3,
+     "s408510": 1,
+     "s16181": 3,
+     "s1223033": 3,
+     "s16194": 5,
+     "s16182": 5
+    }
+   },
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB41ZxAC0UDAD4vKjAF48GtAGzS5AH4vKkAI4vKnAJzJxAK4vKmALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARy91AS1aA"
+  },
+  {
    "id": 145,
    "character": "Yun Sam",
    "spec": "Warlock Affliction",
@@ -12596,6 +12732,31 @@
    "ic": -1,
    "icon": "inv_belt_17"
   },
+  "18371": {
+   "n": "Mindtap Talisman",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    6,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_battery_02"
+  },
   "18386": {
    "n": "Padre's Trousers",
    "q": 3,
@@ -14195,6 +14356,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_plate_03"
+  },
+  "276404": {
+   "n": "Masterwork Crimson Hammer",
+   "q": 3,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    127,
+    0,
+    10,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_hammer_02"
+  },
+  "280013": {
+   "n": "Frostfang Mail Vest",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    40,
+    0,
+    0,
+    8,
+    0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_chain_07"
   },
   "280027": {
    "n": "Crownroar Chestplate",
