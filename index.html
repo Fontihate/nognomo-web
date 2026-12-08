@@ -2,105 +2,34 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · Healers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
 <style>
 /* VOICE: base de datos de guild, seria y gamer, como Wowhead. IDEA: la web de referencia de la guild NO GNOMO, con tooltips de objeto. PICTURE: el tooltip y las fichas de equipo. COLOUR and TYPE: noche azul-negra, oro #ffd100, colores de calidad y de clase; Cinzel para la marca, Open Sans para todo. LAYOUT: cabecera con buscador, subnav de Healers, contenido a 1240px. */
-:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0d0f14;--bg2:#151922;--bg3:#1d2330;--line:#2b3343;--ink:#e6e8ec;--dim:#9aa3b2;--gold:#ffd100;--lk:#5ab4ff;--ok:#3fbf6f;--mid:#e5b13a;--bad:#e5534b}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Open Sans",system-ui,sans-serif;overflow-x:clip}
-a{color:var(--lk);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(3vw,14px)}
-.scroll{overflow-x:auto}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .calbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 14px}.calbar h2{margin:0;min-width:200px;text-align:center}
-.cbtn{background:var(--bg3);color:var(--ink);border:1px solid #2a3142;border-radius:6px;min-height:40px;min-width:40px;padding:0 12px;font:inherit;font-weight:600;cursor:pointer}.cbtn:hover{color:var(--gold)}
-.calleg{margin-left:auto;display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;font-size:13px;color:#9aa4b5}.calleg i,.ev i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:-6px}
+.cbtn{background:var(--bg3);color:var(--ink);border:1px solid var(--line);border-radius:6px;min-height:40px;min-width:40px;padding:0 12px;font:inherit;font-weight:600;cursor:pointer}.cbtn:hover{color:var(--gold)}
+.calleg{margin-left:auto;display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--dim)}.calleg i,.ev i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:-6px}
 .k-raid{background:#9a7b5f}.k-raid10{background:#3d7bff}.k-raid20{background:#ff8000}.k-raid40{background:#e5342b}.k-speed{background:#ffd100}.k-dung{background:#1eff00}.k-reunion{background:#c069ff}.k-otro{background:#3fc7eb}
-.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal .dh{font-size:12px;color:#9aa4b5;text-transform:uppercase;padding:4px 6px;font-weight:600}
-.cal .dc{background:var(--bg2);border:1px solid #1f2533;border-radius:6px;min-height:96px;padding:6px;display:flex;flex-direction:column;gap:3px}.cal .dc.out{opacity:.35}.cal .dc.today{border-color:var(--gold)}
-.cal .dn{font-size:12px;color:#9aa4b5;font-weight:600}.cal .dc.today .dn{color:var(--gold)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal .dh{font-size:12px;color:var(--dim);text-transform:uppercase;padding:4px 6px;font-weight:600}
+.cal .dc{background:var(--bg2);border:1px solid var(--line);border-radius:6px;min-height:96px;padding:6px;display:flex;flex-direction:column;gap:3px}.cal .dc.out{opacity:.35}.cal .dc.today{border-color:var(--gold)}
+.cal .dn{font-size:12px;color:var(--dim);font-weight:600}.cal .dc.today .dn{color:var(--gold)}
 .cal .ce{font:inherit;font-size:12px;text-align:left;cursor:pointer;border:0;width:100%;line-height:1.25;border-left:3px solid var(--k);background:#0d1119;padding:3px 5px;border-radius:3px;color:var(--ink)}.cal .ce b{color:var(--k);font-weight:600}
-.calh{margin-top:24px}.ev{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid #1f2533}.ev .ed{color:var(--gold);font-weight:600;min-width:150px}.ev .evn{font-weight:600;color:var(--ink);font-size:15px}.ev{cursor:pointer}.ev:hover .evn{color:var(--gold)}.cnt{color:#1eff00;font-size:13px;margin-left:6px}.cal .ce small{color:#9aa4b5}
-.evd{position:relative;background:var(--bg2);border:1px solid #2a3142;border-radius:8px;padding:16px 20px;margin-top:16px}.evd h3{margin:0 0 4px}.evd h3 i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:4px}.evd h4{margin:14px 0 8px;color:var(--gold)}.evx{position:absolute;top:10px;right:10px}
-.rost{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 12px;font-size:14px}.ev .eo{color:#9aa4b5;font-size:14px}
+.calh{margin-top:24px}.ev{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}.ev .ed{color:var(--gold);font-weight:600;min-width:150px}.ev .evn{font-weight:600;color:var(--ink);font-size:15px}.ev{cursor:pointer}.ev:hover .evn{color:var(--gold)}.cnt{color:#1eff00;font-size:13px;margin-left:6px}.cal .ce small{color:var(--dim)}
+.evd{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin-top:16px}.evd h3{margin:0 0 4px}.evd h3 i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:4px}.evd h4{margin:14px 0 8px;color:var(--gold)}.evx{position:absolute;top:10px;right:10px}
+.rost{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 12px;font-size:14px}.ev .eo{color:var(--dim);font-size:14px}
 @media(max-width:700px){.cal .dc{min-height:64px;padding:3px}.cal .ce{font-size:10px;padding:2px 3px}.cal .ce b{display:none}.calleg{margin-left:0}}
-.jump{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px}.jump a{background:var(--bg3);border-radius:6px;padding:8px 12px;font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
+.jump{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px}.jump a{color:var(--ink);background:var(--bg3);border-radius:6px;padding:8px 12px;font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
 #v-healers-pesos h2{margin-top:28px;scroll-margin-top:110px}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:1000px){.two{grid-template-columns:1fr}}
 #wP td.n{white-space:nowrap}#wT input.wi{width:64px;padding:8px 4px;text-align:center;-moz-appearance:textfield}#wT input.wi::-webkit-inner-spin-button,#wT input.wi::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}#wT td.c{padding:6px 4px;text-align:center;background:color-mix(in srgb,var(--c) 22%,var(--bg2))}#wT .wc{background:var(--c);color:var(--f);text-align:center;font-size:15px;font-weight:700}#wT .wh{background:color-mix(in srgb,var(--c) 40%,var(--bg2));color:#fff;text-align:center}#wT .wc,#wT .wh:nth-child(3n+1),#wT td.c:nth-child(3n+2){border-left:3px solid var(--bg)}.ep{color:var(--gold)}.en small{font-size:inherit;white-space:nowrap}
-.prep{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0 8px}.pc{background:var(--bg2);border:1px solid #1f2533;border-radius:8px;padding:14px 18px}.pc h3{margin:0 0 6px;color:var(--gold)}.pc p{margin:6px 0;font-size:15px}.pc.warn{border-color:#a8551a}.pc.warn h3{color:#ff8000}
-.cg{margin:18px 0 6px}.cg h3{margin:0 0 2px;font-size:17px}.cg .muted{margin:0 0 8px;font-size:14px}.cr{display:flex;align-items:center;gap:12px;padding:8px 10px;background:var(--bg2);border:1px solid #1f2533;border-radius:6px;margin-bottom:6px}
-.cic{width:36px;height:36px;flex:none;border:1px solid #444;border-radius:4px;background:url(consicons.webp) no-repeat;background-size:calc(var(--n)*36px) 36px}.cr .cn{min-width:240px;font-weight:600}.cr .ce2{color:#1eff00;font-size:14px}.cr .cx{color:#9aa4b5;font-size:13px;margin-left:auto;text-align:right}
-@media(max-width:700px){.cr{flex-wrap:wrap}.cr .cn{min-width:0}.cr .cx{margin-left:48px;text-align:left}}
-.hinfo{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;background:var(--bg2);border:1px solid #1f2533;border-radius:8px;padding:12px 16px;margin:12px 0}.hinfo label{display:flex;gap:8px;align-items:center;font-weight:600}.hinfo input{width:90px}.hinfo .tm{font-size:13px;color:#9aa4b5;flex-basis:100%}.hinfo .tm b{color:#1eff00;font-weight:600}
-.ft{font-weight:600;color:#9aa4b5;margin-left:auto;margin-right:-2px;align-self:center}.hgo{display:block;margin:4px 0 10px;font-weight:600}.hsp{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.hsp button{display:flex;align-items:center;gap:8px;background:var(--bg3);border:1px solid #2a3142;color:var(--ink);border-radius:6px;padding:4px 12px 4px 4px;font:inherit;font-weight:600;cursor:pointer;min-height:40px}.hsp button.on{border-color:var(--gold);color:var(--gold)}
+.prep{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0 8px}.pc{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:14px 18px}.pc h3{margin:0 0 6px;color:var(--gold)}.pc p{margin:6px 0;font-size:15px}.pc.warn{border-color:#a8551a}.pc.warn h3{color:#ff8000}
+.cic{width:36px;height:36px;flex:none;border:1px solid #444;border-radius:4px;background:url(consicons.webp) no-repeat;background-size:calc(var(--n)*36px) 36px}
+.hinfo{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}.hinfo label{display:flex;gap:8px;align-items:center;font-weight:600}.hinfo input{width:90px}.hinfo .tm{font-size:13px;color:var(--dim);flex-basis:100%}.hinfo .tm b{color:#1eff00;font-weight:600}
 .sic{width:30px;height:30px;border-radius:3px;background:url(spellicons.webp) no-repeat;background-size:540px 30px;flex:none}
 #hres{font-size:15px;margin:0 0 10px}#hres b{color:var(--gold)}#hT .n{text-align:center}.ht thead th{background:var(--c);color:var(--f);font-size:14px;font-weight:700;padding:11px 10px}.ht .best{background:#2a2410}.ht .btag{display:inline-block;vertical-align:middle;line-height:1.4;height:auto;font-size:11px;font-weight:700;color:#000;background:var(--gold);border-radius:3px;padding:1px 5px;margin-left:6px}.ht .pen{color:#ff8000;font-size:12px;display:block}
-</style><script src="guild.js"></script></head><body>
-<style>
-header{background:linear-gradient(#1a1f2b,#10131a);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.top{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:10px 0}
-.brand{font:700 26px/1 Cinzel,serif;color:var(--gold);letter-spacing:.5px;white-space:nowrap}.brand small{display:block;font:600 11px "Open Sans";color:var(--dim);letter-spacing:0}
-nav.main{display:flex;gap:4px;flex-wrap:wrap}nav.main a{color:var(--ink);padding:10px 14px;border-radius:6px;font-weight:600;min-height:44px;display:flex;align-items:center}
-nav.main a.on{background:var(--bg3);color:var(--gold)}nav.main a.soon{color:#5d6676;pointer-events:none}
-.search{margin-left:auto;position:relative;flex:1 1 260px;max-width:380px}
-.search input{width:100%;background:#0b0d12;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:10px 12px;font:16px "Open Sans"}
-#sres{position:absolute;top:100%;left:0;right:0;background:var(--bg2);border:1px solid var(--line);border-radius:6px;margin-top:4px;max-height:60vh;overflow:auto;display:none}
-#sres a{display:flex;gap:8px;justify-content:space-between;padding:8px 12px;border-bottom:1px solid var(--line)}#sres small{color:var(--dim)}
-.sub{display:flex;gap:2px;overflow-x:auto;border-top:1px solid var(--line)}.sub a{color:var(--dim);padding:10px 14px;font-weight:600;white-space:nowrap;border-bottom:3px solid transparent;min-height:44px;display:flex;align-items:center}
-.sub a.on{color:var(--ink);border-color:var(--gold)}
-</style>
-<header><div class="wrap"><div class="top"><a class="brand" href="#inicio">NO GNOMO<small>WoW Forever</small></a>
-<nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="#healers-guild" data-sec="healers">Healers</a><a href="#calendario" data-sec="calendario">Calendario</a><a class="soon" aria-disabled="true">Tanks · pronto</a><a class="soon" aria-disabled="true">DPS · pronto</a></nav>
-<div class="search"><input id="q" type="search" placeholder="Buscar item o jugador…" aria-label="Buscar item o jugador" autocomplete="off"><div id="sres" role="listbox"></div></div></div>
-<nav class="sub" id="subnav" aria-label="Healers"><a href="#healers-guild">Roster</a><a href="#healers-bis">BIS</a><a href="#healers-items">Items</a><a href="#healers-pesos">Stats</a><a href="#healers-hechizos">Hechizos</a><a href="#healers-consumibles">Consumibles</a></nav></div></header>
-
-<style>
-main.wrap{padding-top:26px;padding-bottom:60px;min-height:70vh}.view{display:none}.view.on{display:block}
-h1{font:700 clamp(26px,3.4vw,40px)/1.1 "Open Sans";margin:0 0 6px;text-wrap:balance}h2{font-size:20px;margin:28px 0 10px}.lead{color:var(--dim);margin:0 0 20px;max-width:70ch}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;background:radial-gradient(ellipse at 80% 20%,#24324d,transparent 60%),var(--bg2);border:1px solid var(--line);border-radius:10px;padding:clamp(20px,4vw,44px)}
 .hero h1{font:700 clamp(34px,5vw,56px)/1.05 Cinzel,serif;color:var(--gold)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
-.card{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:16px;color:var(--ink)}.card:hover{border-color:var(--gold);text-decoration:none}.card b{display:block;font-size:17px;color:var(--gold)}.card span{color:var(--dim);font-size:14px}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kpi{background:#0b0d12;border:1px solid var(--line);border-radius:8px;padding:14px}.kpi b{font-size:30px;display:block;color:#fff}.kpi span{color:var(--dim);font-size:13px}
-@media(max-width:700px){.hero{grid-template-columns:1fr}}
-</style>
-<main class="wrap">
-<section class="view" id="v-inicio"><div class="hero"><div><h1>NO GNOMO</h1><p class="lead">La base de datos de la guild en WoW Forever: equipo de cada jugador, listas BIS, valor de cada objeto según nuestros pesos y las fórmulas de los stats. Todo enlazado a Wowhead.</p><a class="card" href="#healers-guild" style="display:inline-block"><b>Entrar a Healers →</b><span>Guild, BIS, Items, Pesos, Talentos y Fórmulas</span></a></div><div class="kpis" id="kpis"></div></div>
-<div class="cards"><a class="card" href="#healers-guild"><b>Guild</b><span>Equipo y encantamientos de cada healer, con su puntuación</span></a><a class="card" href="#healers-bis"><b>BIS</b><span>Mejor objeto por slot para cada clase</span></a><a class="card" href="#healers-items"><b>Items</b><span>Todos los objetos valorados con nuestros pesos</span></a><a class="card" href="#healers-pesos"><b>Stats</b><span>Pesos, talentos y fórmulas en una página</span></a></div></section>
-
-<style>
-.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
-.chip{background:var(--bg2);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px;font:600 14px "Open Sans";cursor:pointer;min-height:40px}.chip.on{background:var(--c,var(--gold));color:var(--f,#000);border-color:transparent}
-select,input.in{background:#0b0d12;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:16px "Open Sans";min-height:40px}
-label.ck{display:flex;gap:6px;align-items:center;color:var(--dim)}label.ck input{width:18px;height:18px}
-.players{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:14px}
-.pl{background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:8px;overflow:hidden}
-.pl header{position:static;background:none;border:0;display:flex;justify-content:space-between;align-items:baseline;padding:12px 14px 6px}.pl h3{margin:0;font-size:19px;color:var(--c)}.pl .gs{font-size:13px;color:var(--dim)}.pl .gs b{font-size:20px;color:#fff}
-.pst{display:flex;flex-wrap:wrap;gap:4px 14px;padding:0 14px 10px;font-size:13px;color:var(--dim)}.pst b{color:var(--ink)}
-.gl{width:100%;border-collapse:collapse;font-size:13.5px}.gl td{padding:5px 10px;border-top:1px solid var(--line);vertical-align:top}.gl td:first-child{color:var(--dim);width:78px;white-space:nowrap}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}.d-ok{background:var(--ok)}.d-mid{background:var(--mid)}.d-bad{background:var(--bad)}.d-nd{background:#555}
-.en{display:block;font-size:12px;color:#8fd18f}.en.miss{color:var(--bad)}.en.nd{color:#666}
-.pl footer{padding:8px 14px 12px;font-size:13px;display:flex;justify-content:space-between}
-</style>
-<style>
-.roster{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.roster .chip{border-left:4px solid var(--c)}.roster .chip.on{background:var(--c);color:var(--f)}
-.gp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);gap:14px;background:radial-gradient(ellipse at 50% 30%,#1f2a3f,transparent 65%),#0b0e15;border:1px solid var(--line);border-radius:10px;padding:16px}
-.col{display:flex;flex-direction:column;gap:8px}
-.slot{display:flex;gap:10px;align-items:center;background:#0e121bcc;border:1px solid #232b3a;border-radius:6px;padding:6px 8px;min-height:62px}
-.col.r .slot{flex-direction:row-reverse;text-align:right}
-.ic{flex:none;width:46px;height:46px;border-radius:5px;border:2px solid var(--qc,#555);background:linear-gradient(145deg,#2a3346,#11151f);display:grid;place-items:center;font:700 11px "Open Sans";color:#8d97aa;position:relative;box-shadow:inset 0 0 10px #000a}
-.ic i{position:absolute;right:-4px;top:-4px;width:11px;height:11px;border-radius:50%;border:2px solid #0b0e15}
-.si{min-width:0;line-height:1.3}.si a{font-weight:600;font-size:14px}.si .en{font-size:12px}.si .sv{font-size:12px;color:var(--gold)}.si .sl{font-size:11.5px;color:#6f798b}
-.mid{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:6px}
-.mid h2{margin:0;font-size:30px;color:var(--c)}.mid .sub2{color:var(--dim);font-size:14px}
-.sil{width:min(100%,220px);aspect-ratio:3/4}
-.score{font-size:13px;color:var(--dim)}.score b{display:block;font-size:34px;color:#fff;line-height:1.1}
-.stbox{width:100%;background:#0e121bcc;border:1px solid #232b3a;border-radius:6px;padding:10px 12px;text-align:left;font-size:13.5px}
-.stbox h4{margin:0 0 6px;font-size:12px;color:var(--gold);font-weight:700}.stbox div{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px dashed #222a38}.stbox div:last-child{border:0}.stbox b{color:#fff;font-variant-numeric:tabular-nums}
-.wpn{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:820px;margin:0 auto;width:100%}
-.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--dim);margin:12px 0 0}
-@media(max-width:900px){.gp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mid{grid-column:1/-1;order:-1}.col.r .slot{flex-direction:row;text-align:left}}
-@media(max-width:560px){.gp{grid-template-columns:1fr}.wpn{grid-template-columns:1fr}}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:16px;color:var(--ink)}.card:hover{border-color:var(--gold);text-decoration:none}.card b{display:block;font-size:17px;color:var(--gold)}.card span{color:var(--dim);font-size:14px}.card.kpi{background:#0b0d12;padding:14px}.card.kpi b{font-size:30px;color:#fff}.card.kpi span{font-size:13px}
+.hero .kpis{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}@media(max-width:700px){.hero{grid-template-columns:1fr}}
 .tal{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}
 .trees3{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px}
 .tt3{flex:none;width:222px;background:#06080d;border:1px solid #2b3343;border-radius:6px;overflow:hidden}
@@ -112,44 +41,43 @@ label.ck{display:flex;gap:6px;align-items:center;color:var(--dim)}label.ck input
 .tn.on{border-color:#3fcf4f}.tn.mx{border-color:var(--gold)}
 .tn b{position:absolute;right:-8px;bottom:-8px;background:#000;border:1px solid #444;border-radius:4px;font-size:10.5px;padding:0 3px;color:#888;line-height:14px}.tn.on b{color:#3fcf4f}.tn.mx b{color:var(--gold)}
 .ar{position:absolute;background:#3a3f4a;z-index:1;margin:8px 0 0 10px}.ar.d{width:4px}.ar.r{height:4px}.ar.on{background:var(--gold)}
-.tal h3{margin:0 0 10px;font-size:18px}.trees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.tree{background:#0e121b;border:1px solid #232b3a;border-radius:6px;padding:10px 12px}.tree b{font-size:22px;color:#fff}.tree span{display:block;font-size:13px;color:var(--dim)}
-.tbar{height:6px;border-radius:3px;background:#232b3a;margin-top:6px;overflow:hidden}.tbar i{display:block;height:100%;background:var(--c)}
-.tl{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.tl span{background:#0e121b;border:1px solid #232b3a;border-radius:4px;padding:4px 8px;font-size:13px}.tl em{font-style:normal;color:var(--gold);margin-left:4px}
+.tal h3{margin:0 0 10px;font-size:18px}
 .empty{color:var(--dim);font-size:14px}
-@media(max-width:560px){.trees{grid-template-columns:1fr}}
-</style>
+.t .ef{min-width:220px;max-width:340px;font-size:12.5px;color:var(--dim)}
+.tag{font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;background:#2d3a52;color:#cfe0ff;margin-left:6px;white-space:nowrap}
+.who span{white-space:nowrap}
+.wi{width:66px;text-align:center}
+#tt{position:fixed;z-index:50;pointer-events:none;display:none;max-width:330px;background:#070a12f2;border:1px solid #5b6070;border-radius:4px;padding:8px 10px;font:13px/1.45 "Open Sans";box-shadow:0 6px 24px #000a}
+#tt .tic{position:absolute;left:-62px;top:0;width:56px;height:56px;border:2px solid #5b6070;border-radius:5px;background-color:#000}#tt .nm{font-weight:700;font-size:14.5px}#tt .row{display:flex;justify-content:space-between;gap:12px}#tt .g{color:#1eff00}#tt .y{color:#ffd100}#tt .d{color:#9aa3b2}#tt hr{border:0;border-top:1px solid #333;margin:6px 0}
+</style><script src="guild.js"></script></head><body>
+<header><div class="wrap"><div class="top"><a class="brand" href="#inicio">NO GNOMO<small>WoW Forever</small></a>
+<nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="#healers-guild" data-sec="healers">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="#calendario" data-sec="calendario">Calendario</a><a href="sets.html">Todos los sets</a></nav></div>
+<nav class="sub" id="subnav" aria-label="Healers"><a href="#healers-guild">Roster</a><a href="#healers-bis">BIS</a><a href="#healers-items">Items</a><a href="#healers-pesos">Stats</a><a href="#healers-hechizos">Hechizos</a><a href="#healers-consumibles">Consumibles</a></nav></div></header>
+
+<main class="wrap">
+<section class="view" id="v-inicio"><div class="hero"><div><h1>NO GNOMO</h1><p class="lead">La base de datos de la guild en WoW Forever: equipo de cada jugador, listas BIS, valor de cada objeto según nuestros pesos y las fórmulas de los stats. Todo enlazado a Wowhead.</p><a class="card" href="#healers-guild" style="display:inline-block"><b>Entrar a Healers →</b><span>Guild, BIS, Items, Pesos, Talentos y Fórmulas</span></a></div><div class="kpis" id="kpis"></div></div>
+<div class="cards"><a class="card" href="#healers-guild"><b>Guild</b><span>Equipo y encantamientos de cada healer, con su puntuación</span></a><a class="card" href="#healers-bis"><b>BIS</b><span>Mejor objeto por slot para cada clase</span></a><a class="card" href="#healers-items"><b>Items</b><span>Todos los objetos valorados con nuestros pesos</span></a><a class="card" href="#healers-pesos"><b>Stats</b><span>Pesos, talentos y fórmulas en una página</span></a></div></section>
+
 <section class="view" id="v-calendario"><h1>Calendario</h1><p class="lead">Raids, speed runs y eventos de la guild. Hora de España.</p>
 <div class="calbar"><button class="cbtn" id="calPrev" aria-label="Mes anterior">‹</button><h2 id="calT"></h2><button class="cbtn" id="calNext" aria-label="Mes siguiente">›</button><button class="cbtn" id="calHoy">Hoy</button><span class="calleg"><i class="k-raid10"></i>Raid 10 <i class="k-raid20"></i>Raid 20 <i class="k-raid40"></i>Raid 40 <i class="k-raid"></i>Raid sin tamaño <i class="k-speed"></i>Speed run <i class="k-dung"></i>Mazmorra <i class="k-reunion"></i>Reunión <i class="k-otro"></i>Otro</span></div>
 <div class="cal" id="cal"></div><div id="calDet"></div><h2 class="calh">Próximos eventos</h2><div id="calList"></div></section>
-<section class="view" id="v-healers-consumibles"><h1>Preparación para raid</h1><p class="lead">Lo que cada healer tiene que llevar preparado antes de entrar. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.</p>
+<section class="view" id="v-healers-consumibles"><h1>Consumibles · Healers</h1><p class="lead">Lo que cada healer tiene que llevar preparado antes de entrar. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.</p>
 <div class="prep"><div class="pc"><h3>¿Qué spells usar?</h3><p>Calculadora de HPS y HPM actualizada.</p><p><a href="https://foreverchanges.pro/es/downrank-calculator?class=druid&amp;level=60&amp;healing=545&amp;more=10&amp;faster=0.5&amp;spell=wild-growth" target="_blank" rel="noopener">Abrir la calculadora de downrank →</a></p></div></div>
-<h2>Consumibles</h2><div id="consL"></div></section>
-<section class="view" id="v-healers-hechizos"><h1>Hechizos y downrank</h1><p class="lead">Qué rango de cada cura da más por maná y cuál cura más por segundo, con la clase, el healing y los talentos que elijas. Datos de hechizos del cliente de Forever (build 1.60.1) vía <a href="https://foreverchanges.pro/es/downrank-calculator" target="_blank" rel="noopener">ForeverChanges</a>, incluida la penalización de Forever a los rangos bajos.</p>
+<div id="consL"></div></section>
+<section class="view" id="v-healers-hechizos"><h1>Hechizos y downrank · Healers</h1><p class="lead">Qué rango de cada cura da más por maná y cuál cura más por segundo, con la clase, el healing y los talentos que elijas. Datos de hechizos del cliente de Forever (build 1.60.1) vía <a href="https://foreverchanges.pro/es/downrank-calculator" target="_blank" rel="noopener">ForeverChanges</a>, incluida la penalización de Forever a los rangos bajos.</p>
 <div class="bar" id="hbar"></div><div class="hinfo" id="hinfo"></div><div class="hsp" id="hsp"></div><div id="hres"></div><div class="scroll"><table class="t ht" id="hT"></table></div>
 <p class="muted">Medias sin críticos. Por segundo cuenta el GCD: un instantáneo ocupa 1,5 s. Los HoT y Tranquilidad comparan todo su efecto con el tiempo que pasas lanzándolos. Penalización de Forever: un rango conserva todo su coeficiente 17 niveles después de aprenderlo y luego pierde un 5% por nivel. Curación en cadena, Rezo de curación, Tranquilidad y Crecimiento salvaje cuentan un solo objetivo.</p></section>
-<section class="view" id="v-healers-guild"><h1>Healers de la guild</h1><p class="lead">Elige un healer para ver su equipo como en el gear planner de Wowhead. Pasa el ratón por cada pieza para ver el tooltip.</p>
+<section class="view" id="v-healers-guild"><h1>Healers de la guild</h1><p class="lead" id="gLead"></p>
 <div class="bar" id="gbar"></div><div class="roster" id="roster"></div><div id="players"></div>
-<div class="legend"><span><span class="dot d-ok"></span>BIS o equivalente</span><span><span class="dot d-mid"></span>Mejorable</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin datos</span></div></section>
+<div class="legend" id="gLeg"><span><span class="dot d-ok"></span>BIS o equivalente</span><span><span class="dot d-mid"></span>Mejorable</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin datos</span></div></section>
 
-<style>
-table.t{border-collapse:collapse;width:100%;font-size:14px;background:var(--bg2);border:1px solid var(--line);border-radius:8px}
-.t th{background:var(--bg3);text-align:left;padding:8px 10px;font-size:13px;color:var(--dim);white-space:nowrap;border-bottom:1px solid var(--line)}.t th.s{cursor:pointer}.t th.s:hover{color:var(--ink)}
-.t td{padding:7px 10px;border-top:1px solid var(--line);vertical-align:top}.t td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.t td.v{font-weight:700;color:var(--gold);text-align:right}
-.t tr.grp th{background:#11151d;color:var(--gold);font-size:13px}.t .muted{color:var(--dim);font-size:12.5px}.t .ef{min-width:220px;max-width:340px;font-size:12.5px;color:var(--dim)}
-.tag{font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;background:#2d3a52;color:#cfe0ff;margin-left:6px;white-space:nowrap}
-.q2{color:#1eff00}.q3{color:#4a9eff}.q4{color:#b36cff}.q1{color:#fff}
-.who span{white-space:nowrap}
-.bi{display:flex;gap:8px;align-items:center}.ic.sm{width:30px;height:30px;border-width:2px;font-size:0}.bi .sv{display:block;font-size:12px;color:var(--gold)}.t.bis td{vertical-align:middle}.t.bis th{vertical-align:middle}
-</style>
-<section class="view" id="v-healers-bis"><h1>Listas BIS</h1><p class="lead">Mejor objeto por slot, con segunda y tercera opción y el encantamiento recomendado. El número es el valor del objeto con los pesos de la clase.</p><div class="bar" id="bbar"></div><div id="bisGP"></div><h2>Lista BIS con alternativas</h2><div class="scroll"><table class="t bis" id="bisT"></table></div><p id="bplan"></p><div id="bisTal"></div></section>
+<section class="view" id="v-healers-bis"><h1>Listas BIS · Healers</h1><p class="lead">Mejor objeto por slot, con segunda y tercera opción y el encantamiento recomendado. El número es el valor del objeto con los pesos de la clase.</p><div class="bar" id="bbar"></div><div id="bisGP"></div><h2>Lista BIS con alternativas</h2><div class="scroll"><table class="t bis" id="bisT"></table></div><p id="bplan"></p><div id="bisTal"></div></section>
 
-<section class="view" id="v-healers-items"><h1>Items</h1><p class="lead">Objetos de la guild y de las listas BIS de Wowhead. Valor = Σ stat × peso con los pesos de la pestaña Pesos. Los efectos especiales no se valoran.</p>
-<div class="bar"><select id="iCls" aria-label="Clase"></select><select id="iSc" aria-label="Escenario"></select><select id="iSlot" aria-label="Slot"></select><input class="in" id="iQ" type="search" placeholder="Filtrar por nombre" aria-label="Filtrar por nombre"><label class="ck"><input type="checkbox" id="iUse" checked> Solo usables</label><label class="ck"><input type="checkbox" id="iMain"> Solo armadura principal</label><label class="ck"><input type="checkbox" id="iGuild"> Solo de la guild</label><button class="chip" id="iGroup">Agrupar por slot</button><span id="iCnt" class="muted"></span></div>
-<div class="scroll"><table class="t" id="iTab"></table></div></section>
+<section class="view" id="v-healers-items"><h1>Items · Healers</h1><p class="lead">Objetos de la guild y de las listas BIS de Wowhead. Valor = Σ stat × peso con los pesos de la pestaña Stats. Los efectos especiales no se valoran.</p>
+<div class="bar" id="ibar"></div><div class="bar"><select id="iSlot" aria-label="Slot"></select><input class="in" id="iQ" type="search" placeholder="Filtrar por nombre" aria-label="Filtrar por nombre"><label class="ck"><input type="checkbox" id="iUse" checked> Solo usables</label><label class="ck"><input type="checkbox" id="iMain"> Solo armadura principal</label><label class="ck"><input type="checkbox" id="iGuild"> Solo de la guild</label><button class="chip" id="iGroup">Agrupar por slot</button><span id="iCnt" class="muted"></span></div>
+<div class="scroll"><table class="t items" id="iTab"></table></div></section>
 
-<style>.wi{width:66px;text-align:center}.t td.c{text-align:center}</style>
-<section class="view" id="v-healers-pesos"><h1>Stats</h1><p class="lead">Todo lo que mueve el valor de los objetos en una sola página: pesos, talentos que tocan stats y fórmulas.</p>
+<section class="view" id="v-healers-pesos"><h1>Stats · Healers</h1><p class="lead">Todo lo que mueve el valor de los objetos en una sola página: pesos, talentos que tocan stats y fórmulas.</p>
 <nav class="jump" aria-label="En esta página"><a href="#healers-pesos" data-j="sPesos">Pesos por clase</a><a href="#healers-pesos" data-j="sTal">Talentos</a><a href="#healers-pesos" data-j="sForm">Fórmulas</a></nav>
 <h2 id="sPesos">Pesos por clase</h2><p class="muted">Healing = 1. Cambia cualquier valor y todas las puntuaciones de la web se recalculan. Se guarda en tu navegador.</p><div class="scroll"><table class="t" id="wT"></table></div><p><button class="chip" id="wReset">Restablecer pesos</button></p>
 <p class="muted">2 min y 5 min: combate limitado por maná sin consumibles. Speed Run: 15 min sin beber, 60% del tiempo casteando. Stamina: valor mínimo fijado por la guild.</p>
@@ -172,11 +100,6 @@ table.t{border-collapse:collapse;width:100%;font-size:14px;background:var(--bg2)
 <tr><th>Speed Run</th><td>15 min sin beber · Spirit = 0,625 × (0,6 × %casteando + 0,4) MP5</td></tr></tbody></table></div></div></section>
 </main>
 
-<style>
-#tt{position:fixed;z-index:50;pointer-events:none;display:none;max-width:330px;background:#070a12f2;border:1px solid #5b6070;border-radius:4px;padding:8px 10px;font:13px/1.45 "Open Sans";box-shadow:0 6px 24px #000a}
-#tt .tic{position:absolute;left:-62px;top:0;width:56px;height:56px;border:2px solid #5b6070;border-radius:5px;background-color:#000}#tt .nm{font-weight:700;font-size:14.5px}#tt .row{display:flex;justify-content:space-between;gap:12px}#tt .g{color:#1eff00}#tt .y{color:#ffd100}#tt .d{color:#9aa3b2}#tt hr{border:0;border-top:1px solid #333;margin:6px 0}
-footer.site{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding:18px 0 30px}
-</style>
 <div id="tt" role="tooltip"></div>
 <footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 
@@ -196,13 +119,13 @@ const K='nognomo_web_pesos_v1';let W=null;try{W=JSON.parse(localStorage.getItem(
 // Pesos guardados en el navegador antes de existir la haste
 for(const c in WD)for(const s in WD[c])W[c][s][6]??=WD[c][s][6];
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(W))}catch(e){}};
-let D,IT={},who={};const st={gc:'all',gsc:'m5',bc:'druid',bsc:'m5',sortK:null,sortD:-1};
+let D,IT={},who={};const st={gc:'all',gsc:'m5',bc:'druid',bsc:'m5',ic:'druid',isc:'m5',sortK:null,sortD:-1};
 const usable=(c,it)=>{if(it.cm&&!(it.cm&CL[c][3]))return false;const a=AR[it.sub];return a?a.includes(CL[c][4]):true};
 const val=(it,c,s)=>it?it.v.reduce((a,x,k)=>a+x*W[c][s][k],0):0;
 const ilink=(id,n,extra='')=>{const it=IT[id];return `<a href="${WH}item=${id}" target="_blank" rel="noopener" data-item="${id}" class="q${it?it.q:1}">${esc(it?it.n:n)}</a>${extra}`};
 const scSel=(id,v)=>`<label class="ft" for="${id}">Fight Time</label><select id="${id}" aria-label="Fight Time">${Object.entries(SC).map(([k,t])=>`<option value="${k}"${k===v?' selected':''}>${t}</option>`).join('')}</select>`;
 
-function tip(id){const it=IT[id];if(!it)return '';const c=$('iCls')?.value||'druid';const [hl,i,sp,mp,cr,sta]=it.v;
+function tip(id){const it=IT[id];if(!it)return '';const [hl,i,sp,mp,cr,sta]=it.v;
 let h=(it.ic>=0?`<span class="tic" style="${ICS(id,52)}"></span>`:'')+`<div class="nm q${it.q}">${esc(it.n)}</div>`;if(it.il)h+=`<div class="y">Item Level ${it.il}</div>`;
 if(it.b)h+=`<div>${it.b==='BoP'?'Binds when picked up':'Binds when equipped'}</div>`;if(it.u)h+='<div>Unique</div>';
 h+=`<div class="row"><span>${esc(it.sl)}</span><span>${esc(it.sub.replace(' Armor','').replace('Off-hand Frills','').replace('Amulets','').replace('Rings','').replace('Cloaks','').replace('Trinkets',''))}</span></div>`;
@@ -268,13 +191,25 @@ let h=`<span class="tic" style="${TIC(x.i,52)}"></span><div class="nm" style="co
 if(r>0)h+=`<div class="y" style="margin-top:4px">${esc(x.d[r-1])}</div>`;
 if(r<x.m)h+=`${r>0?'<hr><div class="d">Siguiente rango:</div>':''}<div class="${r>0?'g':'y'}" style="margin-top:4px">${esc(x.d[r])}</div>`;
 return h+`<hr><div class="d" style="font-size:11.5px">${TAL[cls][+ti].name} · fila ${x.r+1}</div>`}
-function renderGuild(){if(!st.gp)st.gp=D.players[0].name;
+// El set BIS de una clase y su puntuación; el % de cada healer se mide contra ella
+function bisSet(c){const p={name:'BIS '+CL[c][0],cls:c,gear:{}};for(const r of D.bis[c])p.gear[r.slot]={item:Object.assign({},r.opts[0]||{},{st:'ok'}),ench:r.ench||{}};return p}
+const hgo=x=>'#healers-guild'+(x?'/'+encodeURIComponent(x):'');
+// Resumen de «Todos», como el de DPS y Tanks pero con la puntuación de healers
+function dash(){const s=st.gsc,top={};for(const c in CL)top[c]=score(bisSet(c),s);
+const rows=D.players.map(p=>{const n=score(p,s);return{p,n,k:n/top[p.cls],bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length}}).sort((a,b)=>b.k-a.k);
+const kpi=(n,t)=>`<div class="kpi"><b>${n}</b><span>${t}</span></div>`;
+return `<div class="kpis">${kpi(rows.length,'healers')}${kpi(Math.round(rows.reduce((a,r)=>a+r.k,0)/rows.length*100)+'%','de la puntuación BIS de media')}${kpi(rows.reduce((a,r)=>a+r.bare,0),'piezas sin encantar')}</div><div class="dash">`+
+Object.entries(CL).map(([c,x])=>{const L=rows.filter(r=>r.p.cls===c);return L.length?`<section class="cls" style="--c:${x[1]}"><h2>${x[0]}<small>${L.length} ${L.length===1?'healer':'healers'}</small></h2>${L.map(r=>`<button class="pl" data-gp="${esc(r.p.name)}"><span><b>${esc(r.p.name)}</b> <small>${Math.round(r.k*100)}% BIS</small></span><span class="n">${f0(r.n)} <small>pts</small></span><span class="pb"><i style="width:${Math.min(100,r.k*100)}%"></i></span>${r.bare?`<small></small><span class="miss">${r.bare} sin encantar</span>`:''}</button>`).join('')}</section>`:''}).join('')+'</div>'}
+function renderGuild(){const all=st.gc==='all';
+$('gLead').textContent=all?'Resumen por clase. Pulsa un healer para ver su equipo, o una clase para ver solo la suya.':'Elige un healer para ver su equipo como en el gear planner de Wowhead. Pasa el ratón por cada pieza para ver el tooltip.';$('gLeg').hidden=all;
 $('gbar').innerHTML=`<button class="chip${st.gc==='all'?' on':''}" data-gc="all">Todos</button>`+Object.entries(CL).map(([k,c])=>`<button class="chip${st.gc===k?' on':''}" data-gc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('')+scSel('gSc',st.gsc);
-$('gbar').querySelectorAll('[data-gc]').forEach(b=>b.onclick=()=>{st.gc=b.dataset.gc;const f=D.players.find(p=>st.gc==='all'||p.cls===st.gc);if(f&&!(st.gc==='all'||D.players.find(p=>p.name===st.gp).cls===st.gc))st.gp=f.name;renderGuild()});$('gSc').onchange=e=>{st.gsc=e.target.value;renderGuild()};
-const list=D.players.filter(p=>st.gc==='all'||p.cls===st.gc);
-$('roster').innerHTML=list.map(p=>`<button class="chip${p.name===st.gp?' on':''}" data-gp="${esc(p.name)}" style="--c:${CL[p.cls][1]};--f:${CL[p.cls][2]}">${esc(p.name)} <span style="opacity:.7;font-weight:400">${f0(score(p,st.gsc))}</span></button>`).join('');
-$('roster').querySelectorAll('[data-gp]').forEach(b=>b.onclick=()=>{st.gp=b.dataset.gp;renderGuild()});
-const p=D.players.find(x=>x.name===st.gp)||list[0];const c=CL[p.cls],S=p.stats;const sp=+S.Spirit||0,mp=+S.MP5||0,pct=p.cls==='paladin'?.3:.5;const comb=(31.25+.625*sp)*pct+mp;
+$('gbar').querySelectorAll('[data-gc]').forEach(b=>b.onclick=()=>location.hash=hgo(b.dataset.gc==='all'?'':b.dataset.gc));$('gSc').onchange=e=>{st.gsc=e.target.value;renderGuild()};
+const pick=()=>document.querySelectorAll('#v-healers-guild [data-gp]').forEach(b=>b.onclick=()=>location.hash=hgo(b.dataset.gp));
+if(all){$('roster').innerHTML='';$('players').innerHTML=dash();pick();return}
+const list=D.players.filter(p=>p.cls===st.gc);if(!list.length){$('roster').innerHTML='';$('players').innerHTML='<p class="muted">Aún no hay healers de esta clase.</p>';return}
+const p=list.find(x=>x.name===st.gp)||list[0];
+$('roster').innerHTML=list.map(x=>`<button class="chip${x===p?' on':''}" data-gp="${esc(x.name)}" style="--c:${CL[x.cls][1]};--f:${CL[x.cls][2]}">${esc(x.name)} <small>${f0(score(x,st.gsc))}</small></button>`).join('');
+const c=CL[p.cls],S=p.stats;const sp=+S.Spirit||0,mp=+S.MP5||0,pct=p.cls==='paladin'?.3:.5;const comb=(31.25+.625*sp)*pct+mp;
 const tot=[0,0,0,0,0,0];for(const g of Object.values(p.gear))if(g.item.t==='item'&&IT[g.item.id])IT[g.item.id].v.forEach((x,k)=>tot[k]+=x);
 const C=p.C;const race=((p.planner||'').match(/gear-planner\/[a-z]+\/([a-z\-]+)\//)||[])[1]||'';const rn=race.split('-').map(w=>w[0].toUpperCase()+w.slice(1)).join(' ');
 const sta=+S.Stamina||0;
@@ -283,12 +218,12 @@ $('players').innerHTML=`<div class="gp" style="--c:${c[1]}"><div class="col l">$
 <div class="stbox"><div><span>Healing</span><b>${Math.round(C.Heal)} <small class="muted">hoja ${esc(S.Healing)}</small></b></div><div><span>Intelecto</span><b>${Math.round(C.Int)} <small class="muted">hoja ${esc(S.Intelecto)}</small></b></div><div><span>Spirit</span><b>${Math.round(C.Spi)} <small class="muted">hoja ${esc(S.Spirit)}</small></b></div><div><span>Stamina</span><b>${Math.round(C.Sta)} <small class="muted">hoja ${esc(S.Stamina)}</small></b></div><div><span>Maná</span><b>${Math.round(C.Mana)}</b></div><div><span>Vida</span><b>${Math.round(C.HP)}</b></div><div><span>Crit hechizos</span><b>${f1(C.Crit)}%</b></div><div><span>MP5 en combate</span><b>${f1(C.MP5c)}</b></div></div>
 <table class="t"><caption class="muted" style="font-size:12px;padding-bottom:6px">Peso total del equipo ${C.asum?'(talentos supuestos)':'(según sus talentos)'}</caption><thead><tr>${Object.values(SC).map(n=>`<th style="text-align:center">${n}</th>`).join('')}</tr></thead><tbody><tr>${Object.keys(SC).map(k=>`<td class="v" style="text-align:center">${f0(score(p,k))}</td>`).join('')}</tr></tbody></table>
 <a href="${esc(p.planner)}" target="_blank" rel="noopener">Abrir en el gear planner de Wowhead →</a></div>
-<div class="col r">${RS.map(s=>slotHTML(p,s)).join('')}</div><div class="wpn">${WS.map(s=>slotHTML(p,s)).join('')}</div></div>`+talHTML(p)}
+<div class="col r">${RS.map(s=>slotHTML(p,s)).join('')}</div><div class="wpn">${WS.map(s=>slotHTML(p,s)).join('')}</div></div>`+talHTML(p);pick()}
 
 function icoCell(o,c){if(!o||o.t!=='item')return '<span class="muted">—</span>';const it=IT[o.id];return `<span class="bi"><span class="ic sm" style="--qc:${QCOL[it?it.q:1]};${ICS(o.id,26)}"></span><span>${ilink(o.id,o.n)}${it?`<span class="sv">${f0(val(it,c,st.bsc))} pts</span>`:''}</span></span>`}
 function renderBis(){$('bbar').innerHTML=Object.entries(CL).map(([k,c])=>`<button class="chip${st.bc===k?' on':''}" data-bc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('')+scSel('bSc',st.bsc);
 $('bbar').querySelectorAll('[data-bc]').forEach(b=>b.onclick=()=>{st.bc=b.dataset.bc;renderBis()});$('bSc').onchange=e=>{st.bsc=e.target.value;renderBis()};
-const c=st.bc,C=CL[c];const p={name:'BIS '+C[0],cls:c,gear:{}};for(const r of D.bis[c])p.gear[r.slot]={item:Object.assign({},r.opts[0]||{},{st:'ok'}),ench:r.ench||{}};
+const c=st.bc,C=CL[c];const p=bisSet(c);
 const tot=[0,0,0,0,0,0];let sc=0;for(const g of Object.values(p.gear))if(g.item.t==='item'&&IT[g.item.id]){IT[g.item.id].v.forEach((x,k)=>tot[k]+=x);sc+=val(IT[g.item.id],c,st.bsc)+(valE(g.ench,W[c][st.bsc])||0)}
 const best=D.players.filter(x=>x.cls===c).map(x=>[x.name,score(x,st.bsc)]);
 $('bisGP').innerHTML=`<div class="gp" style="--c:${C[1]}"><div class="col l">${LS.map(s=>slotHTML(p,s,st.bsc)).join('')}</div>
@@ -300,16 +235,19 @@ $('bisGP').innerHTML=`<div class="gp" style="--c:${C[1]}"><div class="col l">${L
 $('bisT').innerHTML='<thead><tr><th>Slot</th><th>Best in slot</th><th>2ª opción</th><th>3ª opción</th><th>Encantamiento</th></tr></thead><tbody>'+D.bis[c].map(r=>`<tr><th>${esc(r.slot)}</th><td>${icoCell(r.opts[0],c)}</td><td>${icoCell(r.opts[1],c)}</td><td>${icoCell(r.opts[2],c)}</td><td>${r.ench.t?`<a class="en" href="${WH}${r.ench.t}=${r.ench.id}" target="_blank" rel="noopener"${r.ench.t==='item'?` data-item="${r.ench.id}"`:''}>${esc(r.ench.n)}${enPts(r.ench,W[c][st.bsc])}</a>`:'<span class="muted">—</span>'}</td></tr>`).join('')+'</tbody>';
 $('bplan').innerHTML=''}
 
-function renderItems(){const c=$('iCls').value,s=$('iSc').value,sl=$('iSlot').value,q=$('iQ').value.trim().toLowerCase(),u=$('iUse').checked,mo=$('iMain').checked,g=$('iGuild').checked;
+function renderItems(){const c=st.ic,s=st.isc;
+$('ibar').innerHTML=Object.entries(CL).map(([k,x])=>`<button class="chip${c===k?' on':''}" data-ic="${k}" style="--c:${x[1]};--f:${x[2]}">${x[0]}</button>`).join('')+scSel('iSc',s);
+$('ibar').querySelectorAll('[data-ic]').forEach(b=>b.onclick=()=>{st.ic=b.dataset.ic;renderItems()});$('iSc').onchange=e=>{st.isc=e.target.value;renderItems()};$('iGroup').hidden=st.sortK===null;
+const sl=$('iSlot').value,q=$('iQ').value.trim().toLowerCase(),u=$('iUse').checked,mo=$('iMain').checked,g=$('iGuild').checked;
 let rows=Object.entries(IT).map(([id,it])=>({id:+id,it,val:val(it,c,s)})).filter(({id,it})=>(!u||usable(c,it))&&(!mo||!/Armor$/.test(it.sub)||it.sub===CL[c][5])&&(!sl||SN[it.sl]===sl)&&(!q||it.n.toLowerCase().includes(q))&&(!g||who[id]));
 if(st.sortK===null)rows.sort((a,b)=>SO.indexOf(a.it.sl)-SO.indexOf(b.it.sl)||b.val-a.val);else rows.sort((a,b)=>(st.sortK==='n'?a.it.n.localeCompare(b.it.n):st.sortK==='val'?a.val-b.val:st.sortK==='il'?a.it.il-b.it.il:a.it.v[st.sortK]-b.it.v[st.sortK])*st.sortD);
 const H=[['val','Valor'],['n','Item'],['il','iLvl'],[null,'Tipo'],[0,'Heal'],[1,'Int'],[2,'Spi'],[3,'MP5'],[4,'Crit%'],[5,'Sta'],[null,'BIS Wowhead'],[null,'Lo lleva'],[null,'Efecto no valorado']];
-let h='<thead><tr>'+H.map(([k,t])=>k===null?`<th>${t}</th>`:`<th class="s" data-k="${k}" aria-sort="${st.sortK==k?(st.sortD<0?'descending':'ascending'):'none'}">${t}${st.sortK==k?(st.sortD<0?' ▼':' ▲'):''}</th>`).join('')+'</tr></thead><tbody>';let prev='';
+let h='<thead><tr>'+H.map(([k,t])=>k===null?`<th>${t}</th>`:`<th class="s" data-k="${k}" aria-sort="${st.sortK==k?(st.sortD<0?'descending':'ascending'):'none'}"><button>${t}${st.sortK==k?(st.sortD<0?' ▼':' ▲'):''}</button></th>`).join('')+'</tr></thead><tbody>';let prev='';
 for(const {id,it,val:v} of rows){const sn=SN[it.sl];if(st.sortK===null&&sn!==prev){h+=`<tr class="grp"><th colspan="13">${sn}</th></tr>`;prev=sn}
 const wl=(who[id]||[]).map(p=>`<span style="color:${CL[p.cls][1]}">${esc(p.name)}</span>`).join(', ');
 h+=`<tr><td class="v">${f0(v)}</td><td><span class="bi"><span class="ic sm" style="--qc:${QCOL[it.q]};${ICS(id,26)}"></span><span>${ilink(id,it.n,[1024,64,2,16].includes(it.cm)&&/Armor$/.test(it.sub)?'<span class="tag">Set</span>':'')}</span></span></td><td class="n">${it.il||''}</td><td class="muted">${esc(it.sub.replace(' Armor',''))}</td>`+it.v.map(x=>`<td class="n">${x?f1(x):''}</td>`).join('')+`<td class="muted">${(D.bismap[id]||'').split('').map(x=>BN[x]).join(', ')}</td><td class="who">${wl}</td><td class="ef">${esc(it.ef)}</td></tr>`}
 $('iTab').innerHTML=h+'</tbody>';$('iCnt').textContent=rows.length+' items';
-$('iTab').querySelectorAll('th.s').forEach(th=>th.onclick=()=>{const k=th.dataset.k,kk=['val','n','il'].includes(k)?k:+k;if(st.sortK===kk)st.sortD=-st.sortD;else{st.sortK=kk;st.sortD=kk==='n'?1:-1}renderItems()})}
+$('iTab').querySelectorAll('th.s').forEach(th=>th.onclick=()=>{const k=th.dataset.k,kk=['val','n','il'].includes(k)?k:+k;if(st.sortK===kk)st.sortD=-st.sortD;else{st.sortK=kk;st.sortD=kk==='n'?1:-1}renderItems();$('iTab').querySelector(`[data-k="${k}"] button`).focus()})}
 
 function renderW(){let h='<thead><tr><th rowspan="2">Stat</th>'+Object.values(CL).map(c=>`<th colspan="3" class="wc" style="--c:${c[1]};--f:${c[2]}">${c[0]}</th>`).join('')+'</tr><tr>'+Object.values(CL).map(c=>Object.values(SC).map(s=>`<th class="wh" style="--c:${c[1]}">${s}</th>`).join('')).join('')+'</tr></thead><tbody>';
 ST.forEach((n,k)=>{h+=`<tr><th>${n}</th>`+Object.keys(CL).map(c=>Object.keys(SC).map(s=>`<td class="c" style="--c:${CL[c][1]}"><input class="in wi" type="number" step="0.1" data-c="${c}" data-s="${s}" data-k="${k}" value="${W[c][s][k]}" aria-label="${n} ${CL[c][0]} ${SC[s]}"></td>`).join('')).join('')+'</tr>'});
@@ -335,8 +273,7 @@ $('cal').innerHTML=g;const td=ymd(now),up=E.filter(e=>e.d&&e.d>=td),nd=E.filter(
 $('calList').innerHTML=(up.length?up.map(evRow).join(''):'<p class="empty">No hay eventos próximos con fecha.</p>')+(nd.length?'<h2 class="calh">Por fechar</h2>'+nd.map(evRow).join(''):'')+(past.length?'<h2 class="calh">Eventos pasados</h2>'+past.map(evRow).join(''):'');
 document.querySelectorAll('#v-calendario [data-ev]').forEach(x=>{x.onclick=()=>evDet(x.dataset.ev);x.onkeydown=ev=>{if(ev.key==='Enter')evDet(x.dataset.ev)}})}
 $('calPrev').onclick=()=>{calM.setMonth(calM.getMonth()-1);renderCal()};$('calNext').onclick=()=>{calM.setMonth(calM.getMonth()+1);renderCal()};$('calHoy').onclick=()=>{calM=null;renderCal()};
-function renderWP(){$('wP').innerHTML='<thead><tr><th>Jugador</th>'+ST.map(n=>`<th>${n}</th>`).join('')+'</tr></thead><tbody>'+D.players.map(p=>`<tr><td><a href="#healers-guild" data-wp="${esc(p.name)}" style="color:${CL[p.cls][1]};font-weight:600">${esc(p.name)}</a>${p.C.asum?' <span class="muted" title="Sin captura de talentos: se usan los típicos de la clase">*</span>':''}</td>`+ST.map((n,k)=>`<td class="n">${['m2','m5','sp'].map(s=>f1(p.W[s][k])).join(' · ')}</td>`).join('')+'</tr>').join('')+'</tbody>';
-$('wP').querySelectorAll('[data-wp]').forEach(a=>a.onclick=()=>{st.gp=a.dataset.wp;st.gc='all';renderGuild()});
+function renderWP(){$('wP').innerHTML='<thead><tr><th>Jugador</th>'+ST.map(n=>`<th>${n}</th>`).join('')+'</tr></thead><tbody>'+D.players.map(p=>`<tr><td><a href="${hgo(p.name)}" style="color:${CL[p.cls][1]};font-weight:600">${esc(p.name)}</a>${p.C.asum?' <span class="muted" title="Sin captura de talentos: se usan los típicos de la clase">*</span>':''}</td>`+ST.map((n,k)=>`<td class="n">${['m2','m5','sp'].map(s=>f1(p.W[s][k])).join(' · ')}</td>`).join('')+'</tr>').join('')+'</tbody>';
 document.querySelectorAll('.jump [data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();$(a.dataset.j).scrollIntoView({behavior:'smooth'})})}
 function consTip(id){const c=D.cons[id];if(!c)return '';const t=c.tip;return `<span class="tic" style="background:url(consicons.webp) no-repeat;background-size:${Object.keys(D.cons).length*56}px 56px;background-position:${-c.ic*56}px 0"></span><div class="nm q${c.q}">${esc(t[0])}</div>`+t.slice(1).map(l=>`<div class="${/^Use:/.test(l)?'g':'d'}">${esc(l)}</div>`).join('')}
 function renderCons(){const n=Object.keys(D.cons||{}).length;$('consL').innerHTML=(D.consG||[]).map(([g,note,L])=>`<div class="cg"><h3>${esc(g)}</h3>${note?`<p class="muted">${esc(note)}</p>`:''}`+L.map(([id,ef,x])=>{const c=D.cons[id];return `<div class="cr"><a class="cic" href="${WH}item=${id}" target="_blank" rel="noopener" data-cons="${id}" aria-label="${esc(c.n)} en Wowhead" style="--n:${n};background-position:${-c.ic*36}px 0"></a><a class="cn q${c.q}" href="${WH}item=${id}" target="_blank" rel="noopener" data-cons="${id}">${esc(c.n)}</a><span class="ce2">${esc(ef)}</span>${x?`<span class="cx">${esc(x)}</span>`:''}</div>`}).join('')+'</div>').join('')}
@@ -360,24 +297,20 @@ $('hbar').querySelectorAll('[data-hc]').forEach(b=>b.onclick=()=>{hst.c=b.datase
 $('hinfo').querySelectorAll('[data-ht]').forEach((x,i)=>x.onchange=()=>{pts[x.dataset.ht]=+x.value;renderHech();$('hinfo').querySelectorAll('[data-ht]')[i].focus()});
 $('hsp').querySelectorAll('[data-hs]').forEach(b=>b.onclick=()=>{hst.s[cls]=+b.dataset.hs;renderHech()});
 $('hH').onchange=e=>{hst.H=Math.max(0,parseInt(e.target.value)||0);renderHech()}}
-function route(){let h=(location.hash||'#inicio').slice(1);if(h==='healers')h='healers-guild';if(h==='healers-talentos'||h==='healers-formulas')h='healers-pesos';if(!$('v-'+h))h='inicio';
+let seen='';
+function route(){let[h,arg='']=(location.hash||'#inicio').slice(1).split('/');if(h==='healers')h='healers-guild';if(h==='healers-talentos'||h==='healers-formulas')h='healers-pesos';if(!$('v-'+h))h='inicio';
+// #healers-guild: resumen · #healers-guild/druid: una clase · #healers-guild/Yy%20Kk: un healer
+if(h==='healers-guild'&&D){try{arg=decodeURIComponent(arg)}catch(e){arg=''}const p=D.players.find(x=>x.name===arg);st.gc=p?p.cls:CL[arg]?arg:'all';st.gp=p?.name;renderGuild()}
 document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+h));
 const sec=h.startsWith('healers')?'healers':h==='calendario'?'calendario':'inicio';if(h==='calendario')renderCal();if(h==='healers-hechizos')renderHech();document.querySelectorAll('nav.main a[data-sec]').forEach(a=>a.classList.toggle('on',a.dataset.sec===sec));
-$('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAll('#subnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));tt.style.display='none';scrollTo(0,0)}
+$('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAll('#subnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));tt.style.display='none';
+document.title='NO GNOMO · '+{healers:'Healers',calendario:'Calendario',inicio:'WoW Forever'}[sec];const now=h+(arg?'/':'');if(now!==seen)scrollTo(0,0);seen=now}
 addEventListener('hashchange',route);
-
-const qi=$('q'),sr=$('sres');
-qi.oninput=()=>{const q=qi.value.trim().toLowerCase();if(q.length<2){sr.style.display='none';return}
-const ps=D.players.filter(p=>p.name.toLowerCase().includes(q)).map(p=>`<a href="#healers-guild" data-p="${esc(p.name)}"><span style="color:${CL[p.cls][1]}">${esc(p.name)}</span><small>Jugador · ${CL[p.cls][0]}</small></a>`);
-const is=Object.entries(IT).filter(([,it])=>it.n.toLowerCase().includes(q)).slice(0,14).map(([id,it])=>`<a href="${WH}item=${id}" target="_blank" rel="noopener" data-item="${id}" class="q${it.q}"><span class="bi"><span class="ic sm" style="--qc:${QCOL[it.q]};${ICS(id,26)}"></span>${esc(it.n)}</span><small>${esc(SN[it.sl]||it.sl)}</small></a>`);
-sr.innerHTML=[...ps,...is].join('')||'<a><small>Sin resultados</small></a>';sr.style.display='block';sr.querySelectorAll('[data-p]').forEach(a=>a.onclick=()=>{st.gp=a.dataset.p;st.gc='all';renderGuild();sr.style.display='none';qi.value=''})};
-document.addEventListener('click',e=>{if(!e.target.closest('.search'))sr.style.display='none'});
 
 Promise.all([fetch('site.json').then(r=>r.json()),fetch('talents.json').then(r=>r.json()).catch(()=>null)]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.C=calcP(p);p.W=p.C.W};window.NG=d;
 for(const p of d.players)for(const g of Object.values(p.gear))if(g.item.t==='item')(who[g.item.id]=who[g.item.id]||[]).some(x=>x.name===p.name)||(who[g.item.id]=who[g.item.id]||[]).push(p);
-$('iCls').innerHTML=Object.entries(CL).map(([k,c])=>`<option value="${k}">${c[0]}</option>`).join('');$('iSc').innerHTML=Object.entries(SC).map(([k,t])=>`<option value="${k}"${k==='m5'?' selected':''}>${t}</option>`).join('');
 $('iSlot').innerHTML='<option value="">Todos los slots</option>'+[...new Set(SO.map(x=>SN[x]))].map(x=>`<option>${x}</option>`).join('');
-['iCls','iSc','iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};
+['iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};
 $('kpis').innerHTML=[[d.players.length,'healers en la guild'],[Object.keys(d.items).length,'objetos valorados'],[4,'listas BIS'],['7 dic','última actualización']].map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
 renderW();if(D.cons)renderCons();if($('wP'))renderWP();else document.querySelectorAll('.jump [data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();$(a.dataset.j).scrollIntoView({behavior:'smooth'})});renderAll();route()}).catch(()=>{$('v-inicio').insertAdjacentHTML('afterbegin','<p class="lead">No se pudieron cargar los datos.</p>');route()});
 }</script>

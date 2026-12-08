@@ -1,5 +1,5 @@
-// Une los sets del bot de Discord (players.json) con la web de healers.
-// Se carga antes que el código de index.html y no lo modifica: solo completa site.json.
+// Común a todas las páginas: une los sets del bot de Discord (players.json) con los datos de healers
+// (site.json) y pone el buscador de la cabecera. Se carga antes que el código de cada página.
 (() => {
   // Encantamientos que site.json guarda como objeto y el bot como hechizo
   const ITEM_OF_SPELL = {15406: 11649, 1254770: 252487, 22844: 18330, 22599: 18182};
@@ -122,22 +122,19 @@
 
   // Calendario: los apuntados que tienen set llevan a su equipo. index.html pinta los nombres; aquí se convierten en enlaces
   let data = null, shown = '';
-  const gearHref = (s, players) => s.healer && players.some(p => p.name === s.character && p.cls === s.class) ? '#healers-guild' :
+  const healerHref = name => './#healers-guild/' + encodeURIComponent(name);
+  const gearHref = (s, players) => s.healer && players.some(p => p.name === s.character && p.cls === s.class) ? healerHref(s.character) :
     !s.healer && s.role && s.class ? `roles.html?set=${s.id}#${s.role}` : 'sets.html#set-' + s.id;
   function linkNames(box) {
-    const event = data?.site.events.find(e => e.id === shown);
+    const event = data?.site.events?.find(e => e.id === shown);
     if (!event?.sets) return;
     let any = false;
     for (const span of box.querySelectorAll('.rost > span')) {
       const s = data.bot.sets.find(x => x.id === event.sets[span.textContent]);
       if (!s) continue;
-      const href = gearHref(s, data.site.players), a = go(href, '', span.textContent);
+      const a = go(gearHref(s, data.site.players), '', span.textContent);
       a.style.cssText = `color:${COLOR[s.class] || 'inherit'};font-weight:600`;
       a.title = `Ver su equipo: ${s.character} · ${s.spec}`;
-      // El healer se elige pulsando los botones de su roster: «Todos» y su nombre
-      if (href === '#healers-guild') a.onclick = () => {
-        for (const b of ['[data-gc="all"]', `[data-gp="${CSS.escape(s.character)}"]`]) document.querySelector('#v-healers-guild ' + b)?.click();
-      };
       span.replaceWith(a);
       any = true;
     }
@@ -149,6 +146,7 @@
     if (url !== 'site.json') return res;
     const site = await res.json();
     let out = site;
+    data = {site, bot: {sets: []}};
     try {
       const bot = await (await realFetch('players.json', {cache: 'no-cache'})).json();
       out = merge(site, bot);
@@ -175,25 +173,67 @@
   document.addEventListener('click', pick, true);
   document.addEventListener('keydown', pick, true);
 
+  // ---- buscador: healers, sets de DPS y tanks, e ítems. Los datos se piden al usarlo si la página no los tiene ya
+  const SLOT = {Shoulder: 'Shoulders', Finger: 'Ring', 'Held In Off-hand': 'Off Hand'};
+  function results(q, {site, bot}) {
+    const hit = text => text.toLowerCase().includes(q), out = [];
+    const person = (href, name, cls, text) => {
+      const b = el('span', '', name);
+      b.style.color = COLOR[cls] || '';
+      out.push(go(href, '', b, el('small', '', text)));
+    };
+    for (const p of site.players) if (hit(p.name)) person(healerHref(p.name), p.name, p.cls, 'Healer · ' + p.cls[0].toUpperCase() + p.cls.slice(1));
+    for (const s of bot.sets) if (!s.healer && hit(s.character)) person(gearHref(s, []), s.character, s.class, `${s.spec} · ${s.tag}`);
+    const items = new Map(Object.entries(site.items).map(([id, x]) => [+id, x]));
+    for (const s of bot.sets) for (const [slot, x] of Object.entries(s.slots)) {
+      if (!items.has(x.id)) items.set(x.id, {n: x.name, q: 1, ic: -1, sl: slot.replace(/ [12]$/, '')});
+    }
+    for (const [id, x] of [...items].filter(([, x]) => hit(x.n)).slice(0, 14)) {
+      const icon = el('span', 'ic sm');
+      if (x.ic >= 0) icon.style.background = `url(icons.webp) -${x.ic % 16 * 26}px -${Math.floor(x.ic / 16) * 26}px / 416px auto`;
+      const a = go('https://www.wowhead.com/forever/item=' + id, 'q' + x.q, el('span', 'bi', icon, x.n), el('small', '', SLOT[x.sl] || x.sl));
+      a.target = '_blank';
+      a.rel = 'noopener';
+      if (site.items[id]) a.dataset.item = id; // tooltip de healers en index.html
+      out.push(a);
+    }
+    return out.length ? out : [el('small', '', 'Sin resultados')];
+  }
+  function search() {
+    const top = document.querySelector('header .top');
+    if (!top) return;
+    const input = el('input', ''), list = el('div', ''), box = el('div', 'search', input, list);
+    Object.assign(input, {type: 'search', placeholder: 'Buscar item o jugador…', autocomplete: 'off'});
+    input.setAttribute('aria-label', 'Buscar item o jugador');
+    list.id = 'sres';
+    list.hidden = true;
+    input.oninput = async () => {
+      const q = input.value.trim().toLowerCase();
+      list.hidden = q.length < 2;
+      if (list.hidden) return;
+      try {
+        if (!data) await window.fetch('site.json');
+        if (q === input.value.trim().toLowerCase()) list.replaceChildren(...results(q, data));
+      } catch (e) {
+        console.error(e);
+        list.replaceChildren(el('small', '', 'No se han podido cargar los datos.'));
+      }
+    };
+    list.onclick = e => {
+      if (!e.target.closest('a')) return;
+      list.hidden = true;
+      input.value = '';
+    };
+    document.addEventListener('click', e => { if (!box.contains(e.target)) list.hidden = true; });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') list.hidden = true; });
+    top.append(box);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const box = document.getElementById('calDet');
     if (box) new MutationObserver(list => {
       if (list.some(m => [...m.addedNodes].some(n => n.className === 'evd'))) linkNames(box);
     }).observe(box, {childList: true});
-    const nav = document.querySelector('nav.main');
-    if (!nav) return;
-    const a = document.createElement('a');
-    a.href = 'sets.html';
-    a.textContent = 'Todos los sets';
-    nav.append(a);
-    for (const x of nav.querySelectorAll('.soon')) { // «Tanks · pronto» y «DPS · pronto»
-      const role = /tank/i.test(x.textContent) ? 'tank' : /dps/i.test(x.textContent) ? 'dps' : '';
-      if (!role) continue;
-      x.href = 'roles.html#' + role;
-      x.textContent = role === 'tank' ? 'Tanks' : 'DPS';
-      x.classList.remove('soon');
-      x.removeAttribute('aria-disabled');
-      nav.insertBefore(x, nav.querySelector('[data-sec="calendario"]')); // seguidos de Healers
-    }
+    search();
   });
 })();

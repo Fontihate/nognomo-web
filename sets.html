@@ -3,31 +3,20 @@
 <title>NO GNOMO · Todos los sets</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
 <style>
-:root{color-scheme:dark}*{box-sizing:border-box}
-body{margin:0;background:#121212;color:#ddd;font:15px/1.5 'Open Sans',sans-serif}
-main,header div{max-width:1100px;margin:auto;padding:16px}
-header{background:#1b1b1b;border-bottom:1px solid #333}
-h1{font-family:Cinzel,serif;color:#ffd100;margin:8px 0}
-a{color:#ffd100}
-.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-input,select{background:#1f1f1f;color:#eee;border:1px solid #444;border-radius:6px;padding:8px 10px;font:inherit}
-input{flex:1;min-width:200px}
-details{background:#1b1b1b;border:1px solid #333;border-left:4px solid var(--c,#777);border-radius:6px;margin:8px 0}
-summary{cursor:pointer;padding:10px 14px}
-summary b{color:var(--c,#ddd);font-size:17px}
-small{color:#aaa;white-space:nowrap}
-.in{padding:0 14px 14px;overflow-x:auto}
-table{border-collapse:collapse;width:100%}
-td{border-top:1px solid #2c2c2c;padding:5px 8px 5px 0;vertical-align:top}
-td:first-child{color:#aaa;width:90px;white-space:nowrap}
-</style></head><body>
-<header><div><a href="./">← NO GNOMO</a></div></header>
-<main><h1>Todos los sets</h1>
-<p>Sets que los jugadores han subido con el bot de Discord. Se actualiza solo.</p>
-<div class="bar"><input id="q" type="search" placeholder="Buscar personaje, spec, etiqueta o ítem…" aria-label="Buscar">
-<select id="cls" aria-label="Clase"><option value="">Todas las clases</option></select></div>
-<p><small id="count" role="status">Cargando…</small></p><div id="list"></div></main>
+details.set{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--c,var(--line));border-radius:8px;margin:0 0 8px}
+.set summary{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;cursor:pointer;padding:11px 14px;min-height:44px;list-style:none}.set summary::-webkit-details-marker{display:none}
+.set summary:hover,.set[open] summary{background:var(--bg3)}.set summary b{color:var(--c,var(--ink));font-size:16px}.set summary small{color:var(--dim);font-size:13px}.set summary small:last-child{margin-left:auto}
+.set .in2{padding:4px 14px 14px}.set td:first-child{color:var(--dim);width:90px;white-space:nowrap}.bar input.in{flex:1 1 240px;max-width:460px}
+</style><script src="guild.js"></script></head><body>
+<header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a><a class="on" href="sets.html">Todos los sets</a></nav></div></div></header>
+<main class="wrap"><h1>Todos los sets</h1><p class="lead">Sets que los jugadores han subido con el bot de Discord. Se actualiza solo. Pulsa uno para ver sus piezas.</p>
+<div class="bar" id="classes"></div>
+<div class="bar"><input class="in" id="f" type="search" placeholder="Filtrar por personaje, spec, etiqueta o ítem" aria-label="Filtrar sets"><span class="muted" id="count" role="status">Cargando…</span></div>
+<div id="list"></div></main>
+<footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 <script>const whTooltips={colorLinks:true,iconizeLinks:true,renameLinks:false};</script>
 <script src="https://wow.zamimg.com/js/tooltips.js" async></script>
 <script>
@@ -38,20 +27,23 @@ const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id);
 // Los textos los escriben los jugadores: siempre con textContent, nunca como HTML
 function el(tag,text,...kids){const e=document.createElement(tag);if(text)e.textContent=text;e.append(...kids);return e}
 function link(href,text){const a=el('a',text);if(/^https?:\/\//.test(href))a.href=href;a.target='_blank';a.rel='noopener';return a}
-function body(s){const d=el('div');d.className='in';const p=el('p','',link(s.url,'Set original'));
+function body(s){const d=el('div');d.className='in2';const p=el('p','',link(s.url,'Set original'));
 if(s.wowhead)p.append(' · ',link(s.wowhead,'Ver en Wowhead'));d.append(p);
 const rows=SLOTS.filter(n=>s.slots[n]);if(!rows.length){d.append(el('p','El bot no puede leer los ítems de este enlace.'));return d}
-d.append(el('table','',...rows.map(n=>{const x=s.slots[n],e=el('td');
-if(x.enchant){const m=/^spell:(\d+)$/.exec(x.enchant_id);e.append(m?link(BASE+'spell='+m[1],x.enchant):x.enchant)}
-return el('tr','',el('td',n),el('td','',link(BASE+'item='+x.id,x.name)),e)})));return d}
-function card(s){const d=el('details'),c=CL[s.class];d.id='set-'+s.id;if(c)d.style.setProperty('--c',c[1]);
-d.append(el('summary','',el('b',s.character),' · '+s.spec+(s.tag?' · '+s.tag:'')+' ',el('small',s.updated.slice(0,10))));
+const t=el('table','',...rows.map(n=>{const x=s.slots[n],e=el('td');
+if(x.enchant){const m=/^spell:(\d+)$/.exec(x.enchant_id),a=m?link(BASE+'spell='+m[1],x.enchant):el('span',x.enchant);a.className='en';e.append(a)}
+return el('tr','',el('td',n),el('td','',link(BASE+'item='+x.id,x.name)),e)}));t.className='t';const w=el('div','',t);w.className='scroll';d.append(w);return d}
+function card(s){const d=el('details'),c=CL[s.class];d.className='set';d.id='set-'+s.id;if(c)d.style.setProperty('--c',c[1]);
+d.append(el('summary','',el('b',s.character),el('span',s.spec),el('small',s.tag),el('small',new Date(s.updated).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'}))));
 d.addEventListener('toggle',()=>{if(d.open&&d.children.length===1){d.append(body(s));window.$WowheadPower?.refreshLinks?.()}});return d}
 fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(({sets})=>{
-for(const k of Object.keys(CL))if(sets.some(s=>s.class===k)){const o=el('option',CL[k][0]);o.value=k;$('cls').append(o)}
-const draw=()=>{const q=$('q').value.trim().toLowerCase(),c=$('cls').value;
-const l=sets.filter(s=>(!c||s.class===c)&&(!q||[s.character,s.spec,s.tag,...Object.values(s.slots).map(x=>x.name)].join('\n').toLowerCase().includes(q)));
+let cls='';
+const chip=(k,text)=>{const b=el('button',text);b.className='chip'+(k===cls?' on':'');b.setAttribute('aria-pressed',k===cls);if(k){b.style.setProperty('--c',CL[k][1]);b.style.setProperty('--f',k==='shaman'?'#fff':'#000')}
+b.onclick=()=>{cls=k;draw();$('classes').querySelector('.on').focus()};return b};
+const draw=()=>{const q=$('f').value.trim().toLowerCase();$('classes').replaceChildren(chip('','Todos'),...Object.keys(CL).filter(k=>sets.some(s=>s.class===k)).map(k=>chip(k,CL[k][0])));
+const l=sets.filter(s=>(!cls||s.class===cls)&&(!q||[s.character,s.spec,s.tag,...Object.values(s.slots).map(x=>x.name)].join('\n').toLowerCase().includes(q)));
 $('list').replaceChildren(...l.map(card));$('count').textContent=l.length+(l.length===1?' set':' sets')};
-$('q').oninput=$('cls').onchange=draw;draw();
-const t=location.hash&&$(location.hash.slice(1));if(t?.matches('details')){t.open=true;t.scrollIntoView({block:'center'})}}).catch(()=>{$('count').textContent='No se han podido cargar los sets.'});
+$('f').oninput=draw;draw();
+// Enlace directo a un set: sets.html#set-18
+const open=()=>{const t=$(location.hash.slice(1));if(t?.matches('details')){t.open=true;t.scrollIntoView({block:'center'})}};addEventListener('hashchange',open);open()}).catch(()=>{$('count').textContent='No se han podido cargar los sets.'});
 </script></body></html>
