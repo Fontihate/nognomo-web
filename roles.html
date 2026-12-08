@@ -61,8 +61,10 @@ function usage(lists,sets){
 const GAIN=1,LOSS=.5; // en %: lo que tiene que mejorar una cosa, y lo que puede empeorar la otra sin contar como pega
 // owned: lo que lleva en sus otros sets. Un cambio hecho solo con eso no es una mejora: ya lo tiene
 const ownedBy=(s,sets)=>new Set(sets.filter(x=>x.character===s.character&&x.id!==s.id).flatMap(x=>Object.values(x.slots).map(i=>i.name)));
-function upgrades(sim,owned=new Set()){const up=r=>Math.max(r.tps,-r.dtps),down=r=>Math.max(-r.tps,r.dtps),L=sim.best.filter(r=>up(r)>=GAIN&&!Object.values(r.change).every(x=>!x||owned.has(x.name))).sort((a,b)=>(b.tps-b.dtps)-(a.tps-a.dtps));
-const t=L.filter(r=>down(r)>LOSS);return[L.filter(r=>down(r)<=LOSS),t.filter(r=>r.tps>0),t.filter(r=>r.tps<=0)]}
+// DPS: una sola lista, r.dps. Tanks: [sin pega, ofensivas, defensivas], con r.tps (amenaza) y r.dtps (daño recibido)
+function upgrades(sim,owned=new Set()){const up=r=>'dps' in r?r.dps:Math.max(r.tps,-r.dtps),down=r=>'dps' in r?0:Math.max(-r.tps,r.dtps),sum=r=>'dps' in r?r.dps:r.tps-r.dtps;
+const L=sim.best.filter(r=>up(r)>=GAIN&&!Object.values(r.change).every(x=>!x||owned.has(x.name))).sort((a,b)=>sum(b)-sum(a)),t=L.filter(r=>down(r)>LOSS);
+return[L.filter(r=>down(r)<=LOSS),t.filter(r=>r.tps>0),t.filter(r=>r.tps<=0)]}
 // ---- página
 const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DPS',tank:'Tanks'};
 const DOT={ok:'BIS: está en alguna de sus listas',bad:'Cambiar',nd:'Sin lista para comparar'};
@@ -113,22 +115,28 @@ $('panel').replaceChildren(...(lists.length+total<2?[el('p','muted','Aquí solo 
 function consView(l){const{groups,items}=D.cons;
 const row=id=>{const x=items[id];return el('div','cr',el('span','ic sm',icon(id)),link(BASE+'item='+id,x.name,'cn'),el('span','ce2',x.effect),...(l.notes[id]?[el('span','cx',l.notes[id])]:[]))};
 $('panel').replaceChildren(...groups.map(([g,note])=>[g,note,l.items.filter(id=>items[id].group===g)]).filter(x=>x[2].length).map(([g,note,ids])=>el('div','cg',el('h3','',g),...(note?[el('p','muted',note)]:[]),...ids.map(row))))}
+const named=l=>PURE.includes(l.class)?short(l)+' · '+l.name:l.name;
+// Las specs con varias builds en wowsims: se dice con cuál se ha simulado
+const BUILD={'rogue-combat':'Sinister Strike','rogue-combat-backstab':'Backstab','sm_ruin':'SM/Ruin','aff_wrack':'Wrack','warrior-fury':'dos armas','warrior-fury-2h':'arma a dos manos'};
 function simView(s){const sim=D.sims[s.id];if(!sim||sim.url!==s.url)return[];
-const owned=ownedBy(s,D.sets),[clear,threat,tough]=upgrades(sim,owned),lists=D.prebis.filter(l=>same(l,s)),mates=D.sets.filter(x=>same(x,s)&&x.id!==s.id),item=x=>x?link(BASE+'item='+x.id,x.name):'nada';
+const owned=ownedBy(s,D.sets),[clear,threat,tough]=upgrades(sim,owned),lists=listsFor(s,D.prebis),pure=PURE.includes(s.class),dps=s.role==='dps';
+const mates=D.sets.filter(x=>x.id!==s.id&&x.role===s.role&&(pure?x.class===s.class:same(x,s))),item=x=>x?link(BASE+'item='+x.id,x.name):'nada';
 const pct=(v,good)=>{const t=el('td','v',(Math.abs(v)<.05?'':v>0?'+':'−')+Math.abs(v).toFixed(1).replace('.',',')+' %');t.style.color=Math.abs(v)<=LOSS?'var(--dim)':good?'var(--ok)':'var(--bad)';return t};
 // De dónde sale: las listas que la llevan o, si no está en ninguna, los jugadores
-const from=c=>{const all=g=>c.every(([n,x])=>!x||has(g,n,x)),l=lists.filter(all).map(x=>x.name);return l.length?'Lista: '+l.join(', '):'Lo lleva: '+[...new Set(mates.filter(all).map(x=>x.character))].join(', ')};
+const from=c=>{const all=g=>c.every(([n,x])=>!x||has(g,n,x)),l=lists.filter(all).map(named);return l.length?'Lista: '+l.join(', '):'Lo lleva: '+[...new Set(mates.filter(all).map(x=>x.character))].join(', ')};
 const row=r=>{const c=Object.entries(r.change);return el('tr','',el('td','muted',c.map(([n])=>n).join(' + ')),
-el('td','',...c.map(([n,x])=>el('div','',item(s.slots[n]),' → ',item(x),...(x&&owned.has(x.name)?[' ',el('small','muted','(ya la tiene)')]:[]))),el('small','muted',from(c))),pct(r.tps,r.tps>0),pct(r.dtps,r.dtps<0))};
+el('td','',...c.map(([n,x])=>el('div','',item(s.slots[n]),' → ',item(x),...(x&&owned.has(x.name)?[' ',el('small','muted','(ya la tiene)')]:[]))),el('small','muted',from(c)),
+...Object.entries(r.skipped||{}).map(([n,text])=>el('div','',el('small','muted',`Sin contar el efecto de ${n}${text?': '+text:''}`)))),
+...(dps?[pct(r.dps,true)]:[pct(r.tps,r.tps>0),pct(r.dtps,r.dtps<0)]))};
 const part=(title,L)=>{const th=el('th','',title);th.colSpan=4;return L.length?[...(title?[el('tr','grp',th)]:[]),...L.map(row)]:[]};
-const table=(...rows)=>el('div','scroll',el('table','t',el('thead','',el('tr','',el('th','','Slot'),el('th','','Cambio'),el('th','r','Amenaza'),el('th','r','Daño recibido'))),el('tbody','',...rows)));
+const table=(...rows)=>el('div','scroll',el('table','t',el('thead','',el('tr','',el('th','','Slot'),el('th','','Cambio'),...(dps?['DPS']:['Amenaza','Daño recibido']).map(x=>el('th','r',x)))),el('tbody','',...rows)));
 const alt=threat.length+tough.length;
-return[el('section','',el('h2','','Mejoras según WoWSims'),el('p','muted','Comparación orientativa con las listas y con otros jugadores: no hace falta conseguirlas. Cada cambio se prueba solo, sobre este set. En daño recibido, menos es mejor.'),
-clear.length?table(...part('',clear)):el('p','','Ninguna pieza de las listas ni de la guild mejora este set sin perder algo a cambio.'),
+return[el('section','',el('h2','','Mejoras según WoWSims'),el('p','muted','Comparación orientativa con las listas y con otros jugadores: no hace falta conseguirlas. Cada cambio se prueba solo, sobre este set.'+(dps?'':' En daño recibido, menos es mejor.')),
+clear.length?table(...part('',clear)):el('p','',dps?'Nada que merezca la pena cambiar: ninguna pieza de las probadas sube el DPS un 1 % o más.':'Ninguna pieza de las listas ni de la guild mejora este set sin perder algo a cambio.'),
 ...(alt?[el('details','alt',el('summary','',`Alternativas (${alt}): ganan en una cosa y pierden en otra`),
 table(...part('Para ir más ofensivo: más amenaza, menos aguante',threat),...part('Para ir más defensivo: más aguante, menos amenaza',tough)))]:[]),
-el('p','muted',`Se han probado ${sim.tested} cambios con piezas de las listas y de otros jugadores de su spec, contra un solo boss y con los talentos, la rotación y los buffs estándar.`+
-(sim.blind?` ${sim.blind} no se enseñan porque el simulador aún no calcula el efecto de alguna pieza.`:''),' ',link('https://github.com/wowsims/forever','WoWSims '+sim.version),' · '+sim.date.split('-').reverse().join('/')))]}
+el('p','muted',`Se han probado ${sim.tested} cambios con piezas de las listas y de otros jugadores de su ${pure?'clase':'spec'}, contra un solo boss y con los talentos, la rotación y los buffs estándar`+(BUILD[sim.build]?` (build: ${BUILD[sim.build]}). `:'. '),
+link('https://github.com/wowsims/forever','WoWSims '+sim.version),' · '+sim.date.split('-').reverse().join('/')))]}
 // Cada paso queda en el historial («atrás» vuelve al resumen) y en la dirección, para poder compartirla: ?set=18#tank o ?class=druid#tank
 const here=()=>location.pathname+(st.id?'?set='+st.id:st.cls?'?class='+st.cls:'')+location.hash;
 function go(){history.pushState({...st},'',here());draw()}
@@ -155,7 +163,7 @@ $('classes').replaceChildren(...cs.map(k=>chip(CL[k][0],'',k===c,k,()=>st.cls=k)
 $('roster').replaceChildren(...specs.map(s=>chip(short({spec:s}),'',s===spec,c,()=>{st.cls=c;st.spec=s})));
 if(spec)itemsView(of(D.prebis),of(D.sets));else $('panel').replaceChildren(el('p','muted','Aún no hay listas ni sets aquí.'));
 return}
-const size=l=>Object.keys(l.slots).length,of=s=>listsFor(s,D.prebis),named=l=>PURE.includes(l.class)?short(l)+' · '+l.name:l.name;
+const size=l=>Object.keys(l.slots).length,of=s=>listsFor(s,D.prebis);
 if(!bis){
 // La lista elegida primero: de ella salen las sugerencias. Por defecto, la de su spec que más se parece
 const order=s=>{const all=of(s),own=all.filter(l=>same(l,s)),list=all.find(l=>l.id===st.list)||closest(s,own.length?own:all);return list?[list,...all.filter(l=>l!==list)]:[]};
