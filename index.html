@@ -16,7 +16,8 @@
 .calh{margin-top:24px}.ev{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}.ev .ed{color:var(--gold);font-weight:600;min-width:150px}.ev .evn{font-weight:600;color:var(--ink);font-size:15px}.ev{cursor:pointer}.ev:hover .evn{color:var(--gold)}.cnt{color:#1eff00;font-size:13px;margin-left:6px}.cal .ce small{color:var(--dim)}
 .evd{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin-top:16px}.evd h3{margin:0 0 4px}.evd h3 i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:4px}.evd h4{margin:14px 0 8px;color:var(--gold)}.evx{position:absolute;top:10px;right:10px}
 .rost{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 12px;font-size:14px}.ev .eo{color:var(--dim);font-size:14px}
-@media(max-width:700px){.cal .dc{min-height:64px;padding:3px}.cal .ce{font-size:10px;padding:2px 3px}.cal .ce b{display:none}.calleg{margin-left:0}}
+/* En el móvil, solo la lista de eventos: en el mes no caben los nombres */
+@media(max-width:700px){.cal,.calbar>:not(.calleg){display:none}.calleg{margin-left:0}}
 .jump{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px}.jump a{color:var(--ink);background:var(--bg3);border-radius:6px;padding:8px 12px;font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
 #v-healers-pesos h2{margin-top:28px;scroll-margin-top:110px}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:1000px){.two{grid-template-columns:1fr}}
 #wT input.wi{width:64px;padding:8px 4px;text-align:center;-moz-appearance:textfield}#wT input.wi::-webkit-inner-spin-button,#wT input.wi::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}#wT td.c{padding:6px 4px;text-align:center;background:color-mix(in srgb,var(--c) 22%,var(--bg2))}#wT .wc{background:var(--c);color:var(--f);text-align:center;font-size:15px;font-weight:700}#wT .wh{background:color-mix(in srgb,var(--c) 40%,var(--bg2));color:#fff;text-align:center}#wT .wc,#wT .wh:nth-child(3n+1),#wT td.c:nth-child(3n+2){border-left:3px solid var(--bg)}.ep{color:var(--gold)}.en small{font-size:inherit;white-space:nowrap}
@@ -51,7 +52,7 @@
 #tt .tic{position:absolute;left:-62px;top:0;width:56px;height:56px;border:2px solid #5b6070;border-radius:5px;background-color:#000}#tt .nm{font-weight:700;font-size:14.5px}#tt .row{display:flex;justify-content:space-between;gap:12px}#tt .g{color:#1eff00}#tt .y{color:#ffd100}#tt .d{color:#9aa3b2}#tt hr{border:0;border-top:1px solid #333;margin:6px 0}
 </style><script src="comun.js"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="#inicio">NO GNOMO<small>WoW Forever</small></a>
-<nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="#healers-guild" data-sec="healers">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="#calendario" data-sec="calendario">Calendario</a><a href="sets.html">Todos los sets</a></nav></div>
+<nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="#healers-guild" data-sec="healers">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="#calendario" data-sec="calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a></nav></div>
 <nav class="sub" id="subnav" aria-label="Healers"><a href="#healers-guild">Roster</a><a href="#healers-bis">BIS</a><a href="#healers-items">Items</a><a href="#healers-pesos">Stats</a><a href="#healers-hechizos">Hechizos</a><a href="#healers-consumibles">Consumibles</a></nav></div></header>
 
 <main class="wrap">
@@ -200,7 +201,7 @@ function renderGuild(){const s=st.gsc,top={};for(const c in CL)top[c]=score(bisS
 Comun.roster({sets:D.players,classes:Object.keys(CL),cls:st.gc,id:st.gp,
 box:{lead:$('gLead'),classes:$('gbar'),roster:$('roster'),panel:$('players'),legend:$('gLeg')},
 pick:(c,id)=>{history.pushState(null,'',hgo(id||c));route()},average:'de la puntuación BIS de media',
-rate:p=>{const n=score(p,s),k=n/top[p.cls];return{p:k,n:f0(n),unit:`pts · ${Math.round(k*100)}%`,bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length}},
+rate:p=>{const n=score(p,s),k=n/top[p.cls];return{p:k,n:f0(n),unit:`pts · ${Math.round(k*100)}%`,of:Math.round(k*100)+' % del BIS',bad:Object.values(p.gear).filter(g=>g.item.st==='bad').length,bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length}},
 slot:(p,n)=>Comun.html(slotHTML(p,n))[0],mid:p=>Comun.html(midHTML(p)),after:p=>Comun.html(talHTML(p)),tools:()=>Comun.html(scSel('gSc',s))});
 $('gSc').onchange=e=>{st.gsc=e.target.value;renderGuild();$('gSc').focus()}}
 function midHTML(p){const S=p.stats,C=p.C,rn=C.race.split('-').map(w=>w[0].toUpperCase()+w.slice(1)).join(' ');
@@ -228,10 +229,10 @@ const sl=$('iSlot').value,q=$('iQ').value.trim().toLowerCase(),u=$('iUse').check
 let rows=Object.entries(IT).map(([id,it])=>({id:+id,it,val:val(it,c,s)})).filter(({id,it})=>(!u||usable(c,it))&&(!mo||!/Armor$/.test(it.sub)||it.sub===CL[c][5])&&(!sl||SN[it.sl]===sl)&&(!q||it.n.toLowerCase().includes(q))&&(!g||who[id]));
 if(st.sortK===null)rows.sort((a,b)=>SO.indexOf(a.it.sl)-SO.indexOf(b.it.sl)||b.val-a.val);else rows.sort((a,b)=>(st.sortK==='n'?a.it.n.localeCompare(b.it.n):st.sortK==='val'?a.val-b.val:st.sortK==='il'?a.it.il-b.it.il:a.it.v[st.sortK]-b.it.v[st.sortK])*st.sortD);
 const H=[['val','Valor'],['n','Item'],['il','iLvl'],[null,'Tipo'],[0,'Heal'],[1,'Int'],[2,'Spi'],[3,'MP5'],[4,'Crit%'],[5,'Sta'],[null,'BIS Wowhead'],[null,'Lo lleva'],[null,'Efecto no valorado']];
-let h='<thead><tr>'+H.map(([k,t])=>k===null?`<th>${t}</th>`:`<th class="s" data-k="${k}" aria-sort="${st.sortK==k?(st.sortD<0?'descending':'ascending'):'none'}"><button>${t}${st.sortK==k?(st.sortD<0?' ▼':' ▲'):''}</button></th>`).join('')+'</tr></thead><tbody>';let prev='';
+let h='<thead><tr>'+H.map(([k,t])=>k===null?`<th${t==='Lo lleva'?' class="who"':''}>${t}</th>`:`<th class="s" data-k="${k}" aria-sort="${st.sortK==k?(st.sortD<0?'descending':'ascending'):'none'}"><button>${t}${st.sortK==k?(st.sortD<0?' ▼':' ▲'):''}</button></th>`).join('')+'</tr></thead><tbody>';let prev='';
 for(const {id,it,val:v} of rows){const sn=SN[it.sl];if(st.sortK===null&&sn!==prev){h+=`<tr class="grp"><th colspan="13">${sn}</th></tr>`;prev=sn}
 const wl=(who[id]||[]).map(p=>`<span style="color:${CL[p.cls][1]}">${esc(p.name)}</span>`).join(', ');
-h+=`<tr><td class="v">${f0(v)}</td><td><span class="bi"><span class="ic sm" style="--qc:${QCOL[it.q]};${ICS(id,26)}"></span><span>${ilink(id,it.n,[1024,64,2,16].includes(it.cm)&&/Armor$/.test(it.sub)?'<span class="tag">Set</span>':'')}</span></span></td><td class="n">${it.il||''}</td><td class="muted">${esc(it.sub.replace(' Armor',''))}</td>`+it.v.map(x=>`<td class="n">${x?f1(x):''}</td>`).join('')+`<td class="muted">${(D.bismap[id]||'').split('').map(x=>BN[x]).join(', ')}</td><td class="who">${wl}</td><td class="ef">${esc(it.ef)}</td></tr>`}
+h+=`<tr><td class="v">${f0(v)}</td><td><span class="bi"><span class="ic sm" style="--qc:${QCOL[it.q]};${ICS(id,26)}"></span><span>${ilink(id,it.n,[1024,64,2,16].includes(it.cm)&&/Armor$/.test(it.sub)?'<span class="tag">Set</span>':'')}</span></span><span class="wn">${wl}</span></td><td class="n">${it.il||''}</td><td class="muted">${esc(it.sub.replace(' Armor',''))}</td>`+it.v.map(x=>`<td class="n">${x?f1(x):''}</td>`).join('')+`<td class="muted">${(D.bismap[id]||'').split('').map(x=>BN[x]).join(', ')}</td><td class="who">${wl}</td><td class="ef">${esc(it.ef)}</td></tr>`}
 $('iTab').innerHTML=h+'</tbody>';$('iCnt').textContent=rows.length+' items';
 $('iTab').querySelectorAll('th.s').forEach(th=>th.onclick=()=>{const k=th.dataset.k,kk=['val','n','il'].includes(k)?k:+k;if(st.sortK===kk)st.sortD=-st.sortD;else{st.sortK=kk;st.sortD=kk==='n'?1:-1}renderItems();$('iTab').querySelector(`[data-k="${k}"] button`).focus()})}
 
