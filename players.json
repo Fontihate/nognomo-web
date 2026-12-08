@@ -1021,16 +1021,16 @@
    "id": 5,
    "character": "Bladorz Almighty",
    "spec": "Paladin Retribution",
-   "tag": "Set release",
-   "url": "https://sixtyupgrades.com/forever/set/aQYxK7nd8vDpx2aKTUBmjp",
-   "updated": "2026-12-06T17:45:16+00:00",
+   "tag": "preBiS w/ hit",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBzA81UYBC1Jm8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwAK4vJ_AL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD",
+   "updated": "2026-12-08T21:16:41+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
-     "id": 10588,
-     "name": "Goblin Rocket Helmet",
-     "enchant_id": null,
-     "enchant": null
+     "id": 13404,
+     "name": "Mask of the Unforgiven",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 22150,
@@ -1044,17 +1044,29 @@
      "enchant_id": null,
      "enchant": null
     },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
     "Chest": {
      "id": 226973,
      "name": "Soulforge Breastplate",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 226971,
+     "name": "Soulforge Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252606,
+     "name": "Pristine Scorpid Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 226974,
+     "name": "Soulforge Warboots",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
     },
     "Wrist": {
      "id": 226970,
@@ -1065,26 +1077,8 @@
     "Hands": {
      "id": 226975,
      "name": "Soulforge Gauntlets",
-     "enchant_id": "spell:1213622",
-     "enchant": "Enchant Gloves - Holy Power"
-    },
-    "Waist": {
-     "id": 226971,
-     "name": "Soulforge Belt",
      "enchant_id": null,
      "enchant": null
-    },
-    "Legs": {
-     "id": 226972,
-     "name": "Soulforge Legplates",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Feet": {
-     "id": 226974,
-     "name": "Soulforge Warboots",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
     },
     "Ring 1": {
      "id": 19325,
@@ -1110,6 +1104,12 @@
      "enchant_id": null,
      "enchant": null
     },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
     "Main Hand": {
      "id": 12592,
      "name": "Blackblade of Shahram",
@@ -1124,7 +1124,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAByU8BC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH4vJ88AqFSBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBzA81UYBC1Jm8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwAK4vJ_AL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
   },
   {
    "id": 49,
