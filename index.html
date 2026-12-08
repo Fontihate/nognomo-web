@@ -49,7 +49,7 @@
 .wi{width:66px;text-align:center}
 #tt{position:fixed;z-index:50;pointer-events:none;display:none;max-width:330px;background:#070a12f2;border:1px solid #5b6070;border-radius:4px;padding:8px 10px;font:13px/1.45 "Open Sans";box-shadow:0 6px 24px #000a}
 #tt .tic{position:absolute;left:-62px;top:0;width:56px;height:56px;border:2px solid #5b6070;border-radius:5px;background-color:#000}#tt .nm{font-weight:700;font-size:14.5px}#tt .row{display:flex;justify-content:space-between;gap:12px}#tt .g{color:#1eff00}#tt .y{color:#ffd100}#tt .d{color:#9aa3b2}#tt hr{border:0;border-top:1px solid #333;margin:6px 0}
-</style><script src="guild.js"></script></head><body>
+</style><script src="comun.js"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="#inicio">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="#healers-guild" data-sec="healers">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="#calendario" data-sec="calendario">Calendario</a><a href="sets.html">Todos los sets</a></nav></div>
 <nav class="sub" id="subnav" aria-label="Healers"><a href="#healers-guild">Roster</a><a href="#healers-bis">BIS</a><a href="#healers-items">Items</a><a href="#healers-pesos">Stats</a><a href="#healers-hechizos">Hechizos</a><a href="#healers-consumibles">Consumibles</a></nav></div></header>
@@ -119,7 +119,7 @@ const K='nognomo_web_pesos_v1';let W=null;try{W=JSON.parse(localStorage.getItem(
 // Pesos guardados en el navegador antes de existir la haste
 for(const c in WD)for(const s in WD[c])W[c][s][6]??=WD[c][s][6];
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(W))}catch(e){}};
-let D,IT={},who={};const st={gc:'all',gsc:'m5',bc:'druid',bsc:'m5',ic:'druid',isc:'m5',sortK:null,sortD:-1};
+let D,IT={},who={};const st={gc:'',gsc:'m5',bc:'druid',bsc:'m5',ic:'druid',isc:'m5',sortK:null,sortD:-1};
 const usable=(c,it)=>{if(it.cm&&!(it.cm&CL[c][3]))return false;const a=AR[it.sub];return a?a.includes(CL[c][4]):true};
 const val=(it,c,s)=>it?it.v.reduce((a,x,k)=>a+x*W[c][s][k],0):0;
 const ilink=(id,n,extra='')=>{const it=IT[id];return `<a href="${WH}item=${id}" target="_blank" rel="noopener" data-item="${id}" class="q${it?it.q:1}">${esc(it?it.n:n)}</a>${extra}`};
@@ -148,8 +148,6 @@ const enPts=(e,w)=>{const v=valE(e,w);return v===null?'<small class="muted"> · 
 const ICS=(id,s)=>{const it=IT[id];if(!it||it.ic<0)return '';return `background-image:url(icons.webp);background-size:${16*s}px auto;background-position:-${(it.ic%16)*s}px -${Math.floor(it.ic/16)*s}px;`};
 const QCOL={1:'#9d9d9d',2:'#1eff00',3:'#0070dd',4:'#a335ee'};
 const AB={Head:'HD',Neck:'NK',Shoulders:'SH',Back:'BK',Chest:'CH',Wrist:'WR',Hands:'HN',Waist:'WA',Legs:'LG',Feet:'FT','Ring 1':'R1','Ring 2':'R2','Trinket 1':'T1','Trinket 2':'T2','Main Hand':'MH','Off Hand':'OH',Ranged:'RG'};
-const LS=['Head','Neck','Shoulders','Back','Chest','Wrist'],RS=['Hands','Waist','Legs','Feet','Ring 1','Ring 2','Trinket 1','Trinket 2'],WS=['Main Hand','Off Hand','Ranged'];
-const SIL='<svg class="sil" viewBox="0 0 120 160" aria-hidden="true"><defs><radialGradient id="sg" cx="50%" cy="35%" r="60%"><stop offset="0" stop-color="var(--c)" stop-opacity=".35"/><stop offset="1" stop-color="var(--c)" stop-opacity="0"/></radialGradient></defs><ellipse cx="60" cy="70" rx="58" ry="78" fill="url(#sg)"/><circle cx="60" cy="30" r="15" fill="#1b2232" stroke="var(--c)" stroke-opacity=".5"/><path d="M33 58q27-14 54 0l8 46-12 3-3 50H40l-3-50-12-3z" fill="#1b2232" stroke="var(--c)" stroke-opacity=".5"/><path d="M25 104l-7 30M95 104l7 30" stroke="var(--c)" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/></svg>';
 function slotHTML(p,sl,sc=st.gsc){const g=p.gear[sl];if(!g)return '';const i=g.item,e=g.ench,it=i.t==='item'?IT[i.id]:null;
 const en=e.t?`<a class="en" href="${WH}${e.t}=${e.id}" target="_blank" rel="noopener"${e.t==='item'?` data-item="${e.id}"`:''}>${esc(e.n)}${enPts(e,p.W?p.W[sc]:W[p.cls][sc])}</a>`:(e.txt&&e.txt!=='sin datos')?`<span class="en ${e.st==='bad'?'miss':'nd'}">${esc(e.txt)}</span>`:'';
 const nm=i.t==='item'?ilink(i.id,i.n):`<span class="muted">${esc(i.txt||'Vacío')}</span>`;
@@ -193,45 +191,30 @@ if(r<x.m)h+=`${r>0?'<hr><div class="d">Siguiente rango:</div>':''}<div class="${
 return h+`<hr><div class="d" style="font-size:11.5px">${TAL[cls][+ti].name} · fila ${x.r+1}</div>`}
 // El set BIS de una clase y su puntuación; el % de cada healer se mide contra ella
 function bisSet(c){const p={name:'BIS '+CL[c][0],cls:c,gear:{}};for(const r of D.bis[c])p.gear[r.slot]={item:Object.assign({},r.opts[0]||{},{st:'ok'}),ench:r.ench||{}};return p}
-const hgo=x=>'#healers-guild'+(x?'/'+encodeURIComponent(x):'');
-// Resumen de «Todos», como el de DPS y Tanks pero con la puntuación de healers
-function dash(){const s=st.gsc,top={};for(const c in CL)top[c]=score(bisSet(c),s);
-const rows=D.players.map(p=>{const n=score(p,s);return{p,n,k:n/top[p.cls],bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length,nd:!Object.values(p.gear).some(g=>g.ench.id)}}).sort((a,b)=>b.k-a.k);
-const kpi=(n,t)=>`<div class="kpi"><b>${n}</b><span>${t}</span></div>`;
-return `<div class="kpis">${kpi(rows.length,'healers')}${kpi(Math.round(rows.reduce((a,r)=>a+r.k,0)/rows.length*100)+'%','de la puntuación BIS de media')}${kpi(rows.reduce((a,r)=>a+(r.nd?0:r.bare),0),'piezas sin encantar')}</div><div class="dash">`+
-Object.entries(CL).map(([c,x])=>{const L=rows.filter(r=>r.p.cls===c);return L.length?`<section class="cls" style="--c:${x[1]}"><h2>${x[0]}<small>${L.length} ${L.length===1?'healer':'healers'}</small></h2>${L.map(r=>`<button class="pl" data-gp="${esc(r.p.name)}"><span><b>${esc(r.p.name)}</b> <small>${Math.round(r.k*100)}% BIS</small></span><span class="n">${f0(r.n)} <small>pts</small></span><span class="pb"><i style="width:${Math.min(100,r.k*100)}%"></i></span>${r.nd?'<small style="grid-column:1/-1;text-align:right" title="El enlace de su set no trae encantamientos: no suman en su puntuación">encantamientos sin datos</small>':r.bare?`<small></small><span class="miss">${r.bare} sin encantar</span>`:''}</button>`).join('')}</section>`:''}).join('')+'</div>'}
-function renderGuild(){const all=st.gc==='all';
-$('gLead').textContent=all?'Resumen por clase. Pulsa un healer para ver su equipo, o una clase para ver solo la suya.':'Elige un healer para ver su equipo como en el gear planner de Wowhead. Pasa el ratón por cada pieza para ver el tooltip.';$('gLeg').hidden=all;
-$('gbar').innerHTML=`<button class="chip${st.gc==='all'?' on':''}" data-gc="all">Todos</button>`+Object.entries(CL).map(([k,c])=>`<button class="chip${st.gc===k?' on':''}" data-gc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('')+scSel('gSc',st.gsc);
-$('gbar').querySelectorAll('[data-gc]').forEach(b=>b.onclick=()=>location.hash=hgo(b.dataset.gc==='all'?'':b.dataset.gc));$('gSc').onchange=e=>{st.gsc=e.target.value;renderGuild()};
-const pick=()=>document.querySelectorAll('#v-healers-guild [data-gp]').forEach(b=>b.onclick=()=>location.hash=hgo(b.dataset.gp));
-if(all){$('roster').innerHTML='';$('players').innerHTML=dash();pick();return}
-const list=D.players.filter(p=>p.cls===st.gc);if(!list.length){$('roster').innerHTML='';$('players').innerHTML='<p class="muted">Aún no hay healers de esta clase.</p>';return}
-const p=list.find(x=>x.name===st.gp)||list[0];
-$('roster').innerHTML=list.map(x=>`<button class="chip${x===p?' on':''}" data-gp="${esc(x.name)}" style="--c:${CL[x.cls][1]};--f:${CL[x.cls][2]}">${esc(x.name)} <small>${f0(score(x,st.gsc))}</small></button>`).join('');
-const c=CL[p.cls],S=p.stats;const sp=+S.Spirit||0,mp=+S.MP5||0,pct=p.cls==='paladin'?.3:.5;const comb=(31.25+.625*sp)*pct+mp;
-const tot=[0,0,0,0,0,0];for(const g of Object.values(p.gear))if(g.item.t==='item'&&IT[g.item.id])IT[g.item.id].v.forEach((x,k)=>tot[k]+=x);
-const C=p.C;const race=((p.planner||'').match(/gear-planner\/[a-z]+\/([a-z\-]+)\//)||[])[1]||'';const rn=race.split('-').map(w=>w[0].toUpperCase()+w.slice(1)).join(' ');
-const sta=+S.Stamina||0;
-$('players').innerHTML=`<div class="gp" style="--c:${c[1]}"><div class="col l">${LS.map(s=>slotHTML(p,s)).join('')}</div>
-<div class="mid"><h2>${esc(p.name)}</h2><div class="sub2">Nivel 60 ${esc(rn)} ${c[0]}<br>${p.updated?'Actualizado: '+fecha(p.updated):'Sin set en el bot de Discord'}</div>${SIL}<div class="score">Puntuación del equipo (${SC[st.gsc]})<b>${f0(score(p,st.gsc))}</b></div>
-<div class="stbox"><div><span>Healing</span><b>${Math.round(C.Heal)} <small class="muted">hoja ${esc(S.Healing)}</small></b></div><div><span>Intelecto</span><b>${Math.round(C.Int)} <small class="muted">hoja ${esc(S.Intelecto)}</small></b></div><div><span>Spirit</span><b>${Math.round(C.Spi)} <small class="muted">hoja ${esc(S.Spirit)}</small></b></div><div><span>Stamina</span><b>${Math.round(C.Sta)} <small class="muted">hoja ${esc(S.Stamina)}</small></b></div><div><span>Maná</span><b>${Math.round(C.Mana)}</b></div><div><span>Vida</span><b>${Math.round(C.HP)}</b></div><div><span>Crit hechizos</span><b>${f1(C.Crit)}%</b></div><div><span>MP5 en combate</span><b>${f1(C.MP5c)}</b></div></div>
-<table class="t"><caption class="muted" style="font-size:12px;padding-bottom:6px">Peso total del equipo ${C.asum?'(talentos supuestos)':'(según sus talentos)'}</caption><thead><tr>${Object.values(SC).map(n=>`<th style="text-align:center">${n}</th>`).join('')}</tr></thead><tbody><tr>${Object.keys(SC).map(k=>`<td class="v" style="text-align:center">${f0(score(p,k))}</td>`).join('')}</tr></tbody></table>
-<a href="${esc(p.planner)}" target="_blank" rel="noopener">Abrir en el gear planner de Wowhead →</a></div>
-<div class="col r">${RS.map(s=>slotHTML(p,s)).join('')}</div><div class="wpn">${WS.map(s=>slotHTML(p,s)).join('')}</div></div>`+talHTML(p);pick()}
+const hgo=x=>'#healers-guild'+(x?'/'+x:'');
+// Lo único propio de Healers en el Roster: la puntuación de Nardur, sus stats y los talentos. Lo demás, en comun.js
+function renderGuild(){const s=st.gsc,top={};for(const c in CL)top[c]=score(bisSet(c),s);
+Comun.roster({sets:D.players,classes:Object.keys(CL),cls:st.gc,id:st.gp,
+box:{lead:$('gLead'),classes:$('gbar'),roster:$('roster'),panel:$('players'),legend:$('gLeg')},
+pick:(c,id)=>{history.pushState(null,'',hgo(id||c));route()},average:'de la puntuación BIS de media',
+rate:p=>{const n=score(p,s),k=n/top[p.cls];return{p:k,n:f0(n),unit:`pts · ${Math.round(k*100)}%`,bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length}},
+slot:(p,n)=>Comun.html(slotHTML(p,n))[0],mid:p=>Comun.html(midHTML(p)),after:p=>Comun.html(talHTML(p)),tools:()=>Comun.html(scSel('gSc',s))});
+$('gSc').onchange=e=>{st.gsc=e.target.value;renderGuild();$('gSc').focus()}}
+function midHTML(p){const S=p.stats,C=p.C,rn=C.race.split('-').map(w=>w[0].toUpperCase()+w.slice(1)).join(' ');
+return `<div class="score">Puntuación del equipo (${SC[st.gsc]})<b>${f0(score(p,st.gsc))}</b></div>
+<div class="stbox"><div><span>Raza</span><b>${esc(rn)}</b></div><div><span>Healing</span><b>${Math.round(C.Heal)} <small class="muted">hoja ${esc(S.Healing)}</small></b></div><div><span>Intelecto</span><b>${Math.round(C.Int)} <small class="muted">hoja ${esc(S.Intelecto)}</small></b></div><div><span>Spirit</span><b>${Math.round(C.Spi)} <small class="muted">hoja ${esc(S.Spirit)}</small></b></div><div><span>Stamina</span><b>${Math.round(C.Sta)} <small class="muted">hoja ${esc(S.Stamina)}</small></b></div><div><span>Maná</span><b>${Math.round(C.Mana)}</b></div><div><span>Vida</span><b>${Math.round(C.HP)}</b></div><div><span>Crit hechizos</span><b>${f1(C.Crit)}%</b></div><div><span>MP5 en combate</span><b>${f1(C.MP5c)}</b></div></div>
+<table class="t"><caption class="muted" style="font-size:12px;padding-bottom:6px">Peso total del equipo ${C.asum?'(talentos supuestos)':'(según sus talentos)'}</caption><thead><tr>${Object.values(SC).map(n=>`<th style="text-align:center">${n}</th>`).join('')}</tr></thead><tbody><tr>${Object.keys(SC).map(k=>`<td class="v" style="text-align:center">${f0(score(p,k))}</td>`).join('')}</tr></tbody></table>`}
 
 function icoCell(o,c){if(!o||o.t!=='item')return '<span class="muted">—</span>';const it=IT[o.id];return `<span class="bi"><span class="ic sm" style="--qc:${QCOL[it?it.q:1]};${ICS(o.id,26)}"></span><span>${ilink(o.id,o.n)}${it?`<span class="sv">${f0(val(it,c,st.bsc))} pts</span>`:''}</span></span>`}
 function renderBis(){$('bbar').innerHTML=Object.entries(CL).map(([k,c])=>`<button class="chip${st.bc===k?' on':''}" data-bc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('')+scSel('bSc',st.bsc);
 $('bbar').querySelectorAll('[data-bc]').forEach(b=>b.onclick=()=>{st.bc=b.dataset.bc;renderBis()});$('bSc').onchange=e=>{st.bsc=e.target.value;renderBis()};
 const c=st.bc,C=CL[c];const p=bisSet(c);
 const tot=[0,0,0,0,0,0];let sc=0;for(const g of Object.values(p.gear))if(g.item.t==='item'&&IT[g.item.id]){IT[g.item.id].v.forEach((x,k)=>tot[k]+=x);sc+=val(IT[g.item.id],c,st.bsc)+(valE(g.ench,W[c][st.bsc])||0)}
-const best=D.players.filter(x=>x.cls===c).map(x=>[x.name,score(x,st.bsc)]);
-$('bisGP').innerHTML=`<div class="gp" style="--c:${C[1]}"><div class="col l">${LS.map(s=>slotHTML(p,s,st.bsc)).join('')}</div>
-<div class="mid"><h2>BIS ${C[0]}</h2><div class="sub2">Pre-raid · Wowhead</div>${SIL}<div class="score">Puntuación BIS (${SC[st.bsc]})<b>${f0(sc)}</b></div>
+const best=D.players.filter(x=>x.cls===c).map(x=>[`${x.name} · ${x.tag}`,score(x,st.bsc)]).sort((a,b)=>b[1]-a[1]);
+$('bisGP').replaceChildren(Comun.sheet(c,'BIS '+C[0],['Pre-raid · Wowhead'],s=>Comun.html(slotHTML(p,s,st.bsc))[0],...Comun.html(`<div class="score">Puntuación BIS (${SC[st.bsc]})<b>${f0(sc)}</b></div>
 <div class="stbox"><h4>Suma de stats del set BIS</h4><div><span>Healing</span><b>${tot[0]}</b></div><div><span>Int · Spirit</span><b>${tot[1]} · ${tot[2]}</b></div><div><span>MP5 · Crit</span><b>${tot[3]} · ${f1(tot[4])}%</b></div><div><span>Stamina</span><b>${tot[5]}</b></div></div>
 <div class="stbox"><h4>Jugadores frente al BIS</h4>${best.map(([n,s])=>`<div><span>${esc(n)}</span><b>${f0(s)} · ${Math.round(s/sc*100)}%</b></div>`).join('')}</div>
-<a href="${esc(D.bis[c+'_planner'])}" target="_blank" rel="noopener">Abrir en el gear planner de Wowhead →</a></div>
-<div class="col r">${RS.map(s=>slotHTML(p,s,st.bsc)).join('')}</div><div class="wpn">${WS.map(s=>slotHTML(p,s,st.bsc)).join('')}</div></div>`;$('bisTal').innerHTML=talHTML({name:'BIS '+C[0],cls:c,talents:Object.assign({note:'Build de raid de la guía de Wowhead.'},D.bis[c+'_tal']||{})},true);
+<a href="${esc(D.bis[c+'_planner'])}" target="_blank" rel="noopener">Abrir en el gear planner de Wowhead →</a>`)));$('bisTal').innerHTML=talHTML({name:'BIS '+C[0],cls:c,talents:Object.assign({note:'Build de raid de la guía de Wowhead.'},D.bis[c+'_tal']||{})},true);
 $('bisT').innerHTML='<thead><tr><th>Slot</th><th>Best in slot</th><th>2ª opción</th><th>3ª opción</th><th>Encantamiento</th></tr></thead><tbody>'+D.bis[c].map(r=>`<tr><th>${esc(r.slot)}</th><td>${icoCell(r.opts[0],c)}</td><td>${icoCell(r.opts[1],c)}</td><td>${icoCell(r.opts[2],c)}</td><td>${r.ench.t?`<a class="en" href="${WH}${r.ench.t}=${r.ench.id}" target="_blank" rel="noopener"${r.ench.t==='item'?` data-item="${r.ench.id}"`:''}>${esc(r.ench.n)}${enPts(r.ench,W[c][st.bsc])}</a>`:'<span class="muted">—</span>'}</td></tr>`).join('')+'</tbody>';
 $('bplan').innerHTML=''}
 
@@ -273,7 +256,7 @@ $('cal').innerHTML=g;const td=ymd(now),up=E.filter(e=>e.d&&e.d>=td),nd=E.filter(
 $('calList').innerHTML=(up.length?up.map(evRow).join(''):'<p class="empty">No hay eventos próximos con fecha.</p>')+(nd.length?'<h2 class="calh">Por fechar</h2>'+nd.map(evRow).join(''):'')+(past.length?'<h2 class="calh">Eventos pasados</h2>'+past.map(evRow).join(''):'');
 document.querySelectorAll('#v-calendario [data-ev]').forEach(x=>{x.onclick=()=>evDet(x.dataset.ev);x.onkeydown=ev=>{if(ev.key==='Enter')evDet(x.dataset.ev)}})}
 $('calPrev').onclick=()=>{calM.setMonth(calM.getMonth()-1);renderCal()};$('calNext').onclick=()=>{calM.setMonth(calM.getMonth()+1);renderCal()};$('calHoy').onclick=()=>{calM=null;renderCal()};
-function renderWP(){$('wP').innerHTML='<thead><tr><th>Jugador</th>'+ST.map(n=>`<th>${n}</th>`).join('')+'</tr></thead><tbody>'+D.players.map(p=>`<tr><td><a href="${hgo(p.name)}" style="color:${CL[p.cls][1]};font-weight:600">${esc(p.name)}</a>${p.C.asum?' <span class="muted" title="Sin captura de talentos: se usan los típicos de la clase">*</span>':''}</td>`+ST.map((n,k)=>`<td class="n">${['m2','m5','sp'].map(s=>f1(p.W[s][k])).join(' · ')}</td>`).join('')+'</tr>').join('')+'</tbody>';
+function renderWP(){$('wP').innerHTML='<thead><tr><th>Jugador</th>'+ST.map(n=>`<th>${n}</th>`).join('')+'</tr></thead><tbody>'+D.players.map(p=>`<tr><td><a href="${hgo(p.id)}" style="color:${CL[p.cls][1]};font-weight:600">${esc(p.name)}</a>${p.C.asum?' <span class="muted" title="Sin captura de talentos: se usan los típicos de la clase">*</span>':''}</td>`+ST.map((n,k)=>`<td class="n">${['m2','m5','sp'].map(s=>f1(p.W[s][k])).join(' · ')}</td>`).join('')+'</tr>').join('')+'</tbody>';
 document.querySelectorAll('.jump [data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();$(a.dataset.j).scrollIntoView({behavior:'smooth'})})}
 function consTip(id){const c=D.cons[id];if(!c)return '';const t=c.tip;return `<span class="tic" style="background:url(consicons.webp) no-repeat;background-size:${Object.keys(D.cons).length*56}px 56px;background-position:${-c.ic*56}px 0"></span><div class="nm q${c.q}">${esc(t[0])}</div>`+t.slice(1).map(l=>`<div class="${/^Use:/.test(l)?'g':'d'}">${esc(l)}</div>`).join('')}
 function renderCons(){const n=Object.keys(D.cons||{}).length;$('consL').innerHTML=(D.consG||[]).map(([g,note,L])=>`<div class="cg"><h3>${esc(g)}</h3>${note?`<p class="muted">${esc(note)}</p>`:''}`+L.map(([id,ef,x])=>{const c=D.cons[id];return `<div class="cr"><a class="cic" href="${WH}item=${id}" target="_blank" rel="noopener" data-cons="${id}" aria-label="${esc(c.n)} en Wowhead" style="--n:${n};background-position:${-c.ic*36}px 0"></a><a class="cn q${c.q}" href="${WH}item=${id}" target="_blank" rel="noopener" data-cons="${id}">${esc(c.n)}</a><span class="ce2">${esc(ef)}</span>${x?`<span class="cx">${esc(x)}</span>`:''}</div>`}).join('')+'</div>').join('')}
@@ -299,8 +282,8 @@ $('hsp').querySelectorAll('[data-hs]').forEach(b=>b.onclick=()=>{hst.s[cls]=+b.d
 $('hH').onchange=e=>{hst.H=Math.max(0,parseInt(e.target.value)||0);renderHech()}}
 let seen='';
 function route(){let[h,arg='']=(location.hash||'#inicio').slice(1).split('/');if(h==='healers')h='healers-guild';if(h==='healers-talentos'||h==='healers-formulas')h='healers-pesos';if(!$('v-'+h))h='inicio';
-// #healers-guild: resumen · #healers-guild/druid: una clase · #healers-guild/Yy%20Kk: un healer
-if(h==='healers-guild'&&D){try{arg=decodeURIComponent(arg)}catch(e){arg=''}const p=D.players.find(x=>x.name===arg);st.gc=p?p.cls:CL[arg]?arg:'all';st.gp=p?.name;renderGuild()}
+// #healers-guild: resumen · #healers-guild/druid: una clase · #healers-guild/44: un set (o el nombre del personaje)
+if(h==='healers-guild'&&D){try{arg=decodeURIComponent(arg)}catch(e){arg=''}const p=D.players.find(x=>String(x.id)===arg||x.name===arg);st.gc=p?p.cls:CL[arg]?arg:'';st.gp=p?.id;renderGuild()}
 document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+h));
 const sec=h.startsWith('healers')?'healers':h==='calendario'?'calendario':'inicio';if(h==='calendario')renderCal();if(h==='healers-hechizos')renderHech();document.querySelectorAll('nav.main a[data-sec]').forEach(a=>a.classList.toggle('on',a.dataset.sec===sec));
 $('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAll('#subnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));tt.style.display='none';
