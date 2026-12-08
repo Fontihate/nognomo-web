@@ -1065,13 +1065,13 @@
    "character": "Bladorz Almighty",
    "spec": "Paladin Retribution",
    "tag": "preBiS w/ hit",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBzA81UYBC1Jm8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwAK4vJ_AL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD",
-   "updated": "2026-12-08T21:16:41+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Jm8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwAK4vJ_AL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD",
+   "updated": "2026-12-08T22:58:35+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
-     "id": 13404,
-     "name": "Mask of the Unforgiven",
+     "id": 226976,
+     "name": "Soulforge Greathelm",
      "enchant_id": "spell:22840",
      "enchant": "Arcanum of Rapidity"
     },
@@ -1166,8 +1166,32 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796770715,
+    "source": "addon",
+    "points": {
+     "s20224": 5,
+     "s1237268": 2,
+     "s20262": 5,
+     "s20257": 5,
+     "s20189": 3,
+     "s9453": 1,
+     "s1310735": 1,
+     "s20049": 3,
+     "s20066": 1,
+     "s20375": 1,
+     "s20111": 3,
+     "s26022": 2,
+     "s1311087": 1,
+     "s1311074": 3,
+     "s20117": 3,
+     "s25956": 2,
+     "s20101": 5,
+     "s1311084": 5
+    }
+   },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBzA81UYBC1Jm8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwAK4vJ_AL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Jm8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwAK4vJ_AL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
   },
   {
    "id": 49,
