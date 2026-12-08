@@ -5374,6 +5374,123 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB47VtBCy5h8AosBAD46SFBFzMY8AqFSAGyluAH46TWBI0KW8AqFSAJzUFBK0PH8AqFSALyzhAM46P2ANzJwAO0QDAP0ZtBQ1Mf8AhfcAS0Nd"
   },
   {
+   "id": 144,
+   "character": "Swæpxy Gødx",
+   "spec": "Rogue Combat",
+   "tag": "BiS Pre-Raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ERAM46P4AN46vsAO1MRBPy_88AhfjAQ48G1ARzAYAS0Nz",
+   "updated": "2026-12-08T09:39:54+00:00",
+   "addon": true,
+   "class": "rogue",
+   "slots": {
+    "Head": {
+     "id": 226829,
+     "name": "Darkmantle Cap",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 226826,
+     "name": "Darkmantle Spaulders",
+     "enchant_id": "spell:22593",
+     "enchant": "Flame Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 226825,
+     "name": "Darkmantle Tunic",
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
+    },
+    "Waist": {
+     "id": 272395,
+     "name": "Assassin's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:1254772",
+     "enchant": "Forceful Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226831,
+     "name": "Darkmantle Footpads",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226830,
+     "name": "Darkmantle Bracers",
+     "enchant_id": "spell:1217203",
+     "enchant": "Enchant Bracer - Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 274444,
+     "name": "Greater Insignia of the Horde",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 280021,
+     "name": "Tooth of the Matriarch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 13368,
+     "name": "Bonescraper",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 18323,
+     "name": "Satyr's Bow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "healer": false,
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ERAM46P4AN46vsAO1MRBPy_88AhfjAQ48G1ARzAYAS0Nz"
+  },
+  {
    "id": 36,
    "character": "Súper Stenald",
    "spec": "Mage Arcane",
@@ -13700,6 +13817,7 @@
     "DeliciouSeed": 61,
     "Antha": 46,
     "Docma": 38,
+    "Yolo": 144,
     "Cille": 22,
     "Sacotico": 17,
     "arcash": 62,
@@ -13803,6 +13921,7 @@
     "Caramba": 13,
     "AdrUinO": 25,
     "Corle": 37,
+    "Yolo": 144,
     "Ruba": 64,
     "cicladosano": 19,
     "Grem": 31,
@@ -13943,6 +14062,7 @@
     "vak3ro": 24,
     "Bily": 40,
     "Kukucha": 16,
+    "Yolo": 144,
     "Yykk": 44,
     "Nardur": 138,
     "Dayn": 10,
@@ -14245,6 +14365,7 @@
     "Antha": 46,
     "Arcash/Deadkel": 62,
     "Lenaoxton": 63,
+    "Yolo": 144,
     "Dayn": 10,
     "Zeon": 15,
     "Stenald": 36,
@@ -14293,6 +14414,7 @@
     "Dayn": 10,
     "vak3ro": 24,
     "Kukucha": 16,
+    "Yolo": 144,
     "Caramba": 13,
     "Emsis": 43,
     "Porco": 140,
