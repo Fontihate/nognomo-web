@@ -14003,6 +14003,7 @@
     "Zeon(lyrys)": 15,
     "ElMaxNormal": 34,
     "Caramba": 13,
+    "skiizik": 150,
     "robuyo": 8,
     "Bily": 40,
     "bladorz": 147,
@@ -14119,6 +14120,7 @@
     "Critikarrier": 34,
     "Dormamu": 2,
     "Bily": 40,
+    "skiizik": 150,
     "robuyo": 8,
     "Porco": 140,
     "Kay": 23,
@@ -14244,6 +14246,7 @@
     "Porco": 140,
     "Emsis": 43,
     "Grem": 31,
+    "skiizik": 150,
     "Lopu": 11,
     "Terrak": 21,
     "Critikarrier": 34,
@@ -14331,6 +14334,20 @@
    }
   },
   {
+   "id": "rh-1579888351937298564",
+   "d": "2026-12-12",
+   "t": "21:00",
+   "n": "10 · BARROW DEEPS",
+   "k": "raid10",
+   "note": "Lidera Porco · RAID PUG PARIS",
+   "asis": {
+    "Paris": "Confirmados"
+   },
+   "sets": {
+    "Paris": 140
+   }
+  },
+  {
    "id": "rh-1578812730159145003",
    "d": "2026-12-13",
    "t": "18:00",
@@ -14358,6 +14375,7 @@
     "sneats": 39,
     "Critikarrier": 34,
     "cicladosano": 19,
+    "skiizik": 150,
     "Zeon": 15,
     "bladorz": 147,
     "Typhosy": 148,
