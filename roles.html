@@ -66,8 +66,11 @@ function usage(lists,sets){
 }
 // Mejoras simuladas con wowsims (sims.json). Solo valen para el enlace con el que se calcularon: si el set cambia, no salen
 const GAIN=1,LOSS=.5; // en %: lo que tiene que mejorar una cosa, y lo que puede empeorar la otra sin contar como pega
-// owned: lo que lleva en sus otros sets. Un cambio hecho solo con eso no es una mejora: ya lo tiene
-const ownedBy=(s,sets)=>new Set(sets.filter(x=>x.character===s.character&&x.id!==s.id).flatMap(x=>Object.values(x.slots).map(i=>i.name)));
+// owned: lo que lleva en sus otros sets y lo que tiene para este sin equipar. Un cambio hecho solo con eso no es una mejora: ya lo tiene
+const ownedBy=(s,sets)=>new Set([...sets.filter(x=>x.character===s.character&&x.id!==s.id).flatMap(x=>Object.values(x.slots)),...Object.values(s.alts||{}).flat()].map(i=>i.name));
+// Une cada set con su simulación. Solo vale si es del mismo enlace y las mismas piezas de los logs; si ha elegido qué va equipado, manda
+function join(sets,sims){for(const s of sets){const r=sims[s.id];if(!r)continue;if(r.url!==s.url||(r.key||'')!==(s.key||'')){delete sims[s.id];continue}
+s.sim=r.slots;s.up=r.up;if(r.gear){s.slots=r.gear;s.alts=r.alts||{}}}}
 // DPS: una sola lista, r.dps. Tanks: [sin pega, ofensivas, defensivas], con r.tps (amenaza) y r.dtps (daño recibido)
 function upgrades(sim,owned=new Set()){const up=r=>'dps' in r?r.dps:Math.max(r.tps,-r.dtps),down=r=>'dps' in r?0:Math.max(-r.tps,r.dtps),sum=r=>'dps' in r?r.dps:r.tps-r.dtps;
 const L=sim.best.filter(r=>up(r)>=GAIN&&!Object.values(r.change).every(x=>!x||owned.has(x.name))).sort((a,b)=>sum(b)-sum(a)),t=L.filter(r=>down(r)>LOSS);
@@ -86,6 +89,7 @@ const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('spa
 if(x?.enchant)si.append(ench(x,'en'));
 if(bare(gear,n,lists))si.append(el('span','en miss','— sin encantar —'),el('div','sv','Encantar con: ',ench(we)));
 if(c.want)si.append(el('div','sv',c.st==='mid'?'Opción mejor: ':x?'Cambiar por: ':'Poner: ',link(BASE+'item='+c.want.id,c.want.name),...(gear.character&&ownedBy(gear,D.sets).has(c.want.name)?[' (ya la tiene)']:[])));
+const alts=gear.alts?.[n]||[];if(alts.length)si.append(Comun.options(alts.map(y=>[link(BASE+'item='+y.id,y.name),'dps' in y?pc(y.dps)+' DPS':'tps' in y?`${pc(y.tps)} amenaza · ${pc(y.dtps)} daño recibido`:''])));
 return el('div','slot',el('div','ic',...(x?[icon(x.id)]:[]),dot),si)}
 function box(title,rows){return el('div','stbox',el('h4','',title),...rows.map(([a,b])=>el('div','',el('span','',a),el('b','',b))))}
 // El desglose por lista sale al pasar el ratón, con el teclado o al tocar
@@ -128,10 +132,10 @@ const BUILD={'rogue-combat':'Sinister Strike','rogue-combat-backstab':'Backstab'
 const tint=(e,v,good)=>{e.style.color=Math.abs(v)<=LOSS?'var(--dim)':good?'var(--ok)':'var(--bad)';return e};
 const pc=v=>(Math.abs(v)<.05?'':v>0?'+':'−')+Math.abs(v).toFixed(1).replace('.',',')+' %';
 // Los 3 mejores cambios, para el centro de la ficha. La tabla entera está debajo (simView)
-function best(s){const sim=D.sims[s.id];if(!sim||sim.url!==s.url)return[el('ul','best',el('li','','WoWSims'),el('li','','Aún sin simular. Un set nuevo suele tardar unos 10 minutos.'))];const L=upgrades(sim,ownedBy(s,D.sets))[0].slice(0,3);
+function best(s){const sim=D.sims[s.id];if(!sim)return[el('ul','best',el('li','','WoWSims'),el('li','','Aún sin simular. Suele tardar unos 10 minutos; después de un log de raid, más.'))];const L=upgrades(sim,ownedBy(s,D.sets))[0].slice(0,3);
 return[el('ul','best',el('li','',L.length?'Mejores cambios según WoWSims':'WoWSims'),...(L.length?[]:[el('li','','Ningún cambio de los probados merece la pena.')]),...L.map(r=>el('li','',el('small','',Object.keys(r.change).join(' + ')),
 ...Object.values(r.change).filter(Boolean).flatMap((x,i)=>[i?' + ':'',link(BASE+'item='+x.id,x.name)]),el('span','g',...(s.role==='dps'?[tint(el('span','',pc(r.dps)+' DPS'),r.dps,true)]:[tint(el('span','',pc(r.tps)+' amenaza'),r.tps,r.tps>0),' · ',tint(el('span','',pc(r.dtps)+' daño recibido'),r.dtps,r.dtps<0)])))))]}
-function simView(s){const sim=D.sims[s.id];if(!sim||sim.url!==s.url)return[];
+function simView(s){const sim=D.sims[s.id];if(!sim)return[];
 const owned=ownedBy(s,D.sets),[clear,threat,tough]=upgrades(sim,owned),lists=listsFor(s,D.prebis),pure=PURE.includes(s.class),dps=s.role==='dps';
 const mates=D.sets.filter(x=>x.id!==s.id&&x.role===s.role&&(pure?x.class===s.class:same(x,s))),item=x=>x?link(BASE+'item='+x.id,x.name):'nada';
 const pct=(v,good)=>tint(el('td','v',pc(v)),v,good);
@@ -208,6 +212,6 @@ Object.assign(st,e.state||{cls:tab?st.cls:'',id:null,list:null});if(!e.state)his
 const url=new URLSearchParams(location.search),wanted=+url.get('set');if(CL[url.get('class')])st.cls=url.get('class');
 const cons=fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lists:[]}).catch(()=>({lists:[]})); // sin él, la página sigue igual
 const sims=fetch('sims.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
-fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims};for(const s of D.sets){const r=D.sims[s.id];if(r?.url===s.url){s.sim=r.slots;s.up=r.up}}const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims};join(D.sets,D.sims);const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
 history.replaceState({...st},'',here());draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
 </script></body></html>
