@@ -788,6 +788,121 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO"
   },
   {
+   "id": 147,
+   "character": "Bladorz Almighty",
+   "spec": "Paladin Protection",
+   "tag": "Protection OS - 440 Defense",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNBC47D48AosEAD4vKLBF4vKQ0oaAGzT8BHzT_8AqFSBIzT98AqFSBJ4vKJ8AhvwBKzT-8AqFSALyl1AM46P5AN46QYAOyoCAPy6HBQ4vY_0oiBRy0azzPAS1aD",
+   "updated": "2026-12-08T12:54:20+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 226989,
+     "name": "Soulforge Faceguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
+    },
+    "Shoulders": {
+     "id": 226987,
+     "name": "Soulforge Pauldrons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226992,
+     "name": "Soulforge Chestguards",
+     "enchant_id": "spell:20026",
+     "enchant": "Enchant Chest - Major Stamina"
+    },
+    "Waist": {
+     "id": 14620,
+     "name": "Deathbone Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 14623,
+     "name": "Deathbone Legguards",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 14621,
+     "name": "Deathbone Sabatons",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226985,
+     "name": "Soulforge Wristguards",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 14622,
+     "name": "Deathbone Gauntlets",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 11669,
+     "name": "Naglering",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272409,
+     "name": "Ring of Awareness",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272440,
+     "name": "Defender's Grip Stabilizer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11810,
+     "name": "Force of Will",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 12967,
+     "name": "Bloodmoon Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 227935,
+     "name": "Hammer of the Fallen Thane",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 12602,
+     "name": "Draconian Deflector",
+     "enchant_id": "spell:16623",
+     "enchant": "Thorium Shield Spike"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "role": "tank",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNBC47D48AosEAD4vKLBF4vKQ0oaAGzT8BHzT_8AqFSBIzT98AqFSBJ4vKJ8AhvwBKzT-8AqFSALyl1AM46P5AN46QYAOyoCAPy6HBQ4vY_0oiBRy0azzPAS1aD"
+  },
+  {
    "id": 58,
    "character": "Bladorz Almighty",
    "spec": "Paladin Protection",
