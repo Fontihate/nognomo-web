@@ -2034,7 +2034,7 @@
    "spec": "Warrior Protection",
    "tag": "Equipo Tank",
    "url": "https://sixtyupgrades.com/forever/set/7na199HLMa9R3Fvd1BWYZW",
-   "updated": "2026-12-07T17:54:14+00:00",
+   "updated": "2026-12-08T11:00:02+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -2104,8 +2104,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 21563,
-     "name": "Don Rodrigo's Band",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -2141,7 +2141,7 @@
     }
    },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/undead/FQBgcAAAAARABz07AC47D4AD4vITAFy7rAGy82AHzCaAI4vIXAJ4vIRAK4vIWAL48GvAM1AbAN46QVAOzJtAP0UOAQy0OAR0dZASy1L"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/undead/FQBgcAAAAARABz07AC47D4AD4vITAFy7rAGy82AHzCaAI4vIXAJ4vIRAK4vIWAL48GvAM0ddAN46QVAOzJtAP0UOAQy0OAR0dZASy1L"
   },
   {
    "id": 61,
