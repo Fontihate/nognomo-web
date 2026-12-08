@@ -3596,12 +3596,12 @@
    "spec": "Mage Arcane",
    "tag": "prebis",
    "url": "https://sixtyupgrades.com/forever/set/a1vBfJt3rTTSHvimjPXJ6r",
-   "updated": "2026-12-07T21:34:34+00:00",
+   "updated": "2026-12-08T18:17:25+00:00",
    "class": "mage",
    "slots": {
     "Head": {
-     "id": 22267,
-     "name": "Spellweaver's Turban",
+     "id": 226935,
+     "name": "Sorcerer's Crown",
      "enchant_id": null,
      "enchant": null
     },
@@ -3642,8 +3642,8 @@
      "enchant": null
     },
     "Waist": {
-     "id": 226934,
-     "name": "Sorcerer's Belt",
+     "id": 272393,
+     "name": "Magician's Cord",
      "enchant_id": null,
      "enchant": null
     },
@@ -3697,7 +3697,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQAB1LbAC1NjAD4vJYAFzMoAG4vJWAH4vJVAI4vJTAJ4vJRAK4vJSAL46P2AMyzhANzJwAO46QWAP46P7AQzJRAS0OC"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQAB4vJXAC1NjAD4vJYAFzMoAG46PpAH4vJVAI4vJTAJ4vJRAK4vJSAL46P2AMyzhANzJwAO46QWAP46P7AQzJRAS0OC"
   },
   {
    "id": 63,
