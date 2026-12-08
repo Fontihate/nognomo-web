@@ -4378,6 +4378,115 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHACy5hAD1NsAF48HZAGyluAH48HiAI1K3AJ4vJpAK4vJuALyzhAM46P2ANzJwAO46QWAP0aRAQzAFAR48FIASzA0"
   },
   {
+   "id": 151,
+   "character": "Reckless Strike",
+   "spec": "Warlock Affliction",
+   "tag": "Pre raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJABF48HZ8AqFSAG4vI5BH4vI-8AqFSBI4vI88AqFSBJ4vI78AhvwBK4vI_8AqFSAL1OBAM46P2AN46QWAOzJwBP46P70oOBQzJR8AhfcASzJS",
+   "updated": "2026-12-08T17:22:43+00:00",
+   "class": "warlock",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226912,
+     "name": "Deathmist Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280057,
+     "name": "Robes of Dark Summons",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226905,
+     "name": "Deathmist Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226910,
+     "name": "Deathmist Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226908,
+     "name": "Deathmist Sandals",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226907,
+     "name": "Deathmist Bracers",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226911,
+     "name": "Deathmist Wraps",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 22433,
+     "name": "Don Mauricio's Band of Domination",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
+    },
+    "Main Hand": {
+     "id": 13937,
+     "name": "Headmaster's Charge",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
+    },
+    "Ranged": {
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJABF48HZ8AqFSAG4vI5BH4vI-8AqFSBI4vI88AqFSBJ4vI78AhvwBK4vI_8AqFSAL1OBAM46P2AN46QWAOzJwBP46P70oOBQzJR8AhfcASzJS"
+  },
+  {
    "id": 8,
    "character": "Robuyo Moo",
    "spec": "Druid Feral DPS",
