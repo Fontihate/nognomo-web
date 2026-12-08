@@ -678,20 +678,20 @@
    "spec": "Priest Holy",
    "tag": "Release",
    "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO",
-   "updated": "2026-12-07T11:02:28+00:00",
+   "updated": "2026-12-08T19:13:12+00:00",
    "class": "priest",
    "slots": {
     "Head": {
      "id": 226947,
      "name": "Virtuous Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 18723,
      "name": "Animated Chain Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
      "id": 14139,
@@ -702,8 +702,8 @@
     "Chest": {
      "id": 226945,
      "name": "Virtuous Robe",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
      "id": 272394,
@@ -714,26 +714,26 @@
     "Legs": {
      "id": 226946,
      "name": "Virtuous Skirt",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Feet": {
      "id": 226952,
      "name": "Virtuous Sandals",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226949,
      "name": "Virtuous Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 226950,
      "name": "Virtuous Mitts",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 22334,
@@ -762,20 +762,20 @@
     "Back": {
      "id": 18510,
      "name": "Hide of the Wild",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 15805,
      "name": "Penelope's Rose",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 22254,
@@ -784,8 +784,51 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796757192,
+    "source": "log",
+    "points": {
+     "e130573": 1,
+     "e130566": 5,
+     "e130571": 3,
+     "e130572": 3,
+     "e130578": 5,
+     "e130580": 1,
+     "e130581": 3,
+     "e130582": 5,
+     "e130583": 1,
+     "e130584": 2,
+     "e130585": 1,
+     "e130587": 3,
+     "e130589": 3,
+     "e130592": 5,
+     "e130595": 3,
+     "e130596": 2,
+     "e137847": 5
+    }
+   },
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO"
+   "key": "5d8ada06cd57",
+   "alts": {
+    "Shoulders": [
+     {
+      "id": 226951,
+      "name": "Virtuous Mantle",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 22408,
+      "name": "Ritssyn's Wand of Bad Mojo",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "PztRhXLj2NxKBdZg",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJj1UcBC0UD8AosCADzMbBF4vJh0oZAG46PqBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaBK4vJmzJcAL1MeAM46P3AN46QXAO0QFBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS1LO"
   },
   {
    "id": 147,
