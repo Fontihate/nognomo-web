@@ -2477,6 +2477,115 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHIACzgTADzSHAF41YkAG46PsAHza5AI4vHKAJ4vHEAK0ZJAL46P4AMy8KAN48HhAOzJtAPy_8AQ0PUAS46QL"
   },
   {
+   "id": 152,
+   "character": "Dormamu Lock",
+   "spec": "Warlock Demonology",
+   "tag": "Pre-raid Demon",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD0UA1QlBF48HZ8AqFPAG46PpBHy9S1UcBIyoO8A8MUBJ0Qh8AhvwBK4vI_8AqFPAL1MjAM46P2AN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS",
+   "updated": "2026-12-08T18:25:15+00:00",
+   "class": "warlock",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 18720,
+     "name": "Shroud of the Nathrezim",
+     "enchant_id": "spell:22597",
+     "enchant": "Nature Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 280057,
+     "name": "Robes of Dark Summons",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Waist": {
+     "id": 272393,
+     "name": "Magician's Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13170,
+     "name": "Skyshroud Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 11822,
+     "name": "Omnicast Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 18497,
+     "name": "Sublime Wristguards",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226911,
+     "name": "Deathmist Wraps",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Ring 1": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 18467,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
+    },
+    "Main Hand": {
+     "id": 18534,
+     "name": "Rod of the Ogre Magi",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
+    },
+    "Ranged": {
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD0UA1QlBF48HZ8AqFPAG46PpBHy9S1UcBIyoO8A8MUBJ0Qh8AhvwBK4vI_8AqFPAL1MjAM46P2AN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS"
+  },
+  {
    "id": 2,
    "character": "Dormamu Lock",
    "spec": "Warlock Destruction",
