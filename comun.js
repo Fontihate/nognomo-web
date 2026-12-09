@@ -146,11 +146,42 @@ const Comun = (() => {
         ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), link(s.url, 'Set original →'),
         ...(s.log ? [link('https://forever.warcraftlogs.com/reports/' + s.log, 'Último log (Warcraft Logs) →')] : []));
       score.after(todo(p, o.rate(s), o.best?.(s) || []), ...(tools.length ? [el('div', 'tools', ...tools)] : []));
+      addSets(p, s);
       return p;
     };
     o.box.panel.replaceChildren(...(all ? dash(sets, o) : !s ? [el('p', 'muted', 'Nadie ha subido todavía un set de este tipo.')] :
       [ficha(), ...(o.after?.(s) || [])]));
   }
+  // ---- bonus de set. sets.json lo hace bonus_sets.py en el bot: {set: {n, s: piezas del set, i: [ítems], b: [[piezas, texto, stats o null]]}}
+  let SETS = {}, SETOF = {};
+  const loadSets = () => fetch('sets.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => {
+    SETS = d; SETOF = {};
+    for (const [k, x] of Object.entries(d)) for (const i of x.i) SETOF[i] = k;
+    return d;
+  });
+  // Los ítems de una ficha: los healers traen gear ({hueco: {item}}), los demás slots ({hueco: {id}})
+  const gearIds = s => s.gear ? Object.values(s.gear).map(g => g.item.t === 'item' && g.item.id) : Object.values(s.slots || {}).map(x => x.id);
+  // Sets de los que lleva al menos 2 piezas, de más a menos piezas
+  function setsOf(s) {
+    const n = {};
+    for (const id of gearIds(s)) if (SETOF[id]) n[SETOF[id]] = (n[SETOF[id]] || 0) + 1;
+    return Object.entries(n).filter(([, k]) => k > 1).sort((a, b) => b[1] - a[1]).map(([k, have]) => ({...SETS[k], have}));
+  }
+  // Stats fijos de los bonus activos (curación, Int, Spirit, mp5, % crit, Stamina), para la puntuación de healers
+  const setStats = s => {
+    const v = [0, 0, 0, 0, 0, 0];
+    for (const x of setsOf(s)) for (const [t, , b] of x.b) if (b && x.have >= t) b.forEach((y, i) => v[i] += y);
+    return v;
+  };
+  // Recuadro «Bonus de set» bajo la columna izquierda de la ficha: los activos resaltados, los que faltan en gris
+  function addSets(panel, s) {
+    const L = setsOf(s);
+    if (!L.length) return;
+    panel.querySelector('.col.l').append(el('div', 'stbox sets', el('h4', '', 'Bonus de set'), ...L.map(x =>
+      el('section', '', el('p', 'sn', x.n, el('b', '', ` ${Math.min(x.have, x.s)}/${x.s}`)),
+        ...x.b.map(([t, text]) => el('p', x.have >= t ? 'on' : 'off', el('b', '', `(${t}) `), text))))));
+  }
+
   // ---- talentos. Textos y números: talents.json (importar_talentos.py en el bot)
   let TAL = null;
   const CELL = 52, esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
@@ -221,5 +252,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();

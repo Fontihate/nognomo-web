@@ -95,7 +95,7 @@ return el('div','slot',el('div','ic',...(x?[icon(x.id)]:[]),dot),si)}
 function box(title,rows){return el('div','stbox',el('h4','',title),...rows.map(([a,b])=>el('div','',el('span','',a),el('b','',b))))}
 // El desglose por lista sale al pasar el ratón, con el teclado o al tocar
 function score([n,of],rows){const d=el('div','score tipped','Piezas BIS o parecidas',el('b','',`${n}/${of}`),box('Recuento por lista',rows));d.tabIndex=0;return d}
-const panel=(gear,title,sub,lists,...mid)=>$('panel').replaceChildren(sheet(gear.class,title,[sub],n=>slot(gear,n,lists),...mid));
+const panel=(gear,title,sub,lists,...mid)=>{$('panel').replaceChildren(sheet(gear.class,title,[sub],n=>slot(gear,n,lists),...mid));Comun.addSets($('panel').firstChild,gear)};
 // Pestaña Items, como la de Healers: una fila por ítem, por slot o por la columna que se pulse
 const flt={slot:'',q:'',guild:false,k:'',d:-1};
 function itemsView(lists,sets){
@@ -213,7 +213,7 @@ Object.assign(st,e.state||{cls:tab?st.cls:'',id:null,list:null});if(!e.state)his
 const url=new URLSearchParams(location.search),wanted=+url.get('set');if(CL[url.get('class')])st.cls=url.get('class');
 const cons=fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lists:[]}).catch(()=>({lists:[]})); // sin él, la página sigue igual
 const sims=fetch('sims.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
-const tal=Comun.loadTalents();
-fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims};await tal;join(D.sets,D.sims);const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
+const tal=Comun.loadTalents(),setsLoaded=Comun.loadSets();
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims};await tal;await setsLoaded;join(D.sets,D.sims);const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
 history.replaceState({...st},'',here());draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
 </script></body></html>

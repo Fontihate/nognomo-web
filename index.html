@@ -136,7 +136,7 @@ document.addEventListener('mousemove',e=>{if(tt.style.display!=='block')return;c
 document.addEventListener('focusin',e=>{if(e.target.closest('[data-tal]'))return;const a=e.target.closest('[data-item]');if(a){tt.innerHTML=tip(+a.dataset.item);const r=a.getBoundingClientRect();tt.style.display='block';tt.style.left=Math.min(r.left,innerWidth-340)+'px';tt.style.top=(r.bottom+6)+'px'}});
 document.addEventListener('focusout',()=>tt.style.display='none');
 
-function score(p,s){const w=p.W?p.W[s]:W[p.cls][s];let t=0;for(const g of Object.values(p.gear))if(g.item.t==='item')t+=valW(IT[g.item.id],w)+(valE(g.ench,w)||0);return t}
+function score(p,s){const w=p.W?p.W[s]:W[p.cls][s];let t=valW({v:Comun.setStats(p)},w);for(const g of Object.values(p.gear))if(g.item.t==='item')t+=valW(IT[g.item.id],w)+(valE(g.ench,w)||0);return t}
 // Puntos de un encantamiento; null si no da stats fijos (Insight…)
 const valE=(e,w)=>{const v=e&&e.t&&ENCH[e.t[0]+e.id];return v?valW({v},w):null};
 const enPts=(e,w)=>{const v=valE(e,w);return v===null?'<small class="muted"> · sin valorar</small>':`<small class="ep"> · ${f0(v)} pts</small>`};
@@ -157,7 +157,7 @@ const SPEND={druid:15120,shaman:9234,paladin:5600,priest:14484};
 const DEFTAL={druid:{'Heart of the Wild':5,'Living Spirit':3,'Reflection':3,'Bloom':1},shaman:{'Ancestral Knowledge':5,'Mindfulness':3,'Tidal Mastery':5},paladin:{'Divine Intellect':5,'Reverence':2,'Illumination':5,'Holy Power':5},priest:{'Mental Strength':5,'Meditation':3,'Spiritual Guidance':5,'Holy Specialization':5}};
 function calcP(p){const c=p.cls,race=((p.planner||'').match(/gear-planner\/[a-z]+\/([a-z\-]+)\//)||[])[1]||'';const B=BASE[c+'|'+race]||Object.values(BASE).find((v,i)=>Object.keys(BASE)[i].startsWith(c));
 const asum=!(p.talents&&p.talents.pts),T=asum?DEFTAL[c]:p.talents.pts,t=n=>T[n]||0;
-const G=[0,0,0,0,0,0,0];for(const g of Object.values(p.gear)){if(g.item.t==='item'&&IT[g.item.id])IT[g.item.id].v.forEach((x,k)=>G[k]+=x);const e=g.ench;if(e&&e.t){const E=ENCH[e.t[0]+e.id];if(E)E.forEach((x,k)=>G[k]+=x)}}
+const G=[...Comun.setStats(p),0];for(const g of Object.values(p.gear)){if(g.item.t==='item'&&IT[g.item.id])IT[g.item.id].v.forEach((x,k)=>G[k]+=x);const e=g.ench;if(e&&e.t){const E=ENCH[e.t[0]+e.id];if(E)E.forEach((x,k)=>G[k]+=x)}}
 const intP=.02*(t('Heart of the Wild')+t('Divine Intellect')+t('Mental Strength')+t('Ancestral Knowledge')),spiP=.05*t('Living Spirit')+(race==='human'?.1:0);
 const reg=c==='druid'?t('Reflection')/3*.5:c==='shaman'?t('Mindfulness')/3*.5:c==='priest'?t('Meditation')/3*.5:t('Reverence')*.15;
 const sg=.05*t('Spiritual Guidance'),bloom=t('Bloom')?.9:0;
@@ -202,12 +202,12 @@ function icoCell(o,c){if(!o||o.t!=='item')return '<span class="muted">—</span>
 function renderBis(){$('bbar').innerHTML=Object.entries(CL).map(([k,c])=>`<button class="chip${st.bc===k?' on':''}" data-bc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('')+scSel('bSc',st.bsc);
 $('bbar').querySelectorAll('[data-bc]').forEach(b=>b.onclick=()=>{st.bc=b.dataset.bc;renderBis()});$('bSc').onchange=e=>{st.bsc=e.target.value;renderBis()};
 const c=st.bc,C=CL[c];const p=bisSet(c);
-const tot=[0,0,0,0,0,0];let sc=0;for(const g of Object.values(p.gear))if(g.item.t==='item'&&IT[g.item.id]){IT[g.item.id].v.forEach((x,k)=>tot[k]+=x);sc+=val(IT[g.item.id],c,st.bsc)+(valE(g.ench,W[c][st.bsc])||0)}
+const tot=Comun.setStats(p);let sc=valW({v:tot},W[c][st.bsc]);for(const g of Object.values(p.gear))if(g.item.t==='item'&&IT[g.item.id]){IT[g.item.id].v.forEach((x,k)=>tot[k]+=x);sc+=val(IT[g.item.id],c,st.bsc)+(valE(g.ench,W[c][st.bsc])||0)}
 const best=D.players.filter(x=>x.cls===c).map(x=>[`${x.name} · ${x.tag}`,score(x,st.bsc)]).sort((a,b)=>b[1]-a[1]);
 $('bisGP').replaceChildren(Comun.sheet(c,'BIS '+C[0],['Pre-raid · Wowhead'],s=>Comun.html(slotHTML(p,s,st.bsc))[0],...Comun.html(`<div class="score">Puntuación BIS (${SC[st.bsc]})<b>${f0(sc)}</b></div>
 <div class="stbox"><h4>Suma de stats del set BIS</h4><div><span>Healing</span><b>${tot[0]}</b></div><div><span>Int · Spirit</span><b>${tot[1]} · ${tot[2]}</b></div><div><span>MP5 · Crit</span><b>${tot[3]} · ${f1(tot[4])}%</b></div><div><span>Stamina</span><b>${tot[5]}</b></div></div>
 <div class="stbox"><h4>Jugadores frente al BIS</h4>${best.map(([n,s])=>`<div><span>${esc(n)}</span><b>${f0(s)} · ${Math.round(s/sc*100)}%</b></div>`).join('')}</div>
-<a href="${esc(D.bis[c+'_planner'])}" target="_blank" rel="noopener">Abrir en el gear planner de Wowhead →</a>`)));$('bisTal').innerHTML=talHTML({name:'BIS '+C[0],cls:c,talents:Object.assign({note:'Build de raid de la guía de Wowhead.'},D.bis[c+'_tal']||{})},true);
+<a href="${esc(D.bis[c+'_planner'])}" target="_blank" rel="noopener">Abrir en el gear planner de Wowhead →</a>`)));Comun.addSets($('bisGP').firstChild,p);$('bisTal').innerHTML=talHTML({name:'BIS '+C[0],cls:c,talents:Object.assign({note:'Build de raid de la guía de Wowhead.'},D.bis[c+'_tal']||{})},true);
 $('bisT').innerHTML='<thead><tr><th>Slot</th><th>Best in slot</th><th>2ª opción</th><th>3ª opción</th><th>Encantamiento</th></tr></thead><tbody>'+D.bis[c].map(r=>`<tr><th>${esc(r.slot)}</th><td>${icoCell(r.opts[0],c)}</td><td>${icoCell(r.opts[1],c)}</td><td>${icoCell(r.opts[2],c)}</td><td>${r.ench.t?`<a class="en" href="${WH}${r.ench.t}=${r.ench.id}" target="_blank" rel="noopener"${r.ench.t==='item'?` data-item="${r.ench.id}"`:''}>${esc(r.ench.n)}${enPts(r.ench,W[c][st.bsc])}</a>`:'<span class="muted">—</span>'}</td></tr>`).join('')+'</tbody>';
 $('bplan').innerHTML=''}
 
@@ -302,7 +302,7 @@ $('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAl
 document.title='NO GNOMO · '+{healers:'Healers',calendario:'Calendario',inicio:'WoW Forever'}[sec];const now=h+(arg?'/':'');if(now!==seen)scrollTo(0,0);seen=now}
 addEventListener('hashchange',route);
 
-Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents()]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
+Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents(),Comun.loadSets()]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
 for(const p of d.players)for(const g of Object.values(p.gear))if(g.item.t==='item')(who[g.item.id]=who[g.item.id]||[]).some(x=>x.name===p.name)||(who[g.item.id]=who[g.item.id]||[]).push(p);
 $('iSlot').innerHTML='<option value="">Todos los slots</option>'+[...new Set(SO.map(x=>SN[x]))].map(x=>`<option>${x}</option>`).join('');
 ['iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};
