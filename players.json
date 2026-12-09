@@ -950,15 +950,15 @@
    "character": "Bladorz Almighty",
    "spec": "Paladin Protection",
    "tag": "Protection OS spell",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNBC47D48AosEAD4vKLBF4vKQ0oaAG4vKKBH4vKM8AqFSBI4vKP8AqFSBJ4vKJ8AhvwBK4vKO8AqFSALyl1AM46P5AN46QYAOyoCAPy6HBQ4vY_0oiBRy0azzPAS1aD",
-   "updated": "2026-12-08T12:53:26+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKN1UcBC47D48AosEAD4vKLBF4vKQ0oaAG4vKKBH4vKM8AqFSBI4vKP8AqFSBJ4vKJ8AhvwBK4vKO8AqFSALyl1AM1MjAN46QYAOyoCAPy6HBQ0Jg0oiBR1MgzzPAS1aD",
+   "updated": "2026-12-09T17:34:36+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
      "id": 226989,
      "name": "Soulforge Faceguard",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 275736,
@@ -1015,8 +1015,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 272409,
-     "name": "Ring of Awareness",
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
      "enchant_id": null,
      "enchant": null
     },
@@ -1039,14 +1039,14 @@
      "enchant": null
     },
     "Main Hand": {
-     "id": 227935,
-     "name": "Hammer of the Fallen Thane",
+     "id": 18048,
+     "name": "Mastersmith's Hammer",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 12602,
-     "name": "Draconian Deflector",
+     "id": 22336,
+     "name": "Draconian Aegis of the Legion",
      "enchant_id": "spell:16623",
      "enchant": "Thorium Shield Spike"
     },
@@ -1057,8 +1057,32 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796837676,
+    "source": "addon",
+    "points": {
+     "s20224": 5,
+     "s1237268": 2,
+     "s20262": 5,
+     "s20257": 5,
+     "s20189": 3,
+     "s9453": 1,
+     "s1310735": 1,
+     "s20049": 3,
+     "s20066": 1,
+     "s20375": 1,
+     "s20111": 3,
+     "s26022": 2,
+     "s1311087": 1,
+     "s1311074": 3,
+     "s20117": 3,
+     "s25956": 2,
+     "s20101": 5,
+     "s1311084": 5
+    }
+   },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNBC47D48AosEAD4vKLBF4vKQ0oaAG4vKKBH4vKM8AqFSBI4vKP8AqFSBJ4vKJ8AhvwBK4vKO8AqFSALyl1AM46P5AN46QYAOyoCAPy6HBQ4vY_0oiBRy0azzPAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAARBB4vKN1UcBC47D48AosEAD4vKLBF4vKQ0oaAG4vKKBH4vKM8AqFSBI4vKP8AqFSBJ4vKJ8AhvwBK4vKO8AqFSALyl1AM1MjAN46QYAOyoCAPy6HBQ0Jg0oiBR1MgzzPAS1aD"
   },
   {
    "id": 5,
