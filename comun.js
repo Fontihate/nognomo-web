@@ -173,13 +173,18 @@ const Comun = (() => {
     for (const x of setsOf(s)) for (const [t, , b] of x.b) if (b && x.have >= t) b.forEach((y, i) => v[i] += y);
     return v;
   };
-  // Recuadro «Bonus de set» bajo la columna izquierda de la ficha: los activos resaltados, los que faltan en gris
+  // Recuadro «Bonus de set» bajo la columna izquierda de la ficha: una línea por set con sus piezas. Los bonus salen
+  // como «+N opciones», al pasar el ratón, con el teclado o al tocar: los activos en verde y los que faltan en gris
   function addSets(panel, s) {
     const L = setsOf(s);
     if (!L.length) return;
-    panel.querySelector('.col.l').append(el('div', 'stbox sets', el('h4', '', 'Bonus de set'), ...L.map(x =>
-      el('section', '', el('p', 'sn', x.n, el('b', '', ` ${Math.min(x.have, x.s)}/${x.s}`)),
-        ...x.b.map(([t, text]) => el('p', x.have >= t ? 'on' : 'off', el('b', '', `(${t}) `), text))))));
+    panel.querySelector('.col.l').append(el('div', 'stbox sets', el('h4', '', 'Bonus de set'), ...L.map(x => {
+      const d = el('div', 'tipped', el('span', '', x.n), el('b', '', `${Math.min(x.have, x.s)}/${x.s}`),
+        el('div', 'stbox', el('h4', '', x.n), ...x.b.map(([t, text]) => el('p', x.have >= t ? 'on' : 'off', el('b', '', `(${t}) `), text))));
+      d.tabIndex = 0;
+      d.setAttribute('aria-label', `${x.n}: ${x.have} de ${x.s} piezas. Ver bonus`);
+      return d;
+    })));
   }
 
   // ---- talentos. Textos y números: talents.json (importar_talentos.py en el bot)
