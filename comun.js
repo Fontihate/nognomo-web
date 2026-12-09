@@ -187,6 +187,55 @@ const Comun = (() => {
     })));
   }
 
+  // ---- precios de subasta: precios.json, de precios.py en el bot. Son de Umbral Market y sus condiciones piden el crédito
+  // con enlace donde salgan precios y el precio enlazado a su página del ítem. Solo informativos: no cuentan en nada
+  let PRICES = null;
+  const loadPrices = () => fetch('precios.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => PRICES = d);
+  const UM = 'https://umbralmarket.com/forever';
+  const gold = c => c >= 1e4 ? (c / 1e4).toLocaleString('es-ES', {maximumFractionDigits: c >= 1e6 ? 0 : 1}) + ' g' : Math.round(c / 100) + ' s';
+  const DAY = new Intl.DateTimeFormat('es-ES', {timeZone: 'Europe/Madrid', weekday: 'long', hour: 'numeric', hourCycle: 'h23'});
+  // Día y hora (de España) en que de media sale más barato, de los últimos 7 días. null si apenas cambia (menos de un 3 %)
+  function cheapest([t0, L]) {
+    const by = {d: {}, h: {}}, avg = L.reduce((a, b) => a + b, 0) / L.length;
+    L.forEach((v, i) => {
+      const x = Object.fromEntries(DAY.formatToParts(new Date((t0 + i * 3600) * 1000)).map(p => [p.type, p.value]));
+      for (const [k, key] of [['d', x.weekday], ['h', x.hour]]) (by[k][key] ||= []).push(v);
+    });
+    const low = o => Object.entries(o).map(([k, a]) => [k, a.reduce((x, y) => x + y, 0) / a.length]).sort((a, b) => a[1] - b[1])[0];
+    const [d, dv] = low(by.d), [h, hv] = low(by.h);
+    return Math.min(dv, hv) < avg * .97 ? `${d}, hacia las ${+h}:00` : null;
+  }
+  // Precio de los últimos 7 días, una línea, con el punto más barato marcado
+  function spark([t0, L]) {
+    const W = 84, H = 22, lo = Math.min(...L), hi = Math.max(...L), y = v => hi > lo ? 2 + (H - 4) * (hi - v) / (hi - lo) : H / 2;
+    const pts = L.map((v, i) => `${(i * W / (L.length - 1)).toFixed(1)},${y(v).toFixed(1)}`), m = L.indexOf(lo);
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('class', 'spark'); svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', `Últimos 7 días: entre ${gold(lo)} y ${gold(hi)}`);
+    svg.innerHTML = `<title>Últimos 7 días: entre ${gold(lo)} y ${gold(hi)}</title><polyline points="${pts.join(' ')}"/><circle cx="${pts[m].split(',')[0]}" cy="${pts[m].split(',')[1]}" r="3"/>`;
+    return svg;
+  }
+  // Pone el precio en las piezas de una ficha (.slot) y en las filas de consumibles (.cr) de root, y el crédito debajo
+  function addPrices(root) {
+    if (!PRICES || !root) return;
+    let any = false;
+    for (const row of root.querySelectorAll('.slot .si, .cr')) {
+      const id = row.querySelector(':scope > a[href*="item="]')?.href.match(/item=(\d+)/)?.[1], p = id && PRICES.p[id];
+      if (!p) continue;
+      any = true;
+      const a = el('a', row.matches('.cr') ? 'cp' : 'sv cp', [p[0] && 'AH ' + gold(p[0]), p[1] && 'Craftear ' + gold(p[1])].filter(Boolean).join(' · '));
+      a.href = `${UM}/item/${id}`; a.target = '_blank'; a.rel = 'noopener';
+      if (!row.matches('.cr')) { row.append(a); continue; }
+      const g = PRICES.g[id], when = g && cheapest(g);
+      row.append(el('div', 'cpw', ...(g ? [spark(g)] : []), el('div', '', a, ...(when ? [el('small', '', 'Más barato: ' + when)] : []))));
+    }
+    if (any) {
+      const c = el('p', 'muted credit', `Precios de la casa de subastas de la Horda (EU, reinos PvP), ${fecha(PRICES.t * 1000)}. Valor de mercado: el del 15 % más barato. `);
+      const a = el('a', '', 'Data by Umbral Market'); a.href = UM; a.target = '_blank'; a.rel = 'noopener';
+      c.append(a); root.append(c);
+    }
+  }
+
   // ---- talentos. Textos y números: talents.json (importar_talentos.py en el bot)
   let TAL = null;
   const CELL = 52, esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
@@ -257,5 +306,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {loadPrices, addPrices, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();

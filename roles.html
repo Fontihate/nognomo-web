@@ -172,7 +172,7 @@ if(cons){const l=cl.find(x=>x.id===st.list)||cl.find(x=>x.class===st.cls)||cl[0]
 $('tGuild').classList.remove('on');$('legend').hidden=true;$('classes').replaceChildren();$('title').textContent='Consumibles · '+NAME[role];
 $('lead').textContent='Lo que cada uno tiene que llevar preparado a raid. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.';
 $('roster').replaceChildren(...cl.map(x=>chip(x.id,'',x===l,x.class,()=>{st.cls=x.class;st.list=x.id})));
-if(l)consView(l);else $('panel').replaceChildren(el('p','muted','Aún no hay lista de consumibles aquí.'));
+if(l){consView(l);Comun.addPrices($('panel'))}else $('panel').replaceChildren(el('p','muted','Aún no hay lista de consumibles aquí.'));
 window.$WowheadPower?.refreshLinks?.();return}
 if(items){const L=[...D.sets,...D.prebis].filter(x=>x.role===role&&CL[x.class]),cs=CAN[role].filter(c=>L.some(x=>x.class===c)),c=cs.includes(st.cls)?st.cls:cs[0];
 const specs=[...new Set(L.filter(x=>x.class===c).map(x=>x.spec))].sort(),spec=specs.includes(st.spec)?st.spec:specs[0],of=a=>a.filter(x=>x.role===role&&x.class===c&&x.spec===spec);
@@ -203,7 +203,7 @@ $('roster').replaceChildren(...lists.map(x=>chip(x.name,x.spec,x===l,x.class,()=
 if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas pre-BIS aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
 const who=D.sets.filter(x=>x.role===role&&of(x).includes(l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
 panel(l,l.name,'Pre-BIS · '+l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
-link(l.wowhead,'Abrir en el gear planner de Wowhead →'));
+link(l.wowhead,'Abrir en el gear planner de Wowhead →'));Comun.addPrices($('panel'));
 const more=el('a','hgo',`Ver los ítems más usados de ${l.spec} →`);more.href=`#${role}-items`;more.onclick=()=>{st.cls=l.class;st.spec=l.spec};$('usage').replaceChildren(more);
 }
 window.$WowheadPower?.refreshLinks?.()}
@@ -213,7 +213,7 @@ Object.assign(st,e.state||{cls:tab?st.cls:'',id:null,list:null});if(!e.state)his
 const url=new URLSearchParams(location.search),wanted=+url.get('set');if(CL[url.get('class')])st.cls=url.get('class');
 const cons=fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lists:[]}).catch(()=>({lists:[]})); // sin él, la página sigue igual
 const sims=fetch('sims.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
-const tal=Comun.loadTalents(),setsLoaded=Comun.loadSets();
-fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims};await tal;await setsLoaded;join(D.sets,D.sims);const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
+const tal=Comun.loadTalents(),setsLoaded=Comun.loadSets(),pricesLoaded=Comun.loadPrices();
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims};await tal;await setsLoaded;await pricesLoaded;join(D.sets,D.sims);const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
 history.replaceState({...st},'',here());draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
 </script></body></html>
