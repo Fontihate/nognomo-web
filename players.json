@@ -338,8 +338,8 @@
    "character": "Anuth Bonkseeker",
    "spec": "Shaman Elemental",
    "tag": "Current",
-   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL1OBAMyzhAN0QHAO46QWAP46P7BQzJs8AooFBR1Mg0oQAS1Z_A",
-   "updated": "2026-12-08T18:44:07+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBBD4vKb1QhBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL46P2AM1MjAN0QHAO46QWBP46P7zHCBQzJs8AooFBR1Mg0oQAS1Z_A",
+   "updated": "2026-12-09T21:08:40+00:00",
    "class": "shaman",
    "slots": {
     "Head": {
@@ -357,8 +357,8 @@
     "Shoulders": {
      "id": 227003,
      "name": "Pauldrons of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22593",
+     "enchant": "Flame Mantle of the Dawn"
     },
     "Chest": {
      "id": 280057,
@@ -397,14 +397,14 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 22433,
-     "name": "Don Mauricio's Band of Domination",
+     "id": 272406,
+     "name": "Channeler's Ring",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 12545,
-     "name": "Eye of Orgrimmar",
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
      "enchant_id": null,
      "enchant": null
     },
@@ -423,8 +423,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13794",
+     "enchant": "Enchant Cloak - Resistance"
     },
     "Main Hand": {
      "id": 13964,
@@ -445,8 +445,32 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796850520,
+    "source": "addon",
+    "points": {
+     "s1223030": 1,
+     "s16266": 2,
+     "s16262": 2,
+     "s16255": 5,
+     "s16258": 2,
+     "s17485": 5,
+     "s408521": 1,
+     "s16178": 5,
+     "s16188": 1,
+     "s29206": 3,
+     "s16190": 1,
+     "s16179": 3,
+     "s16176": 3,
+     "s408510": 1,
+     "s16181": 3,
+     "s1223033": 3,
+     "s16194": 5,
+     "s16182": 5
+    }
+   },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL1OBAMyzhAN0QHAO46QWAP46P7BQzJs8AooFBR1Mg0oQAS1Z_A"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAN4k_i3viQ8BSvj7Ew5gJAARBB4vKa1UcBC1Nj8AosBBD4vKb1QhBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL46P2AM1MjAN0QHAO46QWBP46P7zHCBQzJs8AooFBR1Mg0oQAS1Z_A"
   },
   {
    "id": 141,
