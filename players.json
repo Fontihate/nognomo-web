@@ -17843,6 +17843,7 @@
    "k": "raid20",
    "note": "Lidera Thila · Raid para continuar con la raid iniciada en el release, si no hiciera falta continuación, se montaría Onyxia de guild",
    "asis": {
+    "sneats": "Confirmados",
     "Axx": "Confirmados",
     "HEREJE": "Confirmados",
     "Gangalee": "Confirmados",
@@ -17913,6 +17914,7 @@
    "closes": 1796932860,
    "roster": false,
    "sets": {
+    "sneats": 39,
     "Axx": 141,
     "HEREJE": 27,
     "Gangalee": 29,
