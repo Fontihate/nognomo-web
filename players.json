@@ -835,15 +835,15 @@
    "character": "Bladorz Almighty",
    "spec": "Paladin Protection",
    "tag": "Protection OS - 440 Defense",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNBC47D48AosEAD4vKLBF4vKQ0oaAGzT8BHzT_8AqFSBIzT98AqFSBJ4vKJ8AhvwBKzT-8AqFSALyl1AM46P5AN46QYAOyoCAPy6HBQ4vY_0oiBRy0azzPAS1aD",
-   "updated": "2026-12-08T12:54:20+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKN1UcBC47D48AosEAD4vKLBF4vKQ0oaAGzT8BHzT_8AqFSBIzT98AqFSAJ4063BKzT-8AqFSAL1MbAM46P5AN46QYAOyoCAPy6HBQ0Jg0oiBRy0azzPAS1aD",
+   "updated": "2026-12-09T17:36:56+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
      "id": 226989,
      "name": "Soulforge Faceguard",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 275736,
@@ -882,10 +882,10 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Wrist": {
-     "id": 226985,
-     "name": "Soulforge Wristguards",
-     "enchant_id": "spell:1220624",
-     "enchant": "Enchant Bracer - Greater Spellpower"
+     "id": 250583,
+     "name": "Warder's Wristguards",
+     "enchant_id": null,
+     "enchant": null
     },
     "Hands": {
      "id": 14622,
@@ -894,8 +894,8 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 11669,
-     "name": "Naglering",
+     "id": 22331,
+     "name": "Band of the Steadfast Hero",
      "enchant_id": null,
      "enchant": null
     },
@@ -924,8 +924,8 @@
      "enchant": null
     },
     "Main Hand": {
-     "id": 227935,
-     "name": "Hammer of the Fallen Thane",
+     "id": 18048,
+     "name": "Mastersmith's Hammer",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
@@ -942,8 +942,33 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796837816,
+    "source": "addon",
+    "points": {
+     "s1311015": 1,
+     "s20127": 5,
+     "s20177": 5,
+     "s20925": 1,
+     "s20143": 3,
+     "s1224697": 2,
+     "s20468": 3,
+     "s20096": 5,
+     "s20189": 3,
+     "s20150": 2,
+     "s1328544": 1,
+     "s1310994": 1,
+     "s1311034": 3,
+     "s26022": 2,
+     "s1311087": 1,
+     "s1311074": 3,
+     "s20117": 3,
+     "s25956": 2,
+     "s20101": 5
+    }
+   },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNBC47D48AosEAD4vKLBF4vKQ0oaAGzT8BHzT_8AqFSBIzT98AqFSBJ4vKJ8AhvwBKzT-8AqFSALyl1AM46P5AN46QYAOyoCAPy6HBQ4vY_0oiBRy0azzPAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L4iKghhAARBB4vKN1UcBC47D48AosEAD4vKLBF4vKQ0oaAGzT8BHzT_8AqFSBIzT98AqFSAJ4063BKzT-8AqFSAL1MbAM46P5AN46QYAOyoCAPy6HBQ0Jg0oiBRy0azzPAS1aD"
   },
   {
    "id": 58,
