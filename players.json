@@ -1629,6 +1629,139 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcBFQ1IK4BZ4gJI8A4CgDAAQAB41adACzgTAD0TeBFz0C8AqFQAG46PtBH0UQ8AqFQBIzJvzJPBJ4vIlxpDBK1Nq0oMAL46P4AM0ERANzJtAO1MRBPy_8zIaAQ48FGBS0aDyyM"
   },
   {
+   "id": 166,
+   "character": "Chechu Lin",
+   "spec": "Paladin Retribution",
+   "tag": "PreBis",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL46P2AM1MjANzJtAO46QVAP46P7BQyoBzIqAS46QT",
+   "updated": "2026-12-09T21:11:28+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 226976,
+     "name": "Soulforge Greathelm",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 22150,
+     "name": "Beads of Ogre Might",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226969,
+     "name": "Soulforge Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226973,
+     "name": "Soulforge Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 226971,
+     "name": "Soulforge Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252606,
+     "name": "Pristine Scorpid Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 226974,
+     "name": "Soulforge Warboots",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 226970,
+     "name": "Soulforge Bracers",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226975,
+     "name": "Soulforge Gauntlets",
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 11809,
+     "name": "Flame Wrath",
+     "enchant_id": "spell:13898",
+     "enchant": "Enchant Weapon - Fiery Weapon"
+    },
+    "Ranged": {
+     "id": 272435,
+     "name": "Libram of Law",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796850688,
+    "source": "addon",
+    "points": {
+     "s20224": 5,
+     "s1237268": 2,
+     "s20262": 5,
+     "s20257": 5,
+     "s20189": 3,
+     "s9453": 1,
+     "s1310735": 1,
+     "s20049": 3,
+     "s20066": 1,
+     "s20375": 1,
+     "s20111": 3,
+     "s26022": 2,
+     "s1311087": 1,
+     "s1311074": 3,
+     "s20117": 3,
+     "s25956": 2,
+     "s20101": 5,
+     "s1311084": 5
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAAQBB4vKA1UYBC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL46P2AM1MjANzJtAO46QVAP46P7BQyoBzIqAS46QT"
+  },
+  {
    "id": 19,
    "character": "Cicladosano Forever",
    "spec": "Hunter Marksmanship",
@@ -6568,7 +6701,7 @@
    "spec": "Warrior Fury",
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/1FVN4xbCAAxNBpeVkdtWBT",
-   "updated": "2026-12-06T18:50:03+00:00",
+   "updated": "2026-12-09T16:52:00+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -6592,8 +6725,8 @@
     "Back": {
      "id": 272414,
      "name": "Howler's Furs",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Chest": {
      "id": 16730,
@@ -6610,8 +6743,8 @@
     "Hands": {
      "id": 15063,
      "name": "Devilsaur Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Waist": {
      "id": 13959,
@@ -6700,7 +6833,75 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBB0wJ1UYACzgTADy5fAFz06AGzJnBHza21UYAIz0-AJy5oAKza3AL0QkAM46P4AN1MRAOzJtAP46P-AQ0Z_AR48G9AS0aD"
+   "key": "c2a24a8db517",
+   "alts": {
+    "Neck": [
+     {
+      "id": 22150,
+      "name": "Beads of Ogre Might",
+      "enchant_id": "spell:1249019",
+      "enchant": "Enchant Necklace - Strength"
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 226858,
+      "name": "Spaulders of Heroism",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 13944,
+      "name": "Tombstone Breastplate",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 226863,
+      "name": "Bracers of Heroism",
+      "enchant_id": "spell:20010",
+      "enchant": "Enchant Bracer - Superior Strength"
+     }
+    ],
+    "Waist": [
+     {
+      "id": 226864,
+      "name": "Belt of Heroism",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 226857,
+      "name": "Battleboots of Heroism",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 12940,
+      "name": "Dal'Rend's Sacred Charge",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 12939,
+      "name": "Dal'Rend's Tribal Guardian",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "k2faV1Xr9JD7Km3t",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBB0wJ1UYACzgTADy5fAFz06AGzJnBHza21UYAIz0-AJy5oBKza30oNAL0QkAM46P4AN1MRAOzJtBP46P-8AhfjAQ0Z_AR48G9AS0aD"
   },
   {
    "id": 150,
