@@ -18060,7 +18060,7 @@
     "skiizik": 150,
     "robuyo": 8,
     "Bily": 40,
-    "bladorz": 147,
+    "bladorz": 58,
     "Emsis": 43,
     "Nardur": 138
    }
@@ -18186,7 +18186,7 @@
     "Porco": 140,
     "Kay": 23,
     "Fuwar": 51,
-    "bladorz": 147,
+    "bladorz": 58,
     "Emsis": 43
    }
   },
@@ -18427,7 +18427,8 @@
     "Javixo": "Confirmados",
     "_kumai": "Confirmados",
     "Gyoon": "Confirmados",
-    "Varannis": "Confirmados"
+    "Varannis": "Confirmados",
+    "xhe": "Tarde"
    },
    "closes": 1797105600,
    "roster": false,
@@ -18474,7 +18475,7 @@
     "Vasilisk": 154,
     "skiizik": 150,
     "Zeon": 15,
-    "bladorz": 147,
+    "bladorz": 58,
     "Typhosy": 148,
     "Dormamu": 152,
     "Nardur": 138
