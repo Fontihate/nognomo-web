@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NO GNOMO · Botín</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+details.set{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--c,var(--line));border-radius:8px;margin:0 0 8px}
+.set summary{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;cursor:pointer;padding:11px 14px;min-height:44px;list-style:none}.set summary::-webkit-details-marker{display:none}
+.set summary:hover,.set[open] summary{background:var(--bg3)}.set summary b{color:var(--c,var(--ink));font-size:16px}.set summary small{color:var(--dim);font-size:13px}.set summary small:last-child{margin-left:auto}
+.set .in2{padding:4px 14px 14px}.set h3{margin:10px 0 4px;font-size:14px;color:var(--dim)}.set ol{margin:0;padding-left:26px}.set li{padding:2px 0}
+.bar input.in{flex:1 1 240px;max-width:460px}h2{margin-top:28px}.t td:first-child{white-space:nowrap;color:var(--dim)}
+</style><script src="comun.js"></script><script src="guild.js"></script></head><body>
+<header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a class="on" href="botin.html">Botín</a></nav></div></div></header>
+<main class="wrap"><h1>Botín</h1><p class="lead">Lo que quiere cada uno y lo que se ha repartido en raid. Tu wishlist se cambia en Discord con <code>/set wishlist</code>: <code>subir</code> para escribirla entera, o <code>añadir</code> y <code>quitar</code>. Hasta 3 listas por personaje.</p>
+<div class="bar"><input class="in" id="f" type="search" placeholder="Filtrar por personaje u objeto" aria-label="Filtrar"><span class="muted" id="count" role="status">Cargando…</span></div>
+<h2>Wishlists</h2><div id="wish"></div>
+<h2>Historial de loot</h2><div class="scroll"><table class="t"><thead><tr><th>Fecha</th><th>Personaje</th><th>Objeto</th><th></th></tr></thead><tbody id="loot"></tbody></table></div><p class="muted" id="none"></p></main>
+<footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
+<script>const whTooltips={colorLinks:true,iconizeLinks:true,renameLinks:false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" async></script>
+<script>
+const {CL,el,link}=Comun;
+const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id);
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(({sets,botin})=>{
+const {wish={},loot=[],names={}}=botin||{},cls={};for(const s of sets)cls[s.character]??=s.class;
+const n=(k,one,many)=>k+' '+(k===1?one:many),item=id=>link(BASE+'item='+id,names[id]||'Objeto '+id);
+const card=(who,lists)=>{const d=el('details','set',el('summary','',el('b','',who),el('small','',n(Object.values(lists).reduce((a,L)=>a+L.length,0),'objeto','objetos'))));
+const c=CL[cls[who]];if(c)d.style.setProperty('--c',c[1]);
+d.append(el('div','in2',...Object.entries(lists).flatMap(([n,L])=>[el('h3','','Lista '+n),el('ol','',...L.map(([id,os,note])=>el('li','',item(id),...(os?[el('small','muted',' · OS')]:[]),...(note?[el('small','muted',' · '+note)]:[]))))])));
+d.addEventListener('toggle',()=>{if(d.open)window.$WowheadPower?.refreshLinks?.()});return d};
+const draw=()=>{const q=$('f').value.trim().toLowerCase(),has=(...t)=>!q||t.join('\n').toLowerCase().includes(q);
+const w=Object.entries(wish).filter(([who,lists])=>has(who,...Object.values(lists).flat().map(x=>names[x[0]])));
+const l=loot.filter(([at,who,id])=>has(who,names[id]));
+$('wish').replaceChildren(...(w.length?w.map(([who,lists])=>card(who,lists)):[el('p','muted',Object.keys(wish).length?'Nada con ese filtro.':'Aún nadie ha subido su wishlist.')]));
+$('loot').replaceChildren(...l.map(([at,who,id,os])=>el('tr','',el('td','',at.slice(0,10)),el('td','',who),el('td','',item(id)),el('td','',os?'OS':''))));
+$('none').textContent=l.length?'':loot.length?'Nada con ese filtro.':'Aún no hay nada apuntado.';
+$('count').textContent=n(w.length,'wishlist','wishlists')+' · '+n(l.length,'objeto repartido','objetos repartidos');window.$WowheadPower?.refreshLinks?.()};
+$('f').oninput=draw;draw()}).catch(()=>{$('count').textContent='No se ha podido cargar el botín.'});
+</script></body></html>
