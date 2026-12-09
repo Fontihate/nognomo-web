@@ -142,9 +142,7 @@ const Comun = (() => {
     o.box.roster.replaceChildren(...(s ? [who, ...sets.map(x => chip(x.character, label(x, sets), x === s, x.class, () => o.pick(o.cls, x.id)))] : []));
     const ficha = () => {
       const [score, ...more] = o.mid(s);
-      const p = sheet(s.class, s.character, [`${s.spec} · ${s.tag}`, el('br'), 'Actualizado: ' + fecha(s.updated),
-        // El último log trae el mismo equipo en 3 bosses o más y varias piezas que no están en su enlace (web.py)
-        ...(s.stale ? [el('br'), el('span', 'stale', `⚠️ Set desactualizado: en el último log lleva ${s.stale} piezas que no están en su set. Actualízalo con /set editar.`)] : [])], n => o.slot(s, n), score, ...more,
+      const p = sheet(s.class, s.character, [`${s.spec} · ${s.tag}`, el('br'), 'Actualizado: ' + fecha(s.updated)], n => o.slot(s, n), score, ...more,
         ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), link(s.url, 'Set original →'),
         ...(s.log ? [link('https://forever.warcraftlogs.com/reports/' + s.log, 'Último log (Warcraft Logs) →')] : []));
       score.after(todo(p, o.rate(s), o.best?.(s) || []), ...(tools.length ? [el('div', 'tools', ...tools)] : []));
