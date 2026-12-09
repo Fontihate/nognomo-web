@@ -2850,15 +2850,15 @@
    "character": "Delicious Seed",
    "spec": "Warrior Arms",
    "tag": "pre-bis",
-   "url": "https://sixtyupgrades.com/forever/set/mGpjgVRZhami6bUJj64nRf",
-   "updated": "2026-12-07T16:12:29+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB0wJzgFBCzgT8AorbADy5fBF46Q_0oZAG46PzBHza2zgFBIy7u0oXBJ48Hd0oKBKza30oNAL43RbAM0ERAN0aQAOzJtAP0N4BQ0aC0oiASy1L",
+   "updated": "2026-12-09T22:29:19+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
      "id": 20521,
      "name": "Fury Visor",
      "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcanum of Voracity"
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 15411,
@@ -2872,17 +2872,29 @@
      "enchant_id": null,
      "enchant": null
     },
-    "Back": {
-     "id": 18328,
-     "name": "Shadewood Cloak",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Chest": {
      "id": 272479,
      "name": "Premier Mortarplate Armor",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:15397",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13070,
+     "name": "Sapphiron's Scale Boots",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
     },
     "Wrist": {
      "id": 280061,
@@ -2895,24 +2907,6 @@
      "name": "Devilsaur Gauntlets",
      "enchant_id": "spell:20013",
      "enchant": "Enchant Gloves - Greater Strength"
-    },
-    "Waist": {
-     "id": 13959,
-     "name": "Omokk's Girth Restrainer",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 15062,
-     "name": "Devilsaur Leggings",
-     "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcanum of Voracity"
-    },
-    "Feet": {
-     "id": 13070,
-     "name": "Sapphiron's Scale Boots",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
     },
     "Ring 1": {
      "id": 260219,
@@ -2938,6 +2932,12 @@
      "enchant_id": null,
      "enchant": null
     },
+    "Back": {
+     "id": 18328,
+     "name": "Shadewood Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
     "Main Hand": {
      "id": 19106,
      "name": "Ice Barbed Spear",
@@ -2951,8 +2951,34 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796855359,
+    "source": "addon",
+    "points": {
+     "s12294": 1,
+     "s1290261": 5,
+     "s12292": 1,
+     "s16493": 2,
+     "s12163": 3,
+     "s1310222": 1,
+     "s12834": 3,
+     "s12296": 1,
+     "s12290": 2,
+     "s12295": 3,
+     "s12286": 3,
+     "s12282": 3,
+     "s1289682": 2,
+     "s12862": 2,
+     "s12317": 5,
+     "s20502": 2,
+     "s12322": 5,
+     "s12320": 5,
+     "s1329555": 1,
+     "s12301": 1
+    }
+   },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB0wJzgFBCzgT8AorbADy5fBF46Q_0oZAGzJnBHza2zgFBIy7u0oXBJ48Hd0oKBKza30oNAL43RbAM0ERAN0aQAOzJtAP0N4BQ0aC0oiASy1L"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcR66yx7DBthhL4gXgwXqBBAAQBB0wJzgFBCzgT8AorbADy5fBF46Q_0oZAG46PzBHza2zgFBIy7u0oXBJ48Hd0oKBKza30oNAL43RbAM0ERAN0aQAOzJtAP0N4BQ0aC0oiASy1L"
   },
   {
    "id": 164,
