@@ -1692,6 +1692,138 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBCzgT8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM46P2AN1MRAO46QVBP46P78AhfjBQ0db0oiAS46QT"
   },
   {
+   "id": 161,
+   "character": "Comandante Vicentarro",
+   "spec": "Shaman Enhancement",
+   "tag": "",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB48HsACzgTAD47D5AFzJYAG4vKqAHy6DAIzJvAJ4vKpAK4vKuAL465EAMy-BANzJtAO46QVAP0rbAQy6JAS1Z_A",
+   "updated": "2026-12-09T18:43:20+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 280076,
+     "name": "Horns of Varrox",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 275737,
+     "name": "Hermit's Pauldron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13944,
+     "name": "Tombstone Breastplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 227018,
+     "name": "Girdle of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 12963,
+     "name": "Blademaster Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 227017,
+     "name": "Bands of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 227022,
+     "name": "Fists of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 275044,
+     "name": "Bloodsport Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13217,
+     "name": "Band of the Penitent",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 20219,
+     "name": "Tattered Hakkari Cape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12969,
+     "name": "Seeping Willow",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 23199,
+     "name": "Totem of the Storm",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796835120,
+    "source": "log",
+    "points": {
+     "e129401": 5,
+     "e129415": 3,
+     "e129416": 5,
+     "e129400": 1,
+     "e129396": 2,
+     "e129389": 5,
+     "e129413": 5,
+     "e129409": 1,
+     "e129410": 3,
+     "e129403": 1,
+     "e129407": 5,
+     "e129412": 2,
+     "e129402": 2,
+     "e129405": 1,
+     "e129408": 3,
+     "e129404": 2,
+     "e129406": 5
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAS4kyj5VYxwCJEkiAAQAB48HsACzgTAD47D5AFzJYAG4vKqAHy6DAIzJvAJ4vKpAK4vKuAL465EAMy-BANzJtAO46QVAP0rbAQy6JAS1Z_A"
+  },
+  {
    "id": 37,
    "character": "Corle One",
    "spec": "Hunter Beast Mastery",
@@ -8164,6 +8296,146 @@
    },
    "role": "dps",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4ANyoHAO1MRBPy_88AhfjBQy0O0oiBR0O40oiAS0Nz"
+  },
+  {
+   "id": 162,
+   "character": "Ömeguita Nøtgødx",
+   "spec": "Shaman Elemental",
+   "tag": "",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB1LbACy5hAD1K6AF0OlAG4vKiAH0OqBI0KW0ZRAJ4vKhAK46TJAL465DAM0KXANyoYAO46vsAP0aRAQ48P_AR1MgAS46QR",
+   "updated": "2026-12-09T18:43:20+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12929,
+     "name": "Emberfury Talisman",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 22234,
+     "name": "Mantle of Lost Hope",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 18373,
+     "name": "Chestplate of Tranquility",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 227010,
+     "name": "Sash of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 18378,
+     "name": "Silvermoon Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 18102,
+     "name": "Dragonrider Boots",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 227009,
+     "name": "Bracers of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 272617,
+     "name": "Premier Mail Vices",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 275043,
+     "name": "Bloodmaster's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 18103,
+     "name": "Band of Rumination",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11832,
+     "name": "Burst of Knowledge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 274444,
+     "name": "Greater Insignia of the Horde",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 19121,
+     "name": "Deep Woodlands Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 280607,
+     "name": "Lightning's Grasp",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 22336,
+     "name": "Draconian Aegis of the Legion",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272433,
+     "name": "Burning Totem",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796835120,
+    "source": "log",
+    "points": {
+     "e129432": 5,
+     "e129414": 2,
+     "e129413": 5,
+     "e129416": 5,
+     "e129430": 3,
+     "e129431": 3,
+     "e129425": 3,
+     "e129428": 1,
+     "e129419": 3,
+     "e129423": 3,
+     "e129422": 1,
+     "e129424": 2,
+     "e129421": 2,
+     "e129420": 1,
+     "e129426": 5,
+     "e129409": 1,
+     "e129418": 1,
+     "e129411": 3,
+     "e129412": 2
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcQ4fy57K5rgJN4k_43viAAARAB1LbACy5hAD1K6AF0OlAG4vKiAH0OqBI0KW0ZRAJ4vKhAK46TJAL465DAM0KXANyoYAO46vsAP0aRAQ48P_AR1MgAS46QR"
   }
  ],
  "prebis": [
