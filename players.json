@@ -6271,7 +6271,7 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-",
-   "updated": "2026-12-08T19:13:12+00:00",
+   "updated": "2026-12-09T06:08:50+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -6372,7 +6372,7 @@
     }
    },
    "tree": {
-    "time": 1796757192,
+    "time": 1796796530,
     "source": "log",
     "points": {
      "e129582": 5,
@@ -6397,8 +6397,26 @@
     }
    },
    "role": "tank",
-   "alts": {},
-   "log": "PztRhXLj2NxKBdZg",
+   "key": "049975740f20",
+   "alts": {
+    "Ring 2": [
+     {
+      "id": 12544,
+      "name": "Thrall's Resolve",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "LntmZMjxf9Fc3G7a",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAU8A6H76CIo4CcpDgNAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-"
   },
   {
