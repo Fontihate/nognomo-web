@@ -43,8 +43,9 @@ function check(set,slot,lists){
   if(!x&&!want)return{st:''};
   // Fuera de las listas: decide WoWSims si se ha simulado este set (set.sim). Si cambiarla no da nada, vale como BIS
   const st=x&&set.sim?.[slot]||'bad';if(st==='ok')return{st};
-  // Si la de la lista no mejora la que lleva, se sugiere la mejor de las probadas que no tenga ya ni se sugiera en el otro hueco
-  const up=x&&set.up?.[slot];if(up&&!(want&&up.some(u=>eq(u,want)))){const first=pair(slot)[0],other=first!==slot&&check(set,first,lists).want;
+  // La sugerencia es la de la lista elegida (Andrés, 2026-12-09). Si esa lista no tiene nada que sugerir, la mejor de las
+  // probadas por WoWSims que no tenga ya ni se sugiera en el otro hueco
+  const up=x&&set.up?.[slot];if(up&&!want){const first=pair(slot)[0],other=first!==slot&&check(set,first,lists).want;
     want=up.find(u=>!has(set,slot,u)&&!todo.some(w=>eq(w,u))&&!(other&&eq(other,u)))}
   return{st,want};
 }
