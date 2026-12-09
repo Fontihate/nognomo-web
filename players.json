@@ -1870,21 +1870,21 @@
    "character": "Dama Conrama",
    "spec": "Warrior Fury",
    "tag": "Prebis",
-   "url": "https://www.wowsims.com/forever/warrior/dps/#eJyrYOHilWBUYExgzGAsYFzAyOjEZcBowejA6MEYwCjEIHWAdwMzyyxmtoCcxMrUIg42AUapOC4WjpULGLmYOTZXcDFz/E/hYuaYk8HFwrHuDS8XM0dHKhcLx9o3vFwsHJMvCHAxc+zKBGkAC/z+wM/FwjEDLNyby8XCsRXM7EnlYuboBulbPJVRSUnjyXxGi3Nf+QO+JER8SZjFyLE4cU3iNY1bjqsYmXoyHzA2ZWp1sEqwcB1gYhgFFAGh0SCkFFitZeViIASFRtMrVcBoeqUYOLFwMAowrmIS4xLhEuJgFoSIejpIMGowGvxi3MUkZ2xgbGBsZGhsYGCka2BqYGpsYGBiamhkZGhgYGRseIKJ8wIT0y0mhkdMUxglmJT6Gbl6GKuVigtSk5WslFwKisMTi4oy84uCC1KT3UqLKpV0lEqLU/3LUosK8stTi5SsSopKU3WUikvzUlKLHIty84uUrJRgesCCHqk5BRBdQal5KTANpcWpwSWJecmpLiACSdQjMbe4pCgzLx0iVvuCKaWRGeIrS4cuZgalBcweLJxgfkOaA9S/Ig6Ss2aCwEl7xTQwuGZv9J2pYNVnxiruoMTMFIWQxKL01BIFe62BSnIlDtQ1zxu7eWprUcSXnDV1pK69DAyWYDJoicNMRojAA3uYHQ4JjB2MjLMYmQS4AC79mkQ=",
-   "updated": "2026-12-07T15:03:35+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYBCzgT8AorbADy5fBF4vIOzJVAG46PzBHzCa1UYBI4vIJ8A8MUBJy5o0oKBK4vIN0oNAL46P4AM0ddANzJtAO46QVBPy_88AhfjBQy5s0oiBRy5r0oiAS0Nz",
+   "updated": "2026-12-09T14:31:21+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
      "id": 20521,
      "name": "Fury Visor",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 15411,
      "name": "Mark of Fordring",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
      "id": 12927,
@@ -1892,29 +1892,11 @@
      "enchant_id": null,
      "enchant": null
     },
-    "Back": {
-     "id": 13340,
-     "name": "Cape of the Black Baron",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Chest": {
      "id": 226862,
      "name": "Breastplate of Heroism",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Wrist": {
-     "id": 12936,
-     "name": "Battleborn Armbraces",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Hands": {
-     "id": 226861,
-     "name": "Gauntlets of Heroism",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
     },
     "Waist": {
      "id": 272403,
@@ -1925,24 +1907,36 @@
     "Legs": {
      "id": 13498,
      "name": "Handcrafted Mastersmith Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
      "id": 226857,
      "name": "Battleboots of Heroism",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 12936,
+     "name": "Battleborn Armbraces",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 226861,
+     "name": "Gauntlets of Heroism",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Ring 1": {
-     "id": 260219,
-     "name": "Engraved Band",
+     "id": 272408,
+     "name": "Cutthroat's Signet",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 272408,
-     "name": "Cutthroat's Signet",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -1958,27 +1952,58 @@
      "enchant_id": null,
      "enchant": null
     },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
     "Main Hand": {
      "id": 12940,
      "name": "Dal'Rend's Sacred Charge",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
      "id": 12939,
      "name": "Dal'Rend's Tribal Guardian",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 19107,
-     "name": "Bloodseeker",
+     "id": 18323,
+     "name": "Satyr's Bow",
      "enchant_id": null,
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796826681,
+    "source": "addon",
+    "points": {
+     "s16493": 2,
+     "s12834": 3,
+     "s12296": 1,
+     "s12290": 2,
+     "s12295": 3,
+     "s12286": 3,
+     "s12282": 3,
+     "s12328": 1,
+     "s12319": 3,
+     "s23881": 1,
+     "s12317": 4,
+     "s20502": 2,
+     "s23584": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s1323963": 3,
+     "s1310315": 2,
+     "s20500": 2,
+     "s1329555": 1
+    }
+   },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJACzgTADy5fAF4vIOAG46PzAHzCaAI4vIJAJy5oAK4vINAL43RbAM46P4ANzJtAO46QVAPy_8AQy5sARy5rAS0aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBB0wJ1UYBCzgT8AorbADy5fBF4vIOzJVAG46PzBHzCa1UYBI4vIJ8A8MUBJy5o0oKBK4vIN0oNAL46P4AM0ddANzJtAO46QVBPy_88AhfjBQy5s0oiBRy5r0oiAS0Nz"
   },
   {
    "id": 55,
