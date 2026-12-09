@@ -7361,8 +7361,8 @@
    "character": "Vasilisk Um",
    "spec": "Shaman Restoration",
    "tag": "Prebis pocho",
-   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB41ZxAC0UDAD4vKjAF48GtAGzS5AH4vKkAI4vKnAJzJxAK4vKmALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARy91AS1aA",
-   "updated": "2026-12-08T22:37:47+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB41ZxAC0UDAD4vKjAF4vKoAGzS5AH4vKkAI4vKnAJzJxAK4vKmALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARy91AS1aA",
+   "updated": "2026-12-09T15:58:01+00:00",
    "class": "shaman",
    "slots": {
     "Head": {
@@ -7384,8 +7384,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 280013,
-     "name": "Frostfang Mail Vest",
+     "id": 227016,
+     "name": "Tunic of The Five Thunders",
      "enchant_id": null,
      "enchant": null
     },
@@ -7469,7 +7469,7 @@
     }
    },
    "tree": {
-    "time": 1796769467,
+    "time": 1796831881,
     "source": "addon",
     "points": {
      "s16255": 5,
@@ -7490,7 +7490,7 @@
     }
    },
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARAB41ZxAC0UDAD4vKjAF48GtAGzS5AH4vKkAI4vKnAJzJxAK4vKmALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARy91AS1aA"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARAB41ZxAC0UDAD4vKjAF4vKoAGzS5AH4vKkAI4vKnAJzJxAK4vKmALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARy91AS1aA"
   },
   {
    "id": 145,
@@ -17486,31 +17486,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_hammer_02"
-  },
-  "280013": {
-   "n": "Frostfang Mail Vest",
-   "q": 3,
-   "sl": "Chest",
-   "sub": "",
-   "v": [
-    40,
-    0,
-    0,
-    8,
-    0,
-    17
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 63,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_chest_chain_07"
   },
   "280027": {
    "n": "Crownroar Chestplate",
