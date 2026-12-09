@@ -215,6 +215,17 @@ const Comun = (() => {
     svg.innerHTML = `<title>Últimos 7 días: entre ${gold(lo)} y ${gold(hi)}</title><polyline points="${pts.join(' ')}"/><circle cx="${pts[m].split(',')[0]}" cy="${pts[m].split(',')[1]}" r="3"/>`;
     return svg;
   }
+  // La nota de cada consumible: un icono, y el texto al pasar el ratón o al enfocarlo con el teclado
+  function addNotes(root) {
+    for (const x of root.querySelectorAll('.cr .cx')) {
+      const text = x.textContent;
+      x.replaceChildren(el('span', 'ni', 'i'), el('div', 'stbox', text));
+      x.classList.add('tipped');
+      x.tabIndex = 0;
+      x.setAttribute('aria-label', 'Nota: ' + text);
+    }
+  }
+
   // Pone el precio en las piezas de una ficha (.slot) y en las filas de consumibles (.cr) de root, y el crédito debajo
   function addPrices(root) {
     if (!PRICES || !root) return;
@@ -306,5 +317,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {loadPrices, addPrices, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {addNotes, loadPrices, addPrices, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();
