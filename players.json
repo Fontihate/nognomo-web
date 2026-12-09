@@ -5981,6 +5981,145 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHACy5hAD1NsAF48HZAGyluAH48HiAI1K3AJ4vJpAK4vJuALyzhAM46P2ANzJwAO46QWAP0aRAQzAFAR48FIASzA0"
   },
   {
+   "id": 168,
+   "character": "Ratón Omsk",
+   "spec": "Mage Fire",
+   "tag": "Pre-raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB48HoAC0olADylIAFy_iAG0UUAH48HiAIz0gAJ1MJAKz0MAL1OBAMyrmAN45txAO47ToAP0aRAQ0EXAR0aLAS490c",
+   "updated": "2026-12-09T21:58:05+00:00",
+   "class": "mage",
+   "slots": {
+    "Head": {
+     "id": 280072,
+     "name": "Cowl of Dark Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 20037,
+     "name": "Arcane Crystal Pendant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 11624,
+     "name": "Kentic Amice",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13314,
+     "name": "Alanna's Embrace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 18740,
+     "name": "Thuzadin Sash",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280066,
+     "name": "Trousers of the Ebon Giant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 16704,
+     "name": "Dreadmist Sandals",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 22313,
+     "name": "Ironweave Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 16684,
+     "name": "Magister's Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 22433,
+     "name": "Don Mauricio's Band of Domination",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 12038,
+     "name": "Lagrave's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 270225,
+     "name": "Jewel of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 276744,
+     "name": "Zarla's Snack Pouch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 19121,
+     "name": "Deep Woodlands Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 17719,
+     "name": "Inventor's Focal Sword",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 19115,
+     "name": "Flask of Forest Mojo",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 287036,
+     "name": "Satyr's Touch",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796853485,
+    "source": "addon",
+    "points": {
+     "s28574": 3,
+     "s11242": 3,
+     "s11213": 5,
+     "s11210": 2,
+     "s6057": 2,
+     "s11426": 1,
+     "s11180": 5,
+     "s400647": 2,
+     "s11190": 3,
+     "s12472": 1,
+     "s1312002": 1,
+     "s11170": 3,
+     "s11958": 1,
+     "s11160": 3,
+     "s11071": 3,
+     "s11207": 5,
+     "s29438": 3,
+     "s11070": 5
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcJ57AIDAS4jag64w7qJAARAB48HoAC0olADylIAFy_iAG0UUAH48HiAIz0gAJ1MJAKz0MAL1OBAMyrmAN45txAO47ToAP0aRAQ0EXAR0aLAS490c"
+  },
+  {
    "id": 160,
    "character": "Ratón Omsk",
    "spec": "Mage Frost",
