@@ -3107,6 +3107,148 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB41ZxzgMBCy818AosCAD1K6AF48G7AG0O3BH41YmzgMBI46sy8AqFSBJzJx1jaBK46sw8AqFSALzqaAM1MeAN46QXAO0QIAP0QuBQ1ML8AooFBR0dQ8AhfbAS46QU"
   },
   {
+   "id": 158,
+   "character": "Gloul Sorolu",
+   "spec": "Rogue Subtlety",
+   "tag": "pre-raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAByp1ACyp9ADzayAFzawAG46PrAHza2AIy96AJ4vHuAK07-AL45sHAMyEdAN48HAAO48HhAPylKAQy3XARwRTAS48G0",
+   "updated": "2026-12-09T11:08:43+00:00",
+   "class": "rogue",
+   "slots": {
+    "Head": {
+     "id": 11925,
+     "name": "Ghostshroud",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 11933,
+     "name": "Imperial Jewel",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 15058,
+     "name": "Stormshroud Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 15056,
+     "name": "Stormshroud Armor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272395,
+     "name": "Assassin's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 13210,
+     "name": "Pads of the Dread Wolf",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226830,
+     "name": "Darkmantle Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 21278,
+     "name": "Stormshroud Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 270119,
+     "name": "Dark Iron Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 9533,
+     "name": "Masons Fraternity Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 280032,
+     "name": "Bolt's Charged Eyeball",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 11626,
+     "name": "Blackveil Cape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12791,
+     "name": "Barman Shanker",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 2163,
+     "name": "Shadowblade",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 280020,
+     "name": "Deep Jungle Rifle",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796814523,
+    "source": "addon",
+    "points": {
+     "s399956": 1,
+     "s14186": 3,
+     "s1329328": 1,
+     "s16513": 5,
+     "s14177": 1,
+     "s14128": 2,
+     "s1329256": 1,
+     "s14983": 1,
+     "s14156": 3,
+     "s14138": 5,
+     "s14165": 3,
+     "s14179": 5,
+     "s14162": 3,
+     "s1224716": 3,
+     "s30919": 1,
+     "s18427": 3,
+     "s13742": 2,
+     "s13705": 3,
+     "s1329265": 2,
+     "s1310711": 1,
+     "s13712": 2
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcR1H55M4JZO66H455wrAAARAByp1ACyp9ADzayAFzawAG46PrAHza2AIy96AJ4vHuAK07-AL45sHAMyEdAN48HAAO48HhAPylKAQy3XARwRTAS48G0"
+  },
+  {
    "id": 31,
    "character": "Grem Hunt",
    "spec": "Hunter Marksmanship",
