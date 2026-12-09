@@ -17185,6 +17185,7 @@
     "calentitomc": 28,
     "Emar": 47,
     "Torvik": 155,
+    "Gyoon": 156,
     "Thila": 32,
     "Squalol": 53,
     "Dormamu": 152,
@@ -17305,6 +17306,7 @@
     "Txojanba": 54,
     "Thila": 32,
     "Caramba": 13,
+    "Gyoon": 156,
     "AdrUinO": 25,
     "Cybersylux": 146,
     "Corle": 37,
@@ -17443,6 +17445,7 @@
     "Squalol": 53,
     "Lenaoxton": 63,
     "Faletelol": 59,
+    "Gyoon": 156,
     "robuyo": 8,
     "Corle": 37,
     "bladorz": 5,
@@ -17583,7 +17586,9 @@
    },
    "closes": 1797105600,
    "roster": false,
-   "sets": {}
+   "sets": {
+    "Gyoon": 156
+   }
   },
   {
    "id": "rh-1578812730159145003",
@@ -17821,6 +17826,7 @@
     "YunSam": 145,
     "TeHacheCe": 50,
     "Brencor": 49,
+    "Gyoon": 156,
     "Antha": 46,
     "Arcash/Deadkel": 62,
     "Lenaoxton": 63,
