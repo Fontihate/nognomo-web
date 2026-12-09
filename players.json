@@ -18475,6 +18475,11 @@
    "icon": "inv_chest_plate09"
   }
  },
+ "botin": {
+  "loot": [],
+  "wish": {},
+  "names": {}
+ },
  "events": [
   {
    "id": "rh-1563985965238849658",
