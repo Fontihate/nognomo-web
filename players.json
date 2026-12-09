@@ -11566,6 +11566,118 @@
    }
   },
   {
+   "id": 96,
+   "class": "warrior",
+   "spec": "Warrior Fury",
+   "role": "dps",
+   "name": "Dal'rend + pvp",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYBCzgT8AorbAD1arBF41Yk0oZAG46PzBHza21UYBI1Uq0oXBJy5o0oKBKza30oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz",
+   "slots": {
+    "Head": {
+     "id": 20521,
+     "name": "Fury Visor",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 23243,
+     "name": "Champion's Plate Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252484,
+     "name": "Timbermaw Tunic",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 22858,
+     "name": "Blood Guard's Plate Greaves",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 12936,
+     "name": "Battleborn Armbraces",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272414,
+     "name": "Howler's Furs",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 12939,
+     "name": "Dal'Rend's Tribal Guardian",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 18323,
+     "name": "Satyr's Bow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 81,
    "class": "warrior",
    "spec": "Warrior Fury",
