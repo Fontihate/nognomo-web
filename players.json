@@ -18059,6 +18059,7 @@
    "k": "raid10",
    "note": "Lidera Porco · RAID PUG PARIS",
    "asis": {
+    "Muu Soliny": "Confirmados",
     "Guiko": "Confirmados",
     "Pendregon": "Confirmados",
     "Gloul": "Confirmados",
@@ -18072,6 +18073,7 @@
    "closes": 1797105600,
    "roster": false,
    "sets": {
+    "Muu Soliny": 157,
     "Gloul": 158,
     "Gyoon": 156
    }
