@@ -4158,6 +4158,144 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcQ8Afy54K3rgJI4kvgBDgLAARBB4vKa1UcACysnAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8A8MUBJ4vKZ8AhvwBK4vKe8AollAL46P2AM1MjAN46QWAO0lEAP46P7BQ0Jg8AooFAR1MgAS1Z_A"
   },
   {
+   "id": 157,
+   "character": "Muu Soliny",
+   "spec": "Druid Restoration",
+   "tag": "Pre-bis",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARABy6AACzJoAD1K6AF1LgAGz0sAHy92AI1LHAJ4vG-AKznSALyrmAM46tXAN45txAOy5iAPysuAQzAQARzmdAS46QN",
+   "updated": "2026-12-09T10:58:01+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 12960,
+     "name": "Tribal War Feathers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 13960,
+     "name": "Heart of the Fiend",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 22234,
+     "name": "Mantle of Lost Hope",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 22272,
+     "name": "Forest's Embrace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 16716,
+     "name": "Wildheart Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13206,
+     "name": "Wolfshear Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 22247,
+     "name": "Faith Healer's Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226782,
+     "name": "Feralheart Bindings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 15858,
+     "name": "Freewind Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 12038,
+     "name": "Lagrave's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 274295,
+     "name": "Band of Crimson Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 270225,
+     "name": "Jewel of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 12930,
+     "name": "Briarwood Reed",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 12110,
+     "name": "Raincaster Drape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272429,
+     "name": "Idol of Synthesis",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796813881,
+    "source": "addon",
+    "points": {
+     "s16814": 5,
+     "s1223081": 5,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 2,
+     "s5570": 1,
+     "s16821": 2,
+     "s16909": 5,
+     "s16850": 2,
+     "s16880": 1,
+     "s408248": 3,
+     "s408258": 5,
+     "s24858": 1,
+     "s17106": 3,
+     "s17069": 5,
+     "s17063": 5
+    }
+   },
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5E_rgJAEwYLAARABy6AACzJoAD1K6AF1LgAGz0sAHy92AI1LHAJ4vG-AKznSALyrmAM46tXAN45txAOy5iAPysuAQzAQARzmdAS46QN"
+  },
+  {
    "id": 138,
    "character": "Nardur Picual",
    "spec": "Druid Restoration",
@@ -14682,6 +14820,81 @@
    "ic": -1,
    "icon": "inv_hammer_07"
   },
+  "12038": {
+   "n": "Lagrave's Seal",
+   "q": 2,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    8,
+    7,
+    7,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 54,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_03"
+  },
+  "12110": {
+   "n": "Raincaster Drape",
+   "q": 2,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    16,
+    0,
+    7,
+    0,
+    0.5,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 58,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_16"
+  },
+  "12930": {
+   "n": "Briarwood Reed",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    15,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_root_02"
+  },
   "12960": {
    "n": "Tribal War Feathers",
    "q": 3,
@@ -14781,6 +14994,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shield_14"
+  },
+  "13206": {
+   "n": "Wolfshear Leggings",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    26,
+    0,
+    25,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_06"
   },
   "13282": {
    "n": "Ogreseer Tower Boots",
@@ -15007,6 +15245,31 @@
    "ic": -1,
    "icon": "inv_misc_flower_04"
   },
+  "15858": {
+   "n": "Freewind Gloves",
+   "q": 2,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    20,
+    0,
+    14,
+    2,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 59,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_16"
+  },
   "16058": {
    "n": "Fordring's Seal",
    "q": 3,
@@ -15081,6 +15344,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_crown_01"
+  },
+  "16716": {
+   "n": "Wildheart Belt",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    11,
+    17,
+    10,
+    0,
+    0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 58,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_15"
   },
   "16718": {
    "n": "Wildheart Spaulders",
@@ -15581,6 +15869,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shoulder_09"
+  },
+  "22247": {
+   "n": "Faith Healer's Boots",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    24,
+    12,
+    12,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_cloth_03"
   },
   "22254": {
    "n": "Wand of Eternal Light",
@@ -16931,6 +17244,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_plate_03"
+  },
+  "274295": {
+   "n": "Band of Crimson Light",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 42,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_25"
   },
   "276404": {
    "n": "Masterwork Crimson Hammer",
