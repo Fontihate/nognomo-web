@@ -1474,6 +1474,137 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcAAAAARAB48HoAC0TjAD0UABF48HZ8AqFSAGzJkBH1Mm1UcBI0KW8AqFSBJ41xT8AhvwBK0PH8AqFSAL1OBAM46P2ANzJwAO46QWAP46P9BQzAF8AooFARzAJAS0pS"
   },
   {
+   "id": 163,
+   "character": "Carmo Najh",
+   "spec": "Hunter Marksmanship",
+   "tag": "pre-raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQAB41adACzgTAD0TeBFz0C8AqFQAG46PtBH0UQ8AqFQBIzJvzJPBJ4vIlxpDBK1Nq0oMAL46P4AM0ERANzJtAO1MRBPy_8zIaAQ48FGBS0aDyyM",
+   "updated": "2026-12-09T19:37:11+00:00",
+   "class": "hunter",
+   "slots": {
+    "Head": {
+     "id": 252605,
+     "name": "Black Dragonscale Helm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 18686,
+     "name": "Bone Golem Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 16674,
+     "name": "Beaststalker's Tunic",
+     "enchant_id": "spell:1254768",
+     "enchant": "Forceful Thick Armor Kit"
+    },
+    "Waist": {
+     "id": 272397,
+     "name": "Ranger's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 18736,
+     "name": "Plaguehound Leggings",
+     "enchant_id": "spell:1254768",
+     "enchant": "Forceful Thick Armor Kit"
+    },
+    "Feet": {
+     "id": 13967,
+     "name": "Windreaver Greaves",
+     "enchant_id": "spell:13935",
+     "enchant": "Enchant Boots - Agility"
+    },
+    "Wrist": {
+     "id": 226885,
+     "name": "Beastmaster's Bindings",
+     "enchant_id": "spell:7779",
+     "enchant": "Enchant Bracer - Minor Agility"
+    },
+    "Hands": {
+     "id": 22410,
+     "name": "Gauntlets of Deftness",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:13882",
+     "enchant": "Enchant Cloak - Lesser Agility"
+    },
+    "Main Hand": {
+     "id": 279910,
+     "name": "Beastslayer's Trident",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": "spell:12460",
+     "enchant": "Sniper Scope"
+    }
+   },
+   "tree": {
+    "time": 1796845031,
+    "source": "addon",
+    "points": {
+     "s19552": 5,
+     "s1310687": 1,
+     "s19507": 5,
+     "s1223987": 2,
+     "s19461": 3,
+     "s19485": 5,
+     "s1299346": 1,
+     "s415405": 2,
+     "s415370": 1,
+     "s1223984": 5,
+     "s19426": 5,
+     "s1310661": 3,
+     "s19290": 3,
+     "s19255": 3,
+     "s19159": 2,
+     "s24293": 5
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcBFQ1IK4BZ4gJI8A4CgDAAQAB41adACzgTAD0TeBFz0C8AqFQAG46PtBH0UQ8AqFQBIzJvzJPBJ4vIlxpDBK1Nq0oMAL46P4AM0ERANzJtAO1MRBPy_8zIaAQ48FGBS0aDyyM"
+  },
+  {
    "id": 19,
    "character": "Cicladosano Forever",
    "spec": "Hunter Marksmanship",
