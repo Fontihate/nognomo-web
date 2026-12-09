@@ -3793,6 +3793,150 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB41ZxzgMBCy818AosCAD1K6AF48G7AG0O3BH41YmzgMBI46sy8AqFSBJzJx1jaBK46sw8AqFSALzqaAM1MeAN46QXAO0QIAP0QuBQ1ML8AooFBR0dQ8AhfbAS46QU"
   },
   {
+   "id": 169,
+   "character": "Gloul Sorolu",
+   "spec": "Rogue Subtlety",
+   "tag": "pre-raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAByp1ACyp9ADzayAF41YjAG46PrAHza2AIz0nAJ4vHuAKza3AL45sHAMyEdANzJtAO48HhAPylKAQy5sARwRTAS48G0",
+   "updated": "2026-12-09T23:46:07+00:00",
+   "class": "rogue",
+   "slots": {
+    "Head": {
+     "id": 11925,
+     "name": "Ghostshroud",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 11933,
+     "name": "Imperial Jewel",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 15058,
+     "name": "Stormshroud Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252483,
+     "name": "Dawn Armor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272395,
+     "name": "Assassin's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 16711,
+     "name": "Shadowcraft Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226830,
+     "name": "Darkmantle Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 270119,
+     "name": "Dark Iron Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 9533,
+     "name": "Masons Fraternity Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 11626,
+     "name": "Blackveil Cape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 2163,
+     "name": "Shadowblade",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 280020,
+     "name": "Deep Jungle Rifle",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796859967,
+    "source": "addon",
+    "points": {
+     "s14128": 1,
+     "s14168": 2,
+     "s1329256": 1,
+     "s14156": 3,
+     "s14138": 5,
+     "s14162": 3,
+     "s13705": 3,
+     "s13732": 2,
+     "s14183": 1,
+     "s14082": 2,
+     "s14185": 1,
+     "s16511": 1,
+     "s1329286": 5,
+     "s14171": 3,
+     "s13981": 2,
+     "s14278": 1,
+     "s13976": 3,
+     "s13975": 1,
+     "s1224782": 2,
+     "s14057": 5,
+     "s13958": 2,
+     "s1316709": 1,
+     "s1310728": 1
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcJ1JgJG4RvjS4NAi7DAopJAARAByp1ACyp9ADzayAF41YjAG46PrAHza2AIz0nAJ4vHuAKza3AL45sHAMyEdANzJtAO48HhAPylKAQy5sARwRTAS48G0"
+  },
+  {
    "id": 31,
    "character": "Grem Hunt",
    "spec": "Hunter Marksmanship",
