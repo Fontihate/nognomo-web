@@ -5563,6 +5563,152 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB4vKAAC1NjAD4vJ5AF4vJ9AG4vJ7AH41aeAI4vJ-AJ4vJ6AK4vJ_ALy8KAM46P2AN1MRAOzJtAP46P7AQy_FAS1aD"
   },
   {
+   "id": 165,
+   "character": "Radipwnz Latóxica",
+   "spec": "Rogue Combat",
+   "tag": "pre raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAB0nwAC1JmAD4vHqAFzJYAG46PrBHza28AqFUBI4vHvyIXAJ4vHuBKza30oMAL0QkAM46P4ANzJtAO48HhAPy_8AQ48G9ARzmeAS0aD",
+   "updated": "2026-12-09T20:48:44+00:00",
+   "class": "rogue",
+   "slots": {
+    "Head": {
+     "id": 19984,
+     "name": "Ebon Mask",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22150,
+     "name": "Beads of Ogre Might",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226826,
+     "name": "Darkmantle Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13944,
+     "name": "Tombstone Breastplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272395,
+     "name": "Assassin's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:1254772",
+     "enchant": "Forceful Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226831,
+     "name": "Darkmantle Footpads",
+     "enchant_id": "spell:9783",
+     "enchant": "Mithril Spurs"
+    },
+    "Wrist": {
+     "id": 226830,
+     "name": "Darkmantle Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 18500,
+     "name": "Tarnished Elven Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 280029,
+     "name": "Cinderedge Crescent",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 15806,
+     "name": "Mirah's Song",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796849324,
+    "source": "addon",
+    "points": {
+     "s14177": 1,
+     "s14128": 2,
+     "s14168": 2,
+     "s1329256": 1,
+     "s14983": 2,
+     "s14138": 5,
+     "s13741": 3,
+     "s14162": 3,
+     "s13743": 2,
+     "s13732": 2,
+     "s14183": 1,
+     "s14082": 2,
+     "s14185": 1,
+     "s30894": 2,
+     "s16511": 1,
+     "s14079": 3,
+     "s14171": 3,
+     "s13981": 2,
+     "s14278": 1,
+     "s13976": 3,
+     "s13975": 1,
+     "s1224782": 2,
+     "s14057": 3,
+     "s13958": 2,
+     "s1310728": 1
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcL68xiphH7HviQ4LA67DAqJAARAB0nwAC1JmAD4vHqAFzJYAG46PrBHza28AqFUBI4vHvyIXAJ4vHuBKza30oMAL0QkAM46P4ANzJtAO48HhAPy_8AQ48G9ARzmeAS0aD"
+  },
+  {
    "id": 47,
    "character": "Rata Chetuda",
    "spec": "Priest Shadow",
