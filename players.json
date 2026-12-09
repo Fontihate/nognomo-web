@@ -1985,15 +1985,15 @@
    "character": "Dama Conrama",
    "spec": "Warrior Protection",
    "tag": "Prebis tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0azzPASz5E",
-   "updated": "2026-12-08T07:46:35+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB4vIV1UeAC47ayAD0wFBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK0N20ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0a0oRASz5E",
+   "updated": "2026-12-09T14:30:27+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
      "id": 226869,
      "name": "Faceguard of Heroism",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22846",
+     "enchant": "Arcanum of Protection"
     },
     "Neck": {
      "id": 277202,
@@ -2002,8 +2002,8 @@
      "enchant": null
     },
     "Shoulders": {
-     "id": 226867,
-     "name": "Pauldrons of Heroism",
+     "id": 20517,
+     "name": "Razorsteel Shoulders",
      "enchant_id": null,
      "enchant": null
     },
@@ -2038,8 +2038,8 @@
      "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
-     "id": 226870,
-     "name": "Handguards of Heroism",
+     "id": 18326,
+     "name": "Razor Gauntlets",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
@@ -2082,8 +2082,8 @@
     "Off Hand": {
      "id": 12602,
      "name": "Draconian Deflector",
-     "enchant_id": "spell:16623",
-     "enchant": "Thorium Shield Spike"
+     "enchant_id": "spell:20017",
+     "enchant": "Enchant Shield - Greater Stamina"
     },
     "Ranged": {
      "id": 16996,
@@ -2092,8 +2092,33 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1796826627,
+    "source": "addon",
+    "points": {
+     "s16493": 2,
+     "s12834": 3,
+     "s12296": 1,
+     "s12290": 2,
+     "s12295": 3,
+     "s12286": 3,
+     "s12282": 3,
+     "s12328": 1,
+     "s12319": 3,
+     "s23881": 1,
+     "s12317": 4,
+     "s20502": 2,
+     "s23584": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s1323963": 3,
+     "s1310315": 2,
+     "s20500": 2,
+     "s1329555": 1
+    }
+   },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB4vIVAC47ayAD4vITBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0azzPASz5E"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBB4vIV1UeAC47ayAD0wFBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK0N20ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0a0oRASz5E"
   },
   {
    "id": 10,
