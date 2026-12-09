@@ -10921,12 +10921,12 @@
    }
   },
   {
-   "id": 74,
+   "id": 95,
    "class": "shaman",
    "spec": "Shaman Enhancement",
    "role": "dps",
    "name": "Pre-BiS",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB41ad1UYBC1Nj8AorbAD4vKrBF4vKw0oZAG4vKqBH41Ym1UYBI4vKv8A8MUBJ4vKp8AhvwBK4vKe8AolgAL46P2AM0ddAN1MRAOzJtBP46P78AhfjBQyDJ0oiAS46QQ",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB41ad1UYBC1Nj8AorbAD4vKrBF4vKw0oZAG4vKqBH41Ym1UYBI4vKv8A8MUBJ4vKp8AhvwBK4vKe8AolgAL46P2AM0ddAN1MRAOzJtBP46P78AhfjBQ0db8AhfcAS46QQ",
    "slots": {
     "Head": {
      "id": 252605,
@@ -11013,10 +11013,10 @@
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 9449,
-     "name": "Manual Crowd Pummeler",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
+     "id": 19323,
+     "name": "The Unstoppable Force",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
     },
     "Ranged": {
      "id": 272432,
