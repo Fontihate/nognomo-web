@@ -1065,8 +1065,8 @@
    "character": "Bladorz Almighty",
    "spec": "Paladin Retribution",
    "tag": "preBiS w/ hit",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Jm8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwAK4vJ_AL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD",
-   "updated": "2026-12-08T22:58:35+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD",
+   "updated": "2026-12-09T17:17:34+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -1090,8 +1090,8 @@
     "Chest": {
      "id": 226973,
      "name": "Soulforge Breastplate",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
      "id": 226971,
@@ -1120,8 +1120,8 @@
     "Hands": {
      "id": 226975,
      "name": "Soulforge Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
     },
     "Ring 1": {
      "id": 19325,
@@ -1167,7 +1167,7 @@
     }
    },
    "tree": {
-    "time": 1796770715,
+    "time": 1796836654,
     "source": "addon",
     "points": {
      "s20224": 5,
@@ -1191,7 +1191,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAAQBB4vKA1UYBC1Jm8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwAK4vJ_AL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAAQBB4vKA1UYBC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD"
   },
   {
    "id": 49,
