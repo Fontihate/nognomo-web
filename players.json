@@ -8550,6 +8550,145 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vG6BF48HZ8AqFSAG4vG0BH4vG78AqFSBI4vG28AqFSBJ4vG38AhvwBK4vG58AgCaAL46P2AM1MjAN45txAOzJwAP46P7BQ1Mf8AhfcAS46QO"
   },
   {
+   "id": 167,
+   "character": "Varannis Elcuras",
+   "spec": "Priest Shadow",
+   "tag": "Bis-PreRaid",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHAC1NjADzMABF48HZzE_AG48GrAHz0WBIyoOzIiBJ41xTzHeAKyzqALyzhAMz51AN46QWAOzJwAP46P7BQ0Ok8AooFAR1LNASzJS",
+   "updated": "2026-12-09T21:53:56+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 18727,
+     "name": "Crimson Felt Hat",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 14112,
+     "name": "Felcloth Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280057,
+     "name": "Robes of Dark Summons",
+     "enchant_id": "spell:13663",
+     "enchant": "Enchant Chest - Greater Intellect"
+    },
+    "Waist": {
+     "id": 280011,
+     "name": "Deeproar Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 16694,
+     "name": "Devout Skirt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 11822,
+     "name": "Omnicast Boots",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 254067,
+     "name": "Netherpearl Cuffs",
+     "enchant_id": "spell:13822",
+     "enchant": "Enchant Bracer - Intellect"
+    },
+    "Hands": {
+     "id": 12554,
+     "name": "Hands of the Exalted Herald",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17045,
+     "name": "Blood of the Martyr",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 18372,
+     "name": "Blade of the New Moon",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 22253,
+     "name": "Tome of the Lost",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796853236,
+    "source": "addon",
+    "points": {
+     "s18551": 5,
+     "s14521": 3,
+     "s14751": 1,
+     "s1225132": 5,
+     "s15473": 1,
+     "s15259": 5,
+     "s1309950": 2,
+     "s15286": 1,
+     "s15257": 3,
+     "s1326159": 5,
+     "s15487": 1,
+     "s1225139": 2,
+     "s15407": 1,
+     "s17322": 2,
+     "s15275": 2,
+     "s15273": 5,
+     "s15260": 5,
+     "s1310076": 2
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIgjAR8A4Zw5M6qiJAARAB0UHAC1NjADzMABF48HZzE_AG48GrAHz0WBIyoOzIiBJ41xTzHeAKyzqALyzhAMz51AN46QWAOzJwAP46P7BQ0Ok8AooFAR1LNASzJS"
+  },
+  {
    "id": 154,
    "character": "Vasilisk Um",
    "spec": "Shaman Restoration",
