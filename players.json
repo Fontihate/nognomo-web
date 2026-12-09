@@ -3546,6 +3546,145 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8AfxoBAQ8BlHl4644gJAARABz0VACzJoADz0uBF1LgzE_AG4vG8AHyohAIy_CAJ4vG-AK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN"
   },
   {
+   "id": 159,
+   "character": "Hectortitas Gorditas",
+   "spec": "Warrior Protection",
+   "tag": "Tank",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcAAAAARAB1NrAC47D4ADz09AFzgVAGzJnAHzCaAIz0-AJ4vIRAK4vIWAL46P4AMzAdAN0QCAOzJtAP0ThAQ48G9BRzAfyIVAS48G0",
+   "updated": "2026-12-09T16:20:00+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 22411,
+     "name": "Helm of the Executioner",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 16733,
+     "name": "Spaulders of Valor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 15413,
+     "name": "Ornate Adamantium Breastplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 13959,
+     "name": "Omokk's Girth Restrainer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13498,
+     "name": "Handcrafted Mastersmith Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 16734,
+     "name": "Boots of Valor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226865,
+     "name": "Wristguards of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226870,
+     "name": "Handguards of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13373,
+     "name": "Band of Flesh",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18466,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18689,
+     "name": "Phantasmal Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 280029,
+     "name": "Cinderedge Crescent",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 13375,
+     "name": "Crest of Retribution",
+     "enchant_id": "spell:9781",
+     "enchant": "Mithril Shield Spike"
+    },
+    "Ranged": {
+     "id": 280020,
+     "name": "Deep Jungle Rifle",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796833200,
+    "source": "addon",
+    "points": {
+     "s12282": 2,
+     "s12317": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s23922": 1,
+     "s29787": 3,
+     "s16538": 5,
+     "s12312": 2,
+     "s12809": 1,
+     "s1310317": 1,
+     "s12797": 3,
+     "s12975": 1,
+     "s1310316": 2,
+     "s12287": 3,
+     "s12301": 2,
+     "s12297": 2,
+     "s12298": 5,
+     "s12792": 3
+    }
+   },
+   "role": "tank",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcBCI4gXgFS6gC556wirJAARAB1NrAC47D4ADz09AFzgVAGzJnAHzCaAIz0-AJ4vIRAK4vIWAL46P4AMzAdAN0QCAOzJtAP0ThAQ48G9BRzAfyIVAS48G0"
+  },
+  {
    "id": 23,
    "character": "Kay Lock",
    "spec": "Warlock Affliction",
