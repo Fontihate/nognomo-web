@@ -18228,6 +18228,7 @@
    "k": "raid10",
    "note": "Lidera Porco · RAID PUG PARIS",
    "asis": {
+    "DeliciouSeed": "Confirmados",
     "Muu Soliny": "Confirmados",
     "Guiko": "Confirmados",
     "Pendregon": "Confirmados",
@@ -18242,6 +18243,7 @@
    "closes": 1797105600,
    "roster": false,
    "sets": {
+    "DeliciouSeed": 61,
     "Muu Soliny": 157,
     "Gloul": 158,
     "Gyoon": 156
@@ -18255,6 +18257,7 @@
    "k": "raid10",
    "note": "Lidera Nardur · PUG VIP semanal elegidos de Typhosy.",
    "asis": {
+    "DeliciouSeed": "Confirmados",
     "Inmo": "Confirmados",
     "Rega": "Confirmados",
     "Hectortitas": "Confirmados",
@@ -18273,6 +18276,7 @@
    "closes": 1797181200,
    "roster": true,
    "sets": {
+    "DeliciouSeed": 61,
     "Hectortitas": 159,
     "robuyo": 9,
     "sneats": 39,
@@ -18295,6 +18299,7 @@
    "k": "raid10",
    "note": "Lidera chechu · PUG GEI DEL FREE LOOT",
    "asis": {
+    "DeliciouSeed": "Confirmados",
     "AdrUinO": "Confirmados",
     "Corle": "Confirmados",
     "sneats": "Confirmados",
@@ -18314,6 +18319,7 @@
    "closes": 1797181200,
    "roster": true,
    "sets": {
+    "DeliciouSeed": 61,
     "AdrUinO": 25,
     "Corle": 37,
     "sneats": 39,
@@ -18337,6 +18343,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "DeliciouSeed": "Confirmados",
     "xhe": "Confirmados",
     "Brencor": "Confirmados",
     "Txojanba": "Confirmados",
@@ -18354,6 +18361,7 @@
    "closes": 1797193800,
    "roster": true,
    "sets": {
+    "DeliciouSeed": 61,
     "Brencor": 49,
     "Txojanba": 54,
     "Stenald": 36,
