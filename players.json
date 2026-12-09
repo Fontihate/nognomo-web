@@ -3216,6 +3216,144 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcAAAAAQAB41adACzgTADzSHAF41YjAG46PtAHza2AIzJvAJ4vIlAKza3AL43RZAM46P4AN0aQAOzJtAPy_8AQ48FGAS0aD"
   },
   {
+   "id": 156,
+   "character": "Gyoon Sito",
+   "spec": "Druid Restoration",
+   "tag": "Equipo actual",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARABz0VACzJoADz0uBF1LgzE_AG4vG8AHyohAIy_CAJ4vG-AK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN",
+   "updated": "2026-12-09T09:34:24+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 16693,
+     "name": "Devout Crown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 13960,
+     "name": "Heart of the Fiend",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 16718,
+     "name": "Wildheart Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 22272,
+     "name": "Forest's Embrace",
+     "enchant_id": "spell:13663",
+     "enchant": "Enchant Chest - Greater Intellect"
+    },
+    "Waist": {
+     "id": 226780,
+     "name": "Feralheart Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 11841,
+     "name": "Senior Designer's Pantaloons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 13282,
+     "name": "Ogreseer Tower Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226782,
+     "name": "Feralheart Bindings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226784,
+     "name": "Feralheart Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13178,
+     "name": "Rosewine Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18470,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11819,
+     "name": "Second Wind",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18350,
+     "name": "Amplifying Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272429,
+     "name": "Idol of Synthesis",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796808864,
+    "source": "addon",
+    "points": {
+     "s16814": 4,
+     "s1223081": 5,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 1,
+     "s408120": 1,
+     "s1309631": 3,
+     "s18562": 1,
+     "s17074": 5,
+     "s17111": 3,
+     "s17104": 5,
+     "s1328621": 1,
+     "s17106": 3,
+     "s17116": 1,
+     "s17069": 5,
+     "s17063": 5,
+     "s17003": 5
+    }
+   },
+   "role": "healer",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8AfxoBAQ8BlHl4644gJAARABz0VACzJoADz0uBF1LgzE_AG4vG8AHyohAIy_CAJ4vG-AK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN"
+  },
+  {
    "id": 23,
    "character": "Kay Lock",
    "spec": "Warlock Affliction",
@@ -14494,6 +14632,31 @@
    "ic": -1,
    "icon": "inv_jewelry_talisman_06"
   },
+  "11841": {
+   "n": "Senior Designer's Pantaloons",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    37,
+    7,
+    18,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_09"
+  },
   "11923": {
    "n": "The Hammer of Grace",
    "q": 3,
@@ -14569,6 +14732,31 @@
    "ic": -1,
    "icon": "inv_jewelry_necklace_09"
   },
+  "13178": {
+   "n": "Rosewine Circle",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    24,
+    0,
+    0,
+    6,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_22"
+  },
   "13205": {
    "n": "Rhombeard Protector",
    "q": 3,
@@ -14593,6 +14781,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shield_14"
+  },
+  "13282": {
+   "n": "Ogreseer Tower Boots",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    26,
+    13,
+    13,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 59,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_05"
   },
   "13346": {
    "n": "Robes of the Exalted",
@@ -14668,6 +14881,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_bone_taurenskull_01"
+  },
+  "13960": {
+   "n": "Heart of the Fiend",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    22,
+    0,
+    10,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_orb_03"
   },
   "13969": {
    "n": "Loomguard Armbraces",
@@ -14819,6 +15057,31 @@
    "ic": -1,
    "icon": "inv_boots_05"
   },
+  "16693": {
+   "n": "Devout Crown",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    20,
+    24,
+    15,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_crown_01"
+  },
   "16718": {
    "n": "Wildheart Spaulders",
    "q": 3,
@@ -14968,6 +15231,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_belt_17"
+  },
+  "18350": {
+   "n": "Amplifying Cloak",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    15,
+    0,
+    14,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_18"
   },
   "18371": {
    "n": "Mindtap Talisman",
@@ -15319,6 +15607,31 @@
    "ic": -1,
    "icon": "inv_wand_02"
   },
+  "22272": {
+   "n": "Forest's Embrace",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    44,
+    9,
+    8,
+    6,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 52,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_leather_08"
+  },
   "22315": {
    "n": "Hammer of Revitalization",
    "q": 3,
@@ -15518,6 +15831,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_08"
+  },
+  "226780": {
+   "n": "Feralheart Cord",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    20,
+    13,
+    12,
+    2,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_15"
   },
   "226781": {
    "n": "Feralheart Sandals",
