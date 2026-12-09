@@ -2802,8 +2802,8 @@
    "character": "Divino Tinto",
    "spec": "Paladin Protection",
    "tag": "tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AMz51ANyoCAO0lEBP46P_0oOBQ1Mc0oiBR0TozzPAS1aD",
-   "updated": "2026-12-09T19:42:04+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AMz51ANyoCAOzJwBP46P_0oOBQ1Mc0oiBR0TozzPAS1aD",
+   "updated": "2026-12-09T19:43:43+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -2879,8 +2879,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 19812,
-     "name": "Rune of the Dawn",
+     "id": 13968,
+     "name": "Eye of the Beast",
      "enchant_id": null,
      "enchant": null
     },
@@ -2910,7 +2910,7 @@
     }
    },
    "tree": {
-    "time": 1796845324,
+    "time": 1796845423,
     "source": "addon",
     "points": {
      "s1311015": 1,
@@ -2935,7 +2935,7 @@
     }
    },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L4iKghhAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AMz51ANyoCAO0lEBP46P_0oOBQ1Mc0oiBR0TozzPAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L4iKghhAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AMz51ANyoCAOzJwBP46P_0oOBQ1Mc0oiBR0TozzPAS1aD"
   },
   {
    "id": 38,
