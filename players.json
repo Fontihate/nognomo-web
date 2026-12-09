@@ -3112,7 +3112,7 @@
    "spec": "Rogue Subtlety",
    "tag": "pre-raid",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAByp1ACyp9ADzayAFzawAG46PrAHza2AIy96AJ4vHuAK07-AL45sHAMyEdAN48HAAO48HhAPylKAQy3XARwRTAS48G0",
-   "updated": "2026-12-09T11:08:43+00:00",
+   "updated": "2026-12-09T11:14:49+00:00",
    "class": "rogue",
    "slots": {
     "Head": {
@@ -4305,7 +4305,7 @@
    "spec": "Druid Restoration",
    "tag": "Pre-bis",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARABy6AACzJoAD1K6AF1LgAGz0sAHy92AI1LHAJ4vG-AKznSALyrmAM46tXAN45txAOy5iAPysuAQzAQARzmdAS46QN",
-   "updated": "2026-12-09T10:58:01+00:00",
+   "updated": "2026-12-09T11:14:50+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -4412,7 +4412,7 @@
     }
    },
    "tree": {
-    "time": 1796813881,
+    "time": 1796814890,
     "source": "addon",
     "points": {
      "s16814": 5,
@@ -4421,21 +4421,21 @@
      "s1223082": 2,
      "s1223083": 1,
      "s16819": 2,
-     "s5570": 1,
-     "s16821": 2,
-     "s16909": 5,
-     "s16850": 2,
-     "s16880": 1,
-     "s408248": 3,
-     "s408258": 5,
-     "s24858": 1,
+     "s408120": 1,
+     "s1309631": 3,
+     "s18562": 1,
+     "s17074": 5,
+     "s17111": 3,
+     "s17104": 5,
+     "s1328621": 1,
      "s17106": 3,
+     "s17116": 1,
      "s17069": 5,
-     "s17063": 5
+     "s17003": 5
     }
    },
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5E_rgJAEwYLAARABy6AACzJoAD1K6AF1LgAGz0sAHy92AI1LHAJ4vG-AKznSALyrmAM46tXAN45txAOy5iAPysuAQzAQARzmdAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8BixwBAQ4lHl4644gJAARABy6AACzJoAD1K6AF1LgAGz0sAHy92AI1LHAJ4vG-AKznSALyrmAM46tXAN45txAOy5iAPysuAQzAQARzmdAS46QN"
   },
   {
    "id": 138,
