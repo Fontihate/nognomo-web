@@ -2798,6 +2798,146 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB0wJzgFBCzgT8AorbADy5fBF46Q_0oZAGzJnBHza2zgFBIy7u0oXBJ48Hd0oKBKza30oNAL43RbAM0ERAN0aQAOzJtAP0N4BQ0aC0oiASy1L"
   },
   {
+   "id": 164,
+   "character": "Divino Tinto",
+   "spec": "Paladin Protection",
+   "tag": "tank",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AMz51ANyoCAO0lEBP46P_0oOBQ1Mc0oiBR0TozzPAS1aD",
+   "updated": "2026-12-09T19:42:04+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 22411,
+     "name": "Helm of the Executioner",
+     "enchant_id": "spell:15400",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
+    },
+    "Shoulders": {
+     "id": 14552,
+     "name": "Stockade Pauldrons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14624,
+     "name": "Deathbone Chestplate",
+     "enchant_id": "spell:20026",
+     "enchant": "Enchant Chest - Major Stamina"
+    },
+    "Waist": {
+     "id": 14620,
+     "name": "Deathbone Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 14623,
+     "name": "Deathbone Legguards",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Feet": {
+     "id": 14621,
+     "name": "Deathbone Sabatons",
+     "enchant_id": "spell:20020",
+     "enchant": "Enchant Boots - Greater Stamina"
+    },
+    "Wrist": {
+     "id": 226985,
+     "name": "Soulforge Wristguards",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 14622,
+     "name": "Deathbone Gauntlets",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272409,
+     "name": "Ring of Awareness",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17045,
+     "name": "Blood of the Martyr",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11810,
+     "name": "Force of Will",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19812,
+     "name": "Rune of the Dawn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272415,
+     "name": "Stalwart Cloak",
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
+    },
+    "Main Hand": {
+     "id": 22332,
+     "name": "Blade of Necromancy",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 18696,
+     "name": "Intricately Runed Shield",
+     "enchant_id": "spell:16623",
+     "enchant": "Thorium Shield Spike"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796845324,
+    "source": "addon",
+    "points": {
+     "s1311015": 1,
+     "s20127": 5,
+     "s20177": 5,
+     "s20925": 1,
+     "s20143": 3,
+     "s1224697": 2,
+     "s20468": 3,
+     "s20096": 5,
+     "s20189": 3,
+     "s20150": 2,
+     "s1328544": 1,
+     "s1310994": 1,
+     "s1311034": 3,
+     "s26022": 2,
+     "s1311087": 1,
+     "s1311074": 3,
+     "s20117": 3,
+     "s25956": 2,
+     "s20101": 5
+    }
+   },
+   "role": "tank",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L4iKghhAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AMz51ANyoCAO0lEBP46P_0oOBQ1Mc0oiBR0TozzPAS1aD"
+  },
+  {
    "id": 38,
    "character": "Docma Orange",
    "spec": "Druid Feral DPS",
@@ -18485,6 +18625,8 @@
     "Stenald": 36,
     "Gloul": 158,
     "Edenut": 157,
+    "caRmo": 163,
+    "OMLesh": 164,
     "Yun Sam": 145,
     "Ömeguita": 162,
     "calentitomc": 28,
@@ -19118,6 +19260,7 @@
     "Gangalee": 29,
     "AdrUinO": 25,
     "Vicentarro": 161,
+    "OMLesh": 164,
     "DeliciouSeed": 61,
     "Reckless": 151,
     "Hectortitas": 159,
@@ -19126,6 +19269,7 @@
     "Yykk": 44,
     "Muu Soliny": 157,
     "Corle": 37,
+    "caRmo": 163,
     "Thila": 18,
     "FakeChechu": 154,
     "Gloul": 158,
