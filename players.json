@@ -21465,6 +21465,7 @@
    "k": "raid20",
    "note": "Lidera Thila · PRIMERA RAID DOS, FUERA DEL HORARIO HABITUAL",
    "asis": {
+    "Eliohs": "Confirmados",
     "RandomRolePlayer": "Confirmados",
     "Axx": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
@@ -21528,6 +21529,7 @@
    "closes": 1797278400,
    "roster": true,
    "sets": {
+    "Eliohs": 177,
     "Axx": 141,
     "Alejandro Sombritas": 35,
     "HEREJE": 27,
