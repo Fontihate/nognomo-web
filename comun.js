@@ -217,7 +217,14 @@ const Comun = (() => {
     const opts = {};
     for (const id of ids) if (items[id].opt) (opts[items[id].opt] ||= []).push(id);
     for (const k in opts) opts[k].sort((a, b) => price(a) - price(b) || ids.indexOf(a) - ids.indexOf(b));
+    // Lo que se hace con dos elixires (items[id].pair: Phalanx = Greater Fortitude + Greater Defense): si los dos juntos
+    // cuestan menos, salen ellos y el otro queda bajo el primero; si no, los dos quedan bajo él
+    const pairOf = {};
+    for (const id of ids) if (items[id].pair?.every(m => ids.includes(String(m)))) for (const m of items[id].pair) pairOf[m] = id;
+    const split = id => items[id].pair.reduce((t, m) => t + price(String(m)), 0) < price(id);
     const head = id => {
+      if (pairOf[items[id].pair?.[0]] === id && split(id)) return String(items[id].pair[0]);
+      if (pairOf[id] && !split(pairOf[id])) return pairOf[id];
       const o = items[id].opt && opts[items[id].opt][0], u = items[id].under && String(items[id].under);
       return o && o !== id ? o : u && ids.includes(u) ? head(u) : id;
     };
