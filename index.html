@@ -81,16 +81,16 @@
 <tr><th>Crit</th><td>Improved Regrowth +50% (Regrowth)</td><td>Tidal Mastery +5% · Water Shield 2% maná máx.</td><td>Holy Power +50% bonus · Illumination 50% coste · Boundless Light +30% (HS)</td><td>Holy Specialization +5% · Divine Aegis 15% (Disc)</td></tr>
 <tr><th>Curación</th><td>Gift of Nature +10% · Genesis +10% periódica · Imp. Rejuv +15%</td><td>Purification +10% · Healing Way +25% (HW)</td><td>Healing Light +12%</td><td>Spiritual Healing +10% · Imp. Renew +15%</td></tr>
 <tr><th>Coste</th><td>Tranquil Spirit −10% (HT, Tranq)</td><td>Tidal Focus −5%</td><td>Benediction −10% (instant)</td><td>Improved Healing −15% · Litany of Light 10%</td></tr></tbody></table></div>
-<h2 id="sForm">Fórmulas</h2><p class="muted">Nivel 60. T = minutos de combate. X = 2000 + Healing (valor genérico de cura) · Paladin 718 + Healing (Flash of Light: 308 de cura base / 0,429 de coeficiente). M = maná inicial + regen/min × T.</p><div class="scroll"><table class="t"><tbody>
+<h2 id="sForm">Fórmulas</h2><p class="muted">Nivel 60. T = minutos de combate. X = cura base / coeficiente de las curas que usa cada clase + Healing (Druid 1810 · Paladin 850 · Priest 950 · Shaman 850; medido en logs, ver abajo). M = maná inicial + regen/min × T.</p><div class="scroll"><table class="t"><tbody>
 <tr><th>Spirit → MP5</th><td>31,25 + 0,625 × Spirit (12,5 + Spirit/4 cada 2 s, todas las clases · confirmado: 347 Spirit = 248)</td></tr>
 <tr><th>Spirit casteando</th><td>× 50% Druid, Shaman, Priest · × 30% Paladin</td></tr>
 <tr><th>Maná</th><td>base + 20 + (Int − 20) × 15</td></tr><tr><th>Vida</th><td>base + 20 + (Stamina − 20) × 15</td></tr>
 <tr><th>Crit</th><td>Cura crítica = 150% · HoTs critican por tick · Druid 60 Int = 1% · Paladin/Shaman 54 · Priest 59,2</td></tr>
-<tr><th>Peso Int</th><td>1,1 × (15 × X/M + peso crit / Int por 1%)</td></tr><tr><th>Peso MP5</th><td>12 × T × X/M</td></tr>
-<tr><th>Peso Spirit</th><td>7,5 × %casteando × T × X/M · Druid × 1,15 + 0,9 (Bloom) · Priest + 0,25</td></tr>
-<tr><th>Peso Crit 1%</th><td>0,005 × X · Paladin 0,0125 × X (Holy Power + Illumination)</td></tr>
+<tr><th>Peso Int</th><td>1,1 × (15 × u × X/M + peso crit / Int por 1%)</td></tr><tr><th>Peso MP5</th><td>12 × T × u × X/M</td></tr>
+<tr><th>Peso Spirit</th><td>7,5 × (%casteando + (1 − %casteando) × fuera de los 5 s) × T × u × X/M · Druid × 1,15 + 0,9 (Bloom) · Priest + 0,25</td></tr>
+<tr><th>Peso Crit 1%</th><td>0,005 × X × crítico útil · Paladin 0,0125 × X × crítico útil (Holy Power + Illumination)</td></tr>
 <tr><th>Peso Haste 1%</th><td>Estimación: 0,01 × X × parte del combate que el maná permite castear sin parar = M / (T × gasto por min), máximo 1 · Speed Run: 9 min casteando · Gasto/min: Druid 15.120 (Healing Touch) · Shaman 9.234 (Chain Heal) · Paladin 5.600 (Flash of Light) · Priest 14.484 (Greater Heal)</td></tr>
-<tr><th>Speed Run</th><td>15 min sin beber · Spirit = 0,625 × (0,6 × %casteando + 0,4) MP5</td></tr></tbody></table></div></div></section>
+<tr><th>Speed Run</th><td>15 min sin beber</td></tr><tr><th>Medido en logs</th><td>6 logs de Hyjal (5 de otras guilds y el nuestro), 329 bosses-healer, 2026-12-10. u = parte del maná que se gasta (1 − maná al acabar el boss). Crítico útil = lo que cura el extra del crítico frente a una cura normal (sobrecuración). Fuera de los 5 s = parte del combate sin lanzar hechizos con coste. Druid: maná gastado 79 %, crítico útil × 0,88, fuera de los 5 s 8 % · Paladin: maná gastado 58 %, crítico útil × 0,85, fuera de los 5 s 3 % · Priest: maná gastado 68 %, crítico útil × 0,74, fuera de los 5 s 8 % · Shaman: maná gastado 72 %, crítico útil × 0,82, fuera de los 5 s 7 %</td></tr><tr><th>Bonus de set</th><td>Los de stats fijos cuentan tal cual. Los de efecto de los sets de healer, pasados a stats con lo medido en logs: Virtuous y Devout (5 % por hechizo de 200 de maná) = 20 MP5 · Feralheart y Wildheart (200 de maná, 1 por minuto) = 15 MP5 · Soulforge, Lightforge y Five Thunders (+65 de curación 10 s, 1 por minuto) = 10-11 de Healing. El equipo de cada healer y el BIS cambian a piezas de set cuando el bonus da más puntos de los que se pierden.</td></tr></tbody></table></div></div></section>
 </main>
 
 <div id="tt" role="tooltip"></div>
@@ -99,7 +99,8 @@
 <script>{
 const CL={druid:['Druid','#FF7C0A','#000',1024,'d','Leather Armor'],shaman:['Shaman','#0070DD','#fff',64,'s','Mail Armor'],paladin:['Paladin','#F48CBA','#000',2,'p','Plate Armor'],priest:['Priest','#FFFFFF','#000',16,'r','Cloth Armor']};
 const SC={m2:'2 min',m5:'5 min',sp:'Speed Run'},ST=['Healing','Int','Spirit','MP5','Crit 1%','Stamina','Haste 1%'];
-const WD={druid:{m2:[1,6.2,4.0,8.6,12.8,2,6.0],m5:[1,4.0,5.8,13.6,12.8,2,3.8],sp:[1,1.5,8.0,14.0,12.8,2,6.2]},shaman:{m2:[1,6.1,2.7,8.5,12.7,2,9.9],m5:[1,4.1,4.3,13.8,12.7,2,6.1],sp:[1,1.7,6.7,15.3,12.7,2,9.1]},paladin:{m2:[1,4.6,1.2,6.2,17.1,2,6.4],m5:[1,3.6,2.2,11.6,17.1,2,3.5],sp:[1,1.5,4.8,13.2,17.1,2,5.1]},priest:{m2:[1,5.8,2.8,8.0,13.0,2,7.0],m5:[1,3.8,4.3,12.8,13.0,2,4.4],sp:[1,1.5,6.1,13.5,13.0,2,6.9]}};
+// Pesos por clase con el equipo BIS (calcP; 2026-12-10, con los números medidos en logs)
+const WD={druid:{m2:[1,4.4,3.3,6.1,10.4,2,5.7],m5:[1,2.8,4.7,9.6,10.4,2,3.7],sp:[1,1.3,5.9,12.6,10.4,2,4.6]},shaman:{m2:[1,2.3,1.1,3.3,5.6,2,5.4],m5:[1,1.6,1.7,5.2,5.6,2,3.4],sp:[1,0.8,2.3,7.1,5.6,2,4]},paladin:{m2:[1,3.1,0.8,3.9,16,2,7.2],m5:[1,2.4,1.5,7.3,16,2,4],sp:[1,1.4,2.2,11.3,16,2,4.2]},priest:{m2:[1,2.3,1.3,3.1,5.7,2,4.2],m5:[1,1.5,2,5,5.7,2,2.8],sp:[1,0.7,2.4,6.5,5.7,2,3.5]}};
 const AR={'Cloth Armor':'dspr','Leather Armor':'dsp','Mail Armor':'sp','Plate Armor':'p','Shields':'sp','Idols':'d','Totems':'s','Librams':'p','Wands':'r','Daggers':'dsr','Staves':'dsr','One-Handed Maces':'dspr','Two-Handed Maces':'dsp','Fist Weapons':'ds'};
 const SO=['Head','Neck','Shoulder','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Finger','Trinket','Main Hand','One-Hand','Two-Hand','Off Hand','Held In Off-hand','Ranged','Relic'];
 const SN={Head:'Head',Neck:'Neck',Shoulder:'Shoulders',Back:'Back',Chest:'Chest',Wrist:'Wrist',Hands:'Hands',Waist:'Waist',Legs:'Legs',Feet:'Feet',Finger:'Ring',Trinket:'Trinket','Main Hand':'Main Hand','One-Hand':'One-Hand','Two-Hand':'Two-Hand','Off Hand':'Off Hand','Held In Off-hand':'Off Hand',Ranged:'Ranged',Relic:'Relic'};
@@ -114,6 +115,9 @@ const OLDPAL={m2:'1,9,2.3,12.1,33.1,2',m5:'1,6.9,4.2,22.5,33.1,2',sp:'1,3,9.3,25
 for(const s in OLDPAL)if(W.paladin[s].slice(0,6).join()===OLDPAL[s])W.paladin[s]=[...WD.paladin[s]];
 // Pesos guardados en el navegador antes de existir la haste
 for(const c in WD)for(const s in WD[c])W[c][s][6]??=WD[c][s][6];
+// Quien guardó los pesos de antes del 2026-12-10 sin tocarlos pasa a los nuevos; los cambiados a mano se respetan
+const OLDWD={druid:{m2:[1,6.2,4.0,8.6,12.8,2,6.0],m5:[1,4.0,5.8,13.6,12.8,2,3.8],sp:[1,1.5,8.0,14.0,12.8,2,6.2]},shaman:{m2:[1,6.1,2.7,8.5,12.7,2,9.9],m5:[1,4.1,4.3,13.8,12.7,2,6.1],sp:[1,1.7,6.7,15.3,12.7,2,9.1]},paladin:{m2:[1,4.6,1.2,6.2,17.1,2,6.4],m5:[1,3.6,2.2,11.6,17.1,2,3.5],sp:[1,1.5,4.8,13.2,17.1,2,5.1]},priest:{m2:[1,5.8,2.8,8.0,13.0,2,7.0],m5:[1,3.8,4.3,12.8,13.0,2,4.4],sp:[1,1.5,6.1,13.5,13.0,2,6.9]}};
+for(const c in WD)for(const s in WD[c])if(W[c][s].join()===OLDWD[c][s].join())W[c][s]=[...WD[c][s]];
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(W))}catch(e){}};
 let D,IT={},who={};const st={gc:'',gsc:'m5',bc:'druid',bsc:'m5',ic:'druid',isc:'m5',sortK:null,sortD:-1};
 const usable=(c,it)=>{if(it.cm&&!(it.cm&CL[c][3]))return false;const a=AR[it.sub];return a?a.includes(CL[c][4]):true};
@@ -136,30 +140,66 @@ const nm=i.t==='item'?ilink(i.id,i.n):`<span class="muted">${esc(i.txt||'Vacío'
 return `<div class="slot"><div class="ic" style="--qc:${QCOL[it?it.q:1]};${it?ICS(i.id,42):''}">${it&&it.ic>=0?'':(AB[sl]||'')}<i class="d-${i.st||'nd'}" title="${{ok:'BIS o equivalente',mid:'Mejorable',bad:'Cambiar',nd:'Sin datos'}[i.st||'nd']}"></i></div><div class="si"><div class="sl">${esc(sl)}</div>${nm}${en}${it?`<div class="sv">${f0(p.W?valW(it,p.W[sc]):val(it,p.cls,sc))} pts</div>`:''}</div></div>`}
 const BASE={'druid|high-order-skyborne':{hp:2003,mana:2464,sta:70,int:100,spi:110,crit:3.47},'druid|tauren':{hp:2124,mana:2389,sta:72,int:95,spi:112,crit:3.39,hpm:1.05},'shaman|orc':{hp:2070,mana:2545,sta:97,int:87,spi:103,crit:3.77},'paladin|undead':{hp:2211,mana:2252,sta:101,int:68,spi:80,crit:4.64},'priest|undead':{hp:1727,mana:2866,sta:51,int:118,spi:130,crit:2.78}};
 // Cura base / coeficiente del hechizo de cada clase. El paladín va con Flash of Light (308 / 0,429), que aprovecha más el +Healing
-const XB={druid:2000,shaman:2000,paladin:718,priest:2000};
 const KINT={druid:60,shaman:54,paladin:54,priest:59.2};
 const ENCH={s13948:[0,0,0,0,0,0,1],i11649:[0,0,8,0,0,0],s15404:[0,8,0,0,0,0],i18330:[8,0,0,0,0,0],s22844:[8,0,0,0,0,0],i252487:[6,0,0,0,0,0],s1219579:[0,6,5,0,0,0],s1248636:[100,0,0,0,0,0],s1249058:[11,0,0,0,0,0],s13941:[0,3,3,0,0,3],s20025:[0,4,4,0,0,4],s20028:[0,10,0,0,0,0],s20011:[0,0,0,0,0,9],s20024:[0,0,5,0,0,0],s23802:[24,0,0,0,0,0],s23803:[0,0,22,0,0,0]};
 // Maná por minuto casteando sin parar, con talentos: Healing Touch, Chain Heal, Flash of Light y Greater Heal a rango máximo
 const SPEND={druid:15120,shaman:9234,paladin:5600,priest:14484};
 const DEFTAL={druid:{'Heart of the Wild':5,'Living Spirit':3,'Reflection':3,'Bloom':1},shaman:{'Ancestral Knowledge':5,'Mindfulness':3,'Tidal Mastery':5},paladin:{'Divine Intellect':5,'Reverence':2,'Illumination':5,'Holy Power':5},priest:{'Mental Strength':5,'Meditation':3,'Spiritual Guidance':5,'Holy Specialization':5}};
-function calcP(p){const c=p.cls,race=((p.planner||'').match(/gear-planner\/[a-z]+\/([a-z\-]+)\//)||[])[1]||'';const B=BASE[c+'|'+race]||Object.values(BASE).find((v,i)=>Object.keys(BASE)[i].startsWith(c));
-const asum=!(p.talents&&p.talents.pts),T=asum?DEFTAL[c]:p.talents.pts,t=n=>T[n]||0;
-const G=[...Comun.setStats(p),0];for(const g of Object.values(p.gear)){if(g.item.t==='item'&&IT[g.item.id])IT[g.item.id].v.forEach((x,k)=>G[k]+=x);const e=g.ench;if(e&&e.t){const E=ENCH[e.t[0]+e.id];if(E)E.forEach((x,k)=>G[k]+=x)}}
-const intP=.02*(t('Heart of the Wild')+t('Divine Intellect')+t('Mental Strength')+t('Ancestral Knowledge')),spiP=.05*t('Living Spirit')+(race==='human'?.1:0);
-const reg=c==='druid'?t('Reflection')/3*.5:c==='shaman'?t('Mindfulness')/3*.5:c==='priest'?t('Meditation')/3*.5:t('Reverence')*.15;
-const sg=.05*t('Spiritual Guidance'),bloom=t('Bloom')?.9:0;
-const tcrit=2*t("Nature's Majesty")+t('Tidal Mastery')+t('Holy Specialization');
-const hpB=.1*t('Holy Power'),ill=t('Illumination')/5,aeg=.03*t('Divine Aegis');
+// Por clase: x = cura base / coeficiente de las curas que usa, pesado por golpes × coeficiente; u = parte del maná que se gasta
+// (1 − maná al acabar el boss, mediana); crit = lo que cura el extra del crítico frente a una cura normal (sobrecuración);
+// out = parte del combate fuera de la regla de los 5 s. Medido en 6 logs de Hyjal, 329 bosses-healer (2026-12-10)
+const MODEL={druid:{x:1810,u:0.79,crit:0.88,out:{m2:0.08,m5:0.08,sp:0.08}},paladin:{x:850,u:0.58,crit:0.85,out:{m2:0.03,m5:0.03,sp:0.03}},priest:{x:950,u:0.68,crit:0.74,out:{m2:0.08,m5:0.08,sp:0.08}},shaman:{x:850,u:0.72,crit:0.82,out:{m2:0.07,m5:0.07,sp:0.07}}};
+// Partes del combate: [clave, minutos, minutos lanzando sin parar (para el haste)]
+const FIGHTS=[['m2',2,2],['m5',5,5],['sp',15,9]];
+const REGEN_TALENT={druid:'Reflection',shaman:'Mindfulness',priest:'Meditation'};
+// Stats del equipo (curación, Int, Spirit, MP5, % crit, Stamina, % haste): piezas, encantamientos y bonus de set
+function gearStats(p){const G=[...Comun.setStats(p),0];
+for(const g of Object.values(p.gear)){if(g.item.t==='item'&&IT[g.item.id])IT[g.item.id].v.forEach((x,k)=>G[k]+=x);const E=g.ench?.t&&ENCH[g.ench.t[0]+g.ench.id];if(E)E.forEach((x,k)=>G[k]+=x)}
+return G}
+// Pesos de un healer (Healing = 1) en cada parte del combate, con su equipo, raza y talentos. Todo se pasa a curación:
+// X es lo que cura un hechizo tipo (cura base / coeficiente + Healing); el maná cura X / M por punto (M = el maná de todo el combate)
+// y un 1 % de crítico, medio 1 % de X. Las fórmulas, en la pestaña Stats.
+function calcP(p){
+const c=p.cls,L=MODEL[c],k=KINT[c];
+const race=((p.planner||'').match(/gear-planner\/[a-z]+\/([a-z\-]+)\//)||[])[1]||'';
+const B=BASE[c+'|'+race]||Object.entries(BASE).find(([key])=>key.startsWith(c))[1];
+const asum=!p.talents?.pts,T=asum?DEFTAL[c]:p.talents.pts,t=n=>T[n]||0;
+const G=gearStats(p);
+// Talentos que cuentan
+const intP=.02*(t('Heart of the Wild')+t('Divine Intellect')+t('Mental Strength')+t('Ancestral Knowledge'));  // % de Int
+const spiP=.05*t('Living Spirit')+(race==='human'?.1:0);  // % de Spirit
+const reg=c==='paladin'?.15*t('Reverence'):t(REGEN_TALENT[c])/3*.5;  // parte de la regeneración por Spirit que sigue mientras lanzas
+const healPerSpi=.05*t('Spiritual Guidance')+(t('Bloom')?.9:0);  // curación que da cada punto de Spirit
+const tcrit=2*t("Nature's Majesty")+t('Tidal Mastery')+t('Holy Specialization');  // % de crítico
+const critHeal=.005*(1+.1*t('Holy Power')+.03*t('Divine Aegis'))+.001*t('Illumination');  // parte de X que cura un 1 % de crítico
+// Stats con el equipo
 const Int=(B.int+G[1])*(1+intP),Spi=(B.spi+G[2])*(1+spiP),Sta=B.sta+G[5];
-const Heal=G[0]+sg*Spi,Mana=B.mana+(Int-B.int)*15,HP=B.hp+(Sta-B.sta)*15*(B.hpm||1),k=KINT[c],Crit=B.crit+(Int-B.int)/k+G[4]+tcrit;
-const reg5=31.25+.625*Spi,MP5c=G[3]+reg5*reg,X=XB[c]+Heal;
-const W={};for(const [s,T2] of [['m2',2],['m5',5],['sp',15]]){const sp=s==='sp',rp=sp?(.6*reg+.4):reg,M=Mana+12*T2*(G[3]+reg5*rp),xm=X/M;
-const cw=X*(.005*(1+hpB+aeg)+.005*ill);W[s]=[1,(1+intP)*(15*xm+cw/k),(1+spiP)*(7.5*rp*T2*xm+bloom+sg),12*T2*xm,cw,2,.01*X*Math.min(1,M/((sp?9:T2)*SPEND[c]))].map(v=>Math.round(v*10)/10)}
+const Heal=G[0]+.05*t('Spiritual Guidance')*Spi,Mana=B.mana+(Int-B.int)*15,HP=B.hp+(Sta-B.sta)*15*(B.hpm||1),Crit=B.crit+(Int-B.int)/k+G[4]+tcrit;
+const reg5=31.25+.625*Spi,MP5c=G[3]+reg5*reg,X=L.x+Heal;
+const W={};
+for(const [s,min,busy] of FIGHTS){
+const rp=reg+(1-reg)*L.out[s];  // regeneración por Spirit que se cobra: mientras lanzas y fuera de la regla de los 5 s
+const M=Mana+12*min*(G[3]+reg5*rp),xm=X/M*L.u;  // curación por punto de maná
+const crit=X*critHeal*L.crit;
+W[s]=[1,(1+intP)*(15*xm+crit/k),(1+spiP)*(7.5*rp*min*xm+healPerSpi),12*min*xm,crit,2,.01*X*Math.min(1,M/(busy*SPEND[c]))].map(v=>Math.round(v*10)/10)}
 return {race,asum,T,Int,Spi,Sta,Heal,Mana,HP,Crit,MP5c,W,G}}
 const valW=(it,w)=>it?it.v.reduce((a,x,k)=>a+x*w[k],0):0;
 let TAL=null;const TIC=Comun.talIcon,talHTML=Comun.talHTML;
 // De las piezas que tiene (la del set y las de sus logs), equipa las de más puntos en 5 min. Las demás quedan en p.alts.
 // Sin contar el encantamiento, que se puede poner en cualquiera
+// Con una pieza elegida en cada hueco (gear[hueco]) y sus opciones (cands[hueco]), cambia a piezas de un set si su bonus
+// (con los pesos w) da más puntos de los que se pierden. Solo huecos de una pieza: los sets de healer no llevan anillos ni armas.
+// Devuelve los huecos cambiados
+function setSwap(gear,cands,w){
+const pts=g=>g?.item.t==='item'?valW(IT[g.item.id],w):-1,setOf=g=>g?.item.t==='item'&&Comun.setOf(g.item.id);
+const bonus=(s,t)=>s.b.reduce((a,[n,,v])=>a+(v&&n<=t?valW({v},w):0),0);
+const names=Object.keys(cands).filter(n=>!/ [12]$|Hand$/.test(n));let best=null;
+for(const s of new Set(names.flatMap(n=>cands[n].map(setOf)).filter(Boolean))){
+const have=names.filter(n=>setOf(gear[n])===s).length;
+const swaps=names.filter(n=>setOf(gear[n])!==s).map(n=>{const g=cands[n].find(x=>setOf(x)===s);return g&&{n,g,loss:pts(gear[n])-pts(g)}}).filter(Boolean).sort((a,b)=>a.loss-b.loss);
+let loss=0;swaps.forEach((x,i)=>{loss+=x.loss;const gain=bonus(s,have+i+1)-bonus(s,have)-loss;if(gain>0&&(!best||gain>best.gain))best={gain,swaps:swaps.slice(0,i+1)}})}
+for(const {n,g} of best?.swaps||[])gear[n]=g;
+return (best?.swaps||[]).map(x=>x.n)}
 function equip(p){const pts=g=>g&&g.item.t==='item'?valW(IT[g.item.id],p.W.m5):-1,kind=n=>n.replace(/ [12]$/,''),none={item:{st:'',txt:'—'},ench:{st:'',txt:''}};
 const pool=names=>names.flatMap(n=>[p.gear[n],...(p.alts[n]||[])]).filter(g=>g&&g.item.t==='item').sort((a,b)=>pts(b)-pts(a)),alts={},rest=(n,L)=>{if(L.length)alts[n]=L};
 for(const k of new Set(Object.keys(p.alts).map(kind))){if(/Hand$/.test(k))continue;
@@ -168,9 +208,13 @@ for(const n of names)if(!win.includes(p.gear[n])&&left.length)p.gear[n]=left.shi
 rest(names.at(-1),all.slice(names.length))}
 const M='Main Hand',O='Off Hand';if(p.alts[M]||p.alts[O]){const two=g=>IT[g.item.id]?.sl==='Two-Hand',m=pool([M]),o=pool([O]),one=m.find(g=>!two(g)),big=m.find(two);
 const w=big&&(!one||pts(big)>pts(one)+Math.max(0,pts(o[0])))?[big,none]:[one||none,o[0]||none];[p.gear[M],p.gear[O]]=w;rest(M,m.filter(g=>g!==w[0]));rest(O,o.filter(g=>g!==w[1]))}
+const before={...p.gear};for(const n of setSwap(p.gear,Object.fromEntries(Object.keys(p.gear).map(n=>[n,[p.gear[n],...(alts[n]||[])]])),p.W.m5))alts[n]=[before[n],...alts[n].filter(g=>g!==p.gear[n])];
 p.alts=alts;p.C=calcP(p);p.W=p.C.W}
 // El set BIS de una clase y su puntuación; el % de cada healer se mide contra ella
-function bisSet(c){const p={name:'BIS '+CL[c][0],cls:c,gear:{}};for(const r of D.bis[c])p.gear[r.slot]={item:Object.assign({},r.opts[0]||{},{st:'ok'}),ench:r.ench||{}};return p}
+// Entre las opciones de cada hueco, la primera, salvo que el bonus de un set compense cambiar (setSwap, pesos de 5 min de la clase)
+function bisSet(c){const p={name:'BIS '+CL[c][0],cls:c,gear:{}},cands={},g=(r,o)=>({item:Object.assign({},o,{st:'ok'}),ench:r.ench||{}});
+for(const r of D.bis[c]){p.gear[r.slot]=g(r,r.opts[0]||{});cands[r.slot]=r.opts.filter(o=>o?.t==='item').map(o=>g(r,o))}
+p.swapped=setSwap(p.gear,cands,W[c].m5);return p}
 const hgo=x=>'#healers-guild'+(x?'/'+x:'');
 // Lo único propio de Healers en el Roster: la puntuación de Nardur, sus stats y los talentos. Lo demás, en comun.js
 function renderGuild(){const s=st.gsc,top={};for(const c in CL)top[c]=score(bisSet(c),s);
@@ -195,7 +239,7 @@ $('bisGP').replaceChildren(Comun.sheet(c,'BIS '+C[0],['Pre-raid · Wowhead'],s=>
 <div class="stbox"><h4>Suma de stats del set BIS</h4><div><span>Healing</span><b>${tot[0]}</b></div><div><span>Int · Spirit</span><b>${tot[1]} · ${tot[2]}</b></div><div><span>MP5 · Crit</span><b>${tot[3]} · ${f1(tot[4])}%</b></div><div><span>Stamina</span><b>${tot[5]}</b></div></div>
 <div class="stbox"><h4>Jugadores frente al BIS</h4>${best.map(([n,s])=>`<div><span>${esc(n)}</span><b>${f0(s)} · ${Math.round(s/sc*100)}%</b></div>`).join('')}</div>
 <a href="${esc(D.bis[c+'_planner'])}" target="_blank" rel="noopener">Abrir en el gear planner de Wowhead →</a>`)));Comun.addSets($('bisGP').firstChild,p);Comun.addPrices($('bisGP'));$('bisTal').innerHTML=talHTML({name:'BIS '+C[0],cls:c,talents:Object.assign({note:'Build de raid de la guía de Wowhead.'},D.bis[c+'_tal']||{})},true);
-$('bisT').innerHTML='<thead><tr><th>Slot</th><th>Best in slot</th><th>2ª opción</th><th>3ª opción</th><th>Encantamiento</th></tr></thead><tbody>'+D.bis[c].map(r=>`<tr><th>${esc(r.slot)}</th><td>${icoCell(r.opts[0],c)}</td><td>${icoCell(r.opts[1],c)}</td><td>${icoCell(r.opts[2],c)}</td><td>${r.ench.t?`<a class="en" href="${WH}${r.ench.t}=${r.ench.id}" target="_blank" rel="noopener"${r.ench.t==='item'?` data-item="${r.ench.id}"`:''}>${esc(r.ench.n)}${enPts(r.ench,W[c][st.bsc])}</a>`:'<span class="muted">—</span>'}</td></tr>`).join('')+'</tbody>';
+$('bisT').innerHTML='<thead><tr><th>Slot</th><th>Best in slot</th><th>2ª opción</th><th>3ª opción</th><th>Encantamiento</th></tr></thead><tbody>'+D.bis[c].map(r=>`<tr><th>${esc(r.slot)}</th>${[0,1,2].map(k=>`<td>${icoCell(r.opts[k],c)}${p.swapped.includes(r.slot)&&r.opts[k]?.id===p.gear[r.slot].item.id?'<div class="muted">En el BIS por el bonus de set</div>':''}</td>`).join('')}<td>${r.ench.t?`<a class="en" href="${WH}${r.ench.t}=${r.ench.id}" target="_blank" rel="noopener"${r.ench.t==='item'?` data-item="${r.ench.id}"`:''}>${esc(r.ench.n)}${enPts(r.ench,W[c][st.bsc])}</a>`:'<span class="muted">—</span>'}</td></tr>`).join('')+'</tbody>';
 $('bplan').innerHTML=''}
 
 function renderItems(){const c=st.ic,s=st.isc;

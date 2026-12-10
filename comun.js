@@ -167,6 +167,8 @@ const Comun = (() => {
     for (const id of gearIds(s)) if (SETOF[id]) n[SETOF[id]] = (n[SETOF[id]] || 0) + 1;
     return Object.entries(n).filter(([, k]) => k > 1).sort((a, b) => b[1] - a[1]).map(([k, have]) => ({...SETS[k], have}));
   }
+  // El set de un ítem ({n, s, i, b}) o undefined
+  const setOf = id => SETS[SETOF[id]];
   // Stats fijos de los bonus activos (curación, Int, Spirit, mp5, % crit, Stamina), para la puntuación de healers
   const setStats = s => {
     const v = [0, 0, 0, 0, 0, 0];
@@ -413,5 +415,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {whIcon, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {whIcon, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();
