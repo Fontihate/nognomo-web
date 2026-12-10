@@ -193,18 +193,6 @@ const Comun = (() => {
   const loadPrices = () => fetch('precios.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null).then(d => PRICES = d);
   const UM = 'https://umbralmarket.com/forever';
   const gold = c => c >= 1e4 ? (c / 1e4).toLocaleString('es-ES', {maximumFractionDigits: c >= 1e6 ? 0 : 1}) + ' g' : Math.round(c / 100) + ' s';
-  const DAY = new Intl.DateTimeFormat('es-ES', {timeZone: 'Europe/Madrid', weekday: 'long', hour: 'numeric', hourCycle: 'h23'});
-  // Día y hora (de España) en que de media sale más barato, de los últimos 7 días. null si apenas cambia (menos de un 3 %)
-  function cheapest([t0, L]) {
-    const by = {d: {}, h: {}}, avg = L.reduce((a, b) => a + b, 0) / L.length;
-    L.forEach((v, i) => {
-      const x = Object.fromEntries(DAY.formatToParts(new Date((t0 + i * 3600) * 1000)).map(p => [p.type, p.value]));
-      for (const [k, key] of [['d', x.weekday], ['h', x.hour]]) (by[k][key] ||= []).push(v);
-    });
-    const low = o => Object.entries(o).map(([k, a]) => [k, a.reduce((x, y) => x + y, 0) / a.length]).sort((a, b) => a[1] - b[1])[0];
-    const [d, dv] = low(by.d), [h, hv] = low(by.h);
-    return Math.min(dv, hv) < avg * .97 ? `${d}, hacia las ${+h}:00` : null;
-  }
   // Icono de un ítem que pinta el script de tooltips de Wowhead (whTooltips en la página)
   function whIcon(id) {
     const a = link('https://www.wowhead.com/forever/item=' + id, '');
@@ -271,8 +259,7 @@ const Comun = (() => {
       const a = el('a', row.matches('.cr') ? 'cp' : 'sv cp', [p[0] && 'AH ' + gold(p[0]) + via, p[1] && 'Craftear ' + gold(p[1])].filter(Boolean).join(' · '));
       a.href = `${UM}/item/${id}`; a.target = '_blank'; a.rel = 'noopener';
       if (!row.matches('.cr')) { row.append(a); continue; }
-      const g = PRICES.g[id], when = g && cheapest(g);
-      row.append(el('div', 'cpw', el('div', '', a, ...(when ? [el('small', '', 'Más barato: ' + when)] : []))));
+      row.append(el('div', 'cpw', a));
     }
     if (any) {
       const c = el('p', 'muted credit', `Precios de la casa de subastas de la Horda (EU, reinos PvP), ${fecha(PRICES.t * 1000)}. Valor de mercado: el del 15 % más barato. `);
@@ -400,5 +387,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {whIcon, consView, addNotes, loadPrices, addPrices, addShop, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {whIcon, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();
