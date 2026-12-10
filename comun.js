@@ -232,22 +232,29 @@ const Comun = (() => {
       const x = items[id];
       return el('div', 'cr', icon(id), link('https://www.wowhead.com/forever/item=' + id, x.name, 'cn'), el('span', 'ce2', x.effect), ...(list.notes[id] ? [el('span', 'cx', list.notes[id])] : []));
     };
-    // Los que dan lo mismo o menos que otro de la lista (items[id].under) van plegados bajo el mejor, con «+N»
-    const inList = new Set(list.items.map(String)), under = id => inList.has(String(items[id].under)) ? String(items[id].under) : null;
-    const alts = id => list.items.filter(a => under(a) === String(id));
+    // Plegados bajo uno, con «+N»: los que dan lo mismo o menos que otro de la lista (items[id].under) bajo el mejor,
+    // y los que valen igual para lo que se pide (mismo items[id].opt) bajo el más barato en la AH ahora
+    const ids = list.items.map(String), price = id => Math.min(...(PRICES?.p[id] || []).filter(Boolean), Infinity);
+    const opts = {};
+    for (const id of ids) if (items[id].opt) (opts[items[id].opt] ||= []).push(id);
+    for (const k in opts) opts[k].sort((a, b) => price(a) - price(b) || ids.indexOf(a) - ids.indexOf(b));
+    const head = id => {
+      const o = items[id].opt && opts[items[id].opt][0], u = items[id].under && String(items[id].under);
+      return o && o !== id ? o : u && ids.includes(u) ? head(u) : id;
+    };
     const block = id => {
-      const more = alts(id);
+      const more = ids.filter(a => a !== id && head(a) === id);
       if (!more.length) return [row(id)];
-      const box = el('div', 'calts', ...more.map(row)), b = el('button', 'cmore', '+' + more.length), r = row(id);
+      const box = el('div', 'calts', ...more.map(row)), b = el('button', 'cmore', `+${more.length} ${more.length > 1 ? 'opciones' : 'opción'}`), r = row(id);
       box.hidden = true;
       b.type = 'button';
-      b.title = 'Dan lo mismo o menos: ' + more.map(a => items[a].name).join(', ');
+      b.title = 'También valen: ' + more.map(a => items[a].name).join(', ');
       b.setAttribute('aria-expanded', 'false');
       b.onclick = () => { box.hidden = !box.hidden; b.setAttribute('aria-expanded', String(!box.hidden)); };
       r.append(b);  // tras el efecto y la nota; el precio va luego, a la derecha
       return [r, box];
     };
-    return groups.map(([g, note]) => [g, note, list.items.filter(id => items[id].group === g && !under(id))]).filter(x => x[2].length)
+    return groups.map(([g, note]) => [g, note, ids.filter(id => items[id].group === g && head(id) === id)]).filter(x => x[2].length)
       .map(([g, note, ids]) => el('div', 'cg', el('h3', '', g), ...(note ? [el('p', 'muted', note)] : []), ...ids.flatMap(block)));
   }
   // La nota de cada consumible: un icono, y el texto al pasar el ratón o al enfocarlo con el teclado
