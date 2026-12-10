@@ -16691,7 +16691,7 @@
    "spec": "Warrior Fury",
    "role": "dps",
    "name": "Dal'rend + pvp",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYBCzgT8AorbAD1arBF41Yk0oZAG46PzBHza21UYBI1Uq0oXBJy5o0oKBKza30oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYBCzgT8AorbAD46TdBF41Yk0oZAG46PzBHza21UYBI46Q90oXBJy5o0oKBKza30oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz",
    "slots": {
     "Head": {
      "id": 20521,
@@ -16706,8 +16706,8 @@
      "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
-     "id": 23243,
-     "name": "Champion's Plate Shoulders",
+     "id": 272637,
+     "name": "Premier Mortarplate Shoulders",
      "enchant_id": null,
      "enchant": null
     },
@@ -16730,8 +16730,8 @@
      "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
-     "id": 22858,
-     "name": "Blood Guard's Plate Greaves",
+     "id": 272477,
+     "name": "Premier Mortarplate Boots",
      "enchant_id": "spell:20023",
      "enchant": "Enchant Boots - Greater Agility"
     },
