@@ -3817,6 +3817,140 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQABz0FACzgTAD47D5BF47Tj0ZRAG46PtAHz0GAIzJvAJz0JAK1MnAL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM"
   },
   {
+   "id": 177,
+   "character": "Eliohs Totems",
+   "spec": "Shaman Enhancement",
+   "tag": "pre-raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB0qGACysnADz0HBFzJY8AqE-AG4vKqBH41Ym8AqE-BIzA68AqE-AJ4vKpAK4vKeAL0ERAM465EAN1MRAOzJtAPzPbBQwDP0oiAS46QQ",
+   "updated": "2026-12-10T15:19:31+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 20134,
+     "name": "Skyfury Helm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12103,
+     "name": "Star of Mystaria",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 16679,
+     "name": "Beaststalker's Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13944,
+     "name": "Tombstone Breastplate",
+     "enchant_id": "spell:1254750",
+     "enchant": "Mystic Heavy Armor Kit"
+    },
+    "Waist": {
+     "id": 227018,
+     "name": "Girdle of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:1254750",
+     "enchant": "Mystic Heavy Armor Kit"
+    },
+    "Feet": {
+     "id": 13402,
+     "name": "Timmy's Galoshes",
+     "enchant_id": "spell:1254750",
+     "enchant": "Mystic Heavy Armor Kit"
+    },
+    "Wrist": {
+     "id": 227017,
+     "name": "Bands of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 227006,
+     "name": "Gauntlets of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275044,
+     "name": "Bloodsport Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 14331,
+     "name": "Eternal Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 1263,
+     "name": "Brain Hacker",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 272432,
+     "name": "Totem of the Maelstrom",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796915971,
+    "source": "addon",
+    "points": {
+     "s16086": 2,
+     "s16040": 3,
+     "s16164": 1,
+     "s30160": 3,
+     "s16038": 3,
+     "s16035": 5,
+     "s425336": 1,
+     "s408498": 5,
+     "s1223031": 2,
+     "s17364": 1,
+     "s30812": 2,
+     "s16268": 1,
+     "s16256": 5,
+     "s1223030": 1,
+     "s16266": 1,
+     "s16262": 2,
+     "s16255": 5,
+     "s415140": 3,
+     "s17485": 5
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcJ4jH5CS4kyh44YxwCJAAAQAB0qGACysnADz0HBFzJY8AqE-AG4vKqBH41Ym8AqE-BIzA68AqE-AJ4vKpAK4vKeAL0ERAM465EAN1MRAOzJtAPzPbBQwDP0oiAS46QQ"
+  },
+  {
    "id": 176,
    "character": "Emsis Main",
    "spec": "Shaman Elemental",
