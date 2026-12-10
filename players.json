@@ -9340,8 +9340,8 @@
    "character": "Thila Astralweaver",
    "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BKy-q0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-",
-   "updated": "2026-12-10T09:41:11+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5hhKy-q2Gh0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-",
+   "updated": "2026-12-10T09:57:14+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -9394,7 +9394,7 @@
     },
     "Hands": {
      "id": 13258,
-     "name": "Slaghide Gauntlets",
+     "name": "Slaghide Gauntlets of the Bandit",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
@@ -9442,7 +9442,7 @@
     }
    },
    "tree": {
-    "time": 1796895671,
+    "time": 1796896634,
     "source": "addon",
     "points": {
      "s16934": 5,
@@ -9467,7 +9467,7 @@
     }
    },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAU8A6H76CIo4CcpDgNAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BKy-q0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAU8A6H76CIo4CcpDgNAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5hhKy-q2Gh0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-"
   },
   {
    "id": 155,
