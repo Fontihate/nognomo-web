@@ -81,7 +81,7 @@
 <tr><th>Crit</th><td>Improved Regrowth +50% (Regrowth)</td><td>Tidal Mastery +5% · Water Shield 2% maná máx.</td><td>Holy Power +50% bonus · Illumination 50% coste · Boundless Light +30% (HS)</td><td>Holy Specialization +5% · Divine Aegis 15% (Disc)</td></tr>
 <tr><th>Curación</th><td>Gift of Nature +10% · Genesis +10% periódica · Imp. Rejuv +15%</td><td>Purification +10% · Healing Way +25% (HW)</td><td>Healing Light +12%</td><td>Spiritual Healing +10% · Imp. Renew +15%</td></tr>
 <tr><th>Coste</th><td>Tranquil Spirit −10% (HT, Tranq)</td><td>Tidal Focus −5%</td><td>Benediction −10% (instant)</td><td>Improved Healing −15% · Litany of Light 10%</td></tr></tbody></table></div>
-<h2 id="sForm">Fórmulas</h2><p class="muted">Nivel 60. T = minutos de combate. X = cura base / coeficiente de las curas que usa cada clase + Healing (Druid 1810 · Paladin 850 · Priest 950 · Shaman 850; medido en logs, ver abajo). M = maná inicial + regen/min × T.</p><div class="scroll"><table class="t"><tbody>
+<h2 id="sForm">Fórmulas</h2><p class="muted">Nivel 60. T = minutos de combate. X = cura base / coeficiente de las curas que usa cada clase + Healing (<span id="fX"></span>; medido en logs, ver abajo). M = maná inicial + regen/min × T.</p><div class="scroll"><table class="t"><tbody>
 <tr><th>Spirit → MP5</th><td>31,25 + 0,625 × Spirit (12,5 + Spirit/4 cada 2 s, todas las clases · confirmado: 347 Spirit = 248)</td></tr>
 <tr><th>Spirit casteando</th><td>× 50% Druid, Shaman, Priest · × 30% Paladin</td></tr>
 <tr><th>Maná</th><td>base + 20 + (Int − 20) × 15</td></tr><tr><th>Vida</th><td>base + 20 + (Stamina − 20) × 15</td></tr>
@@ -90,7 +90,7 @@
 <tr><th>Peso Spirit</th><td>7,5 × (%casteando + (1 − %casteando) × fuera de los 5 s) × T × u × X/M · Druid × 1,15 + 0,9 (Bloom) · Priest + 0,25</td></tr>
 <tr><th>Peso Crit 1%</th><td>0,005 × X × crítico útil · Paladin 0,0125 × X × crítico útil (Holy Power + Illumination)</td></tr>
 <tr><th>Peso Haste 1%</th><td>Estimación: 0,01 × X × parte del combate que el maná permite castear sin parar = M / (T × gasto por min), máximo 1 · Speed Run: 9 min casteando · Gasto/min: Druid 15.120 (Healing Touch) · Shaman 9.234 (Chain Heal) · Paladin 5.600 (Flash of Light) · Priest 14.484 (Greater Heal)</td></tr>
-<tr><th>Speed Run</th><td>15 min sin beber</td></tr><tr><th>Medido en logs</th><td><span data-m="logs">6</span> logs de Hyjal (<span data-m="otras">5</span> de otras guilds y el nuestro), <span data-m="bosses">329</span> bosses-healer, <span data-m="date">2026-12-10</span>. u = parte del maná que se gasta (1 − maná al acabar el boss). Crítico útil = lo que cura el extra del crítico frente a una cura normal (sobrecuración). Fuera de los 5 s = parte del combate sin lanzar hechizos con coste. Druid: maná gastado 79 %, crítico útil × 0,88, fuera de los 5 s 8 % · Paladin: maná gastado 58 %, crítico útil × 0,85, fuera de los 5 s 3 % · Priest: maná gastado 68 %, crítico útil × 0,74, fuera de los 5 s 8 % · Shaman: maná gastado 72 %, crítico útil × 0,82, fuera de los 5 s 7 %</td></tr><tr><th>Bonus de set</th><td>Los de stats fijos cuentan tal cual. Los de efecto de los sets de healer, pasados a stats con lo medido en logs: Virtuous y Devout (5 % por hechizo de 200 de maná) = 20 MP5 · Feralheart y Wildheart (200 de maná, 1 por minuto) = 15 MP5 · Soulforge, Lightforge y Five Thunders (+65 de curación 10 s, 1 por minuto) = 10-11 de Healing. El equipo de cada healer y el BIS cambian a piezas de set cuando el bonus da más puntos de los que se pierden.</td></tr></tbody></table></div></div></section>
+<tr><th>Speed Run</th><td>15 min sin beber</td></tr><tr><th>Medido en logs</th><td><span data-m="logs">6</span> logs (<span data-m="otras">5</span> de otras guilds y <span data-m="nuestros">1</span> nuestros), <span data-m="bosses">329</span> bosses-healer, <span data-m="date">2026-12-10</span>. u = parte del maná que se gasta (1 − maná al acabar el boss). Crítico útil = lo que cura el extra del crítico frente a una cura normal (sobrecuración). Fuera de los 5 s = parte del combate sin lanzar hechizos con coste. <span id="fM"></span></td></tr><tr><th>Bonus de set</th><td>Los de stats fijos cuentan tal cual. Los de efecto de los sets de healer, pasados a stats con lo medido en logs: Virtuous y Devout (5 % por hechizo de 200 de maná) = 20 MP5 · Feralheart y Wildheart (200 de maná, 1 por minuto) = 15 MP5 · Soulforge, Lightforge y Five Thunders (+65 de curación 10 s, 1 por minuto) = 10-11 de Healing. El equipo de cada healer y el BIS cambian a piezas de set cuando el bonus da más puntos de los que se pierden.</td></tr></tbody></table></div></div></section>
 </main>
 
 <div id="tt" role="tooltip"></div>
@@ -188,11 +188,13 @@ return {race,asum,T,Int,Spi,Sta,Heal,Mana,HP,Crit,MP5c,W,G}}
 const ITEMFX={19288:[0,0,25,0,0,0]};
 // Aviso de Healers (BIS, Items y Stats): de dónde salen los números y que son estimaciones
 // De dónde salen MODEL y los pesos (WD): los números salen en el aviso y en Stats → Fórmulas. Cambiarlos aquí al medir otros logs
-const MEDIDO={logs:6,otras:5,healers:34,bosses:329,date:'2026-12-10'};
-document.querySelectorAll('[data-m]').forEach(e=>e.textContent=MEDIDO[e.dataset.m]);
-const AVISO=`<details class="aviso"><summary>⚠ Puntos estimados, tómalos como orientación</summary><p>Salen de la fórmula de Nardur con números medidos: mecánicas de WoWSims y wago.tools, y maná, sobrecuración y hechizos por minuto de ${MEDIDO.logs} logs de Hyjal (${MEDIDO.healers} healers). No cuentan la mayoría de efectos de objetos, cada boss ni cómo juega cada uno; de paladín hay pocos datos. Piezas a pocos puntos son casi iguales; ante la duda, pregunta a un oficial. Detalle en Stats → Fórmulas.</p></details>`;
+// Los cambia healers.json, que rehace el bot cada noche con los logs guardados con /set log (guardar)
+const MEDIDO={logs:6,otras:5,nuestros:1,healers:34,bosses:329,date:'2026-12-10'};
+const showMedido=()=>{document.querySelectorAll('[data-m]').forEach(e=>e.textContent=MEDIDO[e.dataset.m]);const N=c=>c[0].toUpperCase()+c.slice(1);$('fX').textContent=Object.keys(MODEL).map(c=>N(c)+' '+MODEL[c].x).join(' · ');
+$('fM').textContent=Object.keys(MODEL).map(c=>`${N(c)}: maná gastado ${Math.round(MODEL[c].u*100)} %, crítico útil × ${String(MODEL[c].crit).replace('.',',')}, fuera de los 5 s ${Math.round(MODEL[c].out.m5*100)} %`).join(' · ')};
+const AVISO=`<details class="aviso"><summary>⚠ Puntos estimados, tómalos como orientación</summary><p>Salen de la fórmula de Nardur con números medidos: mecánicas de WoWSims y wago.tools, y maná, sobrecuración y hechizos por minuto de <span data-m="logs"></span> logs de raid (<span data-m="healers"></span> healers). No cuentan la mayoría de efectos de objetos, cada boss ni cómo juega cada uno; de paladín hay pocos datos. Piezas a pocos puntos son casi iguales; ante la duda, pregunta a un oficial. Detalle en Stats → Fórmulas.</p></details>`;
 // Sin esperar a site.json: si no carga, el aviso sigue
-for(const v of ['v-healers-bis','v-healers-items','v-healers-pesos'])$(v).querySelector('.lead').insertAdjacentHTML('afterend',AVISO);
+for(const v of ['v-healers-bis','v-healers-items','v-healers-pesos'])$(v).querySelector('.lead').insertAdjacentHTML('afterend',AVISO);showMedido();
 const dot=(v,w)=>v.reduce((a,x,k)=>a+x*w[k],0),valW=(it,w)=>it?dot(it.v,w)+(it.fx?dot(it.fx,w):0):0;
 let TAL=null;const TIC=Comun.talIcon,talHTML=Comun.talHTML;
 // De las piezas que tiene (la del set y las de sus logs), equipa las de más puntos en 5 min. Las demás quedan en p.alts.
@@ -353,7 +355,10 @@ $('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAl
 document.title='NO GNOMO · '+{healers:'Healers',calendario:'Calendario',inicio:'WoW Forever'}[sec];const now=h+(arg?'/':'');if(now!==seen)scrollTo(0,0);seen=now}
 addEventListener('hashchange',route);
 
-Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents(),Comun.loadSets(),Comun.loadPrices()]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const [id,v] of Object.entries(ITEMFX))if(IT[id])IT[id].fx=v;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
+Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents(),Comun.loadSets(),Comun.loadPrices(),fetch('healers.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,ta,,,hl])=>{
+// healers.json: pesos y números medidos en los logs guardados. Los pesos guardados en el navegador se respetan si alguien los cambió
+if(hl){for(const c in hl.model){MODEL[c]=hl.model[c];for(const k in hl.wd[c]){if(W[c][k].join()===WD[c][k].join())W[c][k]=[...hl.wd[c][k]];WD[c][k]=hl.wd[c][k]}}Object.assign(MEDIDO,hl.info);showMedido()}
+D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const [id,v] of Object.entries(ITEMFX))if(IT[id])IT[id].fx=v;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
 for(const p of d.players)for(const g of Object.values(p.gear))if(g.item.t==='item')(who[g.item.id]=who[g.item.id]||[]).some(x=>x.name===p.name)||(who[g.item.id]=who[g.item.id]||[]).push(p);
 $('iSlot').innerHTML='<option value="">Todos los slots</option>'+[...new Set(SO.map(x=>SN[x]))].map(x=>`<option>${x}</option>`).join('');
 ['iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};
