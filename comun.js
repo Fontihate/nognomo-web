@@ -215,14 +215,22 @@ const Comun = (() => {
     svg.innerHTML = `<title>Últimos 7 días: entre ${gold(lo)} y ${gold(hi)}</title><polyline points="${pts.join(' ')}"/><circle cx="${pts[m].split(',')[0]}" cy="${pts[m].split(',')[1]}" r="3"/>`;
     return svg;
   }
+  // Icono de un ítem que pinta el script de tooltips de Wowhead (whTooltips en la página)
+  function whIcon(id) {
+    const a = link('https://www.wowhead.com/forever/item=' + id, '');
+    a.dataset.whIconizeLink = 'true';
+    a.dataset.whIconSize = 'large';
+    a.tabIndex = -1;
+    a.setAttribute('aria-hidden', 'true');
+    return a;
+  }
   // Los consumibles de una lista de consumibles.json, por tipo y en su orden. icon(id): el icono de cada página.
   // Healers, Tanks y DPS: los mismos datos y la misma vista; luego addNotes y addPrices
   function consView(cons, list, icon) {
     const {groups, items} = cons;
     const row = id => {
-      const x = items[id], name = link('https://www.wowhead.com/forever/item=' + id, x.name, 'cn');
-      name.dataset.cons = id;
-      return el('div', 'cr', icon(id), name, el('span', 'ce2', x.effect), ...(list.notes[id] ? [el('span', 'cx', list.notes[id])] : []));
+      const x = items[id];
+      return el('div', 'cr', icon(id), link('https://www.wowhead.com/forever/item=' + id, x.name, 'cn'), el('span', 'ce2', x.effect), ...(list.notes[id] ? [el('span', 'cx', list.notes[id])] : []));
     };
     return groups.map(([g, note]) => [g, note, list.items.filter(id => items[id].group === g)]).filter(x => x[2].length)
       .map(([g, note, ids]) => el('div', 'cg', el('h3', '', g), ...(note ? [el('p', 'muted', note)] : []), ...ids.map(row)));
@@ -329,5 +337,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {consView, addNotes, loadPrices, addPrices, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {whIcon, consView, addNotes, loadPrices, addPrices, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();

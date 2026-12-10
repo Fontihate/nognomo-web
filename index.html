@@ -3,6 +3,8 @@
 <title>NO GNOMO · Healers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
+<script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" async></script>
 <style>
 /* VOICE: base de datos de guild, seria y gamer, como Wowhead. IDEA: la web de referencia de la guild NO GNOMO, con tooltips de objeto. PICTURE: el tooltip y las fichas de equipo. COLOUR and TYPE: noche azul-negra, oro #ffd100, colores de calidad y de clase; Cinzel para la marca, Open Sans para todo. LAYOUT: cabecera con buscador, subnav de Healers, contenido a 1240px. */
 .calbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 14px}.calbar h2{margin:0;min-width:200px;text-align:center}
@@ -24,7 +26,6 @@
 #v-healers-pesos h2{margin-top:28px;scroll-margin-top:110px}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:1000px){.two{grid-template-columns:1fr}}
 #wT input.wi{width:64px;padding:8px 4px;text-align:center;-moz-appearance:textfield}#wT input.wi::-webkit-inner-spin-button,#wT input.wi::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}#wT td.c{padding:6px 4px;text-align:center;background:color-mix(in srgb,var(--c) 22%,var(--bg2))}#wT .wc{background:var(--c);color:var(--f);text-align:center;font-size:15px;font-weight:700}#wT .wh{background:color-mix(in srgb,var(--c) 40%,var(--bg2));color:#fff;text-align:center}#wT .wc,#wT .wh:nth-child(3n+2),#wT td.c:nth-child(3n+2){border-left:3px solid var(--bg)}.ep{color:var(--gold)}.en small{font-size:inherit;white-space:nowrap}
 .prep{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0 8px}.pc{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:14px 18px}.pc h3{margin:0 0 6px;color:var(--gold)}.pc p{margin:6px 0;font-size:15px}.pc.warn{border-color:#a8551a}.pc.warn h3{color:#ff8000}
-.cic{width:36px;height:36px;flex:none;border:1px solid #444;border-radius:4px;background:url(consicons.webp) no-repeat;background-size:calc(var(--n)*36px) 36px}
 .hinfo{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}.hinfo label{display:flex;gap:8px;align-items:center;font-weight:600}.hinfo input{width:90px}.hinfo .tm{font-size:13px;color:var(--dim);flex-basis:100%}.hinfo .tm b{color:#1eff00;font-weight:600}
 .sic{width:30px;height:30px;border-radius:3px;background:url(spellicons.webp) no-repeat;background-size:540px 30px;flex:none}
 @media(max-width:700px){.ht th:nth-child(4),.ht td:nth-child(4),.ht td:first-child .muted{display:none}.ht th,.ht td{padding-left:5px!important;padding-right:5px!important}.ht .btag{display:table!important;margin:2px auto 0!important;white-space:normal}.ht thead th{font-size:12px!important;white-space:normal}}
@@ -120,21 +121,7 @@ const val=(it,c,s)=>it?it.v.reduce((a,x,k)=>a+x*W[c][s][k],0):0;
 const ilink=(id,n,extra='')=>{const it=IT[id];return `<a href="${WH}item=${id}" target="_blank" rel="noopener" data-item="${id}" class="q${it?it.q:1}">${esc(it?it.n:n)}</a>${extra}`};
 const scSel=(id,v)=>`<label class="ft" for="${id}">Fight Time</label><select id="${id}" aria-label="Fight Time">${Object.entries(SC).map(([k,t])=>`<option value="${k}"${k===v?' selected':''}>${t}</option>`).join('')}</select>`;
 
-function tip(id){const it=IT[id];if(!it)return '';const [hl,i,sp,mp,cr,sta]=it.v;
-let h=(ICS(id,52)?`<span class="tic" style="${ICS(id,52)}"></span>`:'')+`<div class="nm q${it.q}">${esc(it.n)}</div>`;if(it.il)h+=`<div class="y">Item Level ${it.il}</div>`;
-if(it.b)h+=`<div>${it.b==='BoP'?'Binds when picked up':'Binds when equipped'}</div>`;if(it.u)h+='<div>Unique</div>';
-h+=`<div class="row"><span>${esc(it.sl)}</span><span>${esc(it.sub.replace(' Armor','').replace('Off-hand Frills','').replace('Amulets','').replace('Rings','').replace('Cloaks','').replace('Trinkets',''))}</span></div>`;
-if(it.dps)h+=`<div>(${f1(it.dps)} damage per second)</div>`;if(it.ar)h+=`<div>${it.ar} Armor</div>`;
-if(sta)h+=`<div>+${sta} Stamina</div>`;if(i)h+=`<div>+${i} Intellect</div>`;if(sp)h+=`<div>+${sp} Spirit</div>`;
-if(it.rl)h+=`<div>Requires Level ${it.rl}</div>`;
-if(hl)h+=`<div class="g">Equip: Increases healing done by up to ${hl}.</div>`;if(cr)h+=`<div class="g">Equip: Improves your chance to get a critical strike by ${f1(cr)}%.</div>`;if(mp)h+=`<div class="g">Equip: Restores ${mp} mana per 5 sec.</div>`;
-if(it.ef)h+=`<div class="g">${esc(it.ef)}</div>`;if(it.set)h+=`<div class="y">${esc(it.set)}</div>`;
-h+='<hr>'+Object.keys(CL).filter(k=>usable(k,it)).map(k=>`<div class="row"><span style="color:${CL[k][1]}">${CL[k][0]}</span><span class="d">${f0(val(it,k,'m2'))} · ${f0(val(it,k,'m5'))} · <b class="y">${f0(val(it,k,'sp'))}</b></span></div>`).join('')+'<div class="d" style="font-size:11.5px">Valor NO GNOMO: 2 min · 5 min · Speed Run</div>';return h}
 const tt=$('tt');
-document.addEventListener('mouseover',e=>{if(e.target.closest('[data-tal]'))return;const cs=e.target.closest('[data-cons]');if(cs){tt.innerHTML=consTip(cs.dataset.cons);tt.style.display='block';return}const a=e.target.closest('[data-item]');if(!a){tt.style.display='none';return}const h=tip(+a.dataset.item);if(!h)return;tt.innerHTML=h;tt.style.display='block'});
-document.addEventListener('mousemove',e=>{if(tt.style.display!=='block')return;const w=tt.offsetWidth,hh=tt.offsetHeight;let x=e.clientX+80,y=e.clientY+16;if(x+w>innerWidth-8)x=e.clientX-w-16;if(y+hh>innerHeight-8)y=Math.max(8,innerHeight-hh-8);tt.style.left=x+'px';tt.style.top=y+'px'});
-document.addEventListener('focusin',e=>{if(e.target.closest('[data-tal]'))return;const a=e.target.closest('[data-item]');if(a){tt.innerHTML=tip(+a.dataset.item);const r=a.getBoundingClientRect();tt.style.display='block';tt.style.left=Math.min(r.left,innerWidth-340)+'px';tt.style.top=(r.bottom+6)+'px'}});
-document.addEventListener('focusout',()=>tt.style.display='none');
 
 function score(p,s){const w=p.W?p.W[s]:W[p.cls][s];let t=valW({v:Comun.setStats(p)},w);for(const g of Object.values(p.gear))if(g.item.t==='item')t+=valW(IT[g.item.id],w)+(valE(g.ench,w)||0);return t}
 // Puntos de un encantamiento; null si no da stats fijos (Insight…)
@@ -216,14 +203,14 @@ $('ibar').innerHTML=Object.entries(CL).map(([k,x])=>`<button class="chip${c===k?
 $('ibar').querySelectorAll('[data-ic]').forEach(b=>b.onclick=()=>{st.ic=b.dataset.ic;renderItems()});$('iSc').onchange=e=>{st.isc=e.target.value;renderItems()};$('iGroup').hidden=st.sortK===null;
 const sl=$('iSlot').value,q=$('iQ').value.trim().toLowerCase(),u=$('iUse').checked,mo=$('iMain').checked,g=$('iGuild').checked;
 let rows=Object.entries(IT).map(([id,it])=>({id:+id,it,val:val(it,c,s)})).filter(({id,it})=>(!u||usable(c,it))&&(!mo||!/Armor$/.test(it.sub)||it.sub===CL[c][5])&&(!sl||SN[it.sl]===sl)&&(!q||it.n.toLowerCase().includes(q))&&(!g||who[id]));
-if(st.sortK===null)rows.sort((a,b)=>SO.indexOf(a.it.sl)-SO.indexOf(b.it.sl)||b.val-a.val);else rows.sort((a,b)=>(st.sortK==='n'?a.it.n.localeCompare(b.it.n):st.sortK==='val'?a.val-b.val:st.sortK==='il'?a.it.il-b.it.il:a.it.v[st.sortK]-b.it.v[st.sortK])*st.sortD);
-const H=[['val','Valor'],['n','Item'],['il','iLvl'],[null,'Tipo'],[0,'Heal'],[1,'Int'],[2,'Spi'],[3,'MP5'],[4,'Crit%'],[5,'Sta'],[null,'BIS Wowhead'],[null,'Lo lleva'],[null,'Efecto no valorado']];
+if(st.sortK===null)rows.sort((a,b)=>SO.indexOf(a.it.sl)-SO.indexOf(b.it.sl)||b.val-a.val);else rows.sort((a,b)=>(st.sortK==='n'?a.it.n.localeCompare(b.it.n):SC[st.sortK]?val(a.it,c,st.sortK)-val(b.it,c,st.sortK):st.sortK==='il'?a.it.il-b.it.il:a.it.v[st.sortK]-b.it.v[st.sortK])*st.sortD);
+const H=[...Object.entries(SC),['n','Item'],['il','iLvl'],[null,'Tipo'],[0,'Heal'],[1,'Int'],[2,'Spi'],[3,'MP5'],[4,'Crit%'],[5,'Sta'],[null,'BIS Wowhead'],[null,'Lo lleva'],[null,'Efecto no valorado']];
 let h='<thead><tr>'+H.map(([k,t])=>k===null?`<th${t==='Lo lleva'?' class="who"':''}>${t}</th>`:`<th class="s" data-k="${k}" aria-sort="${st.sortK==k?(st.sortD<0?'descending':'ascending'):'none'}"><button>${t}${st.sortK==k?(st.sortD<0?' ▼':' ▲'):''}</button></th>`).join('')+'</tr></thead><tbody>';let prev='';
-for(const {id,it,val:v} of rows){const sn=SN[it.sl];if(st.sortK===null&&sn!==prev){h+=`<tr class="grp"><th colspan="13">${sn}</th></tr>`;prev=sn}
+for(const {id,it,val:v} of rows){const sn=SN[it.sl];if(st.sortK===null&&sn!==prev){h+=`<tr class="grp"><th colspan="15">${sn}</th></tr>`;prev=sn}
 const wl=(who[id]||[]).map(p=>`<span style="color:${CL[p.cls][1]}">${esc(p.name)}</span>`).join(', ');
-h+=`<tr><td class="v">${f0(v)}</td><td><span class="bi"><span class="ic sm" style="--qc:${QCOL[it.q]};${ICS(id,26)}"></span><span>${ilink(id,it.n,[1024,64,2,16].includes(it.cm)&&/Armor$/.test(it.sub)?'<span class="tag">Set</span>':'')}</span></span><span class="wn">${wl}</span></td><td class="n">${it.il||''}</td><td class="muted">${esc(it.sub.replace(' Armor',''))}</td>`+it.v.map(x=>`<td class="n">${x?f1(x):''}</td>`).join('')+`<td class="muted">${(D.bismap[id]||'').split('').map(x=>BN[x]).join(', ')}</td><td class="who">${wl}</td><td class="ef">${esc(it.ef)}</td></tr>`}
+h+=`<tr>${Object.keys(SC).map(k=>`<td class="${k===s?'v':'n'}">${f0(k===s?v:val(it,c,k))}</td>`).join('')}<td><span class="bi"><span class="ic sm" style="--qc:${QCOL[it.q]};${ICS(id,26)}"></span><span>${ilink(id,it.n,[1024,64,2,16].includes(it.cm)&&/Armor$/.test(it.sub)?'<span class="tag">Set</span>':'')}</span></span><span class="wn">${wl}</span></td><td class="n">${it.il||''}</td><td class="muted">${esc(it.sub.replace(' Armor',''))}</td>`+it.v.map(x=>`<td class="n">${x?f1(x):''}</td>`).join('')+`<td class="muted">${(D.bismap[id]||'').split('').map(x=>BN[x]).join(', ')}</td><td class="who">${wl}</td><td class="ef">${esc(it.ef)}</td></tr>`}
 $('iTab').innerHTML=h+'</tbody>';$('iCnt').textContent=rows.length+' items';
-$('iTab').querySelectorAll('th.s').forEach(th=>th.onclick=()=>{const k=th.dataset.k,kk=['val','n','il'].includes(k)?k:+k;if(st.sortK===kk)st.sortD=-st.sortD;else{st.sortK=kk;st.sortD=kk==='n'?1:-1}renderItems();$('iTab').querySelector(`[data-k="${k}"] button`).focus()})}
+$('iTab').querySelectorAll('th.s').forEach(th=>th.onclick=()=>{const k=th.dataset.k,kk=SC[k]||['n','il'].includes(k)?k:+k;if(st.sortK===kk)st.sortD=-st.sortD;else{st.sortK=kk;st.sortD=kk==='n'?1:-1}renderItems();$('iTab').querySelector(`[data-k="${k}"] button`).focus()})}
 
 function renderW(){let h='<thead><tr><th>Stat</th>'+Object.values(CL).map(c=>`<th colspan="3" class="wc" style="--c:${c[1]};--f:${c[2]}">${c[0]}</th>`).join('')+'</tr><tr><th>Fight Time</th>'+Object.values(CL).map(c=>Object.values(SC).map(s=>`<th class="wh" style="--c:${c[1]}">${s}</th>`).join('')).join('')+'</tr></thead><tbody>';
 ST.forEach((n,k)=>{h+=`<tr><th>${n}</th>`+Object.keys(CL).map(c=>Object.keys(SC).map(s=>`<td class="c" style="--c:${CL[c][1]}"><input class="in wi" type="number" step="0.1" data-c="${c}" data-s="${s}" data-k="${k}" value="${W[c][s][k]}" aria-label="${n} ${CL[c][0]} ${SC[s]}"></td>`).join('')).join('')+'</tr>'});
@@ -252,11 +239,9 @@ $('cal').innerHTML=g;const td=ymd(now),up=E.filter(e=>e.d&&e.d>=td),nd=E.filter(
 $('calList').innerHTML=(up.length?up.map(evRow).join(''):'<p class="empty">No hay eventos próximos con fecha.</p>')+(nd.length?'<h2 class="calh">Por fechar</h2>'+nd.map(evRow).join(''):'')+(past.length?'<h2 class="calh">Eventos pasados</h2>'+past.map(evRow).join(''):'');
 document.querySelectorAll('#v-calendario [data-ev]').forEach(x=>{x.onclick=()=>evDet(x.dataset.ev);x.onkeydown=ev=>{if(ev.key==='Enter')evDet(x.dataset.ev)}})}
 $('calPrev').onclick=()=>{calM.setMonth(calM.getMonth()-1);renderCal()};$('calNext').onclick=()=>{calM.setMonth(calM.getMonth()+1);renderCal()};$('calHoy').onclick=()=>{calM=null;renderCal()};
-function consTip(id){const c=D.cons[id];if(!c)return '';const t=c.tip;return `<span class="tic" style="background:url(consicons.webp) no-repeat;background-size:${Object.keys(D.cons).length*56}px 56px;background-position:${-c.ic*56}px 0"></span><div class="nm q${c.q}">${esc(t[0])}</div>`+t.slice(1).map(l=>`<div class="${/^Use:/.test(l)?'g':'d'}">${esc(l)}</div>`).join('')}
-// La lista de consumibles.json, como en Tanks y DPS (Comun.consView). Iconos y tooltips: los de D.cons, si los tiene
-async function renderCons(){const cons=await fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>null),l=cons?.lists.find(x=>x.role==='healer');if(!l)return;const n=Object.keys(D.cons||{}).length;
-const icon=id=>{const c=D.cons?.[id],a=Comun.link(WH+'item='+id,'','cic');a.dataset.cons=id;a.tabIndex=-1;a.setAttribute('aria-hidden','true');if(c)a.style.cssText=`--n:${n};background-position:${-c.ic*36}px 0`;return a};
-$('consL').replaceChildren(...Comun.consView(cons,l,icon));Comun.addNotes($('consL'));Comun.addPrices($('consL'))}
+// La lista de consumibles.json, como en Tanks y DPS (Comun.consView), con los iconos y tooltips de Wowhead
+async function renderCons(){const cons=await fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>null),l=cons?.lists.find(x=>x.role==='healer');if(!l)return;
+$('consL').replaceChildren(...Comun.consView(cons,l,id=>Comun.el('span','ic sm',Comun.whIcon(id))));Comun.addNotes($('consL'));Comun.addPrices($('consL'));window.$WowheadPower?.refreshLinks?.()}
 // [talento, qué hace, cuánto por punto (o una lista, un valor por punto), hechizos]. A qué hechizos llega cada uno: tablas del juego, y los de druida medidos
 // en logs por wowsims (EV-0274). more: toda la cura; hot: solo la parte con el tiempo; less: % de maná; faster: s de casteo; ticks: golpes de más; bloom: tu Spirit al acabar; crit: % de crítico; critb: % más del extra de un crítico
 const SMOD={druid:[['Gift of Nature','more',2,['Healing Touch','Rejuvenation','Regrowth','Wild Growth']],['Improved Rejuvenation','more',5,['Rejuvenation']],['Genesis','hot',2,['Rejuvenation','Regrowth','Tranquility','Wild Growth']],['Naturalist','faster',0.1,['Healing Touch','Wild Growth']],['Tranquil Spirit','less',2,['Healing Touch','Tranquility']],["Nature's Splendor",'ticks',{Rejuvenation:1,Regrowth:2},['Rejuvenation','Regrowth']],['Bloom','bloom',1,['Rejuvenation','Regrowth']],['Improved Regrowth','crit',10,['Regrowth']]],

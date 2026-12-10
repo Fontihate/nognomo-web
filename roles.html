@@ -83,7 +83,7 @@ const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id);
 const st={cls:'',id:null,list:null};let D={sets:[],prebis:[],cons:{lists:[]},sims:{}};
 const chip=(text,small,on,cls,pick)=>Comun.chip(text,small,on,cls,()=>{pick();go()});
 function ench(x,cls){const m=/^spell:(\d+)$/.exec(x.enchant_id||'');return m?link(BASE+'spell='+m[1],x.enchant,cls):el('span',cls,x.enchant)}
-function icon(id){const a=link(BASE+'item='+id,'');a.dataset.whIconizeLink='true';a.dataset.whIconSize='large';a.tabIndex=-1;a.setAttribute('aria-hidden','true');return a}
+const icon=Comun.whIcon;
 function slot(gear,n,lists){const x=gear.slots[n],c=check(gear,n,lists),we=lists.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
 const dot=el('i','d-'+state);dot.title=DOT[state];
 const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
