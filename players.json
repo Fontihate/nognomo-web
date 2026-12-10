@@ -2046,8 +2046,17 @@
     }
    },
    "role": "dps",
-   "key": "0ccc142af83c",
-   "alts": {},
+   "key": "aac37ac74d37",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcDkiQ1NK8A5ZggJBFAAQBB41adzgKBC1Mk8AosDAD0TeBF41YjzJVAG46PtBHza2zgKBIzJv0oXBJ4vIl8Aok3BKza3zHXAL0ddAM46P4AN1MRAOzJtBPy_8zIaBQ48FG2idBS0aDyyM"
   },
@@ -4614,8 +4623,8 @@
     "time": 1796835719,
     "source": "log",
     "points": {
-     "e129665": 2,
      "e129621": 5,
+     "e129636": 2,
      "e129660": 5,
      "e129661": 1,
      "e129662": 5,
@@ -4624,18 +4633,26 @@
      "e129668": 1,
      "e129669": 2,
      "e129670": 5,
-     "e129671": 1,
      "e129672": 5,
-     "e129673": 4,
+     "e129673": 5,
      "e129675": 5,
      "e137868": 3
     }
    },
    "role": "dps",
-   "key": "9de53d5bfca3",
-   "alts": {},
+   "key": "93d11d5d5b87",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcBFQ1MK8BBZwgJBFAAQBB41adzgKBCzgT8AosDADzSHBF41YjzJVAG46PtBHza2zgKBIzJv8A8MUBJ4vIl8Aok3BKza30oMAL43RZAM46P4AN0aQAOzJtBPy_88AhfjAQ48FGBS0aDyyM"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcDkiQ1NK8A5ZggJBFAAQBB41adzgKBCzgT8AosDADzSHBF41YjzJVAG46PtBHza2zgKBIzJv8A8MUBJ4vIl8Aok3BKza30oMAL43RZAM46P4AN0aQAOzJtBPy_88AhfjAQ48FGBS0aDyyM"
   },
   {
    "id": 156,
@@ -5287,8 +5304,17 @@
     }
    },
    "role": "dps",
-   "key": "59296da55d8d",
-   "alts": {},
+   "key": "888b48687cd4",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIOzJVAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy0O0oiAS0Nz"
   },
@@ -5402,28 +5428,30 @@
     "time": 1796835719,
     "source": "log",
     "points": {
-     "e129598": 5,
-     "e129582": 3,
+     "e129582": 5,
      "e129584": 5,
-     "e129589": 2,
+     "e129589": 1,
+     "e129598": 5,
      "e129600": 3,
-     "e129602": 3,
      "e129603": 2,
      "e129604": 1,
+     "e129605": 3,
      "e129606": 2,
+     "e129607": 2,
      "e129608": 2,
      "e129609": 1,
      "e129610": 2,
+     "e129611": 1,
      "e129612": 3,
      "e129613": 5,
-     "e129614": 5,
      "e129615": 1,
      "e129616": 1,
-     "e129618": 5
+     "e129618": 5,
+     "e141188": 1
     }
    },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0viT8A6H46CIgxFJDgLAAQBB4vHRzgIBC1Jm8AosDBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALyzgAM0ddAN0HVAO46QVBP46P_0oPBQ0db0oiAS1Z-"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vhU8A6Hj6CIq4CXpDgNAAQBB4vHRzgIBC1Jm8AosDBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALyzgAM0ddAN0HVAO46QVBP46P_0oPBQ0db0oiAS1Z-"
   },
   {
    "id": 57,
@@ -5900,7 +5928,7 @@
     }
    },
    "role": "dps",
-   "key": "fa64cccfb1d2",
+   "key": "4340bcc4e8b4",
    "alts": {
     "Chest": [
      {
@@ -5908,14 +5936,6 @@
       "name": "Vest of The Five Thunders",
       "enchant_id": "spell:1254770",
       "enchant": "Mystic Rugged Armor Kit"
-     }
-    ],
-    "Trinket 2": [
-     {
-      "id": 18471,
-      "name": "Royal Seal of Eldre'Thalas",
-      "enchant_id": null,
-      "enchant": null
      }
     ]
    },
@@ -7700,14 +7720,14 @@
    "spec": "Rogue Subtlety",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/86GW8vFMfZHTEMMoTUQ7yr",
-   "updated": "2026-12-09T08:52:30+00:00",
+   "updated": "2026-12-09T17:01:59+00:00",
    "class": "rogue",
    "slots": {
     "Head": {
      "id": 226829,
      "name": "Darkmantle Cap",
      "enchant_id": "spell:15402",
-     "enchant": "Lesser Arcanum of Voracity"
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 15411,
@@ -7736,8 +7756,8 @@
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -7755,7 +7775,7 @@
      "id": 15062,
      "name": "Devilsaur Leggings",
      "enchant_id": "spell:15402",
-     "enchant": "Lesser Arcanum of Voracity"
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
      "id": 226831,
@@ -7806,8 +7826,69 @@
      "enchant": "Biznicks 247x128 Accurascope"
     }
    },
+   "tree": {
+    "time": 1796835719,
+    "source": "log",
+    "points": {
+     "e130450": 3,
+     "e130437": 3,
+     "e130445": 1,
+     "e130447": 1,
+     "e130451": 5,
+     "e130466": 3,
+     "e130468": 2,
+     "e130470": 2,
+     "e130472": 1,
+     "e130474": 2,
+     "e130475": 1,
+     "e130477": 1,
+     "e130479": 5,
+     "e130481": 3,
+     "e130482": 2,
+     "e130483": 1,
+     "e130484": 3,
+     "e130485": 3,
+     "e130489": 5,
+     "e130490": 3,
+     "e137864": 1
+    }
+   },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QkBF4vHp0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4AN48HhAOy9MBPy_88AhfjBQy5s0oiBRy5r0oiBS0Nz1Tb"
+   "key": "5954b543feb9",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 11684,
+      "name": "Ironfoe",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 13368,
+      "name": "Bonescraper",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
+     }
+    ]
+   },
+   "log": "9mJajTnKLqbyvwxc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcJ1HwJG4RvjS4VCg7DAgpJAARBB4vHtzgKBCzgT8AosDBD4vHq1QkBF4vHp0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN48HhAOy9MBPy_88AhfjBQy5s0oiBRy5r0oiBS0Nz1Tb"
   },
   {
    "id": 13,
@@ -8158,8 +8239,17 @@
     }
    },
    "role": "dps",
-   "key": "3bd307767a07",
-   "alts": {},
+   "key": "23695d93b6bc",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcO1H64L3hS7Hw655wzwAtAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4AN1MRAO48HhBPy_88AhfjBQy5s0oiBRy5r0oiASy1L"
   },
@@ -8444,7 +8534,17 @@
     }
    },
    "role": "dps",
-   "alts": {},
+   "key": "f9af67c0c945",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcS4gAK4Qv5s5M8BMvgw_hDDAARBB4vJX1UcBC1Nj8AosBAD4vJYBF4vJUzI9AG46PpBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcAP46P7BQzJs8AooFBR0Ns8AhfbASzJS"
   },
@@ -9525,7 +9625,17 @@
     }
    },
    "role": "dps",
-   "alts": {},
+   "key": "81a76922618d",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMY8AqFSAG0ZyBH1Mm1UcBI0KW8A8MUBJzUF8AhvwBK0PH8AqFSAL1MjAM1OBAN46QWAOzJwBP46P70oOBQzJR8AhfcAS1No"
   },
