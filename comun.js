@@ -323,6 +323,8 @@ const Comun = (() => {
       q.setAttribute('aria-label', 'Cuántos comprar de ' + cons.items[id].name);
       q.oninput = () => { want[id] = Math.max(0, Math.floor(+q.value) || 0); render(); };
       row.append(q);
+      const box = row.closest('.calts');  // una opción plegada con cantidad: se despliega para que se vea qué se compra
+      if (want[id] > 0 && box?.hidden) { box.hidden = false; box.previousElementSibling?.querySelector('.cmore')?.setAttribute('aria-expanded', 'true'); }
     }
     if (!ids.length) return;
     name.oninput = render;
