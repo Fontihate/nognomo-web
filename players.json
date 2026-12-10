@@ -3808,6 +3808,145 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQABz0FACzgTAD47D5BF47Tj0ZRAG46PtAHz0GAIzJvAJz0JAK1MnAL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM"
   },
   {
+   "id": 176,
+   "character": "Emsis Main",
+   "spec": "Shaman Elemental",
+   "tag": "",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKlzfMAC1NjAD4vKbBF4vKo0ocAG4vKgAH4vKdAI4vKfAJ4vKZAK4vKeAL465DAMzqaANzJwAO45txAP0QuAQ490aAR47PIAS44DU",
+   "updated": "2026-12-10T08:19:50+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 227013,
+     "name": "Crown of The Five Thunders",
+     "enchant_id": "spell:15340",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 227003,
+     "name": "Pauldrons of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 227016,
+     "name": "Tunic of The Five Thunders",
+     "enchant_id": "spell:20028",
+     "enchant": "Enchant Chest - Major Intellect"
+    },
+    "Waist": {
+     "id": 227008,
+     "name": "Cord of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 227005,
+     "name": "Kilt of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 227007,
+     "name": "Slippers of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 227001,
+     "name": "Bindings of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 227006,
+     "name": "Gauntlets of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 275043,
+     "name": "Bloodmaster's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 270225,
+     "name": "Jewel of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 287034,
+     "name": "Grove Subjugator's Blade",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 276456,
+     "name": "Plague Defiled Buckler",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 263412,
+     "name": "Totem of Charged Flames",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796835719,
+    "source": "log",
+    "points": {
+     "e129423": 3,
+     "e129418": 1,
+     "e129419": 3,
+     "e129420": 1,
+     "e129421": 2,
+     "e129422": 1,
+     "e129426": 5,
+     "e129428": 1,
+     "e129430": 3,
+     "e129431": 3,
+     "e129432": 5,
+     "e129433": 5,
+     "e129424": 2,
+     "e129413": 5,
+     "e129389": 5,
+     "e129392": 1,
+     "e129394": 3,
+     "e129397": 2
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcQ8Bfy54K5rgJCFJ4ivwBAARBB4vKlzfMAC1NjAD4vKbBF4vKo0ocAG4vKgAH4vKdAI4vKfAJ4vKZAK4vKeAL465DAMzqaANzJwAO45txAP0QuAQ490aAR47PIAS44DU"
+  },
+  {
    "id": 43,
    "character": "Emsis Main",
    "spec": "Shaman Restoration",
