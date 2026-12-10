@@ -64,7 +64,7 @@
 <div class="bar" id="gbar"></div><div class="roster" id="roster"></div><div id="players"></div>
 <div class="legend" id="gLeg"><span><span class="dot d-ok"></span>BIS o equivalente</span><span><span class="dot d-mid"></span>Mejorable</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin datos</span></div></section>
 
-<section class="view" id="v-healers-bis"><h1>Listas BIS · Healers</h1><p class="lead">Mejor objeto por slot, con segunda y tercera opción y el encantamiento recomendado. El número es el valor del objeto con los pesos de la clase.</p><div class="bar" id="bbar"></div><div id="bisGP"></div><h2>Lista BIS con alternativas</h2><div class="scroll"><table class="t bis" id="bisT"></table></div><p id="bplan"></p><div id="bisTal"></div></section>
+<section class="view" id="v-healers-bis"><h1>Listas BIS · Healers</h1><p class="lead">Mejor objeto por slot con segunda y tercera opción, ordenados por puntos con los pesos de la clase en el escenario elegido (2 min, 5 min o Speed Run). Las candidatas: la lista de Wowhead de Nardur, lo que llevan los healers de 5 logs de Hyjal de otras guilds, nuestras listas y los sets de la guild. Si el bonus de un set da más puntos de los que se pierden, el BIS lleva sus piezas</p><div class="bar" id="bbar"></div><div id="bisGP"></div><h2>Lista BIS con alternativas</h2><div class="scroll"><table class="t bis" id="bisT"></table></div><p id="bplan"></p><div id="bisTal"></div></section>
 
 <section class="view" id="v-healers-items"><h1>Items · Healers</h1><p class="lead">Objetos de la guild y de las listas BIS de Wowhead. Valor = Σ stat × peso con los pesos de la pestaña Stats. Los efectos especiales no se valoran.</p>
 <div class="bar" id="ibar"></div><div class="bar"><select id="iSlot" aria-label="Slot"></select><input class="in" id="iQ" type="search" placeholder="Filtrar por nombre" aria-label="Filtrar por nombre"><label class="ck"><input type="checkbox" id="iUse" checked> Solo usables</label><label class="ck"><input type="checkbox" id="iMain"> Solo armadura principal</label><label class="ck"><input type="checkbox" id="iGuild"> Solo de la guild</label><button class="chip" id="iGroup">Agrupar por slot</button><span id="iCnt" class="muted"></span></div>
@@ -121,7 +121,7 @@ for(const c in WD)for(const s in WD[c])if(W[c][s].join()===OLDWD[c][s].join())W[
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(W))}catch(e){}};
 let D,IT={},who={};const st={gc:'',gsc:'m5',bc:'druid',bsc:'m5',ic:'druid',isc:'m5',sortK:null,sortD:-1};
 const usable=(c,it)=>{if(it.cm&&!(it.cm&CL[c][3]))return false;const a=AR[it.sub];return a?a.includes(CL[c][4]):true};
-const val=(it,c,s)=>it?it.v.reduce((a,x,k)=>a+x*W[c][s][k],0):0;
+const val=(it,c,s)=>valW(it,W[c][s]);
 const ilink=(id,n,extra='')=>{const it=IT[id];return `<a href="${WH}item=${id}" target="_blank" rel="noopener" data-item="${id}" class="q${it?it.q:1}">${esc(it?it.n:n)}</a>${extra}`};
 const scSel=(id,v)=>`<label class="ft" for="${id}">Fight Time</label><select id="${id}" aria-label="Fight Time">${Object.entries(SC).map(([k,t])=>`<option value="${k}"${k===v?' selected':''}>${t}</option>`).join('')}</select>`;
 
@@ -183,23 +183,27 @@ const M=Mana+12*min*(G[3]+reg5*rp),xm=X/M*L.u;  // curación por punto de maná
 const crit=X*critHeal*L.crit;
 W[s]=[1,(1+intP)*(15*xm+crit/k),(1+spiP)*(7.5*rp*min*xm+healPerSpi),12*min*xm,crit,2,.01*X*Math.min(1,M/(busy*SPEND[c]))].map(v=>Math.round(v*10)/10)}
 return {race,asum,T,Int,Spi,Sta,Heal,Mana,HP,Crit,MP5c,W,G}}
-const valW=(it,w)=>it?it.v.reduce((a,x,k)=>a+x*w[k],0):0;
+// Efectos de objetos pasados a stats con lo medido en 6 logs de Hyjal (2026-12-10). Cuentan al puntuar (valW), no en las stats del personaje.
+// 19288 Darkmoon Card: Blue Dragon: 3 % por hechizo de +150 de Spirit 15 s; con 20-30 hechizos por minuto está activa el 14-20 % del combate = 25 Spirit
+const ITEMFX={19288:[0,0,25,0,0,0]};
+const dot=(v,w)=>v.reduce((a,x,k)=>a+x*w[k],0),valW=(it,w)=>it?dot(it.v,w)+(it.fx?dot(it.fx,w):0):0;
 let TAL=null;const TIC=Comun.talIcon,talHTML=Comun.talHTML;
 // De las piezas que tiene (la del set y las de sus logs), equipa las de más puntos en 5 min. Las demás quedan en p.alts.
 // Sin contar el encantamiento, que se puede poner en cualquiera
-// Con una pieza elegida en cada hueco (gear[hueco]) y sus opciones (cands[hueco]), cambia a piezas de un set si su bonus
-// (con los pesos w) da más puntos de los que se pierden. Solo huecos de una pieza: los sets de healer no llevan anillos ni armas.
-// Devuelve los huecos cambiados
+// Con una pieza elegida en cada hueco (gear[hueco]) y sus opciones (cands[hueco]), cambia a piezas de un set si el equipo entero
+// (piezas y bonus de todos sus sets, con los pesos w) sale ganando: así un set nuevo no rompe otro que da más. Solo huecos de
+// una pieza: los sets de healer no llevan anillos ni armas. Devuelve los huecos cambiados
 function setSwap(gear,cands,w){
 const pts=g=>g?.item.t==='item'?valW(IT[g.item.id],w):-1,setOf=g=>g?.item.t==='item'&&Comun.setOf(g.item.id);
-const bonus=(s,t)=>s.b.reduce((a,[n,,v])=>a+(v&&n<=t?valW({v},w):0),0);
-const names=Object.keys(cands).filter(n=>!/ [12]$|Hand$/.test(n));let best=null;
-for(const s of new Set(names.flatMap(n=>cands[n].map(setOf)).filter(Boolean))){
-const have=names.filter(n=>setOf(gear[n])===s).length;
-const swaps=names.filter(n=>setOf(gear[n])!==s).map(n=>{const g=cands[n].find(x=>setOf(x)===s);return g&&{n,g,loss:pts(gear[n])-pts(g)}}).filter(Boolean).sort((a,b)=>a.loss-b.loss);
-let loss=0;swaps.forEach((x,i)=>{loss+=x.loss;const gain=bonus(s,have+i+1)-bonus(s,have)-loss;if(gain>0&&(!best||gain>best.gain))best={gain,swaps:swaps.slice(0,i+1)}})}
-for(const {n,g} of best?.swaps||[])gear[n]=g;
-return (best?.swaps||[]).map(x=>x.n)}
+const names=Object.keys(cands).filter(n=>!/ [12]$|Hand$/.test(n)),sets=new Set(names.flatMap(n=>cands[n].map(setOf)).filter(Boolean));
+const value=g=>{const have=new Map();let v=0;for(const n of names){v+=pts(g[n]);const s=setOf(g[n]);if(s)have.set(s,(have.get(s)||0)+1)}
+for(const [s,t] of have)for(const [k,,b] of s.b)if(b&&k<=t)v+=dot(b,w);return v};
+const changed=new Set();
+for(let round=0;round<sets.size;round++){const now=value(gear);let best=null;
+for(const s of sets){const swaps=names.filter(n=>setOf(gear[n])!==s).map(n=>{const g=cands[n].find(x=>setOf(x)===s);return g&&{n,g,loss:pts(gear[n])-pts(g)}}).filter(Boolean).sort((a,b)=>a.loss-b.loss);
+for(let i=1;i<=swaps.length;i++){const g={...gear};for(const x of swaps.slice(0,i))g[x.n]=x.g;const gain=value(g)-now;if(gain>1e-9&&(!best||gain>best.gain))best={gain,g,ns:swaps.slice(0,i).map(x=>x.n)}}}
+if(!best)break;Object.assign(gear,best.g);best.ns.forEach(n=>changed.add(n))}
+return [...changed]}
 function equip(p){const pts=g=>g&&g.item.t==='item'?valW(IT[g.item.id],p.W.m5):-1,kind=n=>n.replace(/ [12]$/,''),none={item:{st:'',txt:'—'},ench:{st:'',txt:''}};
 const pool=names=>names.flatMap(n=>[p.gear[n],...(p.alts[n]||[])]).filter(g=>g&&g.item.t==='item').sort((a,b)=>pts(b)-pts(a)),alts={},rest=(n,L)=>{if(L.length)alts[n]=L};
 for(const k of new Set(Object.keys(p.alts).map(kind))){if(/Hand$/.test(k))continue;
@@ -211,13 +215,22 @@ const w=big&&(!one||pts(big)>pts(one)+Math.max(0,pts(o[0])))?[big,none]:[one||no
 const before={...p.gear};for(const n of setSwap(p.gear,Object.fromEntries(Object.keys(p.gear).map(n=>[n,[p.gear[n],...(alts[n]||[])]])),p.W.m5))alts[n]=[before[n],...alts[n].filter(g=>g!==p.gear[n])];
 p.alts=alts;p.C=calcP(p);p.W=p.C.W}
 // El set BIS de una clase y su puntuación; el % de cada healer se mide contra ella
-// Entre las opciones de cada hueco, la primera, salvo que el bonus de un set compense cambiar (setSwap, pesos de 5 min de la clase)
-function bisSet(c){const p={name:'BIS '+CL[c][0],cls:c,gear:{}},cands={},g=(r,o)=>({item:Object.assign({},o,{st:'ok'}),ench:r.ench||{}});
-for(const r of D.bis[c]){p.gear[r.slot]=g(r,r.opts[0]||{});cands[r.slot]=r.opts.filter(o=>o?.t==='item').map(o=>g(r,o))}
-p.swapped=setSwap(p.gear,cands,W[c].m5);return p}
+// La lista BIS de una clase en un escenario: las candidatas de cada hueco (site.json) ordenadas por puntos, las 3 primeras.
+// Anillos y abalorios comparten candidatas: el 1 lleva la mejor y el 2 la siguiente. En la mano derecha, una de una mano
+// cuenta con la mejor mano izquierda
+function bisRows(c,s){const w=W[c][s],pts=o=>valW(IT[o.id],w),by=(L,f=pts)=>[...L].sort((a,b)=>f(b)-f(a));
+const oh=by(D.bis[c].find(r=>r.slot==='Off Hand')?.opts||[])[0],two=o=>IT[o.id]?.sl==='Two-Hand';
+return D.bis[c].map(r=>{let L=r.slot==='Main Hand'?by(r.opts,o=>pts(o)+(two(o)||!oh?0:pts(oh))):by(r.opts);
+const pair=r.slot.match(/^(?:Ring|Trinket) ([12])$/);if(pair)L=pair[1]==='1'?[L[0],...L.slice(2)]:L.slice(1);
+return {...r,opts:L.slice(0,3)}})}
+// El set BIS de una clase en un escenario: la primera de cada hueco, salvo que el bonus de un set compense cambiar (setSwap)
+function bisSet(c,s='m5'){const p={name:'BIS '+CL[c][0],cls:c,gear:{}},cands={},g=(r,o)=>({item:Object.assign({},o,{st:'ok'}),ench:r.ench||{}}),rows=bisRows(c,s);
+for(const r of rows){p.gear[r.slot]=g(r,r.opts[0]||{});cands[r.slot]=r.opts.filter(o=>o?.t==='item').map(o=>g(r,o))}
+if(IT[p.gear['Main Hand']?.item.id]?.sl==='Two-Hand')delete p.gear['Off Hand'];
+p.rows=rows;p.swapped=setSwap(p.gear,cands,W[c][s]);return p}
 const hgo=x=>'#healers-guild'+(x?'/'+x:'');
 // Lo único propio de Healers en el Roster: la puntuación de Nardur, sus stats y los talentos. Lo demás, en comun.js
-function renderGuild(){const s=st.gsc,top={};for(const c in CL)top[c]=score(bisSet(c),s);
+function renderGuild(){const s=st.gsc,top={};for(const c in CL)top[c]=score(bisSet(c,s),s);
 Comun.roster({sets:D.players,classes:Object.keys(CL),cls:st.gc,id:st.gp,
 box:{lead:$('gLead'),classes:$('gbar'),roster:$('roster'),panel:$('players'),legend:$('gLeg')},
 pick:(c,id)=>{history.pushState(null,'',hgo(id||c));route()},average:'de la puntuación BIS de media',
@@ -232,14 +245,13 @@ return `<div class="score">Puntuación del equipo (${SC[st.gsc]})<b>${f0(score(p
 function icoCell(o,c){if(!o||o.t!=='item')return '<span class="muted">—</span>';const it=IT[o.id];return `<span class="bi"><span class="ic sm" style="--qc:${QCOL[it?it.q:1]};${ICS(o.id,26)}"></span><span>${ilink(o.id,o.n)}${it?`<span class="sv">${f0(val(it,c,st.bsc))} pts</span>`:''}</span></span>`}
 function renderBis(){$('bbar').innerHTML=Object.entries(CL).map(([k,c])=>`<button class="chip${st.bc===k?' on':''}" data-bc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('')+scSel('bSc',st.bsc);
 $('bbar').querySelectorAll('[data-bc]').forEach(b=>b.onclick=()=>{st.bc=b.dataset.bc;renderBis()});$('bSc').onchange=e=>{st.bsc=e.target.value;renderBis()};
-const c=st.bc,C=CL[c];const p=bisSet(c);
+const c=st.bc,C=CL[c];const p=bisSet(c,st.bsc);
 const tot=Comun.setStats(p);let sc=valW({v:tot},W[c][st.bsc]);for(const g of Object.values(p.gear))if(g.item.t==='item'&&IT[g.item.id]){IT[g.item.id].v.forEach((x,k)=>tot[k]+=x);sc+=val(IT[g.item.id],c,st.bsc)+(valE(g.ench,W[c][st.bsc])||0)}
 const best=D.players.filter(x=>x.cls===c).map(x=>[`${x.name} · ${x.tag}`,score(x,st.bsc)]).sort((a,b)=>b[1]-a[1]);
-$('bisGP').replaceChildren(Comun.sheet(c,'BIS '+C[0],['Pre-raid · Wowhead'],s=>Comun.html(slotHTML(p,s,st.bsc))[0],...Comun.html(`<div class="score">Puntuación BIS (${SC[st.bsc]})<b>${f0(sc)}</b></div>
+$('bisGP').replaceChildren(Comun.sheet(c,'BIS '+C[0],['Pre-raid · '+SC[st.bsc]],s=>Comun.html(slotHTML(p,s,st.bsc))[0],...Comun.html(`<div class="score">Puntuación BIS (${SC[st.bsc]})<b>${f0(sc)}</b></div>
 <div class="stbox"><h4>Suma de stats del set BIS</h4><div><span>Healing</span><b>${tot[0]}</b></div><div><span>Int · Spirit</span><b>${tot[1]} · ${tot[2]}</b></div><div><span>MP5 · Crit</span><b>${tot[3]} · ${f1(tot[4])}%</b></div><div><span>Stamina</span><b>${tot[5]}</b></div></div>
-<div class="stbox"><h4>Jugadores frente al BIS</h4>${best.map(([n,s])=>`<div><span>${esc(n)}</span><b>${f0(s)} · ${Math.round(s/sc*100)}%</b></div>`).join('')}</div>
-<a href="${esc(D.bis[c+'_planner'])}" target="_blank" rel="noopener">Abrir en el gear planner de Wowhead →</a>`)));Comun.addSets($('bisGP').firstChild,p);Comun.addPrices($('bisGP'));$('bisTal').innerHTML=talHTML({name:'BIS '+C[0],cls:c,talents:Object.assign({note:'Build de raid de la guía de Wowhead.'},D.bis[c+'_tal']||{})},true);
-$('bisT').innerHTML='<thead><tr><th>Slot</th><th>Best in slot</th><th>2ª opción</th><th>3ª opción</th><th>Encantamiento</th></tr></thead><tbody>'+D.bis[c].map(r=>`<tr><th>${esc(r.slot)}</th>${[0,1,2].map(k=>`<td>${icoCell(r.opts[k],c)}${p.swapped.includes(r.slot)&&r.opts[k]?.id===p.gear[r.slot].item.id?'<div class="muted">En el BIS por el bonus de set</div>':''}</td>`).join('')}<td>${r.ench.t?`<a class="en" href="${WH}${r.ench.t}=${r.ench.id}" target="_blank" rel="noopener"${r.ench.t==='item'?` data-item="${r.ench.id}"`:''}>${esc(r.ench.n)}${enPts(r.ench,W[c][st.bsc])}</a>`:'<span class="muted">—</span>'}</td></tr>`).join('')+'</tbody>';
+<div class="stbox"><h4>Jugadores frente al BIS</h4>${best.map(([n,s])=>`<div><span>${esc(n)}</span><b>${f0(s)} · ${Math.round(s/sc*100)}%</b></div>`).join('')}</div>`)));Comun.addSets($('bisGP').firstChild,p);Comun.addPrices($('bisGP'));$('bisTal').innerHTML=talHTML({name:'BIS '+C[0],cls:c,talents:Object.assign({note:'Build de raid de la guía de Wowhead.'},D.bis[c+'_tal']||{})},true);
+$('bisT').innerHTML='<thead><tr><th>Slot</th><th>Best in slot</th><th>2ª opción</th><th>3ª opción</th><th>Encantamiento</th></tr></thead><tbody>'+p.rows.map(r=>`<tr><th>${esc(r.slot)}</th>${[0,1,2].map(k=>`<td>${icoCell(r.opts[k],c)}${p.swapped.includes(r.slot)&&r.opts[k]?.id===p.gear[r.slot].item.id?'<div class="muted">En el BIS por el bonus de set</div>':''}</td>`).join('')}<td>${r.ench.t?`<a class="en" href="${WH}${r.ench.t}=${r.ench.id}" target="_blank" rel="noopener"${r.ench.t==='item'?` data-item="${r.ench.id}"`:''}>${esc(r.ench.n)}${enPts(r.ench,W[c][st.bsc])}</a>`:'<span class="muted">—</span>'}</td></tr>`).join('')+'</tbody>';
 $('bplan').innerHTML=''}
 
 function renderItems(){const c=st.ic,s=st.isc;
@@ -334,7 +346,7 @@ $('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAl
 document.title='NO GNOMO · '+{healers:'Healers',calendario:'Calendario',inicio:'WoW Forever'}[sec];const now=h+(arg?'/':'');if(now!==seen)scrollTo(0,0);seen=now}
 addEventListener('hashchange',route);
 
-Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents(),Comun.loadSets(),Comun.loadPrices()]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
+Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents(),Comun.loadSets(),Comun.loadPrices()]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const [id,v] of Object.entries(ITEMFX))if(IT[id])IT[id].fx=v;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
 for(const p of d.players)for(const g of Object.values(p.gear))if(g.item.t==='item')(who[g.item.id]=who[g.item.id]||[]).some(x=>x.name===p.name)||(who[g.item.id]=who[g.item.id]||[]).push(p);
 $('iSlot').innerHTML='<option value="">Todos los slots</option>'+[...new Set(SO.map(x=>SN[x]))].map(x=>`<option>${x}</option>`).join('');
 ['iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};
