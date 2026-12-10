@@ -6467,21 +6467,21 @@
    "character": "Paris Healton",
    "spec": "Paladin Retribution",
    "tag": "Pre raid gear",
-   "url": "https://sixtyupgrades.com/forever/set/1kzte9LvQQb334Q7CScxZ2",
-   "updated": "2026-12-07T21:18:35+00:00",
+   "url": "https://sixtyupgrades.com/forever/set/3MAkPzY2m2MU2naVUSfT5j",
+   "updated": "2026-12-10T13:41:23+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
      "id": 226976,
      "name": "Soulforge Greathelm",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 22403,
      "name": "Nacreous Shell Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
      "id": 226969,
@@ -6492,8 +6492,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Chest": {
      "id": 226973,
@@ -6504,14 +6504,14 @@
     "Wrist": {
      "id": 226970,
      "name": "Soulforge Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
      "id": 226975,
      "name": "Soulforge Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Waist": {
      "id": 226971,
@@ -6522,14 +6522,14 @@
     "Legs": {
      "id": 252606,
      "name": "Pristine Scorpid Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
      "id": 226974,
      "name": "Soulforge Warboots",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
     },
     "Ring 1": {
      "id": 13098,
@@ -6558,8 +6558,8 @@
     "Main Hand": {
      "id": 13285,
      "name": "The Blackrock Slicer",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 23203,
@@ -6569,7 +6569,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB4vKAAC1NjAD4vJ5AF4vJ9AG4vJ7AH41aeAI4vJ-AJ4vJ6AK4vJ_ALy8KAM46P2AN1MRAOzJtAP46P7AQy_FAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Nj8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_0oNALy8KAM46P2AN1MRAOzJtBP46P78AhfjBQy_F0oiAS1aD"
   },
   {
    "id": 165,
