@@ -291,6 +291,53 @@ const Comun = (() => {
     }
   }
 
+  // Lista de la compra para el addon Auctionator: cuántos de cada consumible (en cada fila) y, al lado, el texto para
+  // importar (Shopping → Import). Lo que no se vende usa lo que lo da (el juju, su E'ko). Las cantidades, en este navegador
+  const shopTerm = (name, n) => `"${name.replace(/["^]/g, '')}"${';'.repeat(11)}#;;${n}`;
+  function addShop(root, cons, list) {
+    const key = 'nognomo_compra_' + list.id, ids = [];
+    let want = {};
+    try { want = JSON.parse(localStorage.getItem(key)) || {} } catch (e) {}
+    const buy = id => {  // [ítem que se compra, su precio] o null si no se vende
+      const x = cons.items[id], p = PRICES?.p[id]?.[0] ? id : x.via && PRICES?.p[x.via]?.[0] ? String(x.via) : null;
+      return p ? [p, PRICES.p[p][0]] : !PRICES && x.group !== 'De la clase' ? [String(x.via || id), 0] : null;
+    };
+    const name = el('input', 'cshn'), text = el('textarea', 'csht'), total = el('p', 'muted'), copy = el('button', 'cmore', 'Copiar');
+    name.value = 'NO GNOMO ' + list.id;
+    name.setAttribute('aria-label', 'Nombre de la lista en Auctionator');
+    text.readOnly = true; text.rows = 6;
+    text.setAttribute('aria-label', 'Texto para importar en Auctionator');
+    const render = () => {
+      const got = ids.filter(id => want[id] > 0), b = got.map(id => [buy(id), want[id]]);
+      text.value = got.length ? [name.value.replace(/[\^"]/g, ''), ...b.map(([[i], n]) => shopTerm(cons.items[i]?.name || '', n))].join('^') : '';
+      const sum = b.reduce((a, [[, p], n]) => a + p * n, 0);
+      total.textContent = got.length ? `${got.length} consumibles${sum ? ' · unos ' + gold(sum) + ' a precio de AH' : ''}` : 'Pon cuántos quieres de cada uno en su casilla.';
+      try { localStorage.setItem(key, JSON.stringify(want)) } catch (e) {}
+    };
+    for (const row of root.querySelectorAll('.cr')) {
+      const id = row.querySelector(':scope > a[href*="item="]')?.href.match(/item=(\d+)/)?.[1];
+      if (!id || !cons.items[id] || !buy(id)) continue;
+      ids.push(id);
+      const q = el('input', 'cq');
+      Object.assign(q, {type: 'number', min: 0, step: 1, inputMode: 'numeric', placeholder: '0', value: want[id] || ''});
+      q.setAttribute('aria-label', 'Cuántos comprar de ' + cons.items[id].name);
+      q.oninput = () => { want[id] = Math.max(0, Math.floor(+q.value) || 0); render(); };
+      row.append(q);
+    }
+    if (!ids.length) return;
+    name.oninput = render;
+    copy.type = 'button';
+    copy.onclick = () => { text.select(); navigator.clipboard?.writeText(text.value).then(() => { copy.textContent = 'Copiado'; setTimeout(() => copy.textContent = 'Copiar', 1500) }, () => {}) };
+    const clear = el('button', 'cmore', 'Vaciar');
+    clear.type = 'button';
+    clear.onclick = () => { want = {}; root.querySelectorAll('.cr .cq').forEach(q => q.value = ''); render(); };
+    const aside = el('aside', 'cshop', el('h3', '', 'Lista para Auctionator'), el('label', 'muted', 'Nombre de la lista', name), text,
+      el('div', 'cshb', copy, clear), total, el('p', 'muted', 'En el juego: Auctionator → Shopping → Import, pega el texto y busca la lista. Los jujus se compran como su E\'ko (la misión da uno por cada uno).'));
+    const main = el('div', 'cmain', ...root.childNodes);
+    root.replaceChildren(el('div', 'cwrap', main, aside));
+    render();
+  }
+
   // ---- talentos. Textos y números: talents.json (importar_talentos.py en el bot)
   let TAL = null;
   const CELL = 52, esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
@@ -361,5 +408,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {whIcon, consView, addNotes, loadPrices, addPrices, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {whIcon, consView, addNotes, loadPrices, addPrices, addShop, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();

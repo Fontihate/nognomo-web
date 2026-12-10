@@ -168,7 +168,7 @@ if(cons){const l=cl.find(x=>x.id===st.list)||cl.find(x=>x.class===st.cls)||cl[0]
 $('tGuild').classList.remove('on');$('legend').hidden=true;$('classes').replaceChildren();$('title').textContent='Consumibles · '+NAME[role];
 $('lead').textContent='Lo que cada uno tiene que llevar preparado a raid. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.';
 $('roster').replaceChildren(...cl.map(x=>chip(x.id,'',x===l,x.class,()=>{st.cls=x.class;st.list=x.id})));
-if(l){$('panel').replaceChildren(...Comun.consView(D.cons,l,id=>el('span','ic sm',icon(id))));Comun.addNotes($('panel'));Comun.addPrices($('panel'))}else $('panel').replaceChildren(el('p','muted','Aún no hay lista de consumibles aquí.'));
+if(l){$('panel').replaceChildren(...Comun.consView(D.cons,l,id=>el('span','ic sm',icon(id))));Comun.addNotes($('panel'));Comun.addPrices($('panel'));Comun.addShop($('panel'),D.cons,l)}else $('panel').replaceChildren(el('p','muted','Aún no hay lista de consumibles aquí.'));
 window.$WowheadPower?.refreshLinks?.();return}
 if(items){const L=[...D.sets,...D.prebis].filter(x=>x.role===role&&CL[x.class]),cs=CAN[role].filter(c=>L.some(x=>x.class===c)),c=cs.includes(st.cls)?st.cls:cs[0];
 const specs=[...new Set(L.filter(x=>x.class===c).map(x=>x.spec))].sort(),spec=specs.includes(st.spec)?st.spec:specs[0],of=a=>a.filter(x=>x.role===role&&x.class===c&&x.spec===spec);
