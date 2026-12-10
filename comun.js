@@ -284,12 +284,31 @@ const Comun = (() => {
     name.setAttribute('aria-label', 'Nombre de la lista en Auctionator');
     text.readOnly = true; text.rows = 6;
     text.setAttribute('aria-label', 'Texto para importar en Auctionator');
+    // Comprar los consumibles o los materiales para craftearlos (la receta más barata, de precios.json); lo que no se craftea, tal cual
+    const MK = 'nognomo_compra_modo', mode = el('select', 'cshn', el('option', '', 'Consumibles'), el('option', '', 'Materiales para craftearlos'));
+    mode.options[0].value = 'cons'; mode.options[1].value = 'mats';
+    try { mode.value = localStorage.getItem(MK) === 'mats' ? 'mats' : 'cons' } catch (e) {}
+    mode.setAttribute('aria-label', 'Qué comprar');
     const render = () => {
-      const got = ids.filter(id => want[id] > 0), b = got.map(id => [buy(id), want[id]]);
-      text.value = got.length ? [name.value.replace(/[\^"]/g, ''), ...b.map(([[i], n]) => shopTerm(cons.items[i]?.name || '', n))].join('^') : '';
-      const sum = b.reduce((a, [[, p], n]) => a + p * n, 0);
-      total.textContent = got.length ? `${got.length} consumibles${sum ? ' · unos ' + gold(sum) + ' a precio de AH' : ''}` : 'Pon cuántos quieres de cada uno en su casilla.';
-      try { localStorage.setItem(key, JSON.stringify(want)) } catch (e) {}
+      const got = ids.filter(id => want[id] > 0), lines = new Map(), mats = mode.value === 'mats';
+      const add = (nm, n, p) => { const x = lines.get(nm) || [0, p]; x[0] += n; lines.set(nm, x); };
+      let raw = 0;
+      const swap = [];
+      for (const id of got) {
+        const [i, p] = buy(id), alt = mats && !PRICES?.r?.[i] && cons.items[i]?.craft, r = mats && PRICES?.r?.[alt || i];  // sin receta: la de su equivalente (craft)
+        if (r && alt) swap.push(`${cons.items[i].name} → ${cons.items[alt]?.name}`);
+        if (!r) { add(cons.items[i]?.name || '', want[id], p); if (mats) raw++; continue; }
+        const crafts = Math.ceil(want[id] / r[0]);
+        for (const [g, n] of r[1]) add(PRICES.n[g][0], crafts * n, PRICES.n[g][1]);
+      }
+      const listName = name.value.replace(/[\^"]/g, '') + (mats ? ' · mats' : '');
+      text.value = got.length ? [listName, ...[...lines].map(([nm, [n]]) => shopTerm(nm, n))].join('^') : '';
+      const sum = [...lines.values()].reduce((a, [n, p]) => a + (p || 0) * n, 0);
+      total.textContent = !got.length ? 'Pon cuántos quieres de cada uno en su casilla.' :
+        `${lines.size} ${mats ? 'materiales' : 'consumibles'}${sum ? ' · unos ' + gold(sum) + ' a precio de AH' : ''}` +
+        (raw ? ` · ${raw} sin receta, se compra${raw > 1 ? 'n' : ''} hecho${raw > 1 ? 's' : ''}` : '') +
+        (swap.length ? ` · Con la receta de su equivalente: ${swap.join(', ')}` : '');
+      try { localStorage.setItem(key, JSON.stringify(want)); localStorage.setItem(MK, mode.value) } catch (e) {}
     };
     for (const row of root.querySelectorAll('.cr')) {
       const id = row.querySelector(':scope > a[href*="item="]')?.href.match(/item=(\d+)/)?.[1];
@@ -304,13 +323,13 @@ const Comun = (() => {
       if (want[id] > 0 && box?.hidden) { box.hidden = false; box.previousElementSibling?.querySelector('.cmore')?.setAttribute('aria-expanded', 'true'); }
     }
     if (!ids.length) return;
-    name.oninput = render;
+    name.oninput = mode.onchange = render;
     copy.type = 'button';
     copy.onclick = () => { text.select(); navigator.clipboard?.writeText(text.value).then(() => { copy.textContent = 'Copiado'; setTimeout(() => copy.textContent = 'Copiar', 1500) }, () => {}) };
     const clear = el('button', 'cmore', 'Vaciar');
     clear.type = 'button';
     clear.onclick = () => { want = {}; root.querySelectorAll('.cr .cq').forEach(q => q.value = ''); render(); };
-    const aside = el('aside', 'cshop', el('h3', '', 'Lista para Auctionator'), el('label', 'muted', 'Nombre de la lista', name), text,
+    const aside = el('aside', 'cshop', el('h3', '', 'Lista para Auctionator'), el('label', 'muted', 'Nombre de la lista', name), el('label', 'muted', 'Comprar', mode), text,
       el('div', 'cshb', copy, clear), total, el('p', 'muted', 'En el juego: Auctionator → Shopping → Import, pega el texto y busca la lista. Los jujus se compran como su E\'ko (la misión da uno por cada uno).'));
     const main = el('div', 'cmain', ...root.childNodes);
     root.replaceChildren(el('div', 'cwrap', main, aside));

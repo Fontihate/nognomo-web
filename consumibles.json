@@ -52,7 +52,7 @@
 "13510":{"name": "Flask of the Titans", "group": "Flask", "effect": "+1200 vida"},
 "13452":{"name": "Elixir of the Mongoose", "group": "Elixires", "effect": "+25 Agi · +2% crit", "opt": "crit"},
 "12451":{"name": "Juju Power", "group": "Elixires", "effect": "+30 Str", "via": 12431},
-"12820":{"name": "Winterfall Firewater", "group": "Elixires", "effect": "+35 AP solo cuerpo a cuerpo", "under": "12460"},
+"12820":{"name": "Winterfall Firewater", "group": "Elixires", "effect": "+35 AP solo cuerpo a cuerpo", "under": "12460", "craft": 246948},
 "246948":{"name": "Distilled Firewater", "group": "Elixires", "effect": "+35 AP solo cuerpo a cuerpo", "under": "12460"},
 "21546":{"name": "Elixir of Holy Power", "group": "Elixires", "effect": "+40 daño de Holy"},
 "250329":{"name": "Elixir of the Phalanx", "group": "Elixires", "effect": "+400 vida · +500 armadura"},
