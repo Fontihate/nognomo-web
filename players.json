@@ -10636,12 +10636,12 @@
    }
   },
   {
-   "id": 49,
+   "id": 120,
    "class": "druid",
    "spec": "Druid Balance",
    "role": "dps",
    "name": "Pre-BiS",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vG11UcBC0fC8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28AqFShhJyPw19d8AhvwBK4vG58AgCaAL46P2AM1MjAN46QWAOzJwBP46P713cBQzJR8AhfcAS46QO",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vG11UcBC0fC8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28AqFShhJyPw19d8AhvwBK4vG58AgCaAL46P2AM1MjAN46QWAOzJwAP46P7BQzJR8AhfcAS46QO",
    "slots": {
     "Head": {
      "id": 226773,
@@ -10724,8 +10724,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
+     "enchant_id": null,
+     "enchant": null
     },
     "Main Hand": {
      "id": 13937,
@@ -10742,12 +10742,12 @@
    }
   },
   {
-   "id": 50,
+   "id": 121,
    "class": "druid",
    "spec": "Druid Feral DPS",
    "role": "dps",
    "name": "Cat",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHIzgKBC0gD8AosDBD4vHG1QnBF41Yk0oZAG46PsBHza5zgKBI4vHK0oXBJ4vHE8Ag6TBK0ZJ0oMAL0ddAM46P4ANzJtAO48HhBPy_88AhfjBQ0db0oeAS4tme",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHIzgKBC0gD8AosDBD4vHG1QnBF41Yk0oZAG46PsBHza5zgKBI4vHK0oXBJ4vHE8Aok3BK0ZJ0oMAL0ddAM46P4ANzJtAO48HhBPy_88AhfjBQ0db0oeAS4tme",
    "slots": {
     "Head": {
      "id": 226792,
@@ -10794,8 +10794,8 @@
     "Wrist": {
      "id": 226788,
      "name": "Feralheart Bands",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 19049,
@@ -10848,7 +10848,7 @@
    }
   },
   {
-   "id": 51,
+   "id": 122,
    "class": "druid",
    "spec": "Druid Feral DPS",
    "role": "dps",
@@ -10954,12 +10954,12 @@
    }
   },
   {
-   "id": 87,
+   "id": 123,
    "class": "druid",
    "spec": "Druid Feral Tank",
    "role": "tank",
    "name": "Bear",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AorbBD4vHO1QnBF4vHU0ZRAG490gBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GP0ZRALznPAM43RYANySSAOzS9BP46P_0oPBQ0RD8AonYAS1Z-",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AosEBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHTzIiBJ4vHM8Aol5BK4vHS0ZRAL43RYAMznPANySSAO46QVBP0PN0oPBQ0RD8AonYAS1Z-",
    "slots": {
     "Head": {
      "id": 226801,
@@ -10970,8 +10970,8 @@
     "Neck": {
      "id": 275736,
      "name": "Horn of Ve'han",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
     },
     "Shoulders": {
      "id": 226798,
@@ -10986,8 +10986,8 @@
      "enchant": "Rugged Armor Kit"
     },
     "Waist": {
-     "id": 287040,
-     "name": "Dinosaur Hide Belt",
+     "id": 226797,
+     "name": "Feralheart Waistguard",
      "enchant_id": null,
      "enchant": null
     },
@@ -11006,24 +11006,24 @@
     "Wrist": {
      "id": 226796,
      "name": "Feralheart Wristguards",
-     "enchant_id": "spell:20011",
-     "enchant": "Enchant Bracer - Superior Stamina"
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
-     "id": 13258,
-     "name": "Slaghide Gauntlets of the Bear",
+     "id": 226802,
+     "name": "Feralheart Grips",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 15855,
-     "name": "Ring of Protection",
+     "id": 260216,
+     "name": "Ouroboros Ring",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 260216,
-     "name": "Ouroboros Ring",
+     "id": 15855,
+     "name": "Ring of Protection",
      "enchant_id": null,
      "enchant": null
     },
@@ -11034,14 +11034,14 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 14557,
-     "name": "The Lion Horn of Stormwind",
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 272415,
-     "name": "Stalwart Cloak",
+     "id": 18413,
+     "name": "Cloak of Warding",
      "enchant_id": "spell:20015",
      "enchant": "Enchant Cloak - Superior Defense"
     },
@@ -11272,7 +11272,7 @@
    }
   },
   {
-   "id": 88,
+   "id": 124,
    "class": "druid",
    "spec": "Druid Feral Tank",
    "role": "tank",
@@ -11484,12 +11484,12 @@
    }
   },
   {
-   "id": 52,
+   "id": 125,
    "class": "hunter",
    "spec": "Hunter Beast Mastery",
    "role": "dps",
    "name": "Turret",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Ag6TBKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Aok3BKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
    "slots": {
     "Head": {
      "id": 252605,
@@ -11536,8 +11536,8 @@
     "Wrist": {
      "id": 226885,
      "name": "Beastmaster's Bindings",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -11590,12 +11590,12 @@
    }
   },
   {
-   "id": 53,
+   "id": 126,
    "class": "hunter",
    "spec": "Hunter Beast Mastery",
    "role": "dps",
    "name": "Turret Cheap",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Ag6TBKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Aok3BKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
    "slots": {
     "Head": {
      "id": 18421,
@@ -11642,8 +11642,8 @@
     "Wrist": {
      "id": 270125,
      "name": "Satyrhide Armbands",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -11802,12 +11802,12 @@
    }
   },
   {
-   "id": 54,
+   "id": 127,
    "class": "hunter",
    "spec": "Hunter Marksmanship",
    "role": "dps",
    "name": "Turret",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Ag6TBKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Aok3BKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
    "slots": {
     "Head": {
      "id": 252605,
@@ -11854,8 +11854,8 @@
     "Wrist": {
      "id": 226885,
      "name": "Beastmaster's Bindings",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -11908,12 +11908,12 @@
    }
   },
   {
-   "id": 55,
+   "id": 128,
    "class": "hunter",
    "spec": "Hunter Marksmanship",
    "role": "dps",
    "name": "Turret Cheap",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Ag6TBKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Aok3BKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
    "slots": {
     "Head": {
      "id": 18421,
@@ -11960,8 +11960,8 @@
     "Wrist": {
      "id": 270125,
      "name": "Satyrhide Armbands",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -12014,12 +12014,12 @@
    }
   },
   {
-   "id": 60,
+   "id": 133,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41ad1UYBCzgT8AosDAD0TeBF41Yj0oZAG46PtBHza21UYBI4vIhzIiBJ0On8Ag6TBKza3zJcAL46P4AM0ddAN1MRAO43RNBPy_88AhfjBQwKg0oiBR0O41jYBS0NzyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41ad1UYBCzgT8AosDAD0TeBF41Yj0oZAG46PtBHza21UYBI4vIhzIiBJ0On8Aok3BKza3zJcAL46P4AM0ddAN1MRAO43RNBPy_88AhfjBQwKg0oiBR0O41jYBS0NzyyM",
    "slots": {
     "Head": {
      "id": 252605,
@@ -12066,8 +12066,8 @@
     "Wrist": {
      "id": 18375,
      "name": "Bracers of the Eclipse",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -12126,12 +12126,12 @@
    }
   },
   {
-   "id": 61,
+   "id": 134,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee Cheap",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB0PV1UYBCzgT8AosDADy5fBF0RC0oZAG46PtBHza21UYBIzJvzIiBJ0On8Ag6TBKza3zJcAL46P4AMy8KAN1MRAO43RNBPy_88AhfjBQxW-0oiBR0O41jYBSy1NyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB0PV1UYBCzgT8AosDADy5fBF0RC0oZAG46PtBHza21UYBIzJvzIiBJ0On8Aok3BKza3zJcAL46P4AMy8KAN1MRAO43RNBPy_88AhfjBQxW-0oiBR0O41jYBSy1NyyM",
    "slots": {
     "Head": {
      "id": 18421,
@@ -12178,8 +12178,8 @@
     "Wrist": {
      "id": 18375,
      "name": "Bracers of the Eclipse",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -12350,12 +12350,12 @@
    }
   },
   {
-   "id": 56,
+   "id": 129,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Turret",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Ag6TBKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Aok3BKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
    "slots": {
     "Head": {
      "id": 252605,
@@ -12402,8 +12402,8 @@
     "Wrist": {
      "id": 226885,
      "name": "Beastmaster's Bindings",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -12456,12 +12456,12 @@
    }
   },
   {
-   "id": 57,
+   "id": 130,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Turret Cheap",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Ag6TBKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Aok3BKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
    "slots": {
     "Head": {
      "id": 18421,
@@ -12508,8 +12508,8 @@
     "Wrist": {
      "id": 270125,
      "name": "Satyrhide Armbands",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -12562,12 +12562,12 @@
    }
   },
   {
-   "id": 58,
+   "id": 131,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Weave",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBCzgT8AosDAD46TgBF41Yj0oZAG46PtBHza2zgKBI46RQzIiBJ0On8Ag6TBKza30oMAL46P4AM0ddAN1MRAOzJtBPy_88AhfjBQy3Q2idBS48G0yyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBCzgT8AosDAD46TgBF41Yj0oZAG46PtBHza2zgKBI46RQzIiBJ0On8Aok3BKza30oMAL46P4AM0ddAN1MRAOzJtBPy_88AhfjBQy3Q2idBS48G0yyM",
    "slots": {
     "Head": {
      "id": 252605,
@@ -12614,8 +12614,8 @@
     "Wrist": {
      "id": 18375,
      "name": "Bracers of the Eclipse",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -12668,12 +12668,12 @@
    }
   },
   {
-   "id": 59,
+   "id": 132,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Weave Cheap",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCzgT8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ0On8Ag6TBKza30oMAL46P4AM0QkANzJtAO1MRBPy_88AhfjBQy_F2idBS0aDyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCzgT8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ0On8Aok3BKza30oMAL46P4AM0QkANzJtAO1MRBPy_88AhfjBQy_F2idBS0aDyyM",
    "slots": {
     "Head": {
      "id": 18421,
@@ -12720,8 +12720,8 @@
     "Wrist": {
      "id": 18375,
      "name": "Bracers of the Eclipse",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -12886,12 +12886,12 @@
    }
   },
   {
-   "id": 62,
+   "id": 135,
    "class": "mage",
    "spec": "Mage Arcane",
    "role": "dps",
    "name": "Pre-BiS",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzfAN1LcAOzJwAP46P7BQ1NP8AooFBR0dT8AhfZASzJS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzfAN1LcAOzJwAP46P7BQ1NP8AooFBR0dT8AhfbASzJS",
    "slots": {
     "Head": {
      "id": 226935,
@@ -12986,8 +12986,8 @@
     "Off Hand": {
      "id": 19315,
      "name": "Therazane's Touch",
-     "enchant_id": "spell:1219577",
-     "enchant": "Enchant Off-Hand - Superior Intellect"
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 13938,
@@ -13328,12 +13328,12 @@
    }
   },
   {
-   "id": 64,
+   "id": 136,
    "class": "mage",
    "spec": "Mage Frost",
    "role": "dps",
    "name": "Pre-BiS",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS13SAL46P2AM1MjAN46QWAOzJwAP46P7BQuQ8AhfcAS0aE",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJSzJcAL46P2AM1MjAN46QWAOzJwAP46P7BQuQ8AhfcAS0aE",
    "slots": {
     "Head": {
      "id": 226935,
@@ -13386,8 +13386,8 @@
     "Hands": {
      "id": 226930,
      "name": "Sorcerer's Gauntlets",
-     "enchant_id": "spell:25074",
-     "enchant": "Enchant Gloves - Frost Power"
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 272406,
@@ -14312,7 +14312,7 @@
    }
   },
   {
-   "id": 67,
+   "id": 137,
    "class": "priest",
    "spec": "Priest Shadow",
    "role": "dps",
@@ -14636,12 +14636,12 @@
    }
   },
   {
-   "id": 68,
+   "id": 138,
    "class": "rogue",
    "spec": "Rogue Assassination",
    "role": "dps",
    "name": "Mutilate",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDADzayBFzaw0oZAG46PrBH4vHrzgKBI4vHv8A8MUBJ4vHu8Ag6TBK07-0oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDADzayBFzaw0oZAG46PrBH4vHrzgKBI4vHv8A8MUBJ4vHu8Aok3BK07-0oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz",
    "slots": {
     "Head": {
      "id": 226829,
@@ -14688,8 +14688,8 @@
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 21278,
@@ -14748,12 +14748,12 @@
    }
   },
   {
-   "id": 70,
+   "id": 140,
    "class": "rogue",
    "spec": "Rogue Combat",
    "role": "dps",
    "name": "Backstab",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz",
    "slots": {
     "Head": {
      "id": 226829,
@@ -14800,8 +14800,8 @@
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -14860,12 +14860,12 @@
    }
   },
   {
-   "id": 69,
+   "id": 139,
    "class": "rogue",
    "spec": "Rogue Combat",
    "role": "dps",
    "name": "Slow Main Hand",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
    "slots": {
     "Head": {
      "id": 226829,
@@ -14912,8 +14912,8 @@
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -14972,12 +14972,12 @@
    }
   },
   {
-   "id": 71,
+   "id": 141,
    "class": "rogue",
    "spec": "Rogue Subtlety",
    "role": "dps",
    "name": "Hemo",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
    "slots": {
     "Head": {
      "id": 226829,
@@ -15024,8 +15024,8 @@
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": "spell:1217203",
-     "enchant": "Enchant Bracer - Agility"
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -15196,12 +15196,12 @@
    }
   },
   {
-   "id": 73,
+   "id": 143,
    "class": "shaman",
    "spec": "Shaman Elemental",
    "role": "dps",
    "name": "Budget",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBADza7BFza68AqFSAGyluBH41Ym1UcBI1LA8AqFShhJyP519d8AhvwBK0qF8AollAL46P2AM1MjAN46QWAO0QHBP46P713cBQzJR8AhfcAS1Z_A",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBADza7BFza68AqFSAGyluBH41Ym1UcBI1LA8AqFShhJyP519d8AhvwBK0qF8AollAL46P2AM1MjAN46QWAO0QHAP46P7BQzJR8AhfcAS1Z_A",
    "slots": {
     "Head": {
      "id": 22267,
@@ -15284,8 +15284,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
+     "enchant_id": null,
+     "enchant": null
     },
     "Main Hand": {
      "id": 13937,
@@ -15414,12 +15414,12 @@
    }
   },
   {
-   "id": 72,
+   "id": 142,
    "class": "shaman",
    "spec": "Shaman Elemental",
    "role": "dps",
    "name": "Pre-BiS",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AollAL46P2AM1MjAN46QWAO0QHBP46P713cBQzJR8AhfcAS1Z_A",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AollAL46P2AM1MjAN46QWAO0QHAP46P7BQzJR8AhfcAS1Z_A",
    "slots": {
     "Head": {
      "id": 227002,
@@ -15502,8 +15502,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
+     "enchant_id": null,
+     "enchant": null
     },
     "Main Hand": {
      "id": 13937,
@@ -15832,12 +15832,12 @@
    }
   },
   {
-   "id": 75,
+   "id": 144,
    "class": "warlock",
    "spec": "Warlock Affliction",
    "role": "dps",
    "name": "SM/Ruin",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBH1Mm1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjAN46QWAOzJwBP46P713cBQ1NP8AooFAR0dTASzA0",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBH1Mm1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjAN46QWAOzJwAP46P7BQ1NP8AooFAR0dTASzA0",
    "slots": {
     "Head": {
      "id": 22267,
@@ -15920,8 +15920,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
+     "enchant_id": null,
+     "enchant": null
     },
     "Main Hand": {
      "id": 22383,
@@ -15944,12 +15944,12 @@
    }
   },
   {
-   "id": 76,
+   "id": 145,
    "class": "warlock",
    "spec": "Warlock Affliction",
    "role": "dps",
    "name": "Wrack",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC0Tj8AosBAD0TZBFzMp8AqFSAG0PFBH1Mm1UcBIyoO8AqFSBJ0Qh8AhvwBK0PH8AqFSAL1OBAMyzhAN0QDAO46QWBP46P713cBQzJR8AhfcASzA0",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC0Tj8AosBAD0TZBFzMp8AqFSAG0PFBH1Mm1UcBIyoO8AqFSBJ0Qh8AhvwBK0PH8AqFSAL1OBAMyzhAN0QDAO46QWAP46P7BQzJR8AhfcASzA0",
    "slots": {
     "Head": {
      "id": 22267,
@@ -16032,8 +16032,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
+     "enchant_id": null,
+     "enchant": null
     },
     "Main Hand": {
      "id": 13937,
@@ -16150,12 +16150,12 @@
    }
   },
   {
-   "id": 77,
+   "id": 146,
    "class": "warlock",
    "spec": "Warlock Demonology",
    "role": "dps",
    "name": "Fire Brand",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBHy9S1UcBIyoO8AqFSBJ0Qh8AhvwBK4vI_8AqFSAL46P2AM1MjAN0QDAOzJwBP46P713cBQzJR8AhfcASzJS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBHy9S1UcBIyoO8AqFSBJ0Qh8AhvwBK4vI_8AqFSAL46P2AM1MjAN0QDAOzJwAP46P7BQzJR8AhfcASzJS",
    "slots": {
     "Head": {
      "id": 22267,
@@ -16238,8 +16238,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
+     "enchant_id": null,
+     "enchant": null
     },
     "Main Hand": {
      "id": 13937,
@@ -16256,12 +16256,12 @@
    }
   },
   {
-   "id": 78,
+   "id": 147,
    "class": "warlock",
    "spec": "Warlock Demonology",
    "role": "dps",
    "name": "Shadow Brand",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBH4vI-1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjAN46QWAOzJwBP46P713cBQ1NP8AooFAR0dTASzJS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBH4vI-1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjAN46QWAOzJwAP46P7BQ1NP8AooFAR0dTASzJS",
    "slots": {
     "Head": {
      "id": 22267,
@@ -16344,8 +16344,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
+     "enchant_id": null,
+     "enchant": null
     },
     "Main Hand": {
      "id": 22383,
@@ -16368,12 +16368,12 @@
    }
   },
   {
-   "id": 79,
+   "id": 148,
    "class": "warlock",
    "spec": "Warlock Destruction",
    "role": "dps",
    "name": "Destro",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBHy9S1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjANzJwAO46QWBP46P713cBQzJR8AhfcASzJS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG0PFBHy9S1UcBIyoO8AqFSBJ0Qh8AhvwBKzMi8AqFSAL46P2AM1MjANzJwAO46QWAP46P7BQzJR8AhfcASzJS",
    "slots": {
     "Head": {
      "id": 22267,
@@ -16456,8 +16456,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:25084",
-     "enchant": "Enchant Cloak - Subtlety"
+     "enchant_id": null,
+     "enchant": null
     },
     "Main Hand": {
      "id": 13937,
