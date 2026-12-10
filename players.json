@@ -473,6 +473,140 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAN4k_i3viQ8BSvj7Ew5gJAARBB4vKa1UcBC1Nj8AosBBD4vKb1QhBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL46P2AM1MjAN0QHAO46QWBP46P7zHCBQzJs8AooFBR1Mg0oQAS1Z_A"
   },
   {
+   "id": 178,
+   "character": "Apoc Steel",
+   "spec": "Paladin Retribution",
+   "tag": "Pre-raid avanzando.",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB1NrACz50AD4vJ5AFz02AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL0Q6AM0ERANzJtAO48HqAP0ThBQy0Q0oiAS1aD",
+   "updated": "2026-12-10T15:20:28+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 22411,
+     "name": "Helm of the Executioner",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 17044,
+     "name": "Will of the Martyr",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226969,
+     "name": "Soulforge Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 16726,
+     "name": "Lightforge Breastplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 226971,
+     "name": "Soulforge Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226972,
+     "name": "Soulforge Legplates",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226974,
+     "name": "Soulforge Warboots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226970,
+     "name": "Soulforge Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226975,
+     "name": "Soulforge Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 18522,
+     "name": "Band of the Ogre King",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280074,
+     "name": "Scalding Flamehoof",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18689,
+     "name": "Phantasmal Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 12592,
+     "name": "Blackblade of Shahram",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796916028,
+    "source": "addon",
+    "points": {
+     "s1311015": 1,
+     "s20127": 5,
+     "s20177": 5,
+     "s20925": 1,
+     "s20143": 3,
+     "s1224697": 2,
+     "s20468": 3,
+     "s20096": 5,
+     "s20189": 3,
+     "s20150": 2,
+     "s1328544": 1,
+     "s1310994": 1,
+     "s1311034": 3,
+     "s26022": 2,
+     "s1311087": 1,
+     "s1311074": 3,
+     "s20117": 3,
+     "s25956": 2,
+     "s20060": 5
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L8A6KghhAAQAB1NrACz50AD4vJ5AFz02AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL0Q6AM0ERANzJtAO48HqAP0ThBQy0Q0oiAS1aD"
+  },
+  {
    "id": 141,
    "character": "Ardi Beltza",
    "spec": "Warlock Affliction",
