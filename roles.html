@@ -123,10 +123,6 @@ const ck=el('input','');ck.type='checkbox';ck.checked=flt.guild;ck.onchange=()=>
 const group=el('button','chip','Agrupar por slot');group.onclick=()=>{flt.k='';fill()};
 const cnt=el('span','muted'),box=el('div','');box.id='rows';
 $('panel').replaceChildren(...(lists.length+total<2?[el('p','muted','Aquí solo hay una lista o un jugador, así que todo sale al 100%. Será útil cuando se suban más sets de esta spec.')]:[]),el('div','bar',sel,q,el('label','ck',ck,'Solo de la guild'),group,cnt),box);fill()}
-// Consumibles de una lista, por tipo y en el orden de consumibles.json
-function consView(l){const{groups,items}=D.cons;
-const row=id=>{const x=items[id];return el('div','cr',el('span','ic sm',icon(id)),link(BASE+'item='+id,x.name,'cn'),el('span','ce2',x.effect),...(l.notes[id]?[el('span','cx',l.notes[id])]:[]))};
-$('panel').replaceChildren(...groups.map(([g,note])=>[g,note,l.items.filter(id=>items[id].group===g)]).filter(x=>x[2].length).map(([g,note,ids])=>el('div','cg',el('h3','',g),...(note?[el('p','muted',note)]:[]),...ids.map(row))))}
 const named=l=>PURE.includes(l.class)?short(l)+' · '+l.name:l.name;
 // Las specs con varias builds en wowsims: se dice con cuál se ha simulado
 const BUILD={'rogue-combat':'Sinister Strike','rogue-combat-backstab':'Backstab','sm_ruin':'SM/Ruin','aff_wrack':'Wrack','warrior-fury':'dos armas','warrior-fury-2h':'arma a dos manos','sv':'Turret','sv_weave':'Weave','sv_melee':'Melee','mage-frost-incin':'Frost Incin','mage-frost-med':'Frost Med','demo_fire_brand':'Fire Brand','demo_shadow_brand':'Shadow Brand'};
@@ -172,7 +168,7 @@ if(cons){const l=cl.find(x=>x.id===st.list)||cl.find(x=>x.class===st.cls)||cl[0]
 $('tGuild').classList.remove('on');$('legend').hidden=true;$('classes').replaceChildren();$('title').textContent='Consumibles · '+NAME[role];
 $('lead').textContent='Lo que cada uno tiene que llevar preparado a raid. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.';
 $('roster').replaceChildren(...cl.map(x=>chip(x.id,'',x===l,x.class,()=>{st.cls=x.class;st.list=x.id})));
-if(l){consView(l);Comun.addNotes($('panel'));Comun.addPrices($('panel'))}else $('panel').replaceChildren(el('p','muted','Aún no hay lista de consumibles aquí.'));
+if(l){$('panel').replaceChildren(...Comun.consView(D.cons,l,id=>el('span','ic sm',icon(id))));Comun.addNotes($('panel'));Comun.addPrices($('panel'))}else $('panel').replaceChildren(el('p','muted','Aún no hay lista de consumibles aquí.'));
 window.$WowheadPower?.refreshLinks?.();return}
 if(items){const L=[...D.sets,...D.prebis].filter(x=>x.role===role&&CL[x.class]),cs=CAN[role].filter(c=>L.some(x=>x.class===c)),c=cs.includes(st.cls)?st.cls:cs[0];
 const specs=[...new Set(L.filter(x=>x.class===c).map(x=>x.spec))].sort(),spec=specs.includes(st.spec)?st.spec:specs[0],of=a=>a.filter(x=>x.role===role&&x.class===c&&x.spec===spec);

@@ -215,6 +215,18 @@ const Comun = (() => {
     svg.innerHTML = `<title>Últimos 7 días: entre ${gold(lo)} y ${gold(hi)}</title><polyline points="${pts.join(' ')}"/><circle cx="${pts[m].split(',')[0]}" cy="${pts[m].split(',')[1]}" r="3"/>`;
     return svg;
   }
+  // Los consumibles de una lista de consumibles.json, por tipo y en su orden. icon(id): el icono de cada página.
+  // Healers, Tanks y DPS: los mismos datos y la misma vista; luego addNotes y addPrices
+  function consView(cons, list, icon) {
+    const {groups, items} = cons;
+    const row = id => {
+      const x = items[id], name = link('https://www.wowhead.com/forever/item=' + id, x.name, 'cn');
+      name.dataset.cons = id;
+      return el('div', 'cr', icon(id), name, el('span', 'ce2', x.effect), ...(list.notes[id] ? [el('span', 'cx', list.notes[id])] : []));
+    };
+    return groups.map(([g, note]) => [g, note, list.items.filter(id => items[id].group === g)]).filter(x => x[2].length)
+      .map(([g, note, ids]) => el('div', 'cg', el('h3', '', g), ...(note ? [el('p', 'muted', note)] : []), ...ids.map(row)));
+  }
   // La nota de cada consumible: un icono, y el texto al pasar el ratón o al enfocarlo con el teclado
   function addNotes(root) {
     for (const x of root.querySelectorAll('.cr .cx')) {
@@ -317,5 +329,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {addNotes, loadPrices, addPrices, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {consView, addNotes, loadPrices, addPrices, gold, cheapest, loadSets, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();
