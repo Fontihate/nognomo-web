@@ -110,3 +110,9 @@ nav.main a:first-child{display:none} /* Inicio: en el móvil no cabe y el nombre
 a.cp{color:var(--lk);font-weight:600}.slot .sv.cp{display:block;font-weight:400}.cpw{display:flex;align-items:center;gap:10px;margin-left:auto;text-align:right}.credit{font-size:12.5px;margin:10px 2px 0}
 @media(max-width:700px){.cr .cpw{margin-left:48px;text-align:left}.cr{position:relative}.cr .cx.tipped{position:static}.cr .cx .stbox{left:8px;right:8px;width:auto;margin-top:0}}
 .cwrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}.cshop{position:sticky;top:12px;margin-top:18px;padding:12px;background:var(--bg2);border:1px solid var(--line);border-radius:6px;display:grid;gap:8px}.cshop h3{margin:0;font-size:17px}.cshop p{margin:0;font-size:13px}.cshop label{display:grid;gap:4px;font-size:13px}.cshop input,.cshop textarea,.cshop select{width:100%;box-sizing:border-box;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:6px;font:13px/1.3 monospace}.cshop .cshn{font-family:inherit}.cshb{display:flex;gap:8px}.cshb button{padding:4px 14px;border-radius:4px;border:1px solid var(--lk);background:none;color:var(--lk);font-family:inherit;font-size:13px;font-weight:600;cursor:pointer}.cshb button:first-child{background:var(--lk);color:var(--bg)}.cr .cq{width:64px;flex:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:4px 6px;font-size:14px}.cr:not(:has(.cpw)) .cq{margin-left:auto}@media(max-width:1000px){.cwrap{grid-template-columns:1fr}.cshop{position:static}}
+
+/* Aviso desplegable bajo la entradilla (p. ej. de dónde salen los números de Healers) */
+.aviso{max-width:80ch;margin:-8px 0 22px;border:1px solid #a8551a;border-radius:6px;background:#1a120a;padding:9px 14px;font-size:14px}
+.aviso summary{cursor:pointer;color:#ffb066;font-weight:600}
+.aviso p,.aviso li{color:var(--dim);line-height:1.5}
+.aviso ul{margin:8px 0;padding-left:20px}

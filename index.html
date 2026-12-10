@@ -186,6 +186,13 @@ return {race,asum,T,Int,Spi,Sta,Heal,Mana,HP,Crit,MP5c,W,G}}
 // Efectos de objetos pasados a stats con lo medido en 6 logs de Hyjal (2026-12-10). Cuentan al puntuar (valW), no en las stats del personaje.
 // 19288 Darkmoon Card: Blue Dragon: 3 % por hechizo de +150 de Spirit 15 s; con 20-30 hechizos por minuto está activa el 14-20 % del combate = 25 Spirit
 const ITEMFX={19288:[0,0,25,0,0,0]};
+// Aviso de Healers (BIS, Items y Stats): de dónde salen los números y que son estimaciones
+const AVISO=`<details class="aviso"><summary>⚠ Estos números son estimaciones, no verdades: cómo se han calculado</summary><ul>
+<li><b>Los puntos salen de una fórmula.</b> Cada stat se pasa a curación con un peso por clase y escenario (2 min, 5 min, Speed Run). La fórmula la planteó Nardur; sus números se han ajustado con datos medidos (detalle en Stats → Fórmulas).</li>
+<li><b>Mecánicas: WoWSims y las tablas del juego</b> (wago.tools): cuánto cura cada hechizo y su coeficiente, la regeneración por Spirit y qué hacen los bonus de set y algunos objetos.</li>
+<li><b>Comportamiento real: 6 logs de Hyjal</b> (5 de otras guilds y uno nuestro, 34 healers): cuánto maná sobra al acabar el boss, cuánto se sobrecura, cuántos hechizos se lanzan por minuto. Los efectos con probabilidad (bonus de set, Darkmoon Card: Blue Dragon) se han pasado a stats con esos datos.</li>
+<li><b>Lo que no cuenta:</b> la mayoría de efectos especiales de objetos y abalorios de uso, cada boss en concreto y cómo juega cada uno. De paladín hay pocos datos (3 en los logs).</li>
+<li><b>Úsalo como orientación.</b> Piezas a pocos puntos de diferencia son prácticamente iguales. Ante la duda, pregunta a un oficial.</li></ul></details>`;
 const dot=(v,w)=>v.reduce((a,x,k)=>a+x*w[k],0),valW=(it,w)=>it?dot(it.v,w)+(it.fx?dot(it.fx,w):0):0;
 let TAL=null;const TIC=Comun.talIcon,talHTML=Comun.talHTML;
 // De las piezas que tiene (la del set y las de sus logs), equipa las de más puntos en 5 min. Las demás quedan en p.alts.
@@ -346,7 +353,7 @@ $('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAl
 document.title='NO GNOMO · '+{healers:'Healers',calendario:'Calendario',inicio:'WoW Forever'}[sec];const now=h+(arg?'/':'');if(now!==seen)scrollTo(0,0);seen=now}
 addEventListener('hashchange',route);
 
-Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents(),Comun.loadSets(),Comun.loadPrices()]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const [id,v] of Object.entries(ITEMFX))if(IT[id])IT[id].fx=v;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
+Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents(),Comun.loadSets(),Comun.loadPrices()]).then(([d,ta])=>{D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const [id,v] of Object.entries(ITEMFX))if(IT[id])IT[id].fx=v;for(const v of ['v-healers-bis','v-healers-items','v-healers-pesos'])$(v).querySelector('.lead').insertAdjacentHTML('afterend',AVISO);for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
 for(const p of d.players)for(const g of Object.values(p.gear))if(g.item.t==='item')(who[g.item.id]=who[g.item.id]||[]).some(x=>x.name===p.name)||(who[g.item.id]=who[g.item.id]||[]).push(p);
 $('iSlot').innerHTML='<option value="">Todos los slots</option>'+[...new Set(SO.map(x=>SN[x]))].map(x=>`<option>${x}</option>`).join('');
 ['iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};
