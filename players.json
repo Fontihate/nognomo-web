@@ -9340,15 +9340,15 @@
    "character": "Thila Astralweaver",
    "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-",
-   "updated": "2026-12-09T16:52:00+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BKy-q0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-",
+   "updated": "2026-12-10T09:41:11+00:00",
    "class": "druid",
    "slots": {
     "Head": {
      "id": 226801,
      "name": "Feralheart Faceguard",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15400",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 275736,
@@ -9383,8 +9383,8 @@
     "Feet": {
      "id": 226803,
      "name": "Feralheart Treads",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226796,
@@ -9393,14 +9393,14 @@
      "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
-     "id": 226802,
-     "name": "Feralheart Grips",
+     "id": 13258,
+     "name": "Slaghide Gauntlets",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 13373,
-     "name": "Band of Flesh",
+     "id": 12544,
+     "name": "Thrall's Resolve",
      "enchant_id": null,
      "enchant": null
     },
@@ -9411,14 +9411,14 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 280060,
-     "name": "Lucky Shovelnose Tuft",
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 276743,
-     "name": "Fingerbreaker Stamp",
+     "id": 280060,
+     "name": "Lucky Shovelnose Tuft",
      "enchant_id": null,
      "enchant": null
     },
@@ -9442,58 +9442,32 @@
     }
    },
    "tree": {
-    "time": 1796835120,
-    "source": "log",
+    "time": 1796895671,
+    "source": "addon",
     "points": {
-     "e129582": 5,
-     "e129598": 5,
-     "e129600": 3,
-     "e129602": 3,
-     "e129603": 2,
-     "e129604": 1,
-     "e129605": 3,
-     "e129606": 2,
-     "e129608": 2,
-     "e129609": 1,
-     "e129610": 2,
-     "e129611": 1,
-     "e129612": 3,
-     "e129613": 5,
-     "e129614": 5,
-     "e129615": 1,
-     "e129616": 1,
-     "e129618": 5,
-     "e141188": 1
+     "s16934": 5,
+     "s16947": 3,
+     "s16929": 3,
+     "s17002": 2,
+     "s1238122": 1,
+     "s16966": 3,
+     "s16942": 2,
+     "s16998": 2,
+     "s1328617": 1,
+     "s1223242": 2,
+     "s1328613": 1,
+     "s16972": 3,
+     "s1223246": 5,
+     "s417051": 5,
+     "s17007": 1,
+     "s407995": 1,
+     "s1322605": 1,
+     "s17069": 5,
+     "s17003": 5
     }
    },
    "role": "tank",
-   "key": "6cafe08a07a6",
-   "alts": {
-    "Ring 2": [
-     {
-      "id": 12544,
-      "name": "Thrall's Resolve",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Trinket 2": [
-     {
-      "id": 19120,
-      "name": "Rune of the Guard Captain",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "k2faV1Xr9JD7Km3t",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAU8A6H76CIo4CcpDgNAAQAB4vHRBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT0ZRBJ4vHM8Aol5BK4vHS0ZRALzAdAM43RYAN48HcAO47TnBPyznzEjBQ48Hb8AonYAS1Z-"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAU8A6H76CIo4CcpDgNAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BKy-q0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-"
   },
   {
    "id": 155,
