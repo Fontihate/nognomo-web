@@ -884,7 +884,7 @@
    "spec": "Paladin Retribution",
    "tag": "",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB1Nr1UYBC1Nj8AosBAD4vJ5BF4vJ9zJVAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWALyzhAM46P2AN46QVAO45txBP46P78AhfjBQzAE0oiAS46QT",
-   "updated": "2026-12-10T17:21:19+00:00",
+   "updated": "2026-12-09T17:01:59+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -1009,6 +1009,18 @@
     }
    },
    "role": "dps",
+   "key": "6f7e6b7630e4",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAAQBB1Nr1UYBC1Nj8AosBAD4vJ5BF4vJ9zJVAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWALyzhAM46P2AN46QVAO45txBP46P78AhfjBQzAE0oiAS46QT"
   },
   {
@@ -2211,8 +2223,17 @@
     }
    },
    "role": "dps",
-   "key": "0ccc142af83c",
-   "alts": {},
+   "key": "aac37ac74d37",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcDkiQ1NK8A5ZggJBFAAQBB41adzgKBC1Mk8AosDAD0TeBF41YjzJVAG46PtBHza2zgKBIzJv0oXBJ4vIl8Aok3BKza3zHXAL0ddAM46P4AN1MRAOzJtBPy_8zIaBQ48FG2idBS0aDyyM"
   },
@@ -2331,7 +2352,7 @@
    "spec": "Shaman Enhancement",
    "tag": "",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB48HsACzgTAD47D5AFzJYAG4vKqAHy6DAIzJvAJ4vKpAK4vKuAL465EAMy-BANzJtAO46QVAP0rbAQy6JAS1Z_A",
-   "updated": "2026-12-09T18:43:20+00:00",
+   "updated": "2026-12-09T16:52:00+00:00",
    "class": "shaman",
    "slots": {
     "Head": {
@@ -2455,6 +2476,8 @@
     }
    },
    "role": "dps",
+   "alts": {},
+   "log": "k2faV1Xr9JD7Km3t",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAS4kyj5VYxwCJEkiAAQAB48HsACzgTAD47D5AFzJYAG4vKqAHy6DAIzJvAJ4vKpAK4vKuAL465EAMy-BANzJtAO46QVAP0rbAQy6JAS1Z_A"
   },
   {
@@ -2687,7 +2710,7 @@
    "spec": "Warrior Protection",
    "tag": "",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB1NrBC47D48AosEADz09BFzgV0oaAG46RgBHzCa0ZRBI46Re8A8MUBJ46Rf8Aol5BK46Rh0oMAL0ddAM46P4AN0HVAO1MRBP46P_8AhfjBQzme8AonYBRy0a0oRAS0Nz",
-   "updated": "2026-12-10T17:21:19+00:00",
+   "updated": "2026-12-09T17:01:59+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -2816,6 +2839,18 @@
     }
    },
    "role": "tank",
+   "key": "012543a4646e",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcCFI4gXgFS4gah56wiqJAARAB1NrBC47D48AosEADz09BFzgV0oaAG46RgBHzCa0ZRBI46Re8A8MUBJ46Rf8Aol5BK46Rh0oMAL0ddAM46P4AN0HVAO1MRBP46P_8AhfjBQzme8AonYBRy0a0oRAS0Nz"
   },
   {
@@ -3843,7 +3878,7 @@
     }
    },
    "role": "dps",
-   "key": "e1279975e086",
+   "key": "a887f8fa4f25",
    "alts": {
     "Legs": [
      {
@@ -3863,6 +3898,12 @@
      {
       "id": 270225,
       "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
       "enchant_id": null,
       "enchant": null
      }
@@ -4120,7 +4161,7 @@
    "spec": "Shaman Elemental",
    "tag": "",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKlzfMAC1NjAD4vKbBF4vKo0ocAG4vKgAH4vKdAI4vKfAJ4vKZAK4vKeALzqaAM465DANzJwAO45txAP0QuAQ490aAR47PIAS44DU",
-   "updated": "2026-12-10T17:21:19+00:00",
+   "updated": "2026-12-09T17:01:59+00:00",
    "class": "shaman",
    "slots": {
     "Head": {
@@ -4251,6 +4292,8 @@
     }
    },
    "role": "dps",
+   "alts": {},
+   "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcQ8Bfy54K5rgJCFJ4ivwBAARBB4vKlzfMAC1NjAD4vKbBF4vKo0ocAG4vKgAH4vKdAI4vKfAJ4vKZAK4vKeALzqaAM465DANzJwAO45txAP0QuAQ490aAR47PIAS44DU"
   },
   {
@@ -4387,12 +4430,24 @@
     }
    },
    "role": "healer",
-   "key": "b37a40a17542",
+   "key": "96e9cb7f7b4a",
    "alts": {
     "Trinket 2": [
      {
       "id": 11819,
       "name": "Second Wind",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
       "enchant_id": null,
       "enchant": null
      }
@@ -4401,6 +4456,92 @@
      {
       "id": 14528,
       "name": "Rattlecage Buckler",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 276456,
+      "name": "Plague Defiled Buckler",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 227003,
+      "name": "Pauldrons of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 227008,
+      "name": "Cord of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 227005,
+      "name": "Kilt of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 227007,
+      "name": "Slippers of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 227001,
+      "name": "Bindings of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 227006,
+      "name": "Gauntlets of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 275043,
+      "name": "Bloodmaster's Ring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 287034,
+      "name": "Grove Subjugator's Blade",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 263412,
+      "name": "Totem of Charged Flames",
       "enchant_id": null,
       "enchant": null
      }
@@ -4662,8 +4803,17 @@
     }
    },
    "role": "healer",
-   "key": "31ad22f82d38",
-   "alts": {},
+   "key": "99ae0289bb0c",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A6AhiJEwXiJ4gJgCAARBB41ZxzgMBCy818AosCAD1K6BF48G70ocAG0O3BH41YmzgMBI46sy8AqFSBJzJx1jaBK46sw8AqFSALzqaAM1MeAN46QXAO0QIAP0QuBQ1ML8AooFBR0dQ8AhfbAS46QU"
   },
@@ -4938,8 +5088,17 @@
     }
    },
    "role": "dps",
-   "key": "9de53d5bfca3",
-   "alts": {},
+   "key": "93d11d5d5b87",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcDkiQ1NK8A5ZggJBFAAQBB41adzgKBCzgT8AosDADzSHBF41YjzJVAG46PtBHza2zgKBIzJv8A8MUBJ4vIl8Aok3BKza30oMAL43RZAM46P4AN0aQAOzJtBPy_88AhfjAQ48FGBS0aDyyM"
   },
@@ -5593,8 +5752,23 @@
     }
    },
    "role": "dps",
-   "key": "59296da55d8d",
-   "alts": {},
+   "key": "d788ca7cfada",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIOzJVAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy0O0oiAS0Nz"
   },
@@ -5604,7 +5778,7 @@
    "spec": "Druid Feral Tank",
    "tag": "",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AosEBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALyzgAM0ddAN46QVAO0HVBP46P_0oPBQ0db0oiAS1Z-",
-   "updated": "2026-12-10T17:21:19+00:00",
+   "updated": "2026-12-09T17:01:59+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -5729,6 +5903,52 @@
     }
    },
    "role": "tank",
+   "key": "988be2307118",
+   "alts": {
+    "Neck": [
+     {
+      "id": 22150,
+      "name": "Beads of Ogre Might",
+      "enchant_id": "spell:1249059",
+      "enchant": "Enchant Necklace - Agility"
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 18531,
+      "name": "Unyielding Maul",
+      "enchant_id": "spell:27837",
+      "enchant": "Enchant 2H Weapon - Agility"
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 19289,
+      "name": "Darkmoon Card: Maelstrom",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0viT8A6H46CIgxFJDgLAAQBB4vHRzgIBC47D48AosEBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALyzgAM0ddAN46QVAO0HVBP46P_0oPBQ0db0oiAS1Z-"
   },
   {
@@ -7863,7 +8083,7 @@
    "spec": "Rogue Combat",
    "tag": "",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QkBF4vHp0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN1MRAOyoHBPy_88AhfjBQymE0oiBRzAY0oiAS0Nz",
-   "updated": "2026-12-10T17:21:19+00:00",
+   "updated": "2026-12-09T17:01:59+00:00",
    "class": "rogue",
    "slots": {
     "Head": {
@@ -7998,6 +8218,18 @@
     }
    },
    "role": "dps",
+   "key": "3c4afb4ce17d",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcO1H64L3hS7Iv655wzwAtAAARBB4vHtzgKBCzgT8AosDBD4vHq1QkBF4vHp0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN1MRAOyoHBPy_88AhfjBQymE0oiBRzAY0oiAS0Nz"
   },
   {
@@ -8140,7 +8372,7 @@
     }
    },
    "role": "dps",
-   "key": "a1c62d992c3c",
+   "key": "9fced391049c",
    "alts": {
     "Trinket 2": [
      {
@@ -8152,6 +8384,12 @@
      {
       "id": 11815,
       "name": "Hand of Justice",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
       "enchant_id": null,
       "enchant": null
      }
@@ -8525,8 +8763,17 @@
     }
    },
    "role": "dps",
-   "key": "3bd307767a07",
-   "alts": {},
+   "key": "23695d93b6bc",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcO1H64L3hS7Hw655wzwAtAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4AN1MRAO48HhBPy_88AhfjBQy5s0oiBRy5r0oiASy1L"
   },
@@ -8536,7 +8783,7 @@
    "spec": "Rogue Subtlety",
    "tag": "",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4AN1MRAO48HhBPy_88AhfjBQy5s0oiBRy5r0oiASy1L",
-   "updated": "2026-12-09T23:59:33+00:00",
+   "updated": "2026-12-09T17:01:59+00:00",
    "class": "rogue",
    "slots": {
     "Head": {
@@ -8671,6 +8918,8 @@
     }
    },
    "role": "dps",
+   "alts": {},
+   "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcI1H4BG4RvjS4NAi7DAopJAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4AN1MRAO48HhBPy_88AhfjBQy5s0oiBRy5r0oiASy1L"
   },
   {
@@ -8811,7 +9060,17 @@
     }
    },
    "role": "dps",
-   "alts": {},
+   "key": "f9af67c0c945",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcS4gAK4Qv5s5M8BMvgw_hDDAARBB4vJX1UcBC1Nj8AosBAD4vJYBF4vJUzI9AG46PpBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcAP46P7BQzJs8AooFBR0Ns8AhfbASzJS"
   },
@@ -9866,7 +10125,17 @@
     }
    },
    "role": "dps",
-   "alts": {},
+   "key": "81a76922618d",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "9mJajTnKLqbyvwxc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMY8AqFSAG0ZyBH1Mm1UcBI0KW8A8MUBJzUF8AhvwBK0PH8AqFSAL1MjAM1OBAN46QWAOzJwBP46P70oOBQzJR8AhfcAS1No"
   },
@@ -10156,7 +10425,7 @@
     }
    },
    "role": "dps",
-   "key": "eb27e930c62f",
+   "key": "e43394d56745",
    "alts": {
     "Chest": [
      {
@@ -10170,6 +10439,18 @@
      {
       "id": 19812,
       "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 249469,
+      "name": "Frozen Heart of the Mountain",
       "enchant_id": null,
       "enchant": null
      }
@@ -10921,7 +11202,7 @@
    "spec": "Shaman Elemental",
    "tag": "",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB1LbACy5hAD1K6AF0OlAG4vKiAH0OqBI0KW0ZRAJ4vKhAK46TJAL465DAM0KXANyoYAO46vsAP0aRAQ48P_AR1MgAS46QR",
-   "updated": "2026-12-09T18:43:20+00:00",
+   "updated": "2026-12-09T16:52:00+00:00",
    "class": "shaman",
    "slots": {
     "Head": {
@@ -11053,6 +11334,8 @@
     }
    },
    "role": "dps",
+   "alts": {},
+   "log": "k2faV1Xr9JD7Km3t",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcQ4fy57K5rgJN4k_43viAAARAB1LbACy5hAD1K6AF0OlAG4vKiAH0OqBI0KW0ZRAJ4vKhAK46TJAL465DAM0KXANyoYAO46vsAP0aRAQ48P_AR1MgAS46QR"
   }
  ],
@@ -18580,6 +18863,31 @@
    "ic": -1,
    "icon": "inv_misc_orb_03"
   },
+  "13968": {
+   "n": "Eye of the Beast",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_08"
+  },
   "13969": {
    "n": "Loomguard Armbraces",
    "q": 3,
@@ -19555,6 +19863,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_35"
   },
+  "22403": {
+   "n": "Nacreous Shell Necklace",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    9,
+    8,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_10"
+  },
   "22408": {
    "n": "Ritssyn's Wand of Bad Mojo",
    "q": 3,
@@ -20080,6 +20413,156 @@
    "ic": -1,
    "icon": "inv_boots_plate_03"
   },
+  "227001": {
+   "n": "Bindings of The Five Thunders",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    8,
+    11,
+    0,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_02"
+  },
+  "227003": {
+   "n": "Pauldrons of The Five Thunders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    19,
+    12,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_29"
+  },
+  "227005": {
+   "n": "Kilt of The Five Thunders",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    19,
+    16,
+    11,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 66,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_03"
+  },
+  "227006": {
+   "n": "Gauntlets of The Five Thunders",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    12,
+    14,
+    9,
+    0,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_11"
+  },
+  "227007": {
+   "n": "Slippers of The Five Thunders",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    21,
+    16,
+    11,
+    0,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_wolf"
+  },
+  "227008": {
+   "n": "Cord of The Five Thunders",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    11,
+    14,
+    0,
+    0,
+    1.0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_16"
+  },
   "227010": {
    "n": "Sash of The Five Thunders",
    "q": 3,
@@ -20329,6 +20812,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_helmet_50"
+  },
+  "263412": {
+   "n": "Totem of Charged Flames",
+   "q": 2,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 10,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_relics_totemofrage"
   },
   "270081": {
    "n": "Purified Ring",
@@ -20755,6 +21263,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_25"
   },
+  "275043": {
+   "n": "Bloodmaster's Ring",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    9,
+    6,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 45,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_25"
+  },
   "276404": {
    "n": "Masterwork Crimson Hammer",
    "q": 3,
@@ -20779,6 +21312,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_hammer_02"
+  },
+  "276456": {
+   "n": "Plague Defiled Buckler",
+   "q": 3,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    13,
+    0,
+    0,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shield_09"
   },
   "279491": {
    "n": "Stagspeaker Sash",
@@ -20829,6 +21387,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_plate09"
+  },
+  "287034": {
+   "n": "Grove Subjugator's Blade",
+   "q": 3,
+   "sl": "One-Hand",
+   "sub": "",
+   "v": [
+    68,
+    0,
+    0,
+    0,
+    1.0,
+    6
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_weapon_shortblade_25"
   }
  },
  "botin": {
