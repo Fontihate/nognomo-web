@@ -232,8 +232,23 @@ const Comun = (() => {
       const x = items[id];
       return el('div', 'cr', icon(id), link('https://www.wowhead.com/forever/item=' + id, x.name, 'cn'), el('span', 'ce2', x.effect), ...(list.notes[id] ? [el('span', 'cx', list.notes[id])] : []));
     };
-    return groups.map(([g, note]) => [g, note, list.items.filter(id => items[id].group === g)]).filter(x => x[2].length)
-      .map(([g, note, ids]) => el('div', 'cg', el('h3', '', g), ...(note ? [el('p', 'muted', note)] : []), ...ids.map(row)));
+    // Los que dan lo mismo o menos que otro de la lista (items[id].under) van plegados bajo el mejor, con «+N»
+    const inList = new Set(list.items.map(String)), under = id => inList.has(String(items[id].under)) ? String(items[id].under) : null;
+    const alts = id => list.items.filter(a => under(a) === String(id));
+    const block = id => {
+      const more = alts(id);
+      if (!more.length) return [row(id)];
+      const box = el('div', 'calts', ...more.map(row)), b = el('button', 'cmore', '+' + more.length), r = row(id);
+      box.hidden = true;
+      b.type = 'button';
+      b.title = 'Dan lo mismo o menos: ' + more.map(a => items[a].name).join(', ');
+      b.setAttribute('aria-expanded', 'false');
+      b.onclick = () => { box.hidden = !box.hidden; b.setAttribute('aria-expanded', String(!box.hidden)); };
+      r.append(b);  // tras el efecto y la nota; el precio va luego, a la derecha
+      return [r, box];
+    };
+    return groups.map(([g, note]) => [g, note, list.items.filter(id => items[id].group === g && !under(id))]).filter(x => x[2].length)
+      .map(([g, note, ids]) => el('div', 'cg', el('h3', '', g), ...(note ? [el('p', 'muted', note)] : []), ...ids.flatMap(block)));
   }
   // La nota de cada consumible: un icono, y el texto al pasar el ratón o al enfocarlo con el teclado
   function addNotes(root) {
