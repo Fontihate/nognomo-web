@@ -229,12 +229,13 @@ const Comun = (() => {
   function consView(cons, list, icon) {
     const {groups, items} = cons;
     const row = id => {
-      const x = items[id];
-      return el('div', 'cr', icon(id), link('https://www.wowhead.com/forever/item=' + id, x.name, 'cn'), el('span', 'ce2', x.effect), ...(list.notes[id] ? [el('span', 'cx', list.notes[id])] : []));
+      const x = items[id], r = el('div', 'cr', icon(id), link('https://www.wowhead.com/forever/item=' + id, x.name, 'cn'), el('span', 'ce2', x.effect), ...(list.notes[id] ? [el('span', 'cx', list.notes[id])] : []));
+      if (x.via) Object.assign(r.dataset, {via: x.via, viaName: items[x.via]?.name || ''});  // no se vende: el precio, el de lo que lo da (E'ko)
+      return r;
     };
     // Plegados bajo uno, con «+N»: los que dan lo mismo o menos que otro de la lista (items[id].under) bajo el mejor,
     // y los que valen igual para lo que se pide (mismo items[id].opt) bajo el más barato en la AH ahora
-    const ids = list.items.map(String), price = id => Math.min(...(PRICES?.p[id] || []).filter(Boolean), Infinity);
+    const ids = list.items.map(String), price = id => Math.min(...(PRICES?.p[id] || PRICES?.p[items[id].via] || []).filter(Boolean), Infinity);
     const opts = {};
     for (const id of ids) if (items[id].opt) (opts[items[id].opt] ||= []).push(id);
     for (const k in opts) opts[k].sort((a, b) => price(a) - price(b) || ids.indexOf(a) - ids.indexOf(b));
@@ -273,10 +274,11 @@ const Comun = (() => {
     if (!PRICES || !root) return;
     let any = false;
     for (const row of root.querySelectorAll('.slot .si, .cr')) {
-      const id = row.querySelector(':scope > a[href*="item="]')?.href.match(/item=(\d+)/)?.[1], p = id && PRICES.p[id];
+      let id = row.querySelector(':scope > a[href*="item="]')?.href.match(/item=(\d+)/)?.[1], p = id && PRICES.p[id], via = '';
+      if (!p && row.dataset.via && (p = PRICES.p[row.dataset.via])) [id, via] = [row.dataset.via, ' · ' + row.dataset.viaName];
       if (!p) continue;
       any = true;
-      const a = el('a', row.matches('.cr') ? 'cp' : 'sv cp', [p[0] && 'AH ' + gold(p[0]), p[1] && 'Craftear ' + gold(p[1])].filter(Boolean).join(' · '));
+      const a = el('a', row.matches('.cr') ? 'cp' : 'sv cp', [p[0] && 'AH ' + gold(p[0]) + via, p[1] && 'Craftear ' + gold(p[1])].filter(Boolean).join(' · '));
       a.href = `${UM}/item/${id}`; a.target = '_blank'; a.rel = 'noopener';
       if (!row.matches('.cr')) { row.append(a); continue; }
       const g = PRICES.g[id], when = g && cheapest(g);
