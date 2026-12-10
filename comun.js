@@ -190,7 +190,7 @@ const Comun = (() => {
   // ---- precios de subasta: precios.json, de precios.py en el bot. Son de Umbral Market y sus condiciones piden el crédito
   // con enlace donde salgan precios y el precio enlazado a su página del ítem. Solo informativos: no cuentan en nada
   let PRICES = null;
-  const loadPrices = () => fetch('precios.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => PRICES = d);
+  const loadPrices = () => fetch('precios.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null).then(d => PRICES = d);
   const UM = 'https://umbralmarket.com/forever';
   const gold = c => c >= 1e4 ? (c / 1e4).toLocaleString('es-ES', {maximumFractionDigits: c >= 1e6 ? 0 : 1}) + ' g' : Math.round(c / 100) + ' s';
   const DAY = new Intl.DateTimeFormat('es-ES', {timeZone: 'Europe/Madrid', weekday: 'long', hour: 'numeric', hourCycle: 'h23'});
