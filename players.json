@@ -3697,8 +3697,8 @@
    "character": "Divino Tinto",
    "spec": "Paladin Protection",
    "tag": "tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P_0oOBQ1Mc0oiBR0TozzPAS1aD",
-   "updated": "2026-12-11T00:20:48+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P_0oOBQ0Jg0oiBRy0azzPAS1aD",
+   "updated": "2026-12-11T11:01:19+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -3786,14 +3786,14 @@
      "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
-     "id": 22332,
-     "name": "Blade of Necromancy",
+     "id": 18048,
+     "name": "Mastersmith's Hammer",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 18696,
-     "name": "Intricately Runed Shield",
+     "id": 12602,
+     "name": "Draconian Deflector",
      "enchant_id": "spell:16623",
      "enchant": "Thorium Shield Spike"
     },
@@ -3805,7 +3805,7 @@
     }
    },
    "tree": {
-    "time": 1796948448,
+    "time": 1796986879,
     "source": "addon",
     "points": {
      "s1311015": 1,
@@ -3830,7 +3830,7 @@
     }
    },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L4iKghhAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P_0oOBQ1Mc0oiBR0TozzPAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L4iKghhAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P_0oOBQ0Jg0oiBRy0azzPAS1aD"
   },
   {
    "id": 38,
