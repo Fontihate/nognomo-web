@@ -10368,8 +10368,8 @@
    "character": "Terrak Verdugofiel",
    "spec": "Paladin Protection",
    "tag": "Spell tank para pulls o adds en bosses",
-   "url": "https://sixtyupgrades.com/forever/set/cXiZasy8WUbhyibuVYqrf7",
-   "updated": "2026-12-06T19:55:31+00:00",
+   "url": "https://sixtyupgrades.com/forever/set/hszwuQ3uECSNRZtM8xxpkZ",
+   "updated": "2026-12-11T13:09:52+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -10457,8 +10457,8 @@
      "enchant": null
     },
     "Main Hand": {
-     "id": 18048,
-     "name": "Mastersmith's Hammer",
+     "id": 22383,
+     "name": "Sageblade",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
@@ -10476,7 +10476,7 @@
     }
    },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKNzgIBC47D48AosEBDzS41QnBF4vKQ0oZAG4vKKBH4vKM8AqFSBI4vKP0oUBJ4vKJzJLBK4vKO8AqFSALyl1AM1MjANzJuAO46QYBP0Qf0oOBQ0Jg0oiBR1MgzzPAS46QT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKNzgIBC47D48AosEBDzS41QnBF4vKQ0oZAG4vKKBH4vKM8AqFSBI4vKP0oUBJ4vKJzJLBK4vKO8AqFSALyl1AM1MjANzJuAO46QYBP0Qf0oOBQ1NP0oiBR1MgzzPAS46QT"
   },
   {
    "id": 32,
