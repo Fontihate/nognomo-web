@@ -6819,13 +6819,13 @@
    "character": "Muu Soliny",
    "spec": "Druid Restoration",
    "tag": "Pre-bis",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARABy6AACzJoAD1K6AF1LgAGz0sAHy92AI1LHAJ4vG-AKznSALyrmAM46tXAN45txAOy5iAPysuAQzAQARzmdAS46QN",
-   "updated": "2026-12-09T11:14:50+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHAJ4vG-AK4vHAALyp-AM46P3AN0c4AOy5iAPysuAQzAQARzmdAS46QN",
+   "updated": "2026-12-11T18:28:22+00:00",
    "class": "druid",
    "slots": {
     "Head": {
-     "id": 12960,
-     "name": "Tribal War Feathers",
+     "id": 22407,
+     "name": "Helm of the New Moon",
      "enchant_id": null,
      "enchant": null
     },
@@ -6848,8 +6848,8 @@
      "enchant": null
     },
     "Waist": {
-     "id": 16716,
-     "name": "Wildheart Belt",
+     "id": 226780,
+     "name": "Feralheart Cord",
      "enchant_id": null,
      "enchant": null
     },
@@ -6872,26 +6872,26 @@
      "enchant": null
     },
     "Hands": {
-     "id": 15858,
-     "name": "Freewind Gloves",
+     "id": 226784,
+     "name": "Feralheart Gauntlets",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 1": {
-     "id": 12038,
-     "name": "Lagrave's Seal",
+     "id": 11934,
+     "name": "Emperor's Seal",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 274295,
-     "name": "Band of Crimson Light",
+     "id": 272407,
+     "name": "Blessed Band of Light",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 1": {
-     "id": 270225,
-     "name": "Jewel of the Guard Captain",
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
      "enchant_id": null,
      "enchant": null
     },
@@ -6927,7 +6927,7 @@
     }
    },
    "tree": {
-    "time": 1796814890,
+    "time": 1797013702,
     "source": "addon",
     "points": {
      "s16814": 5,
@@ -6950,7 +6950,7 @@
     }
    },
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8BixwBAQ4lHl4644gJAARABy6AACzJoAD1K6AF1LgAGz0sAHy92AI1LHAJ4vG-AKznSALyrmAM46tXAN45txAOy5iAPysuAQzAQARzmdAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8BixwBAQ4lHl4644gJAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHAJ4vG-AK4vHAALyp-AM46P3AN0c4AOy5iAPysuAQzAQARzmdAS46QN"
   },
   {
    "id": 179,
@@ -19324,15 +19324,15 @@
    "ic": -1,
    "icon": "inv_mace_13"
   },
-  "12038": {
-   "n": "Lagrave's Seal",
-   "q": 2,
+  "11934": {
+   "n": "Emperor's Seal",
+   "q": 3,
    "sl": "Finger",
    "sub": "",
    "v": [
-    8,
-    7,
-    7,
+    0,
+    0,
+    0,
     0,
     0,
     0
@@ -19342,12 +19342,12 @@
    "ar": 0,
    "rl": 0,
    "b": "",
-   "il": 54,
+   "il": 61,
    "u": 0,
    "dps": 0,
    "set": "",
    "ic": -1,
-   "icon": "inv_jewelry_ring_03"
+   "icon": "inv_jewelry_ring_24"
   },
   "12110": {
    "n": "Raincaster Drape",
@@ -19799,31 +19799,6 @@
    "ic": -1,
    "icon": "inv_misc_flower_04"
   },
-  "15858": {
-   "n": "Freewind Gloves",
-   "q": 2,
-   "sl": "Hands",
-   "sub": "",
-   "v": [
-    20,
-    0,
-    14,
-    2,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 59,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_gauntlets_16"
-  },
   "16058": {
    "n": "Fordring's Seal",
    "q": 3,
@@ -19898,31 +19873,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_crown_01"
-  },
-  "16716": {
-   "n": "Wildheart Belt",
-   "q": 3,
-   "sl": "Waist",
-   "sub": "",
-   "v": [
-    11,
-    17,
-    10,
-    0,
-    0,
-    9
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 58,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_belt_15"
   },
   "16718": {
    "n": "Wildheart Spaulders",
@@ -20648,6 +20598,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_necklace_10"
+  },
+  "22407": {
+   "n": "Helm of the New Moon",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    23,
+    14,
+    12,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_41"
   },
   "22408": {
    "n": "Ritssyn's Wand of Bad Mojo",
@@ -21998,31 +21973,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_plate_03"
-  },
-  "274295": {
-   "n": "Band of Crimson Light",
-   "q": 3,
-   "sl": "Finger",
-   "sub": "",
-   "v": [
-    18,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 42,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_jewelry_ring_25"
   },
   "275043": {
    "n": "Bloodmaster's Ring",
