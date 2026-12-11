@@ -1803,6 +1803,148 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG4vKCBH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcALzqaAM1MWAN45txAO46QXBP0Qu0oOBQ1ML8AooFARy91AS46QU"
   },
   {
+   "id": 183,
+   "character": "Busta Grimes",
+   "spec": "Rogue Combat",
+   "tag": "pre-raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtBC1Jm8AosDAD4vHqBF4vHpzJVAG46PrAHza2BI4vHv8A8MUBJ4vHu8Aok3BKza30oMALyEdAM0ERANzJtAO0aQBPy_88AhfjBQy5s0oiBRwRTzJXAS0aD",
+   "updated": "2026-12-11T19:27:31+00:00",
+   "class": "rogue",
+   "slots": {
+    "Head": {
+     "id": 226829,
+     "name": "Darkmantle Cap",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22150,
+     "name": "Beads of Ogre Might",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 226826,
+     "name": "Darkmantle Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226825,
+     "name": "Darkmantle Tunic",
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
+    },
+    "Waist": {
+     "id": 272395,
+     "name": "Assassin's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226831,
+     "name": "Darkmantle Footpads",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226830,
+     "name": "Darkmantle Bracers",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 9533,
+     "name": "Masons Fraternity Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 2163,
+     "name": "Shadowblade",
+     "enchant_id": "spell:13943",
+     "enchant": "Enchant Weapon - Greater Striking"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797017251,
+    "source": "addon",
+    "points": {
+     "s14128": 2,
+     "s14983": 1,
+     "s14138": 5,
+     "s14144": 2,
+     "s14165": 3,
+     "s14162": 3,
+     "s13750": 1,
+     "s30919": 2,
+     "s13960": 5,
+     "s13877": 1,
+     "s18427": 3,
+     "s13743": 2,
+     "s14251": 1,
+     "s13742": 2,
+     "s13705": 3,
+     "s13713": 3,
+     "s1329284": 5,
+     "s13732": 2,
+     "s1329265": 2,
+     "s1310711": 1,
+     "s13715": 2
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcJ4Mv5CT7Hy66Bwzx9JAAARAB4vHtBC1Jm8AosDAD4vHqBF4vHpzJVAG46PrAHza2BI4vHv8A8MUBJ4vHu8Aok3BKza30oMALyEdAM0ERANzJtAO0aQBPy_88AhfjBQy5s0oiBRwRTzJXAS0aD"
+  },
+  {
    "id": 28,
    "character": "Calentito Chill",
    "spec": "Priest Shadow",
