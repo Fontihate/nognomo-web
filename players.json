@@ -5301,8 +5301,8 @@
    "character": "Gyoon Sito",
    "spec": "Druid Restoration",
    "tag": "Equipo actual",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARABz0VACzJoADz0uBF1LgzE_AG4vG8AHyohAIy_CAJ4vG-AK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN",
-   "updated": "2026-12-09T09:34:24+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARABz0VBC0UD8AosCADz0uBF1LgzE_AG4vG8AHyohAIy_CBJ4vG-1jaAK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN",
+   "updated": "2026-12-11T11:30:59+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -5312,10 +5312,10 @@
      "enchant": null
     },
     "Neck": {
-     "id": 13960,
-     "name": "Heart of the Fiend",
-     "enchant_id": null,
-     "enchant": null
+     "id": 18723,
+     "name": "Animated Chain Necklace",
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
      "id": 16718,
@@ -5350,8 +5350,8 @@
     "Wrist": {
      "id": 226782,
      "name": "Feralheart Bindings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 226784,
@@ -5409,7 +5409,7 @@
     }
    },
    "tree": {
-    "time": 1796808864,
+    "time": 1796988659,
     "source": "addon",
     "points": {
      "s16814": 4,
@@ -5432,7 +5432,7 @@
     }
    },
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8AfxoBAQ8BlHl4644gJAARABz0VACzJoADz0uBF1LgzE_AG4vG8AHyohAIy_CAJ4vG-AK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8AfxoBAQ8BlHl4644gJAARABz0VBC0UD8AosCADz0uBF1LgzE_AG4vG8AHyohAIy_CBJ4vG-1jaAK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN"
   },
   {
    "id": 159,
