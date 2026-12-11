@@ -7470,7 +7470,7 @@
    "spec": "Paladin Retribution",
    "tag": "Pre raid gear",
    "url": "https://sixtyupgrades.com/forever/set/3MAkPzY2m2MU2naVUSfT5j",
-   "updated": "2026-12-10T13:41:23+00:00",
+   "updated": "2026-12-11T17:53:40+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -7534,8 +7534,8 @@
      "enchant": "Enchant Boots - Greater Agility"
     },
     "Ring 1": {
-     "id": 13098,
-     "name": "Painweaver Band",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -7571,7 +7571,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Nj8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_0oNALy8KAM46P2AN1MRAOzJtBP46P78AhfjBQy_F0oiAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Nj8AosBAD4vJ5AF4vJ9AG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_0oNAL0ddAM46P2AN1MRAOzJtBP46P78AhfjBQy_F0oiAS1aD"
   },
   {
    "id": 165,
