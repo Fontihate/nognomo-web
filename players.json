@@ -5999,7 +5999,7 @@
    "spec": "Paladin Retribution",
    "tag": "Prebis DPS",
    "url": "https://sixtyupgrades.com/forever/set/6dgsNn8dXPjf776X8xjKn5",
-   "updated": "2026-12-06T18:48:06+00:00",
+   "updated": "2026-12-11T20:54:12+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -6009,10 +6009,10 @@
      "enchant": "Lesser Arcanum of Voracity"
     },
     "Neck": {
-     "id": 15411,
-     "name": "Mark of Fordring",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
+     "id": 22150,
+     "name": "Beads of Ogre Might",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
      "id": 226969,
@@ -6029,14 +6029,20 @@
     "Chest": {
      "id": 226973,
      "name": "Soulforge Breastplate",
-     "enchant_id": "spell:13941",
-     "enchant": "Enchant Chest - Stats"
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Wrist": {
+     "id": 226970,
+     "name": "Soulforge Bracers",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
      "id": 226975,
      "name": "Soulforge Gauntlets",
-     "enchant_id": "spell:20013",
-     "enchant": "Enchant Gloves - Greater Strength"
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
     },
     "Waist": {
      "id": 226971,
@@ -6069,8 +6075,8 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 19120,
-     "name": "Rune of the Guard Captain",
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
      "enchant_id": null,
      "enchant": null
     },
@@ -6094,7 +6100,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAPBB4vKAzgFBCzgT8AorbAD4vJ5BF4vJ9zJVAG4vJ7BH41aezgFBI4vJ-0oXBK4vJ_0oNAL46P2AM0ddAN0aQAOyoHBP46P78AhfjBQ0db0oiAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKAzgFBC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41aezgFBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL46P2AM0ddAN46QVAOyoHBP46P78AhfjBQ0db0oiAS1aD"
   },
   {
    "id": 16,
