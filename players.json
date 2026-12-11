@@ -6967,8 +6967,8 @@
    "character": "Muu Soliny",
    "spec": "Druid Restoration",
    "tag": "Resto",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHBJ4vG-1jaBK4vHAzJcALyp-AM46P3AN0c4AOy5iAP0QuBQzAQ8AonVARzmdAS46QN",
-   "updated": "2026-12-11T20:23:15+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHBJ4vG-1jaBK4vHAzJcALyp-AM46P3AN0c4AOy5iAP0QuBQzAQ8AonVBRzmd8AhfaAS46QN",
+   "updated": "2026-12-11T23:26:47+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -7064,8 +7064,8 @@
     "Off Hand": {
      "id": 15805,
      "name": "Penelope's Rose",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219578",
+     "enchant": "Enchant Off-Hand - Excellent Spirit"
     },
     "Ranged": {
      "id": 272429,
@@ -7075,7 +7075,7 @@
     }
    },
    "tree": {
-    "time": 1797020595,
+    "time": 1797031607,
     "source": "addon",
     "points": {
      "s16814": 5,
@@ -7098,7 +7098,7 @@
     }
    },
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8BixwBAQ4lHl4644gJAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHBJ4vG-1jaBK4vHAzJcALyp-AM46P3AN0c4AOy5iAP0QuBQzAQ8AonVARzmdAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8BixwBAQ4lHl4644gJAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHBJ4vG-1jaBK4vHAzJcALyp-AM46P3AN0c4AOy5iAP0QuBQzAQ8AonVBRzmd8AhfaAS46QN"
   },
   {
    "id": 179,
