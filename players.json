@@ -10483,31 +10483,25 @@
    "character": "Thila Astralweaver",
    "spec": "Druid Balance",
    "tag": "Equipado / release",
-   "url": "https://www.wowsims.com/forever/druid/balance/?i=gt#eJyrYJE6z72BmUWAW6qEi4Xj6mteLhaO5vWMXCwct8Ds2RcEuNg5brzmlVjjxMXOcf01r0QnOxc7x83XvBIrnbhYOK685uVi5zi2hR+i4BpEJQvHtAsCXCwcC8FG/VkLIifuF+Bi5ujJ5WLheAsWWHdBQKuDVYKF6wATwyigCAiNBiGlwGotKxcDISg0ml6pAkbTK8VgF5OYqamxkZGRgaGhqYGBobGRoa6uqampMQADki9o",
-   "updated": "2026-12-07T08:43:54+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB4vG11UcBC1Nj8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO0lEAP46P7BQzJs8AooFAR1LNAS46QO",
+   "updated": "2026-12-11T15:32:50+00:00",
    "class": "druid",
    "slots": {
     "Head": {
      "id": 226773,
      "name": "Feralheart Cowl",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 22403,
      "name": "Nacreous Shell Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
      "id": 226778,
      "name": "Feralheart Spaulders",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
      "enchant_id": null,
      "enchant": null
     },
@@ -10516,6 +10510,24 @@
      "name": "Feralheart Vest",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226772,
+     "name": "Feralheart Sash",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 226774,
+     "name": "Feralheart Galoshes",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226775,
@@ -10528,24 +10540,6 @@
      "name": "Feralheart Hands",
      "enchant_id": "spell:1254767",
      "enchant": "Mystic Thick Armor Kit"
-    },
-    "Waist": {
-     "id": 226772,
-     "name": "Feralheart Sash",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 252486,
-     "name": "Ironfeather Leggings",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Feet": {
-     "id": 226774,
-     "name": "Feralheart Galoshes",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 272406,
@@ -10566,16 +10560,22 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 270225,
-     "name": "Jewel of the Guard Captain",
+     "id": 19812,
+     "name": "Rune of the Dawn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
      "enchant_id": null,
      "enchant": null
     },
     "Main Hand": {
      "id": 13964,
      "name": "Witchblade",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
     },
     "Off Hand": {
      "id": 22253,
@@ -10590,8 +10590,31 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1797003170,
+    "source": "addon",
+    "points": {
+     "s16814": 5,
+     "s1223081": 5,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 2,
+     "s5570": 1,
+     "s16821": 2,
+     "s16909": 5,
+     "s16880": 1,
+     "s408248": 3,
+     "s408258": 2,
+     "s24858": 1,
+     "s17106": 3,
+     "s17069": 5,
+     "s17063": 5,
+     "s17003": 5
+    }
+   },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB4vG1AC1NjAD4vG6BF4vG48AqFSAG4vG0BH41Ym8AqFSBI4vG28AqFSBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO45txAP46P7AQzJsAR1LNAS46QO"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrRAEwdLAARBB4vG11UcBC1Nj8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO0lEAP46P7BQzJs8AooFAR1LNAS46QO"
   },
   {
    "id": 18,
