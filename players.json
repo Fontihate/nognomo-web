@@ -8484,6 +8484,140 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrACynLhgDyPU1-DAFyX9AGzJqAH45sDAI1OoAJy6GAK43RTAL1MbhgMyYL2GPAN48HhAOzJtAPy6HAQ48HbAS1Z-"
   },
   {
+   "id": 182,
+   "character": "Ruba Xd",
+   "spec": "Mage Arcane",
+   "tag": "Pre Bis Arcane",
+   "url": "https://www.wowhead.com/forever/gear-planner/mage/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD4vJY1QlBFzMo8AqFSAG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhAN46QWAOzJwAP46P7BQ1Mf8AooFASzJS",
+   "updated": "2026-12-11T11:11:47+00:00",
+   "class": "mage",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226936,
+     "name": "Sorcerer's Mantle",
+     "enchant_id": "spell:22597",
+     "enchant": "Nature Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 14152,
+     "name": "Robe of the Archmage",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226934,
+     "name": "Sorcerer's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226933,
+     "name": "Sorcerer's Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226931,
+     "name": "Sorcerer's Sandals",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226929,
+     "name": "Sorcerer's Bindings",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226930,
+     "name": "Sorcerer's Gauntlets",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 22335,
+     "name": "Lord Valthalak's Staff of Command",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Ranged": {
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796987507,
+    "source": "addon",
+    "points": {
+     "s12042": 1,
+     "s15058": 3,
+     "s11232": 5,
+     "s12043": 1,
+     "s18462": 3,
+     "s400574": 1,
+     "s11242": 3,
+     "s400588": 2,
+     "s11213": 5,
+     "s11210": 2,
+     "s11237": 5,
+     "s1326079": 1,
+     "s400624": 1,
+     "s11366": 1,
+     "s11119": 5,
+     "s11069": 2,
+     "s18459": 5,
+     "s11078": 2,
+     "s29438": 3
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/undead/FQBgcS4gAK4Qv5s5M8BMvgw_hDDAAQBB1Lb1UcBC1Nj8AosBBD4vJY1QlBFzMo8AqFSAG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhAN46QWAOzJwAP46P7BQ1Mf8AooFASzJS"
+  },
+  {
    "id": 64,
    "character": "Ruba Xd",
    "spec": "Mage Fire",
