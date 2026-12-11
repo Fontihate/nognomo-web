@@ -22538,6 +22538,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 21:00",
    "asis": {
+    "Anuth": "Confirmados",
     "Axx": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
     "Grem": "Confirmados",
@@ -22558,6 +22559,7 @@
    "closes": 1796932800,
    "roster": true,
    "sets": {
+    "Anuth": 142,
     "Axx": 141,
     "Alejandro Sombritas": 35,
     "Grem": 31,
@@ -22912,6 +22914,7 @@
    "k": "raid10",
    "note": "Lidera chechu · ONLY CHADS (MARTES 19:00)",
    "asis": {
+    "Muitox": "Confirmados",
     "Faletelol": "Confirmados",
     "Anuth": "Confirmados",
     "Varannis": "Confirmados",
@@ -22935,6 +22938,7 @@
    "closes": 1797357600,
    "roster": true,
    "sets": {
+    "Muitox": 153,
     "Faletelol": 59,
     "Anuth": 142,
     "Varannis": 167,
