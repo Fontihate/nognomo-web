@@ -22912,6 +22912,8 @@
    "k": "raid10",
    "note": "Lidera chechu · ONLY CHADS (MARTES 19:00)",
    "asis": {
+    "Muu Soliny": "Confirmados",
+    "Reckless": "Confirmados",
     "Muitox": "Confirmados",
     "Faletelol": "Confirmados",
     "Anuth": "Confirmados",
@@ -22936,6 +22938,8 @@
    "closes": 1797357600,
    "roster": true,
    "sets": {
+    "Muu Soliny": 157,
+    "Reckless": 151,
     "Muitox": 153,
     "Faletelol": 59,
     "Anuth": 142,
