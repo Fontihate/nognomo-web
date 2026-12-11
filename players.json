@@ -22691,7 +22691,7 @@
     "xhe": "Tarde"
    },
    "closes": 1797105600,
-   "roster": false,
+   "roster": true,
    "sets": {
     "DeliciouSeed": 61,
     "Muu Soliny": 157,
