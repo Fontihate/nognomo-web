@@ -6960,9 +6960,9 @@
    "id": 157,
    "character": "Muu Soliny",
    "spec": "Druid Restoration",
-   "tag": "Pre-bis",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHAJ4vG-AK4vHAALyp-AM46P3AN0c4AOy5iAPysuAQzAQARzmdAS46QN",
-   "updated": "2026-12-11T18:28:22+00:00",
+   "tag": "Resto",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHBJ4vG-1jaBK4vHAzJcALyp-AM46P3AN0c4AOy5iAP0QuBQzAQ8AonVARzmdAS46QN",
+   "updated": "2026-12-11T20:23:15+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -7010,14 +7010,14 @@
     "Wrist": {
      "id": 226782,
      "name": "Feralheart Bindings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 226784,
      "name": "Feralheart Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 11934,
@@ -7044,16 +7044,16 @@
      "enchant": null
     },
     "Back": {
-     "id": 12110,
-     "name": "Raincaster Drape",
+     "id": 18510,
+     "name": "Hide of the Wild",
      "enchant_id": null,
      "enchant": null
     },
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 15805,
@@ -7069,7 +7069,7 @@
     }
    },
    "tree": {
-    "time": 1797013702,
+    "time": 1797020595,
     "source": "addon",
     "points": {
      "s16814": 5,
@@ -7092,7 +7092,7 @@
     }
    },
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8BixwBAQ4lHl4644gJAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHAJ4vG-AK4vHAALyp-AM46P3AN0c4AOy5iAPysuAQzAQARzmdAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8BixwBAQ4lHl4644gJAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHBJ4vG-1jaBK4vHAzJcALyp-AM46P3AN0c4AOy5iAP0QuBQzAQ8AonVARzmdAS46QN"
   },
   {
    "id": 179,
@@ -19490,31 +19490,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_24"
-  },
-  "12110": {
-   "n": "Raincaster Drape",
-   "q": 2,
-   "sl": "Back",
-   "sub": "",
-   "v": [
-    16,
-    0,
-    7,
-    0,
-    0.5,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 58,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_misc_cape_16"
   },
   "12930": {
    "n": "Briarwood Reed",
