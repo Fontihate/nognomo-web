@@ -10035,109 +10035,134 @@
    "character": "Súper Stenald",
    "spec": "Mage Arcane",
    "tag": "Prebis dps - release",
-   "url": "https://sixtyupgrades.com/forever/set/tE57uR9dihAKsJ7vFXqS2Z",
-   "updated": "2026-12-08T19:41:21+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB46QpBC1Nj8AosBAD46UIBF46QrzICAG46RWBH46Qq0ZRBI46RY0ZRBJ46RX0oLBK46RZ0ZRALz51AM1OBAN46vsAO46QWAP1MaBQ1Mf8AooFAS1No",
+   "updated": "2026-12-11T15:38:17+00:00",
    "class": "mage",
    "slots": {
     "Head": {
-     "id": 226935,
-     "name": "Sorcerer's Crown",
+     "id": 272457,
+     "name": "Premier Magus Hood",
      "enchant_id": null,
      "enchant": null
     },
     "Neck": {
      "id": 22403,
      "name": "Nacreous Shell Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
-     "id": 226936,
-     "name": "Sorcerer's Mantle",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
+     "id": 272680,
+     "name": "Premier Magus Mantle",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 226932,
-     "name": "Sorcerer's Robes",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Wrist": {
-     "id": 272503,
-     "name": "Premier Legionnaire's Magus Cuffs",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Hands": {
-     "id": 226930,
-     "name": "Sorcerer's Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "id": 272459,
+     "name": "Premier Magus Robes",
+     "enchant_id": "spell:13858",
+     "enchant": "Enchant Chest - Superior Stamina"
     },
     "Waist": {
-     "id": 272393,
-     "name": "Magician's Cord",
+     "id": 272502,
+     "name": "Premier Legionnaire's Magus Sash",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 226933,
-     "name": "Sorcerer's Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "id": 272458,
+     "name": "Premier Magus Pants",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Feet": {
-     "id": 226931,
-     "name": "Sorcerer's Sandals",
-     "enchant_id": null,
-     "enchant": null
+     "id": 272504,
+     "name": "Premier Centurion's Magus Boots",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 272503,
+     "name": "Premier Legionnaire's Magus Cuffs",
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
+    },
+    "Hands": {
+     "id": 272505,
+     "name": "Premier Champion's Magus Handguards",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 13345,
-     "name": "Seal of Rivendare",
+     "id": 17045,
+     "name": "Blood of the Martyr",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 272406,
-     "name": "Channeler's Ring",
+     "id": 22433,
+     "name": "Don Mauricio's Band of Domination",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 1": {
-     "id": 13968,
-     "name": "Eye of the Beast",
+     "id": 274444,
+     "name": "Greater Insignia of the Horde",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 22268,
-     "name": "Draconic Infused Emblem",
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 22330,
+     "name": "Shroud of Arcane Mastery",
      "enchant_id": null,
      "enchant": null
     },
     "Main Hand": {
      "id": 22335,
      "name": "Lord Valthalak's Staff of Command",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
     },
     "Ranged": {
-     "id": 13938,
-     "name": "Bonecreeper Stylus",
+     "id": 22408,
+     "name": "Ritssyn's Wand of Bad Mojo",
      "enchant_id": null,
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1797003497,
+    "source": "addon",
+    "points": {
+     "s11129": 1,
+     "s11124": 3,
+     "s11113": 1,
+     "s11115": 3,
+     "s29074": 2,
+     "s400624": 1,
+     "s11095": 3,
+     "s11083": 3,
+     "s11366": 1,
+     "s11103": 3,
+     "s11100": 2,
+     "s11119": 5,
+     "s11069": 5,
+     "s18459": 5,
+     "s11078": 2,
+     "s11071": 3,
+     "s11175": 3,
+     "s29438": 3,
+     "s11189": 2
+    }
+   },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB4vJXAC1NjAD4vJYAF4vJUAG46PpAH4vJVAI4vJTAJ46RXAK4vJSALzABAM46P2ANzJwAO1LcAP46P7AQ1MfASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAR8BlC45Kwzg5H56yjAAQAB46QpBC1Nj8AosBAD46UIBF46QrzICAG46RWBH46Qq0ZRBI46RY0ZRBJ46RX0oLBK46RZ0ZRALz51AM1OBAN46vsAO46QWAP1MaBQ1Mf8AooFAS1No"
   },
   {
    "id": 50,
