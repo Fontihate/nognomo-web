@@ -22626,6 +22626,7 @@
    "k": "raid10",
    "note": "Lidera Porco · RAID PUG PARIS",
    "asis": {
+    "Reckless": "Confirmados",
     "Cazalleta": "Confirmados",
     "DeliciouSeed": "Confirmados",
     "Muu Soliny": "Confirmados",
@@ -22643,6 +22644,7 @@
    "closes": 1797105600,
    "roster": true,
    "sets": {
+    "Reckless": 151,
     "DeliciouSeed": 61,
     "Muu Soliny": 157,
     "Gloul": 169,
