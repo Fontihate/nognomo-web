@@ -3697,8 +3697,8 @@
    "character": "Divino Tinto",
    "spec": "Paladin Protection",
    "tag": "tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P_0oOBQ0Jg0oiBRy0azzPAS1aD",
-   "updated": "2026-12-11T11:01:19+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEBDzS41QhBFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P_0oOBQ0Jg0oiBRy0azzPAS1aD",
+   "updated": "2026-12-11T18:30:16+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -3716,8 +3716,8 @@
     "Shoulders": {
      "id": 14552,
      "name": "Stockade Pauldrons",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22593",
+     "enchant": "Flame Mantle of the Dawn"
     },
     "Chest": {
      "id": 14624,
@@ -3805,7 +3805,7 @@
     }
    },
    "tree": {
-    "time": 1796986879,
+    "time": 1797013816,
     "source": "addon",
     "points": {
      "s1311015": 1,
@@ -3830,7 +3830,7 @@
     }
    },
    "role": "tank",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L4iKghhAARBB1NrzgIBC47D48AosEADzS4BFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P_0oOBQ0Jg0oiBRy0azzPAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L4iKghhAARBB1NrzgIBC47D48AosEBDzS41QhBFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P_0oOBQ0Jg0oiBRy0azzPAS1aD"
   },
   {
    "id": 38,
