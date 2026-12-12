@@ -23818,6 +23818,7 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "Lenaoxton": "Confirmados",
     "Gyoon": "Confirmados",
     "sneats": "Confirmados",
     "Meuca": "Confirmados",
@@ -23853,6 +23854,7 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "Lenaoxton": 63,
     "Gyoon": 156,
     "sneats": 39,
     "Meuca": 57,
