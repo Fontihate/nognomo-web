@@ -23811,44 +23811,21 @@
    }
   },
   {
-   "id": "rh-1577778893107232872",
+   "id": "rh-1581274704293929072",
    "d": "2026-12-13",
-   "t": "21:30",
-   "n": "10 · BARROW DEEPS",
-   "k": "raid10",
-   "note": "Lidera Thila · RAID PUG THILA",
+   "t": "21:00",
+   "n": "20 · Last Boss Hyjal FK",
+   "k": "raid20",
+   "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
-    "DeliciouSeed": "Confirmados",
-    "xhe": "Confirmados",
-    "Brencor": "Confirmados",
-    "Txojanba": "Confirmados",
-    "Stenald": "Confirmados",
-    "TeHacheCe": "Confirmados",
-    "Emsis": "Confirmados",
-    "Sacotico": "Confirmados",
-    "Lenaoxton": "Confirmados",
-    "Docma": "Confirmados",
-    "Kay": "Confirmados",
-    "Bily": "Confirmados",
-    "Terrak": "Confirmados",
-    "Thila": "Confirmados"
+    "Thila": "Confirmados",
+    "Nardur": "Confirmados"
    },
-   "closes": 1797193800,
-   "roster": true,
+   "closes": 1797192000,
+   "roster": false,
    "sets": {
-    "DeliciouSeed": 61,
-    "Brencor": 49,
-    "Txojanba": 54,
-    "Stenald": 36,
-    "TeHacheCe": 50,
-    "Emsis": 43,
-    "Sacotico": 174,
-    "Lenaoxton": 63,
-    "Docma": 38,
-    "Kay": 23,
-    "Bily": 40,
-    "Terrak": 20,
-    "Thila": 18
+    "Thila": 32,
+    "Nardur": 138
    }
   },
   {
@@ -24033,6 +24010,47 @@
     "Antha": 46,
     "Fuwar": 51,
     "chechu": 166
+   }
+  },
+  {
+   "id": "rh-1577778893107232872",
+   "d": "2026-12-15",
+   "t": "21:30",
+   "n": "10 · BARROW DEEPS",
+   "k": "raid10",
+   "note": "Lidera Thila · RAID PUG THILA",
+   "asis": {
+    "DeliciouSeed": "Confirmados",
+    "xhe": "Confirmados",
+    "Brencor": "Confirmados",
+    "Txojanba": "Confirmados",
+    "Stenald": "Confirmados",
+    "TeHacheCe": "Confirmados",
+    "Emsis": "Confirmados",
+    "Sacotico": "Confirmados",
+    "Lenaoxton": "Confirmados",
+    "Docma": "Confirmados",
+    "Kay": "Confirmados",
+    "Terrak": "Confirmados",
+    "Thila": "Confirmados",
+    "Bily": "Banquillo"
+   },
+   "closes": 1797366600,
+   "roster": true,
+   "sets": {
+    "Bily": 40,
+    "DeliciouSeed": 61,
+    "Brencor": 49,
+    "Txojanba": 54,
+    "Stenald": 36,
+    "TeHacheCe": 50,
+    "Emsis": 43,
+    "Sacotico": 174,
+    "Lenaoxton": 63,
+    "Docma": 38,
+    "Kay": 23,
+    "Terrak": 20,
+    "Thila": 18
    }
   }
  ]
