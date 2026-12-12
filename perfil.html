@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NO GNOMO · Perfil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css"><script src="comun.js"></script>
+<style>
+.pf h2{margin:28px 0 6px}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
+.pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .new{font-size:12px;color:var(--gold)}
+@media(max-width:700px){.pf .t td,.pf .t th{padding:6px 5px;font-size:13px}.pf .hide-mo{display:none}}
+</style></head><body>
+<header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a></nav></div></div></header>
+<main class="wrap pf"><h1 id="title">Perfil</h1><p class="lead" id="lead">Cargando…</p><div id="panel" role="status"></div></main>
+<footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
+<script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" async></script>
+<script>
+// Perfil de un personaje (prueba, 2026-12-12): su mejor equipo por spec y todas las piezas con las que se le ha visto.
+// Las piezas dejan de contar tras KEEP logs suyos seguidos sin ellas, como en equipo.py; si vuelven a salir, cuentan otra vez.
+const {SLOTS,CL,el,link,whIcon}=Comun, KEEP=3, WH='https://www.wowhead.com/forever/item=';
+const kind=s=>s.replace(/ \d$/,''), day=t=>new Date(t).toLocaleDateString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',year:'numeric'});
+const item=x=>el('div','bi',whIcon(x.id),el('div','',link(WH+x.id,x.name),...(x.enchant?[el('span','tag',' · '+x.enchant)]:[])));
+const pct=v=>(v>0?'+':'')+v.toLocaleString('es-ES',{maximumFractionDigits:1})+' %';
+const gain=r=>'dps' in r?pct(r.dps)+' DPS':pct(r.tps)+' amenaza · '+pct(-r.dtps)+' aguante';
+
+// Todo lo que se le ha visto, una fila por pieza: {x, slot, last (ms), how: Set, logsSince}
+function seen(sets,loot,names){
+  const out=new Map(),add=(x,slot,t,how)=>{const k=x.name;const r=out.get(k)||{x,slot:kind(slot),last:0,how:new Set()};
+    if(t>=r.last){r.last=t;r.x=x}r.how.add(how);out.set(k,r)};
+  const logs=new Set();
+  for(const s of sets){
+    if(s.subido)for(const[n,x]of Object.entries(s.subido.slots))add(x,n,Date.parse(s.subido.at),'Subida por él');
+    for(const[t,raid,slots,others]of s.seen||[]){logs.add(t*1000);
+      for(const[n,x]of Object.entries(slots))add(x,n,t*1000,raid?'Log de raid':'Log');
+      for(const[n,L]of Object.entries(others))for(const x of L)add(x,n,t*1000,raid?'Log de raid':'Log')}}
+  for(const[at,,id]of loot)add({id,name:names[id]||'Objeto '+id},'',Date.parse(at),'Recibida en raid');
+  const L=[...logs].sort();
+  for(const r of out.values())r.since=L.filter(t=>t>r.last).length;
+  return [...out.values()].sort((a,b)=>(a.since>=KEEP)-(b.since>=KEEP)||SLOTS.findIndex(s=>kind(s)===a.slot)-SLOTS.findIndex(s=>kind(s)===b.slot)||b.last-a.last);
+}
+
+function best(s,sim){
+  const ok=sim&&sim.url===s.url&&(sim.key||'')===(s.key||''),gear=ok&&sim.gear||s.slots,wears=s.subido?.slots||s.slots;
+  const rows=SLOTS.filter(n=>gear[n]).map(n=>el('tr','',el('th','',n),el('td','',item(gear[n]),
+    ...(wears[n]&&wears[n].name!==gear[n].name?[el('div','new','Con lo que tiene, mejor esta que '+wears[n].name)]:[]))));
+  const up=ok?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[];
+  return [el('h2','',s.spec.replace(/^\w+ /,''),' ',el('span','tag',s.tag)),
+    el('p','tag',ok&&sim.gear?'Su mejor equipo con todo lo que tiene, según WoWSims ('+sim.date+').':ok?'Lo que lleva puesto. WoWSims no tiene otras piezas suyas que probar en esta spec.':'Lo que lleva. Aún no está simulado.'),
+    el('table','t',el('tbody','',...rows)),
+    ...(up.length?[el('p','',el('b','','Lo que más le mejoraría: '),...up.flatMap((r,i)=>[i?' · ':'',Object.values(r.change).filter(Boolean).map(x=>x.name).join(' + '),' (',gain(r),')']))]:[])];
+}
+
+Promise.all(['players.json','sims.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})))).then(([d,sims])=>{
+  const pj=new URLSearchParams(location.search).get('pj')||'',sets=(d.sets||[]).filter(s=>s.character.toLowerCase()===pj.toLowerCase()&&(s.subido||s.seen));
+  const panel=document.getElementById('panel'),lead=document.getElementById('lead');
+  if(!sets.length){lead.textContent='Este personaje aún no tiene perfil: de momento es una prueba con unos pocos.';return}
+  const c=CL[sets[0].class],h=document.getElementById('title');h.textContent=sets[0].character;h.style.color=c?.[1]||'';
+  document.title='NO GNOMO · '+sets[0].character;
+  lead.textContent='Prueba de perfil: arriba, su mejor equipo en cada spec; abajo, todo con lo que se le ha visto. Una pieza deja de contar si no sale en '+KEEP+' logs suyos seguidos, y vuelve a contar si sale otra vez.';
+  const loot=(d.botin?.loot||[]).filter(r=>r[1].toLowerCase()===pj.toLowerCase()),L=seen(sets,loot,d.botin?.names||{});
+  panel.replaceChildren(...sets.flatMap(s=>best(s,sims[s.id])),
+    el('h2','','Piezas con las que se le ha visto'),
+    el('table','t',el('thead','',el('tr','',...['Pieza','Hueco','Visto por última vez','De dónde'].map((t,i)=>el('th',i===1?'hide-mo':'',t)))),
+      el('tbody','',...L.map(r=>el('tr',r.since>=KEEP?'off':'',el('td','',item(r.x)),el('td','hide-mo',r.slot),
+        el('td','',day(r.last),...(r.since>=KEEP?[el('div','tag','Ya no cuenta: '+r.since+' logs sin ella')]:[])),el('td','',[...r.how].join(', ')))))));
+  window.$WowheadPower?.refreshLinks();
+});
+</script></body></html>
