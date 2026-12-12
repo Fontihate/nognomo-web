@@ -256,6 +256,146 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8BhAoh5AAARAB0wJAC47TkAD0wFBFz060oaAG46PzBHzCa0ZRBIy7uyIXAJzA4AK0UCAL48GvAM0ERAN46QVAOzJtAP472SBQ48G90oiBRtH0oiAS0aD"
   },
   {
+   "id": 190,
+   "character": "Alahorda Drohala",
+   "spec": "Warrior Protection",
+   "tag": "Actual",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB1NrBCynL8AosEADy9OBFz060oaAGy82BHzCa0ZRBIy7uyIXBJ48Hd8Aol5BKzSd0oNAL48GvAM0ERAN46QVAOzJtAP472SBQtH0oiBRy0a0oRAS0US",
+   "updated": "2026-12-12T21:08:07+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 22411,
+     "name": "Helm of the Executioner",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 11755,
+     "name": "Verek's Collar",
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
+    },
+    "Shoulders": {
+     "id": 13166,
+     "name": "Slamshot Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 16730,
+     "name": "Breastplate of Valor",
+     "enchant_id": "spell:20026",
+     "enchant": "Enchant Chest - Major Stamina"
+    },
+    "Waist": {
+     "id": 13142,
+     "name": "Brigam Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13498,
+     "name": "Handcrafted Mastersmith Leggings",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 13070,
+     "name": "Sapphiron's Scale Boots",
+     "enchant_id": "spell:9783",
+     "enchant": "Mithril Spurs"
+    },
+    "Wrist": {
+     "id": 280061,
+     "name": "Spike Crested Bracers",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 14525,
+     "name": "Boneclenched Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 280015,
+     "name": "Venomvessel Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278962,
+     "name": "Omenfur Pelt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 871,
+     "name": "Flurry Axe",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 12602,
+     "name": "Draconian Deflector",
+     "enchant_id": "spell:20017",
+     "enchant": "Enchant Shield - Greater Stamina"
+    },
+    "Ranged": {
+     "id": 18738,
+     "name": "Carapace Spine Crossbow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797109687,
+    "source": "addon",
+    "points": {
+     "s16493": 2,
+     "s12834": 3,
+     "s12296": 1,
+     "s12290": 2,
+     "s12295": 3,
+     "s12286": 3,
+     "s12282": 3,
+     "s12328": 1,
+     "s12319": 3,
+     "s23881": 1,
+     "s12317": 5,
+     "s20502": 2,
+     "s23584": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s1323963": 3,
+     "s1310315": 2,
+     "s20500": 1,
+     "s1329555": 1
+    }
+   },
+   "role": "tank",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8BhAoh5AAARAB1NrBCynL8AosEADy9OBFz060oaAGy82BHzCa0ZRBIy7uyIXBJ48Hd8Aol5BKzSd0oNAL48GvAM0ERAN46QVAOzJtAP472SBQtH0oiBRy0a0oRAS0US"
+  },
+  {
    "id": 35,
    "character": "Alejandro Sombritas",
    "spec": "Priest Shadow",
