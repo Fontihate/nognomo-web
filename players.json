@@ -23818,6 +23818,7 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "Gyoon": "Confirmados",
     "sneats": "Confirmados",
     "Meuca": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
@@ -23852,6 +23853,7 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "Gyoon": 156,
     "sneats": 39,
     "Meuca": 57,
     "Alejandro Sombritas": 35,
