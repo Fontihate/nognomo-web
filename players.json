@@ -23818,6 +23818,8 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "Bily": "Confirmados",
+    "Docma": "Confirmados",
     "bladorz": "Confirmados",
     "Dayn": "Confirmados",
     "Kukucha": "Confirmados",
@@ -23838,6 +23840,8 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "Bily": 40,
+    "Docma": 38,
     "bladorz": 5,
     "Dayn": 10,
     "Kukucha": 16,
