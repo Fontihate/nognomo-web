@@ -16,7 +16,7 @@ details.set{background:var(--bg2);border:1px solid var(--line);border-left:4px s
 <main class="wrap"><h1>Botín</h1><p class="lead">Lo que quiere cada uno y lo que se ha repartido en raid. Tu wishlist se cambia en Discord con <code>/set wishlist</code>: <code>subir</code> para escribirla entera, o <code>añadir</code> y <code>quitar</code>. Hasta 3 listas por personaje.</p>
 <div class="bar"><input class="in" id="f" type="search" placeholder="Filtrar por personaje u objeto" aria-label="Filtrar"><span class="muted" id="count" role="status">Cargando…</span></div>
 <h2>Wishlists</h2><div id="wish"></div>
-<h2>Historial de loot</h2><div class="scroll"><table class="t"><thead><tr><th>Fecha</th><th>Personaje</th><th>Objeto</th><th></th></tr></thead><tbody id="loot"></tbody></table></div><p class="muted" id="none"></p></main>
+<h2>Historial de loot</h2><div class="bar" id="raids"></div><div class="scroll"><table class="t"><thead><tr><th>Fecha</th><th>Raid</th><th>Personaje</th><th>Objeto</th><th></th></tr></thead><tbody id="loot"></tbody></table></div><p class="muted" id="none"></p></main>
 <footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 <script>const whTooltips={colorLinks:true,iconizeLinks:true,renameLinks:false};</script>
 <script src="https://wow.zamimg.com/js/tooltips.js" async></script>
@@ -30,11 +30,15 @@ const card=(who,lists)=>{const d=el('details','set',el('summary','',el('b','',wh
 const c=CL[cls[who]];if(c)d.style.setProperty('--c',c[1]);
 d.append(el('div','in2',...Object.entries(lists).flatMap(([n,L])=>[el('h3','','Lista '+n),el('ol','',...L.map(([id,os,note])=>el('li','',item(id),...(os?[el('small','muted',' · OS')]:[]),...(note?[el('small','muted',' · '+note)]:[]))))])));
 d.addEventListener('toggle',()=>{if(d.open)window.$WowheadPower?.refreshLinks?.()});return d};
+// Por raid (2026-12-12): la dice el CSV del addon desde la 0.2.0; lo de antes sale sin raid
+let raid=null;const RAIDS=[...new Set(loot.map(x=>x[5]||''))].sort((a,b)=>!a-!b||a.localeCompare(b));
 const draw=()=>{const q=$('f').value.trim().toLowerCase(),has=(...t)=>!q||t.join('\n').toLowerCase().includes(q);
 const w=Object.entries(wish).filter(([who,lists])=>has(who,...Object.values(lists).flat().map(x=>names[x[0]])));
-const l=loot.filter(([at,who,id])=>has(who,names[id]));
+const l=loot.filter(([at,who,id,,,r])=>has(who,names[id])&&(raid===null||(r||'')===raid));
+const chip=(k,t)=>{const b=el('button','chip'+(k===raid?' on':''),t);b.type='button';b.setAttribute('aria-pressed',k===raid);b.onclick=()=>{raid=k;draw();$('raids').querySelector('.on')?.focus()};return b};
+$('raids').replaceChildren(...(RAIDS.length>1?[chip(null,'Todas'),...RAIDS.map(r=>chip(r,r||'Sin raid'))]:[]));
 $('wish').replaceChildren(...(w.length?w.map(([who,lists])=>card(who,lists)):[el('p','muted',Object.keys(wish).length?'Nada con ese filtro.':'Aún nadie ha subido su wishlist.')]));
-$('loot').replaceChildren(...l.map(([at,who,id,os])=>el('tr','',el('td','',at.slice(0,10)),el('td','',who),el('td','',item(id)),el('td','',os?'OS':''))));
+$('loot').replaceChildren(...l.map(([at,who,id,os,,r])=>el('tr','',el('td','',at.slice(0,10)),el('td','',r||'—'),el('td','',who),el('td','',item(id)),el('td','',os?'OS':''))));
 $('none').textContent=l.length?'':loot.length?'Nada con ese filtro.':'Aún no hay nada apuntado.';
 $('count').textContent=n(w.length,'wishlist','wishlists')+' · '+n(l.length,'objeto repartido','objetos repartidos');window.$WowheadPower?.refreshLinks?.()};
 $('f').oninput=draw;draw()}).catch(()=>{$('count').textContent='No se ha podido cargar el botín.'});
