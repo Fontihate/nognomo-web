@@ -4362,8 +4362,8 @@
    "character": "Eliohs Totems",
    "spec": "Shaman Enhancement",
    "tag": "pre-raid",
-   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB0qGACysnADz0HBFzJY8AqE-AG4vKqBH41Ym8AqE-BIzA68AqE-AJ4vKpAK4vKeAL0ERAM465EAN1MRAOzJtAPzPbBQwDP0oiAS46QQ",
-   "updated": "2026-12-12T00:01:34+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB0qGACysnAD4vKbBFzJYzJVAG4vKqBH41Ym8AqFPBI4vKv8AqFPBJ4vKpzJTBK4vKezJcAL0ERAMzABAN1MRAOzJtBP46P78AhfjBQwDP0oiAS46QQ",
+   "updated": "2026-12-12T00:03:45+00:00",
    "class": "shaman",
    "slots": {
     "Head": {
@@ -4379,16 +4379,16 @@
      "enchant": null
     },
     "Shoulders": {
-     "id": 16679,
-     "name": "Beaststalker's Mantle",
+     "id": 227003,
+     "name": "Pauldrons of The Five Thunders",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
      "id": 13944,
      "name": "Tombstone Breastplate",
-     "enchant_id": "spell:1254750",
-     "enchant": "Mystic Heavy Armor Kit"
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
     },
     "Waist": {
      "id": 227018,
@@ -4399,26 +4399,26 @@
     "Legs": {
      "id": 252486,
      "name": "Ironfeather Leggings",
-     "enchant_id": "spell:1254750",
-     "enchant": "Mystic Heavy Armor Kit"
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
     },
     "Feet": {
-     "id": 13402,
-     "name": "Timmy's Galoshes",
-     "enchant_id": "spell:1254750",
-     "enchant": "Mystic Heavy Armor Kit"
+     "id": 227023,
+     "name": "Treads of The Five Thunders",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
     },
     "Wrist": {
      "id": 227017,
      "name": "Bands of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13939",
+     "enchant": "Enchant Bracer - Greater Strength"
     },
     "Hands": {
      "id": 227006,
      "name": "Gauntlets of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 17713,
@@ -4427,8 +4427,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 275044,
-     "name": "Bloodsport Band",
+     "id": 13345,
+     "name": "Seal of Rivendare",
      "enchant_id": null,
      "enchant": null
     },
@@ -4445,10 +4445,10 @@
      "enchant": null
     },
     "Back": {
-     "id": 14331,
-     "name": "Eternal Cloak",
-     "enchant_id": null,
-     "enchant": null
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
      "id": 1263,
@@ -4464,7 +4464,7 @@
     }
    },
    "tree": {
-    "time": 1796915971,
+    "time": 1797033825,
     "source": "addon",
     "points": {
      "s16086": 2,
@@ -4489,7 +4489,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcJ4jH5CS4kyh44YxwCJAAAQAB0qGACysnADz0HBFzJY8AqE-AG4vKqBH41Ym8AqE-BIzA68AqE-AJ4vKpAK4vKeAL0ERAM465EAN1MRAOzJtAPzPbBQwDP0oiAS46QQ"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcJ4jH5CS4kyh44YxwCJAAAQAB0qGACysnAD4vKbBFzJYzJVAG4vKqBH41Ym8AqFPBI4vKv8AqFPBJ4vKpzJTBK4vKezJcAL0ERAMzABAN1MRAOzJtBP46P78AhfjBQwDP0oiAS46QQ"
   },
   {
    "id": 176,
