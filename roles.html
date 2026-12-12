@@ -45,6 +45,8 @@ function check(set,slot,lists){
   const st=x&&set.sim?.[slot]||'bad';if(st==='ok')return{st};
   // La sugerencia es la de la lista elegida (Andrés, 2026-12-09). Si esa lista no tiene nada que sugerir, la mejor de las
   // probadas por WoWSims que no tenga ya ni se sugiera en el otro hueco
+  // Si la lista lleva un arma a dos manos (mano derecha sin izquierda), en la izquierda no se sugiere nada (Andrés, 2026-12-12)
+  if(slot==='Off Hand'&&!want&&src.slots['Main Hand']&&!src.slots['Off Hand']&&check(set,'Main Hand',lists).want)return{st:''};
   const up=x&&set.up?.[slot];if(up&&!want){const first=pair(slot)[0],other=first!==slot&&check(set,first,lists).want;
     want=up.find(u=>!has(set,slot,u)&&!todo.some(w=>eq(w,u))&&!(other&&eq(other,u)))}
   return{st,want};
