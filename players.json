@@ -5957,6 +5957,146 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcBCI4gXgFS6gC556wirJAARAB1NrAC47D4ADz09AFzgVAGzJnAHzCaAIz0-AJ4vIRAK4vIWAL46P4AMzAdAN0QCAOzJtAP0ThAQ48G9BRzAfyIVAS48G0"
   },
   {
+   "id": 188,
+   "character": "Inmo Chill",
+   "spec": "Mage Arcane",
+   "tag": "pre-raid-realistic",
+   "url": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAARAB1LbAC1NjAD0TZAF48HZAGz0NAHz0PAI0KWAJz0LAKz0MAL46P2AM47D6AN46QWAOzJwAP46P7BQzJs8AooFAR1LNAS1No",
+   "updated": "2026-12-12T04:20:31+00:00",
+   "class": "mage",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 18681,
+     "name": "Burial Shawl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280057,
+     "name": "Robes of Dark Summons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 16685,
+     "name": "Magister's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 16687,
+     "name": "Magister's Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 18102,
+     "name": "Dragonrider Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 16683,
+     "name": "Magister's Bindings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 16684,
+     "name": "Magister's Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275738,
+     "name": "Jereman's Bauble",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13964,
+     "name": "Witchblade",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 22253,
+     "name": "Tome of the Lost",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 22408,
+     "name": "Ritssyn's Wand of Bad Mojo",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797049231,
+    "source": "addon",
+    "points": {
+     "s12042": 1,
+     "s15058": 3,
+     "s11232": 5,
+     "s12043": 1,
+     "s18462": 3,
+     "s400574": 1,
+     "s11242": 3,
+     "s400588": 2,
+     "s11213": 5,
+     "s11210": 2,
+     "s11237": 5,
+     "s1326079": 1,
+     "s400624": 1,
+     "s11366": 1,
+     "s11119": 5,
+     "s11069": 2,
+     "s18459": 5,
+     "s11078": 2,
+     "s29438": 3
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcS4gAK4Qv5s5M8BMvgw_hDDAARAB1LbAC1NjAD0TZAF48HZAGz0NAHz0PAI0KWAJz0LAKz0MAL46P2AM47D6AN46QWAOzJwAP46P7BQzJs8AooFAR1LNAS1No"
+  },
+  {
    "id": 23,
    "character": "Kay Lock",
    "spec": "Warlock Affliction",
