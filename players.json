@@ -23818,6 +23818,7 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "Anuth": "Confirmados",
     "Muu Soliny": "Confirmados",
     "Zeon": "Confirmados",
     "Antha": "Confirmados",
@@ -23848,6 +23849,7 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "Anuth": 142,
     "Muu Soliny": 157,
     "Zeon": 15,
     "Antha": 46,
