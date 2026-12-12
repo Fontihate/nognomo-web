@@ -28750,8 +28750,8 @@
    "character": "Thila Astralweaver",
    "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5hhKy-q2Gh0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-",
-   "updated": "2026-12-10T09:57:14+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI47tp0ZRBJ4vHM8Aol5BK4vHS0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-",
+   "updated": "2026-12-12T23:30:40+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -28791,10 +28791,10 @@
      "enchant": "Rugged Armor Kit"
     },
     "Feet": {
-     "id": 226803,
-     "name": "Feralheart Treads",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
+     "id": 278409,
+     "name": "Ashleaf Treads",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Wrist": {
      "id": 226796,
@@ -28803,8 +28803,8 @@
      "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
-     "id": 13258,
-     "name": "Slaghide Gauntlets of the Bandit",
+     "id": 226802,
+     "name": "Feralheart Grips",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
@@ -28852,33 +28852,34 @@
     }
    },
    "tree": {
-    "time": 1796896634,
+    "time": 1797118154,
     "source": "addon",
     "points": {
+     "s1223081": 5,
+     "s1223082": 2,
+     "s16819": 2,
      "s16934": 5,
      "s16947": 3,
-     "s16929": 3,
+     "s16940": 2,
+     "s16929": 2,
      "s17002": 2,
      "s1238122": 1,
-     "s16966": 3,
      "s16942": 2,
      "s16998": 2,
      "s1328617": 1,
      "s1223242": 2,
-     "s1328613": 1,
      "s16972": 3,
-     "s1223246": 5,
-     "s417051": 5,
+     "s417051": 4,
      "s17007": 1,
      "s407995": 1,
-     "s1322605": 1,
+     "s1328621": 1,
      "s17069": 5,
      "s17003": 5
     }
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-10T09:57:14+00:00",
+    "at": "2026-12-12T23:30:40+00:00",
     "slots": {
      "Head": {
       "id": 226801,
@@ -28917,10 +28918,10 @@
       "enchant": "Rugged Armor Kit"
      },
      "Feet": {
-      "id": 226803,
-      "name": "Feralheart Treads",
-      "enchant_id": "spell:1328948",
-      "enchant": "Enchant Boots - Speed"
+      "id": 278409,
+      "name": "Ashleaf Treads",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
      },
      "Wrist": {
       "id": 226796,
@@ -28929,8 +28930,8 @@
       "enchant": "Enchant Bracer - Superior Deflection"
      },
      "Hands": {
-      "id": 13258,
-      "name": "Slaghide Gauntlets of the Bandit",
+      "id": 226802,
+      "name": "Feralheart Grips",
       "enchant_id": "spell:19057",
       "enchant": "Rugged Armor Kit"
      },
@@ -29290,7 +29291,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAU8A6H76CIo4CcpDgNAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5hhKy-q2Gh0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcG0vyT8A6Jw6CIgxABI4kvgBAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI47tp0ZRBJ4vHM8Aol5BK4vHS0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-"
   },
   {
    "id": 155,
