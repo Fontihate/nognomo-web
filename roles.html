@@ -34,7 +34,8 @@ return L.filter(l=>{const k=gearKey(l);return!seen.has(k)&&seen.add(k)})}
 function check(set,slot,lists){
   const x=set.slots[slot],any=n=>set.slots[n]&&lists.some(l=>has(l,n,set.slots[n]));
   if(any(slot))return{st:'ok'};
-  const src=lists.find(l=>pair(slot).some(n=>l.slots[n]));
+  // Las dos manos salen de la misma lista: la primera que diga algo de armas
+  const src=lists.find(l=>(/ Hand$/.test(slot)?['Main Hand','Off Hand']:pair(slot)).some(n=>l.slots[n]));
   // shortcut: mano izquierda vacía = arma a dos manos, y no cuenta; si alguien sube un arma de una mano y nada más, no se avisa.
   // Para distinguirlo, el bot tendría que publicar el tipo de arma
   if(!src||!x&&slot==='Off Hand')return{st:''};
