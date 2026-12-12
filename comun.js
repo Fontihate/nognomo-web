@@ -99,11 +99,7 @@ const Comun = (() => {
       const b = el('button', 'pl', el('span', '', el('b', '', s.character), ' ', el('small', '', label(s, sets))),
         el('span', 'n', n, ' ', el('small', '', unit)), el('span', 'pb', fill),
         ...(left ? [el('span', 'miss', left)] : []));
-      b.onclick = () => {
-        o.pick(s.class, s.id);
-        scrollTo(0, 0);
-        o.box.roster.querySelector('.on')?.focus({preventScroll: true});
-      };
+      b.onclick = () => profile(s);
       return b;
     };
     const block = c => {
@@ -121,6 +117,8 @@ const Comun = (() => {
   // Pestaña Roster entera. o: {sets, classes, cls ('' = todas), id, box: {lead, classes, roster, panel, legend}, pick(clase, set),
   // average, rate(set) → {p: 0 a 1 o null, n, unit, bad: piezas por cambiar, bare: sin encantar, of: texto bajo la barra, si hace falta}, slot(set, hueco), mid(set), tools(set), after(set),
   // best(set): los mejores cambios, si la página los sabe}
+  // Pulsar un jugador abre su perfil (2026-12-12). La ficha de antes sigue en su dirección (roles.html?set=… o #healers-guild/…) hasta el 2026-12-27
+  const profile = s => location.href = 'perfil.html?pj=' + encodeURIComponent(s.character || s.name) + '#' + s.id;
   function roster(o) {
     const sets = o.sets.filter(s => !o.cls || s.class === o.cls), all = !o.cls && sets.length > 0;
     const s = all ? null : sets.find(x => x.id === o.id) || sets[0];
@@ -135,11 +133,10 @@ const Comun = (() => {
     const who = el('select', 'who1', ...sets.map(x => new Option(x.character + ' · ' + label(x, sets), x.id, false, x === s)));
     who.setAttribute('aria-label', 'Jugador');
     who.onchange = () => {
-      o.pick(o.cls, sets[who.selectedIndex].id);
-      o.box.roster.querySelector('select')?.focus();
+      profile(sets[who.selectedIndex]);
     };
     o.box.roster.classList.toggle('people', !!s);
-    o.box.roster.replaceChildren(...(s ? [who, ...sets.map(x => chip(x.character, label(x, sets), x === s, x.class, () => o.pick(o.cls, x.id)))] : []));
+    o.box.roster.replaceChildren(...(s ? [who, ...sets.map(x => chip(x.character, label(x, sets), x === s, x.class, () => profile(x)))] : []));
     const ficha = () => {
       const [score, ...more] = o.mid(s);
       const p = sheet(s.class, s.character, [`${s.spec} · ${s.tag}`, el('br'), 'Actualizado: ' + fecha(s.updated)], n => o.slot(s, n), score, ...more,

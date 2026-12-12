@@ -1,0 +1,68 @@
+// Comparación de un set con las listas pre-BIS y con sus simulaciones: la usan roles.html y perfil.html
+// (clásico, sin módulos: lo que define queda global, como antes en roles.html)
+var {SLOTS,same}=Comun;
+// Los anillos y los abalorios valen en cualquiera de sus dos huecos
+const pair=slot=>SLOTS.filter(n=>n.replace(/ [12]$/,'')===slot.replace(/ [12]$/,''));
+// Forever tiene ítems en dos versiones, con el mismo nombre y otro número: valen las dos, como en el addon
+const eq=(a,b)=>a.id===b.id||!!a.name&&a.name===b.name;
+const has=(gear,slot,x)=>pair(slot).some(n=>gear.slots[n]&&eq(gear.slots[n],x));
+const inList=(set,list)=>Object.entries(list.slots).filter(([slot,x])=>has(set,slot,x)).length;
+// Las listas que valen para un set: las de su spec. En las clases que solo hacen DPS, todas las de la clase, con las suyas
+// delante y sin repetir equipo; en Hunter, melee y ranged por separado (Weave es ranged: dispara desde lejos y solo entra a ratos)
+const PURE=['hunter','mage','rogue','warlock'],gearKey=l=>JSON.stringify(SLOTS.map(n=>[l.slots[n]?.id,l.slots[n]?.enchant_id]));
+// shortcut: las listas melee se reconocen por el nombre, el de wowsims; si un oficial sube otra, tiene que empezar por «Melee»
+const melee=l=>l.class==='hunter'&&l.name.startsWith('Melee');
+function closest(s,lists){const p=l=>inList(s,l)/Object.keys(l.slots).length;return lists.slice().sort((a,b)=>p(b)-p(a))[0]}
+function listsFor(s,all){const own=all.filter(l=>same(l,s));if(!PURE.includes(s.class))return own;
+const near=own.length?closest(s,own):null,L=[...own,...all.filter(l=>l.class===s.class&&!same(l,s))].filter(l=>melee(l)===(!!near&&melee(near))),seen=new Set();
+return L.filter(l=>{const k=gearKey(l);return!seen.has(k)&&seen.add(k)})}
+// Estado de un hueco frente a esas listas: ok (la pieza está en cualquiera, o rinde igual) | mid | bad | '' (no cuenta).
+// want: la pieza que falta, de la primera lista que diga algo de ese hueco, o la que diga WoWSims (set.up)
+function check(set,slot,lists){
+  const x=set.slots[slot],any=n=>set.slots[n]&&lists.some(l=>has(l,n,set.slots[n]));
+  if(any(slot))return{st:'ok'};
+  // Las dos manos salen de la misma lista: la primera que diga algo de armas
+  const src=lists.find(l=>(/ Hand$/.test(slot)?['Main Hand','Off Hand']:pair(slot)).some(n=>l.slots[n]));
+  // shortcut: mano izquierda vacía = arma a dos manos, y no cuenta; si alguien sube un arma de una mano y nada más, no se avisa.
+  // Para distinguirlo, el bot tendría que publicar el tipo de arma
+  if(!src||!x&&slot==='Off Hand')return{st:''};
+  const todo=pair(slot).map(n=>src.slots[n]).filter(w=>w&&!has(set,slot,w));
+  let want=todo[pair(slot).filter(n=>!any(n)).indexOf(slot)];
+  if(!x&&!want)return{st:''};
+  // Fuera de las listas: decide WoWSims si se ha simulado este set (set.sim). Si cambiarla no da nada, vale como BIS
+  const st=x&&set.sim?.[slot]||'bad';if(st==='ok')return{st};
+  // La sugerencia es la de la lista elegida (Andrés, 2026-12-09). Si esa lista no tiene nada que sugerir, la mejor de las
+  // probadas por WoWSims que no tenga ya ni se sugiera en el otro hueco
+  // Si la lista lleva un arma a dos manos (mano derecha sin izquierda), en la izquierda no se sugiere nada (Andrés, 2026-12-12)
+  if(slot==='Off Hand'&&!want&&src.slots['Main Hand']&&!src.slots['Off Hand']&&check(set,'Main Hand',lists).want)return{st:''};
+  const up=x&&set.up?.[slot];if(up&&!want){const first=pair(slot)[0],other=first!==slot&&check(set,first,lists).want;
+    want=up.find(u=>!has(set,slot,u)&&!todo.some(w=>eq(w,u))&&!(other&&eq(other,u)))}
+  return{st,want};
+}
+// Las mejorables también cuentan (decidido por Andrés): perder menos de un 1 % no penaliza
+function total(set,lists){const all=SLOTS.map(n=>check(set,n,lists).st);return[all.filter(x=>x==='ok'||x==='mid').length,all.filter(Boolean).length]}
+// Pieza sin encantar en un hueco que alguna lista encanta
+const bare=(set,n,lists)=>!!set.slots[n]&&!set.slots[n].enchant&&lists.some(l=>l.slots[n]?.enchant);
+// Ítems y encantamientos de las listas y los sets de una spec, de más a menos usados: [{slot,items:[{x,n,who}],ench:[…]}]
+// n: en cuántas listas sale; who: personajes que lo llevan (una vez cada uno, aunque tengan varios sets). Los dos anillos van juntos, y los dos abalorios
+function usage(lists,sets){
+  const ench=(a,b)=>a.enchant_id===b.enchant_id;
+  const rank=(slots,same)=>{const m=[];
+    for(const l of [...lists,...sets]){const seen=new Set();
+      for(const n of slots){const x=l.slots[n];if(!x||same===ench&&!x.enchant_id)continue;
+        let r=m.find(r=>same(r.x,x));if(!r)m.push(r={x,n:0,who:new Set()});
+        if(seen.has(r))continue;seen.add(r);l.character?r.who.add(l.character):r.n++}}
+    return m.sort((a,b)=>b.n+b.who.size-a.n-a.who.size)};
+  return SLOTS.filter(n=>!n.endsWith(' 2')).map(n=>({slot:n.replace(/ 1$/,'s'),items:rank(pair(n),eq),ench:rank(pair(n),ench)})).filter(r=>r.items.length);
+}
+// Mejoras simuladas con wowsims (sims.json). Solo valen para el enlace con el que se calcularon: si el set cambia, no salen
+const GAIN=1,LOSS=.5; // en %: lo que tiene que mejorar una cosa, y lo que puede empeorar la otra sin contar como pega
+// owned: lo que lleva en sus otros sets y lo que tiene para este sin equipar. Un cambio hecho solo con eso no es una mejora: ya lo tiene
+const ownedBy=(s,sets)=>new Set([...sets.filter(x=>x.character===s.character&&x.id!==s.id).flatMap(x=>Object.values(x.slots)),...Object.values(s.alts||{}).flat()].map(i=>i.name));
+// Une cada set con su simulación. Solo vale si es del mismo enlace y las mismas piezas de los logs; si ha elegido qué va equipado, manda
+function join(sets,sims){for(const s of sets){const r=sims[s.id];if(!r)continue;if(r.url!==s.url||(r.key||'')!==(s.key||'')){delete sims[s.id];continue}
+s.sim=r.slots;s.up=r.up;if(r.gear){s.slots=r.gear;s.alts=r.alts||{}}}}
+// DPS: una sola lista, r.dps. Tanks: [sin pega, ofensivas, defensivas], con r.tps (amenaza) y r.dtps (daño recibido)
+function upgrades(sim,owned=new Set()){const up=r=>'dps' in r?r.dps:Math.max(r.tps,-r.dtps),down=r=>'dps' in r?0:Math.max(-r.tps,r.dtps),sum=r=>'dps' in r?r.dps:r.tps-r.dtps;
+const L=sim.best.filter(r=>up(r)>=GAIN&&!Object.values(r.change).every(x=>!x||owned.has(x.name))).sort((a,b)=>sum(b)-sum(a)),t=L.filter(r=>down(r)>LOSS);
+return[L.filter(r=>down(r)<=LOSS),t.filter(r=>r.tps>0),t.filter(r=>r.tps<=0)]}

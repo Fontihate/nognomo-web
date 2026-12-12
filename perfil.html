@@ -2,26 +2,29 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · Perfil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js"></script>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js"></script><script src="fichas.js"></script>
 <style>
 .pf h2{margin:28px 0 6px}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
-.pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .roster{margin-top:8px}
+.pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .roster{margin-top:8px}.pf .st{font-size:12px;font-weight:700;margin-left:6px}.pf .st-ok{color:var(--ok)}.pf .st-mid{color:var(--mid)}.pf .st-bad{color:var(--bad)}.pf .sub{margin:4px 0 0}
 @media(max-width:700px){.pf .t td,.pf .t th{padding:6px 5px;font-size:13px}.pf .hide-mo{display:none}}
 </style></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a></nav></div></div></header>
 <main class="wrap pf"><h1 id="title">Perfil</h1><p class="lead" id="lead">Cargando…</p><div id="panel" role="status"></div></main>
-<footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
+<div id="tt" role="tooltip"></div><footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 <script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
 <script src="https://wow.zamimg.com/js/tooltips.js" async></script>
 <script>
-// Perfil de un personaje (prueba, 2026-12-12): su mejor equipo por spec y todas las piezas con las que se le ha visto.
+// Perfil de un personaje: una pestaña por spec. En cada una, su mejor equipo comparado con las listas pre-BIS (fichas.js),
+// los talentos, lo que más le mejoraría y las otras piezas con las que se le ha visto.
 // Las piezas dejan de contar tras KEEP logs suyos seguidos sin ellas, como en equipo.py; si vuelven a salir, cuentan otra vez.
-const {SLOTS,CL,el,link,whIcon}=Comun, KEEP=3, WH='https://www.wowhead.com/forever/item=';
+const {CL,el,link,whIcon}=Comun, KEEP=3, WH='https://www.wowhead.com/forever/item=';
 const kind=s=>s.replace(/ \d$/,''), day=t=>new Date(t).toLocaleDateString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',year:'numeric'});
 const item=x=>el('div','bi',whIcon(x.id),el('div','',link(WH+x.id,x.name),...(x.enchant?[el('span','tag',' · '+x.enchant)]:[])));
 const pct=v=>(v>0?'+':'')+v.toLocaleString('es-ES',{maximumFractionDigits:1})+' %';
 const gain=r=>'dps' in r?pct(r.dps)+' DPS':pct(r.tps)+' amenaza · '+pct(-r.dtps)+' aguante';
+const ROLE={dps:'DPS',tank:'Tank',healer:'Healer'},name=s=>s.spec.replace(/^\w+ /,''),STATE={ok:'✓ BIS',mid:'~ Mejorable',bad:'✕ Cambiar'};
+const race=r=>r?r.split('-').map(w=>w[0].toUpperCase()+w.slice(1)).join(' '):'raza sin saber';
 
 // Todo lo que se le ha visto en esta spec, una fila por pieza: {x, slot, last (ms), how: Set, since}
 function seen(s){
@@ -36,17 +39,32 @@ function seen(s){
   for(const r of out.values())r.since=L.filter(t=>t>r.last).length;
   return [...out.values()].sort((a,b)=>(a.since>=KEEP)-(b.since>=KEEP)||SLOTS.findIndex(s=>kind(s)===a.slot)-SLOTS.findIndex(s=>kind(s)===b.slot)||b.last-a.last);
 }
-const ROLE={dps:'DPS',tank:'Tank',healer:'Healer'},name=s=>s.spec.replace(/^\w+ /,'');
 
-// Una spec: su mejor equipo, lo que más le mejoraría y las piezas con las que se le ha visto en ella
-function spec(s,sim){
-  const ok=sim&&sim.url===s.url&&(sim.key||'')===(s.key||''),gear=ok&&sim.gear||s.slots;
-  const up=ok?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[],L=seen(s).filter(r=>!Object.values(gear).some(x=>x.name===r.x.name));
-  return [el('h2','','Su mejor equipo'),
-    el('p','tag',ok&&sim.gear?'Lo mejor de todo lo que tiene, según WoWSims ('+sim.date+').':ok?'Lo que lleva puesto: WoWSims no tiene otras piezas suyas que probar.':'Lo que lleva puesto. Aún no está simulado.'),
-    el('table','t',el('tbody','',...SLOTS.filter(n=>gear[n]).map(n=>el('tr','',el('th','',n),el('td','',item(gear[n])))))),
+// Las listas de su spec, con la que más se parece primero: de ella salen las sugerencias, como en la ficha de antes
+function order(s,prebis){const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
+
+// Un hueco: la pieza, cómo está frente a las listas, qué poner y qué encantamiento le falta
+function row(s,n,lists){
+  const x=s.slots[n],c=check(s,n,lists),we=lists.map(l=>l.slots[n]).find(w=>w?.enchant);
+  if(!x&&!c.want)return null;
+  return el('tr','',el('th','',n),el('td','',x?item(x):el('span','tag','—'),...(STATE[c.st]?[el('span','st st-'+c.st,STATE[c.st])]:[]),
+    ...(c.want?[el('div','sv',c.st==='mid'?'Opción mejor: ':x?'Cambiar por: ':'Poner: ',link(WH+c.want.id,c.want.name))]:[]),
+    ...(bare(s,n,lists)?[el('div','sv','Sin encantar. Encantar con: '+we.enchant)]:[])));
+}
+
+function spec(s,sim,prebis){
+  const lists=order(s,prebis),[ok,of]=total(s,lists),L=seen(s).filter(r=>!Object.values(s.slots).some(x=>x.name===r.x.name));
+  const up=sim?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[];
+  const old=s.role==='healer'?'./#healers-guild/'+s.id:`roles.html?set=${s.id}#${s.role}`;
+  return [el('p','sub',[race(s.race),s.spec,s.tag].filter(Boolean).join(' · '),...(of?[` · ${ok}/${of} piezas BIS o parecidas (lista: ${lists[0].name})`]:s.role==='healer'?[' · su puntuación frente al BIS de healers, de momento, en la ficha de antes']:[' · aún no hay lista pre-BIS de su spec'])),
+    el('p','tag',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),link(s.url,'Set original'),
+      ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
+    el('h2','','Su mejor equipo'),
+    el('p','tag',sim?.gear?'Lo mejor de todo lo que tiene, según WoWSims ('+sim.date+').':sim?'Lo que lleva puesto: WoWSims no tiene otras piezas suyas que probar.':s.role==='healer'?'Lo que lleva puesto.':'Lo que lleva puesto. Aún no está simulado.'),
+    el('table','t',el('tbody','',...SLOTS.map(n=>row(s,n,lists)).filter(Boolean))),
     ...(up.length?[el('h2','','Lo que más le mejoraría'),el('table','t',el('tbody','',...up.map(r=>el('tr','',
       el('td','',...Object.values(r.change).filter(Boolean).map(item)),el('td','',gain(r))))))]:[]),
+    ...Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)})),
     ...(L.length?[el('h2','','Otras piezas con las que se le ha visto'),
     el('p','tag','Una pieza deja de contar si no sale en '+KEEP+' logs suyos seguidos, y vuelve a contar si sale otra vez.'),
     el('table','t',el('thead','',el('tr','',...['Pieza','Hueco','Última vez','De dónde'].map((t,i)=>el('th',i===1?'hide-mo':'',t)))),
@@ -54,16 +72,17 @@ function spec(s,sim){
         el('td','',day(r.last),...(r.since>=KEEP?[el('div','tag','Ya no cuenta: '+r.since+' logs sin ella')]:[])),el('td','',[...r.how].join(', '))))))]:[])];
 }
 
-Promise.all(['players.json','sims.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})))).then(([d,sims])=>{
-  const pj=new URLSearchParams(location.search).get('pj')||'',sets=(d.sets||[]).filter(s=>s.character.toLowerCase()===pj.toLowerCase()&&(s.subido||s.seen));
+Promise.all([...['players.json','sims.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims])=>{
+  const pj=new URLSearchParams(location.search).get('pj')||'',all=d.sets||[],sets=all.filter(s=>s.character.toLowerCase()===pj.toLowerCase()&&CL[s.class]);
+  join(all,sims); // su mejor equipo pasa a s.slots, y fuera las simulaciones de otro enlace u otras piezas
   const panel=document.getElementById('panel'),lead=document.getElementById('lead');
-  if(!sets.length){lead.textContent='Este personaje aún no tiene perfil: de momento es una prueba con unos pocos.';return}
+  if(!sets.length){lead.textContent='No hay ningún set de este personaje.';return}
   const c=CL[sets[0].class],h=document.getElementById('title');h.textContent=sets[0].character;h.style.color=c?.[1]||'';
   document.title='NO GNOMO · '+sets[0].character;
-  lead.textContent='Prueba de perfil. Elige la spec: cada una va por separado.';
+  lead.textContent='Elige la spec: cada una va por separado.';
   const body=el('div',''),tabs=sets.map(s=>{const b=el('button','chip',name(s)+' · '+ROLE[s.role]);b.type='button';b.style.setProperty('--c',c?.[1]||'');b.style.setProperty('--f','#000');b.onclick=()=>show(s);return b});
   const show=s=>{tabs.forEach((b,i)=>{b.classList.toggle('on',sets[i]===s);b.setAttribute('aria-pressed',sets[i]===s)});
-    history.replaceState(null,'','#'+s.id);body.replaceChildren(...spec(s,sims[s.id]));window.$WowheadPower?.refreshLinks()};
+    history.replaceState(null,'','#'+s.id);body.replaceChildren(...spec(s,sims[s.id],d.prebis||[]));window.$WowheadPower?.refreshLinks()};
   panel.replaceChildren(el('div','roster',...tabs),body);
   show(sets.find(s=>'#'+s.id===location.hash)||sets[0]);
 });
