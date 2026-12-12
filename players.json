@@ -23818,6 +23818,8 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "Torvik": "Confirmados",
+    "Kolmor": "Confirmados",
     "Caramba": "Confirmados",
     "Emsis": "Confirmados",
     "Grem": "Confirmados",
@@ -23830,6 +23832,8 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "Torvik": 155,
+    "Kolmor": 173,
     "Caramba": 13,
     "Emsis": 43,
     "Grem": 31,
