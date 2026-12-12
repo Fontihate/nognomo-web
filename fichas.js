@@ -66,3 +66,17 @@ s.sim=r.slots;s.up=r.up;if(r.gear){s.slots=r.gear;s.alts=r.alts||{}}}}
 function upgrades(sim,owned=new Set()){const up=r=>'dps' in r?r.dps:Math.max(r.tps,-r.dtps),down=r=>'dps' in r?0:Math.max(-r.tps,r.dtps),sum=r=>'dps' in r?r.dps:r.tps-r.dtps;
 const L=sim.best.filter(r=>up(r)>=GAIN&&!Object.values(r.change).every(x=>!x||owned.has(x.name))).sort((a,b)=>sum(b)-sum(a)),t=L.filter(r=>down(r)>LOSS);
 return[L.filter(r=>down(r)<=LOSS),t.filter(r=>r.tps>0),t.filter(r=>r.tps<=0)]}
+
+// Un hueco de la ficha con la disposición del juego (Comun.sheet): pieza, encantamiento, estado frente a las listas y qué poner
+const WHB='https://www.wowhead.com/forever/';
+const DOT={ok:'BIS o equivalente',mid:'Mejorable',bad:'Cambiar',nd:'Sin lista para comparar'};
+const pc=v=>(Math.abs(v)<.05?'':v>0?'+':'−')+Math.abs(v).toFixed(1).replace('.',',')+' %';
+function ench(x,cls){const {el,link}=Comun,BASE=WHB;const m=/^spell:(\d+)$/.exec(x.enchant_id||'');return m?link(BASE+'spell='+m[1],x.enchant,cls):el('span',cls,x.enchant)}
+function slot(gear,n,lists,all){const {el,link}=Comun,BASE=WHB;const x=gear.slots[n],c=check(gear,n,lists),we=lists.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
+const dot=el('i','d-'+state);dot.title=DOT[state];
+const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
+if(x?.enchant)si.append(ench(x,'en'));
+if(bare(gear,n,lists))si.append(el('span','en miss','— sin encantar —'),el('div','sv','Encantar con: ',ench(we)));
+if(c.want)si.append(el('div','sv',c.st==='mid'?'Opción mejor: ':x?'Cambiar por: ':'Poner: ',link(BASE+'item='+c.want.id,c.want.name),...(gear.character&&ownedBy(gear,all).has(c.want.name)?[' (ya la tiene)']:[])));
+const alts=gear.alts?.[n]||[];if(alts.length)si.append(Comun.options(alts.map(y=>[link(BASE+'item='+y.id,y.name),'dps' in y?pc(y.dps)+' DPS':'tps' in y?`${pc(y.tps)} amenaza · ${pc(y.dtps)} daño recibido`:''])));
+return el('div','slot',el('div','ic',...(x?[Comun.whIcon(x.id)]:[]),dot),si)}

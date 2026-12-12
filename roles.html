@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · DPS y Tanks</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js"></script><script src="fichas.js"></script><script src="guild.js"></script></head><body>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261213"></script><script src="fichas.js?v=20261213"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="botin.html">Botín</a></nav></div>
 <nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tCons">Consumibles</a></nav></div></header>
@@ -16,24 +16,14 @@
 const {CL,el,link,fecha,short,people,sheet}=Comun;
 // ---- página
 const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DPS',tank:'Tanks'};
-const DOT={ok:'BIS o equivalente',mid:'Mejorable',bad:'Cambiar',nd:'Sin lista para comparar'};
 const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id); // ni WH ni otra global de tooltips.js
 const st={cls:'',id:null,list:null};let D={sets:[],prebis:[],cons:{lists:[]},sims:{}};
 const chip=(text,small,on,cls,pick)=>Comun.chip(text,small,on,cls,()=>{pick();go()});
-function ench(x,cls){const m=/^spell:(\d+)$/.exec(x.enchant_id||'');return m?link(BASE+'spell='+m[1],x.enchant,cls):el('span',cls,x.enchant)}
 const icon=Comun.whIcon;
-function slot(gear,n,lists){const x=gear.slots[n],c=check(gear,n,lists),we=lists.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
-const dot=el('i','d-'+state);dot.title=DOT[state];
-const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
-if(x?.enchant)si.append(ench(x,'en'));
-if(bare(gear,n,lists))si.append(el('span','en miss','— sin encantar —'),el('div','sv','Encantar con: ',ench(we)));
-if(c.want)si.append(el('div','sv',c.st==='mid'?'Opción mejor: ':x?'Cambiar por: ':'Poner: ',link(BASE+'item='+c.want.id,c.want.name),...(gear.character&&ownedBy(gear,D.sets).has(c.want.name)?[' (ya la tiene)']:[])));
-const alts=gear.alts?.[n]||[];if(alts.length)si.append(Comun.options(alts.map(y=>[link(BASE+'item='+y.id,y.name),'dps' in y?pc(y.dps)+' DPS':'tps' in y?`${pc(y.tps)} amenaza · ${pc(y.dtps)} daño recibido`:''])));
-return el('div','slot',el('div','ic',...(x?[icon(x.id)]:[]),dot),si)}
 function box(title,rows){return el('div','stbox',el('h4','',title),...rows.map(([a,b])=>el('div','',el('span','',a),el('b','',b))))}
 // El desglose por lista sale al pasar el ratón, con el teclado o al tocar
 function score([n,of],rows){const d=el('div','score tipped','Piezas BIS o parecidas',el('b','',`${n}/${of}`),box('Recuento por lista',rows));d.tabIndex=0;return d}
-const panel=(gear,title,sub,lists,...mid)=>{$('panel').replaceChildren(sheet(gear.class,title,[sub],n=>slot(gear,n,lists),...mid));Comun.addSets($('panel').firstChild,gear)};
+const panel=(gear,title,sub,lists,...mid)=>{$('panel').replaceChildren(sheet(gear.class,title,[sub],n=>slot(gear,n,lists,D.sets),...mid));Comun.addSets($('panel').firstChild,gear)};
 // Pestaña Items, como la de Healers: una fila por ítem, por slot o por la columna que se pulse
 const flt={slot:'',q:'',guild:false,k:'',d:-1};
 function itemsView(lists,sets){
@@ -65,7 +55,6 @@ const named=l=>PURE.includes(l.class)?short(l)+' · '+l.name:l.name;
 // Las specs con varias builds en wowsims: se dice con cuál se ha simulado
 const BUILD={'rogue-combat':'Sinister Strike','rogue-combat-backstab':'Backstab','sm_ruin':'SM/Ruin','aff_wrack':'Wrack','warrior-fury':'dos armas','warrior-fury-2h':'arma a dos manos','sv':'Turret','sv_weave':'Weave','sv_melee':'Melee','mage-frost-incin':'Frost Incin','mage-frost-med':'Frost Med','demo_fire_brand':'Fire Brand','demo_shadow_brand':'Shadow Brand'};
 const tint=(e,v,good)=>{e.style.color=Math.abs(v)<=LOSS?'var(--dim)':good?'var(--ok)':'var(--bad)';return e};
-const pc=v=>(Math.abs(v)<.05?'':v>0?'+':'−')+Math.abs(v).toFixed(1).replace('.',',')+' %';
 // Los 3 mejores cambios, para el centro de la ficha. La tabla entera está debajo (simView)
 function best(s){const sim=D.sims[s.id];if(!sim)return[el('ul','best',el('li','','WoWSims'),el('li','','Aún sin simular. Suele tardar unos 10 minutos; después de un log de raid, más.'))];const L=upgrades(sim,ownedBy(s,D.sets))[0].slice(0,3);
 return[el('ul','best',el('li','',L.length?'Mejores cambios según WoWSims':'WoWSims'),...(L.length?[]:[el('li','','Ningún cambio de los probados merece la pena.')]),...L.map(r=>el('li','',el('small','',Object.keys(r.change).join(' + ')),
@@ -124,7 +113,7 @@ Comun.roster({sets:D.sets.filter(x=>x.role===role&&CL[x.class]),classes:CAN[role
 box:{lead:$('lead'),classes:$('classes'),roster:$('roster'),panel:$('panel'),legend:$('legend')},
 pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},average:'piezas BIS de media',
 rate:s=>{const L=of(s),[n,m]=total(s,L);return{p:m?n/m:null,n:m?`${n}/${m}`:'',unit:m?'BIS':'sin lista',bad:m-n,bare:SLOTS.filter(k=>bare(s,k,L)).length}},
-slot:(s,n)=>slot(s,n,order(s)),after:s=>[...Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)})),...simView(s)],best,
+slot:(s,n)=>slot(s,n,order(s),D.sets),after:s=>[...Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)})),...simView(s)],best,
 mid:s=>[of(s).length?score(total(s,of(s)),of(s).map(l=>[named(l),`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista pre-BIS de ${s.spec} para comparar.`)],
 tools:s=>{if(!s||of(s).length<2)return[];const sel=el('select','',...of(s).map(l=>{const o=el('option','',named(l));o.value=l.id;o.selected=l===order(s)[0];return o}));
 sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};return[el('label','ft pick','Sugerir piezas de',sel)]}});
