@@ -11349,6 +11349,113 @@
     }
    },
    "role": "dps",
+   "subido": {
+    "at": "2026-12-11T15:32:50+00:00",
+    "slots": {
+     "Head": {
+      "id": 226773,
+      "name": "Feralheart Cowl",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Neck": {
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     },
+     "Shoulders": {
+      "id": 226778,
+      "name": "Feralheart Spaulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226776,
+      "name": "Feralheart Vest",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Waist": {
+      "id": 226772,
+      "name": "Feralheart Sash",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 252486,
+      "name": "Ironfeather Leggings",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Feet": {
+      "id": 226774,
+      "name": "Feralheart Galoshes",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226775,
+      "name": "Feralheart Wraps",
+      "enchant_id": "spell:13822",
+      "enchant": "Enchant Bracer - Intellect"
+     },
+     "Hands": {
+      "id": 226777,
+      "name": "Feralheart Hands",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Ring 1": {
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 22268,
+      "name": "Draconic Infused Emblem",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 13964,
+      "name": "Witchblade",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     },
+     "Off Hand": {
+      "id": 22253,
+      "name": "Tome of the Lost",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 272430,
+      "name": "Swarming Idol",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
    "key": "f7a0483bab79",
    "alts": {
     "Trinket 2": [
@@ -11367,6 +11474,126 @@
     ]
    },
    "log": "YLtZT2dCWA7nMc6j",
+   "seen": [
+    [
+     1797009635,
+     1,
+     {
+      "Head": {
+       "id": 226773,
+       "name": "Feralheart Cowl",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 22403,
+       "name": "Nacreous Shell Necklace",
+       "enchant_id": "spell:1249057",
+       "enchant": "Enchant Necklace - Spell Power"
+      },
+      "Shoulders": {
+       "id": 226778,
+       "name": "Feralheart Spaulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226776,
+       "name": "Feralheart Vest",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226775,
+       "name": "Feralheart Wraps",
+       "enchant_id": "spell:13822",
+       "enchant": "Enchant Bracer - Intellect"
+      },
+      "Hands": {
+       "id": 226777,
+       "name": "Feralheart Hands",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Waist": {
+       "id": 226772,
+       "name": "Feralheart Sash",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 252486,
+       "name": "Ironfeather Leggings",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226774,
+       "name": "Feralheart Galoshes",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 22433,
+       "name": "Don Mauricio's Band of Domination",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272406,
+       "name": "Channeler's Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 22268,
+       "name": "Draconic Infused Emblem",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 270225,
+       "name": "Jewel of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13964,
+       "name": "Witchblade",
+       "enchant_id": "spell:1248805",
+       "enchant": "Enchant Weapon - Revelation"
+      },
+      "Off Hand": {
+       "id": 22253,
+       "name": "Tome of the Lost",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 272430,
+       "name": "Swarming Idol",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {
+      "Trinket 2": [
+       {
+        "id": 13968,
+        "name": "Eye of the Beast",
+        "enchant_id": null,
+        "enchant": null
+       }
+      ]
+     }
+    ]
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARBB4vG11UcBC1Nj8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO0lEAP46P7BQzJs8AooFAR1LNAS46QO"
   },
   {
@@ -11501,6 +11728,418 @@
     }
    },
    "role": "tank",
+   "subido": {
+    "at": "2026-12-10T09:57:14+00:00",
+    "slots": {
+     "Head": {
+      "id": 226801,
+      "name": "Feralheart Faceguard",
+      "enchant_id": "spell:15400",
+      "enchant": "Lesser Arcane Amalgamation"
+     },
+     "Neck": {
+      "id": 275736,
+      "name": "Horn of Ve'han",
+      "enchant_id": "spell:1249059",
+      "enchant": "Enchant Necklace - Agility"
+     },
+     "Shoulders": {
+      "id": 226798,
+      "name": "Feralheart Pauldrons",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226804,
+      "name": "Feralheart Armor",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
+     },
+     "Waist": {
+      "id": 226797,
+      "name": "Feralheart Waistguard",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226799,
+      "name": "Feralheart Legguards",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
+     },
+     "Feet": {
+      "id": 226803,
+      "name": "Feralheart Treads",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226796,
+      "name": "Feralheart Wristguards",
+      "enchant_id": "spell:1248665",
+      "enchant": "Enchant Bracer - Superior Deflection"
+     },
+     "Hands": {
+      "id": 13258,
+      "name": "Slaghide Gauntlets of the Bandit",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
+     },
+     "Ring 1": {
+      "id": 12544,
+      "name": "Thrall's Resolve",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 260216,
+      "name": "Ouroboros Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 280060,
+      "name": "Lucky Shovelnose Tuft",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 12551,
+      "name": "Stoneshield Cloak",
+      "enchant_id": "spell:13635",
+      "enchant": "Enchant Cloak - Defense"
+     },
+     "Main Hand": {
+      "id": 280059,
+      "name": "Tuskblade Halberd",
+      "enchant_id": "spell:1248760",
+      "enchant": "Enchant Weapon - Recovery"
+     },
+     "Ranged": {
+      "id": 23198,
+      "name": "Idol of Brutality",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "seen": [
+    [
+     1796835120,
+     0,
+     {
+      "Head": {
+       "id": 226801,
+       "name": "Feralheart Faceguard",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 275736,
+       "name": "Horn of Ve'han",
+       "enchant_id": "spell:1249059",
+       "enchant": "Enchant Necklace - Agility"
+      },
+      "Shoulders": {
+       "id": 226798,
+       "name": "Feralheart Pauldrons",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 12551,
+       "name": "Stoneshield Cloak",
+       "enchant_id": "spell:13635",
+       "enchant": "Enchant Cloak - Defense"
+      },
+      "Chest": {
+       "id": 226804,
+       "name": "Feralheart Armor",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226796,
+       "name": "Feralheart Wristguards",
+       "enchant_id": "spell:1248665",
+       "enchant": "Enchant Bracer - Superior Deflection"
+      },
+      "Hands": {
+       "id": 226802,
+       "name": "Feralheart Grips",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226797,
+       "name": "Feralheart Waistguard",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226799,
+       "name": "Feralheart Legguards",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 226803,
+       "name": "Feralheart Treads",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Ring 1": {
+       "id": 12544,
+       "name": "Thrall's Resolve",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 260216,
+       "name": "Ouroboros Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 280060,
+       "name": "Lucky Shovelnose Tuft",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 280059,
+       "name": "Tuskblade Halberd",
+       "enchant_id": "spell:1248760",
+       "enchant": "Enchant Weapon - Recovery"
+      },
+      "Ranged": {
+       "id": 23198,
+       "name": "Idol of Brutality",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1796796530,
+     0,
+     {
+      "Head": {
+       "id": 226801,
+       "name": "Feralheart Faceguard",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 275736,
+       "name": "Horn of Ve'han",
+       "enchant_id": "spell:1249059",
+       "enchant": "Enchant Necklace - Agility"
+      },
+      "Shoulders": {
+       "id": 226798,
+       "name": "Feralheart Pauldrons",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 12551,
+       "name": "Stoneshield Cloak",
+       "enchant_id": "spell:13635",
+       "enchant": "Enchant Cloak - Defense"
+      },
+      "Chest": {
+       "id": 226804,
+       "name": "Feralheart Armor",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226796,
+       "name": "Feralheart Wristguards",
+       "enchant_id": "spell:1248665",
+       "enchant": "Enchant Bracer - Superior Deflection"
+      },
+      "Hands": {
+       "id": 226802,
+       "name": "Feralheart Grips",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226797,
+       "name": "Feralheart Waistguard",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226799,
+       "name": "Feralheart Legguards",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 226803,
+       "name": "Feralheart Treads",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Ring 1": {
+       "id": 12544,
+       "name": "Thrall's Resolve",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 260216,
+       "name": "Ouroboros Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 280060,
+       "name": "Lucky Shovelnose Tuft",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19812,
+       "name": "Rune of the Dawn",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 280059,
+       "name": "Tuskblade Halberd",
+       "enchant_id": "spell:1248760",
+       "enchant": "Enchant Weapon - Recovery"
+      },
+      "Ranged": {
+       "id": 23198,
+       "name": "Idol of Brutality",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1796757192,
+     0,
+     {
+      "Head": {
+       "id": 226801,
+       "name": "Feralheart Faceguard",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 275736,
+       "name": "Horn of Ve'han",
+       "enchant_id": "spell:1249059",
+       "enchant": "Enchant Necklace - Agility"
+      },
+      "Shoulders": {
+       "id": 226798,
+       "name": "Feralheart Pauldrons",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 12551,
+       "name": "Stoneshield Cloak",
+       "enchant_id": "spell:13635",
+       "enchant": "Enchant Cloak - Defense"
+      },
+      "Chest": {
+       "id": 226804,
+       "name": "Feralheart Armor",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226796,
+       "name": "Feralheart Wristguards",
+       "enchant_id": "spell:1248665",
+       "enchant": "Enchant Bracer - Superior Deflection"
+      },
+      "Hands": {
+       "id": 226802,
+       "name": "Feralheart Grips",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226797,
+       "name": "Feralheart Waistguard",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226799,
+       "name": "Feralheart Legguards",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 226803,
+       "name": "Feralheart Treads",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Ring 1": {
+       "id": 13373,
+       "name": "Band of Flesh",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 260216,
+       "name": "Ouroboros Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 280060,
+       "name": "Lucky Shovelnose Tuft",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 276743,
+       "name": "Fingerbreaker Stamp",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 280059,
+       "name": "Tuskblade Halberd",
+       "enchant_id": "spell:1248760",
+       "enchant": "Enchant Weapon - Recovery"
+      },
+      "Ranged": {
+       "id": 23198,
+       "name": "Idol of Brutality",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAU8A6H76CIo4CcpDgNAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5hhKy-q2Gh0ZRALyzgAM43RYAN46QVAO48HcBPyznzEjBQ48Hb8AonYAS1Z-"
   },
   {
@@ -23711,7 +24350,7 @@
     "xhe": "Tarde"
    },
    "closes": 1797105600,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Reckless": 151,
     "DeliciouSeed": 61,
@@ -23818,9 +24457,9 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "Brencor": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Gyoon": "Confirmados",
-    "sneats": "Confirmados",
     "Meuca": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
     "Anuth": "Confirmados",
@@ -23854,9 +24493,9 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "Brencor": 49,
     "Lenaoxton": 63,
     "Gyoon": 156,
-    "sneats": 39,
     "Meuca": 57,
     "Alejandro Sombritas": 35,
     "Anuth": 142,
@@ -23919,10 +24558,8 @@
     "Muu Soliny": "Confirmados",
     "Apokka": "Confirmados",
     "Zera": "Confirmados",
-    "Corle": "Confirmados",
     "caRmo": "Confirmados",
     "Radipwnz": "Confirmados",
-    "Thila": "Confirmados",
     "FakeChechu": "Confirmados",
     "Varannis": "Confirmados",
     "Agrath": "Confirmados",
@@ -23931,9 +24568,6 @@
     "Squalol": "Confirmados",
     "Faletelol": "Confirmados",
     "Txojanba": "Confirmados",
-    "robuyo": "Confirmados",
-    "Baldu": "Confirmados",
-    "Mommy Issu - Titat": "Confirmados",
     "calentito chill": "Confirmados",
     "Emar": "Confirmados",
     "Cille": "Confirmados",
@@ -23945,9 +24579,7 @@
     "Antha": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Lenaoxton": "Confirmados",
-    "Yolo": "Confirmados",
     "Dayn": "Confirmados",
-    "Zeon": "Confirmados",
     "Stenald": "Confirmados",
     "Caramba": "Confirmados",
     "Ruba": "Confirmados",
@@ -23977,10 +24609,8 @@
     "Meuca": 57,
     "Yykk": 44,
     "Muu Soliny": 157,
-    "Corle": 37,
     "caRmo": 163,
     "Radipwnz": 165,
-    "Thila": 18,
     "FakeChechu": 154,
     "Varannis": 167,
     "Gloul": 169,
@@ -23988,8 +24618,6 @@
     "Squalol": 53,
     "Faletelol": 59,
     "Txojanba": 54,
-    "robuyo": 8,
-    "Mommy Issu - Titat": 33,
     "calentito chill": 28,
     "Emar": 47,
     "Cille": 22,
@@ -24001,9 +24629,7 @@
     "Antha": 46,
     "Arcash/Deadkel": 62,
     "Lenaoxton": 63,
-    "Yolo": 144,
     "Dayn": 10,
-    "Zeon": 15,
     "Stenald": 36,
     "Caramba": 13,
     "Ruba": 182,
