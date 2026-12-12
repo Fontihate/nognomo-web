@@ -23818,6 +23818,8 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "Caramba": "Confirmados",
+    "Emsis": "Confirmados",
     "Grem": "Confirmados",
     "Dormamu": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
@@ -23828,6 +23830,8 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "Caramba": 13,
+    "Emsis": 43,
     "Grem": 31,
     "Dormamu": 152,
     "Mommy Issu - Titat": 33,
