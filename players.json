@@ -23818,6 +23818,7 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "skiizik": "Confirmados",
     "Yolo": "Confirmados",
     "Kay": "Confirmados",
     "Czecras": "Confirmados",
@@ -23844,6 +23845,7 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "skiizik": 150,
     "Yolo": 144,
     "Kay": 23,
     "Czecras": 171,
