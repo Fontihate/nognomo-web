@@ -10743,15 +10743,15 @@
   {
    "id": 36,
    "character": "Súper Stenald",
-   "spec": "Mage Arcane",
+   "spec": "Mage Fire",
    "tag": "Prebis dps - release",
-   "url": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB46QpBC1Nj8AosBAD46UIBF46QrzICAG46RWBH46Qq0ZRBI46RY0ZRBJ46RX0oLBK46RZ0ZRALz51AM1OBAN46vsAO46QWAP1MaBQ1Mf8AooFAS1No",
-   "updated": "2026-12-11T15:38:17+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB4vJXBC1Nj8AosBAD4vJYBF4vJU8AqFSAG46PpBH4vJV8AqFSBI4vJT8AqFSBJ46RX0oLBK4vJS8AqFSALzABAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS",
+   "updated": "2026-12-12T10:34:51+00:00",
    "class": "mage",
    "slots": {
     "Head": {
-     "id": 272457,
-     "name": "Premier Magus Hood",
+     "id": 226935,
+     "name": "Sorcerer's Crown",
      "enchant_id": null,
      "enchant": null
     },
@@ -10762,34 +10762,34 @@
      "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
-     "id": 272680,
-     "name": "Premier Magus Mantle",
+     "id": 226936,
+     "name": "Sorcerer's Mantle",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 272459,
-     "name": "Premier Magus Robes",
-     "enchant_id": "spell:13858",
-     "enchant": "Enchant Chest - Superior Stamina"
+     "id": 226932,
+     "name": "Sorcerer's Robes",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
-     "id": 272502,
-     "name": "Premier Legionnaire's Magus Sash",
+     "id": 272393,
+     "name": "Magician's Cord",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 272458,
-     "name": "Premier Magus Pants",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
+     "id": 226933,
+     "name": "Sorcerer's Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Feet": {
-     "id": 272504,
-     "name": "Premier Centurion's Magus Boots",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
+     "id": 226931,
+     "name": "Sorcerer's Sandals",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Wrist": {
      "id": 272503,
@@ -10798,38 +10798,38 @@
      "enchant": "Enchant Bracer - Superior Stamina"
     },
     "Hands": {
-     "id": 272505,
-     "name": "Premier Champion's Magus Handguards",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
+     "id": 226930,
+     "name": "Sorcerer's Gauntlets",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 17045,
-     "name": "Blood of the Martyr",
+     "id": 13345,
+     "name": "Seal of Rivendare",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 22433,
-     "name": "Don Mauricio's Band of Domination",
+     "id": 272406,
+     "name": "Channeler's Ring",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 1": {
-     "id": 274444,
-     "name": "Greater Insignia of the Horde",
+     "id": 13968,
+     "name": "Eye of the Beast",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 272438,
-     "name": "Weakness Analyzer",
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 22330,
-     "name": "Shroud of Arcane Mastery",
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
      "enchant_id": null,
      "enchant": null
     },
@@ -10840,14 +10840,14 @@
      "enchant": "Enchant Weapon - Revelation"
     },
     "Ranged": {
-     "id": 22408,
-     "name": "Ritssyn's Wand of Bad Mojo",
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
      "enchant_id": null,
      "enchant": null
     }
    },
    "tree": {
-    "time": 1797003497,
+    "time": 1797071691,
     "source": "addon",
     "points": {
      "s11129": 1,
@@ -10872,7 +10872,7 @@
     }
    },
    "role": "dps",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAR8BlC45Kwzg5H56yjAAQAB46QpBC1Nj8AosBAD46UIBF46QrzICAG46RWBH46Qq0ZRBI46RY0ZRBJ46RX0oLBK46RZ0ZRALz51AM1OBAN46vsAO46QWAP1MaBQ1Mf8AooFAS1No"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAR8BlC45Kwzg5H56yjAAQAB4vJXBC1Nj8AosBAD4vJYBF4vJU8AqFSAG46PpBH4vJV8AqFSBI4vJT8AqFSBJ46RX0oLBK4vJS8AqFSALzABAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS"
   },
   {
    "id": 50,
