@@ -116,6 +116,146 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARABzA8BCzgT8AosDAD4vHqBF41YjzJVAG46PrAHza2BIy960oXBJ4vHu8Ag6TBKza30oMAL0ddAMy8KAN48HhAO1MRBP46P-8AhfjBQy5s0oiBRy5rzIqASy1L"
   },
   {
+   "id": 189,
+   "character": "Alahorda Drohala",
+   "spec": "Warrior Fury",
+   "tag": "actual",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJAC47TkAD0wFBFz060oaAG46PzBHzCa0ZRBIy7uyIXAJzA4AK0UCAL48GvAM0ERAN46QVAOzJtAP472SBQ48G90oiBRtH0oiAS0aD",
+   "updated": "2026-12-12T21:07:03+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 20521,
+     "name": "Fury Visor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 276740,
+     "name": "Sentimental Locket",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 20517,
+     "name": "Razorsteel Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 16730,
+     "name": "Breastplate of Valor",
+     "enchant_id": "spell:20026",
+     "enchant": "Enchant Chest - Major Stamina"
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 13498,
+     "name": "Handcrafted Mastersmith Leggings",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 13070,
+     "name": "Sapphiron's Scale Boots",
+     "enchant_id": "spell:9783",
+     "enchant": "Mithril Spurs"
+    },
+    "Wrist": {
+     "id": 13400,
+     "name": "Vambraces of the Sadist",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 18722,
+     "name": "Death Grips",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 280015,
+     "name": "Venomvessel Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278962,
+     "name": "Omenfur Pelt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 280029,
+     "name": "Cinderedge Crescent",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 871,
+     "name": "Flurry Axe",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 19107,
+     "name": "Bloodseeker",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797109623,
+    "source": "addon",
+    "points": {
+     "s16493": 2,
+     "s12834": 3,
+     "s12296": 1,
+     "s12290": 2,
+     "s12295": 3,
+     "s12286": 3,
+     "s12282": 3,
+     "s12328": 1,
+     "s12319": 3,
+     "s23881": 1,
+     "s12317": 5,
+     "s20502": 2,
+     "s23584": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s1323963": 3,
+     "s1310315": 2,
+     "s20500": 1,
+     "s1329555": 1
+    }
+   },
+   "role": "dps",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8BhAoh5AAARAB0wJAC47TkAD0wFBFz060oaAG46PzBHzCa0ZRBIy7uyIXAJzA4AK0UCAL48GvAM0ERAN46QVAOzJtAP472SBQ48G90oiBRtH0oiAS0aD"
+  },
+  {
    "id": 35,
    "character": "Alejandro Sombritas",
    "spec": "Priest Shadow",
