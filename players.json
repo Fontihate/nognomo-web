@@ -5684,8 +5684,8 @@
    "character": "Gyoon Sito",
    "spec": "Druid Restoration",
    "tag": "Equipo actual",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARABz0VBC0UD8AosCADz0uBF1LgzE_AG4vG8AHyohAIy_CBJ4vG-1jaAK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN",
-   "updated": "2026-12-11T11:30:59+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARABz0VBC0UD8AosCADz0uBF1LgzE_AG4vG8AHyohAIy_CBJ4vG-1jaBK4vHAzJcAL46P3AMy9aAN0QGAOy95AP0QuBQzAQ8AonVBRzmd8AhfbAS46QN",
+   "updated": "2026-12-12T17:52:36+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -5739,8 +5739,8 @@
     "Hands": {
      "id": 226784,
      "name": "Feralheart Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 272407,
@@ -5761,28 +5761,28 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 11819,
-     "name": "Second Wind",
+     "id": 13209,
+     "name": "Seal of the Dawn",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 18350,
-     "name": "Amplifying Cloak",
+     "id": 18510,
+     "name": "Hide of the Wild",
      "enchant_id": null,
      "enchant": null
     },
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 15805,
      "name": "Penelope's Rose",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 272429,
@@ -5792,14 +5792,14 @@
     }
    },
    "tree": {
-    "time": 1796988659,
+    "time": 1797097956,
     "source": "addon",
     "points": {
-     "s16814": 4,
+     "s16814": 3,
      "s1223081": 5,
      "s1223082": 2,
      "s1223083": 1,
-     "s16819": 1,
+     "s17123": 2,
      "s408120": 1,
      "s1309631": 3,
      "s18562": 1,
@@ -5815,7 +5815,7 @@
     }
    },
    "role": "healer",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI8AfxoBAQ8BlHl4644gJAARABz0VBC0UD8AosCADz0uBF1LgzE_AG4vG8AHyohAIy_CBJ4vG-1jaAK4vHAAL46P3AMy9aAN0QGAOyoLAP0OOAQzAQARzmdAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI7fxgBAQ8BlHl4646gJAARABz0VBC0UD8AosCADz0uBF1LgzE_AG4vG8AHyohAIy_CBJ4vG-1jaBK4vHAzJcAL46P3AMy9aAN0QGAOy95AP0QuBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 159,
@@ -20568,6 +20568,31 @@
    "ic": -1,
    "icon": "inv_pants_06"
   },
+  "13209": {
+   "n": "Seal of the Dawn",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_armorkit_18"
+  },
   "13282": {
    "n": "Ogreseer Tower Boots",
    "q": 3,
@@ -21042,31 +21067,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_belt_17"
-  },
-  "18350": {
-   "n": "Amplifying Cloak",
-   "q": 3,
-   "sl": "Back",
-   "sub": "",
-   "v": [
-    15,
-    0,
-    14,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 61,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_misc_cape_18"
   },
   "18371": {
    "n": "Mindtap Talisman",
