@@ -229,8 +229,8 @@
    "character": "Alahorda Drohala",
    "spec": "Warrior Fury",
    "tag": "actual",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJAC47TkAD0wFBFz060oaAG46PzBHzCa0ZRBIy7uyIXAJzA4AK0UCAL48GvAM0ERAN46QVAOzJtAP472SBQ48G90oiBRtH0oiAS0aD",
-   "updated": "2026-12-12T21:07:03+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJAC47TkAD0wFBFz060oaAG46PzBHzCa0ZRBIy7uyIXAJy5oAK0UCAL0ddAM0ERAN46QVAOzJtBPy_88AhfjBQ0Z_0oiBRtH0oiAS0aD",
+   "updated": "2026-12-13T21:20:42+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -276,8 +276,8 @@
      "enchant": "Mithril Spurs"
     },
     "Wrist": {
-     "id": 13400,
-     "name": "Vambraces of the Sadist",
+     "id": 12936,
+     "name": "Battleborn Armbraces",
      "enchant_id": null,
      "enchant": null
     },
@@ -288,8 +288,8 @@
      "enchant": null
     },
     "Ring 1": {
-     "id": 280015,
-     "name": "Venomvessel Ring",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -312,14 +312,14 @@
      "enchant": null
     },
     "Back": {
-     "id": 278962,
-     "name": "Omenfur Pelt",
-     "enchant_id": null,
-     "enchant": null
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 280029,
-     "name": "Cinderedge Crescent",
+     "id": 19103,
+     "name": "Frostbite",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
@@ -337,7 +337,7 @@
     }
    },
    "tree": {
-    "time": 1797109623,
+    "time": 1797196802,
     "source": "addon",
     "points": {
      "s16493": 2,
@@ -363,7 +363,7 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-12T21:07:03+00:00",
+    "at": "2026-12-13T21:20:42+00:00",
     "slots": {
      "Head": {
       "id": 20521,
@@ -408,8 +408,8 @@
       "enchant": "Mithril Spurs"
      },
      "Wrist": {
-      "id": 13400,
-      "name": "Vambraces of the Sadist",
+      "id": 12936,
+      "name": "Battleborn Armbraces",
       "enchant_id": null,
       "enchant": null
      },
@@ -420,8 +420,8 @@
       "enchant": null
      },
      "Ring 1": {
-      "id": 280015,
-      "name": "Venomvessel Ring",
+      "id": 19325,
+      "name": "Don Julio's Band",
       "enchant_id": null,
       "enchant": null
      },
@@ -444,14 +444,14 @@
       "enchant": null
      },
      "Back": {
-      "id": 278962,
-      "name": "Omenfur Pelt",
-      "enchant_id": null,
-      "enchant": null
+      "id": 13340,
+      "name": "Cape of the Black Baron",
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
      },
      "Main Hand": {
-      "id": 280029,
-      "name": "Cinderedge Crescent",
+      "id": 19103,
+      "name": "Frostbite",
       "enchant_id": "spell:20034",
       "enchant": "Enchant Weapon - Crusader"
      },
@@ -471,7 +471,7 @@
    },
    "seen": [],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8BhAoh5AAARAB0wJAC47TkAD0wFBFz060oaAG46PzBHzCa0ZRBIy7uyIXAJzA4AK0UCAL48GvAM0ERAN46QVAOzJtAP472SBQ48G90oiBRtH0oiAS0aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8BhAoh5AAARAB0wJAC47TkAD0wFBFz060oaAG46PzBHzCa0ZRBIy7uyIXAJy5oAK0UCAL0ddAM0ERAN46QVAOzJtBPy_88AhfjBQ0Z_0oiBRtH0oiAS0aD"
   },
   {
    "id": 190,
