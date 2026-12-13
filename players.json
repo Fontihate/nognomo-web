@@ -10810,20 +10810,20 @@
    "spec": "Warrior Protection",
    "tag": "Equipo Tank",
    "url": "https://sixtyupgrades.com/forever/set/7na199HLMa9R3Fvd1BWYZW",
-   "updated": "2026-12-13T17:18:47+00:00",
+   "updated": "2026-12-13T17:46:33+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
      "id": 226869,
      "name": "Faceguard of Heroism",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15389",
+     "enchant": "Lesser Arcanum of Constitution"
     },
     "Neck": {
      "id": 275736,
      "name": "Horn of Ve'han",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
      "id": 226867,
@@ -10832,28 +10832,28 @@
      "enchant": null
     },
     "Back": {
-     "id": 18734,
-     "name": "Pale Moon Cloak",
+     "id": 272415,
+     "name": "Stalwart Cloak",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
      "id": 12895,
      "name": "Breastplate of the Chromatic Flight",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20026",
+     "enchant": "Enchant Chest - Major Stamina"
     },
     "Wrist": {
      "id": 226865,
      "name": "Wristguards of Heroism",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
     },
     "Hands": {
      "id": 226870,
      "name": "Handguards of Heroism",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Waist": {
      "id": 13142,
@@ -10864,14 +10864,14 @@
     "Legs": {
      "id": 13498,
      "name": "Handcrafted Mastersmith Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15389",
+     "enchant": "Lesser Arcanum of Constitution"
     },
     "Feet": {
      "id": 226871,
      "name": "Sabatons of Heroism",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
     },
     "Ring 1": {
      "id": 280015,
@@ -10900,12 +10900,12 @@
     "Main Hand": {
      "id": 12590,
      "name": "Felstriker",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 19321,
-     "name": "The Immovable Object",
+     "id": 278992,
+     "name": "Barrow Bastion",
      "enchant_id": null,
      "enchant": null
     },
@@ -10918,19 +10918,19 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-13T17:18:47+00:00",
+    "at": "2026-12-13T17:46:33+00:00",
     "slots": {
      "Head": {
       "id": 226869,
       "name": "Faceguard of Heroism",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:15389",
+      "enchant": "Lesser Arcanum of Constitution"
      },
      "Neck": {
       "id": 275736,
       "name": "Horn of Ve'han",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1249059",
+      "enchant": "Enchant Necklace - Agility"
      },
      "Shoulders": {
       "id": 226867,
@@ -10939,28 +10939,28 @@
       "enchant": null
      },
      "Back": {
-      "id": 18734,
-      "name": "Pale Moon Cloak",
+      "id": 272415,
+      "name": "Stalwart Cloak",
       "enchant_id": null,
       "enchant": null
      },
      "Chest": {
       "id": 12895,
       "name": "Breastplate of the Chromatic Flight",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20026",
+      "enchant": "Enchant Chest - Major Stamina"
      },
      "Wrist": {
       "id": 226865,
       "name": "Wristguards of Heroism",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20011",
+      "enchant": "Enchant Bracer - Superior Stamina"
      },
      "Hands": {
       "id": 226870,
       "name": "Handguards of Heroism",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20012",
+      "enchant": "Enchant Gloves - Greater Agility"
      },
      "Waist": {
       "id": 13142,
@@ -10971,14 +10971,14 @@
      "Legs": {
       "id": 13498,
       "name": "Handcrafted Mastersmith Leggings",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:15389",
+      "enchant": "Lesser Arcanum of Constitution"
      },
      "Feet": {
       "id": 226871,
       "name": "Sabatons of Heroism",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:13890",
+      "enchant": "Enchant Boots - Minor Speed"
      },
      "Ring 1": {
       "id": 280015,
@@ -11007,12 +11007,12 @@
      "Main Hand": {
       "id": 12590,
       "name": "Felstriker",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 19321,
-      "name": "The Immovable Object",
+      "id": 278992,
+      "name": "Barrow Bastion",
       "enchant_id": null,
       "enchant": null
      },
@@ -11026,7 +11026,7 @@
    },
    "seen": [],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/undead/FQBgcAAAAARAB4vIVAC47D4AD4vITAFy4_AGy82AHzCaAI4vIXAJ4vIRAK4vIWAL48GvAM0ddAN46QVAOzJtAP0UOAQy0OAR0dZASy1L"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/undead/FQBgcAAAAARBB4vIVzf9BC47D48AosDAD4vITBFy4_0oaAGy82BHzCazf9BI4vIXzIiBJ4vIR0oLBK4vIW0oMAL48GvAM0ddAN46QVAOzJtAP46P_BQy0O0oiAR472wASy1L"
   },
   {
    "id": 61,
