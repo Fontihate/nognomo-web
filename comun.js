@@ -121,8 +121,9 @@ const Comun = (() => {
   const profileHref = s => 'perfil.html?pj=' + encodeURIComponent(s.character || s.name) + '#' + s.id;
   const profile = s => location.href = profileHref(s);
   function roster(o) {
-    const sets = o.sets.filter(s => !o.cls || s.class === o.cls), all = !o.cls && sets.length > 0;
-    const s = all ? null : sets.find(x => x.id === o.id) || sets[0];
+    // Una clase sola sale como en «Todos», solo su tarjeta, y de ahí se elige el perfil (Andrés, 2026-12-13): antes abría
+    // la ficha vieja del primero. La ficha vieja solo sale con un set pedido (enlace «Ficha de antes»)
+    const sets = o.sets.filter(s => !o.cls || s.class === o.cls), s = o.id && sets.find(x => x.id === o.id) || null, all = !s && sets.length > 0;
     // .solopc: en el móvil no sale
     o.box.lead.replaceChildren(s ? el('span', 'solopc', 'Elige un jugador para ver su equipo como en el gear planner de Wowhead. Pasa el ratón por cada pieza para ver el tooltip.') :
       'Resumen por clase. Pulsa un jugador para ver su equipo, o una clase para ver solo la suya.');
