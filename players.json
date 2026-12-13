@@ -17849,6 +17849,367 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI7fxgBAQ8BlHl4646gJAARAB41ZxBC0UD8AosCADz0uBF1LgzE_AG4vG8AHyohAIy_CBJ4vG-1jaBK4vHAzJcAL46P3AMy9aAN0QGAOyoLAP0QuBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
+   "id": 197,
+   "character": "Hectortitas Gorditas",
+   "spec": "Warrior Fury",
+   "tag": "",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYBC1Jm8AorbADy5fBFyp2zJVAGzJnBHza21UYBI4vIJ8A8MUBJzA4zJTBKza30oNALzAdAM46P4ANzJtAO46QVBPy_88AhfjBQ48G90oiBR1MS0oiAS48G0",
+   "updated": "2026-12-13T17:03:59+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 20521,
+     "name": "Fury Visor",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 22150,
+     "name": "Beads of Ogre Might",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 12927,
+     "name": "Truestrike Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 11926,
+     "name": "Deathdealer Breastplate",
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
+    },
+    "Waist": {
+     "id": 13959,
+     "name": "Omokk's Girth Restrainer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 226857,
+     "name": "Battleboots of Heroism",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 13400,
+     "name": "Vambraces of the Sadist",
+     "enchant_id": "spell:13939",
+     "enchant": "Enchant Bracer - Greater Strength"
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 13373,
+     "name": "Band of Flesh",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 280029,
+     "name": "Cinderedge Crescent",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 22322,
+     "name": "The Jaw Breaker",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 280020,
+     "name": "Deep Jungle Rifle",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797181439,
+    "source": "log",
+    "points": {
+     "e130657": 1,
+     "e130658": 3,
+     "e130660": 1,
+     "e130661": 5,
+     "e130662": 2,
+     "e130663": 5,
+     "e130667": 5,
+     "e130669": 5,
+     "e130677": 2,
+     "e130679": 1,
+     "e130680": 3,
+     "e130681": 1,
+     "e130682": 2,
+     "e130683": 3,
+     "e130684": 3,
+     "e130686": 3,
+     "e130688": 3,
+     "e130707": 2,
+     "e141298": 1
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-13T19:31:13+00:00",
+    "slots": {
+     "Head": {
+      "id": 20521,
+      "name": "Fury Visor",
+      "enchant_id": "spell:22840",
+      "enchant": "Arcanum of Rapidity"
+     },
+     "Neck": {
+      "id": 22150,
+      "name": "Beads of Ogre Might",
+      "enchant_id": "spell:1249019",
+      "enchant": "Enchant Necklace - Strength"
+     },
+     "Shoulders": {
+      "id": 12927,
+      "name": "Truestrike Shoulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 11926,
+      "name": "Deathdealer Breastplate",
+      "enchant_id": "spell:13941",
+      "enchant": "Enchant Chest - Stats"
+     },
+     "Waist": {
+      "id": 13959,
+      "name": "Omokk's Girth Restrainer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 15062,
+      "name": "Devilsaur Leggings",
+      "enchant_id": "spell:22840",
+      "enchant": "Arcanum of Rapidity"
+     },
+     "Feet": {
+      "id": 226857,
+      "name": "Battleboots of Heroism",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 13400,
+      "name": "Vambraces of the Sadist",
+      "enchant_id": "spell:13939",
+      "enchant": "Enchant Bracer - Greater Strength"
+     },
+     "Hands": {
+      "id": 15063,
+      "name": "Devilsaur Gauntlets",
+      "enchant_id": "spell:20013",
+      "enchant": "Enchant Gloves - Greater Strength"
+     },
+     "Ring 1": {
+      "id": 13373,
+      "name": "Band of Flesh",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 272408,
+      "name": "Cutthroat's Signet",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 13965,
+      "name": "Blackhand's Breadth",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 13340,
+      "name": "Cape of the Black Baron",
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
+     },
+     "Main Hand": {
+      "id": 280029,
+      "name": "Cinderedge Crescent",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
+     },
+     "Off Hand": {
+      "id": 22322,
+      "name": "The Jaw Breaker",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
+     },
+     "Ranged": {
+      "id": 280020,
+      "name": "Deep Jungle Rifle",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "3hxwMrjY6TKncp72",
+   "seen": [
+    [
+     1797181439,
+     1,
+     {
+      "Head": {
+       "id": 20521,
+       "name": "Fury Visor",
+       "enchant_id": "spell:22840",
+       "enchant": "Arcanum of Rapidity"
+      },
+      "Neck": {
+       "id": 22150,
+       "name": "Beads of Ogre Might",
+       "enchant_id": "spell:1249019",
+       "enchant": "Enchant Necklace - Strength"
+      },
+      "Shoulders": {
+       "id": 12927,
+       "name": "Truestrike Shoulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 13340,
+       "name": "Cape of the Black Baron",
+       "enchant_id": "spell:1219587",
+       "enchant": "Enchant Cloak - Agility"
+      },
+      "Chest": {
+       "id": 11926,
+       "name": "Deathdealer Breastplate",
+       "enchant_id": "spell:13941",
+       "enchant": "Enchant Chest - Stats"
+      },
+      "Wrist": {
+       "id": 13400,
+       "name": "Vambraces of the Sadist",
+       "enchant_id": "spell:13939",
+       "enchant": "Enchant Bracer - Greater Strength"
+      },
+      "Hands": {
+       "id": 15063,
+       "name": "Devilsaur Gauntlets",
+       "enchant_id": "spell:20013",
+       "enchant": "Enchant Gloves - Greater Strength"
+      },
+      "Waist": {
+       "id": 13959,
+       "name": "Omokk's Girth Restrainer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 15062,
+       "name": "Devilsaur Leggings",
+       "enchant_id": "spell:22840",
+       "enchant": "Arcanum of Rapidity"
+      },
+      "Feet": {
+       "id": 226857,
+       "name": "Battleboots of Heroism",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 13373,
+       "name": "Band of Flesh",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272408,
+       "name": "Cutthroat's Signet",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272437,
+       "name": "Adaptive Combat Assistant",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 280029,
+       "name": "Cinderedge Crescent",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Off Hand": {
+       "id": 22322,
+       "name": "The Jaw Breaker",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 280020,
+       "name": "Deep Jungle Rifle",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwIiS4gag8Bg_oh5AAARBB0wJ1UYBC1Jm8AorbADy5fBFyp2zJVAGzJnBHza21UYBI4vIJ8A8MUBJzA4zJTBKza30oNALzAdAM46P4ANzJtAO46QVBPy_88AhfjBQ48G90oiBR1MS0oiAS48G0"
+  },
+  {
    "id": 159,
    "character": "Hectortitas Gorditas",
    "spec": "Warrior Protection",
