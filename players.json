@@ -478,8 +478,8 @@
    "character": "Alahorda Drohala",
    "spec": "Warrior Protection",
    "tag": "Actual",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB1NrBCynL8AosEADy9OBFz060oaAGy82BHzCa0ZRBIy7uyIXBJ48Hd8Aol5BKzSd0oNAL48GvAM0ERAN46QVAOzJtAP472SBQtH0oiBRy0a0oRAS0US",
-   "updated": "2026-12-12T21:08:07+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB1NrBCynL8AosEADy9OBFz060oaAGy82BHzCa0ZRBIy7uyIXBJ48Hd8Aol5BKzSd0oNAL48GvAM0ddAN46QVAOzJtBP472S8AhfjBQtH0oiBR0dZ0oRAS0US",
+   "updated": "2026-12-13T21:21:33+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -543,8 +543,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 17713,
-     "name": "Blackstone Ring",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -563,8 +563,8 @@
     "Back": {
      "id": 278962,
      "name": "Omenfur Pelt",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
      "id": 871,
@@ -573,8 +573,8 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 12602,
-     "name": "Draconian Deflector",
+     "id": 19321,
+     "name": "The Immovable Object",
      "enchant_id": "spell:20017",
      "enchant": "Enchant Shield - Greater Stamina"
     },
@@ -586,7 +586,7 @@
     }
    },
    "tree": {
-    "time": 1797109687,
+    "time": 1797196857,
     "source": "addon",
     "points": {
      "s16493": 2,
@@ -612,7 +612,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-12T21:08:07+00:00",
+    "at": "2026-12-13T21:21:33+00:00",
     "slots": {
      "Head": {
       "id": 22411,
@@ -675,8 +675,8 @@
       "enchant": null
      },
      "Ring 2": {
-      "id": 17713,
-      "name": "Blackstone Ring",
+      "id": 19325,
+      "name": "Don Julio's Band",
       "enchant_id": null,
       "enchant": null
      },
@@ -695,8 +695,8 @@
      "Back": {
       "id": 278962,
       "name": "Omenfur Pelt",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
      },
      "Main Hand": {
       "id": 871,
@@ -705,8 +705,8 @@
       "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 12602,
-      "name": "Draconian Deflector",
+      "id": 19321,
+      "name": "The Immovable Object",
       "enchant_id": "spell:20017",
       "enchant": "Enchant Shield - Greater Stamina"
      },
@@ -720,7 +720,7 @@
    },
    "seen": [],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8BhAoh5AAARAB1NrBCynL8AosEADy9OBFz060oaAGy82BHzCa0ZRBIy7uyIXBJ48Hd8Aol5BKzSd0oNAL48GvAM0ERAN46QVAOzJtAP472SBQtH0oiBRy0a0oRAS0US"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8BhAoh5AAARAB1NrBCynL8AosEADy9OBFz060oaAGy82BHzCa0ZRBIy7uyIXBJ48Hd8Aol5BKzSd0oNAL48GvAM0ddAN46QVAOzJtBP472S8AhfjBQtH0oiBR0dZ0oRAS0US"
   },
   {
    "id": 35,
