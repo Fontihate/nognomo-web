@@ -34539,6 +34539,241 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcL1HwgjBDR8A4Rw5M6qgJAARBB1Lb1UcBC1Nj8AosBBDyPt1QnBF48HZ8AqFPBG41xn8AjHDBHy9S8AqFPBI41yB8A8MUBJ41xT8AhvwBKy-l8AqFPAL46P2AM1OBAN46QWAOzJwBP46P70oOBQzAF8AooFBR0Ns8AhfbAS1No"
   },
   {
+   "id": 196,
+   "character": "Vacatxonda Lainsaciable",
+   "spec": "Druid Balance",
+   "tag": "Pre raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB1LbACyrbADza7BFza68AqE-AGz0NBH41Ym8AqE-BI1K38AqE-BJ4vHM8Aol5BK48Hg8AqE-AL47D6AM46P2ANzJwAOy99AP46P7AQ47ONAS1Z-",
+   "updated": "2026-12-13T11:03:49+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12027,
+     "name": "Vermilion Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 15067,
+     "name": "Ironfeather Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 15066,
+     "name": "Ironfeather Breastplate",
+     "enchant_id": "spell:1254750",
+     "enchant": "Mystic Heavy Armor Kit"
+    },
+    "Waist": {
+     "id": 16685,
+     "name": "Magister's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:1254750",
+     "enchant": "Mystic Heavy Armor Kit"
+    },
+    "Feet": {
+     "id": 22231,
+     "name": "Kayser's Boots of Precision",
+     "enchant_id": "spell:1254750",
+     "enchant": "Mystic Heavy Armor Kit"
+    },
+    "Wrist": {
+     "id": 226796,
+     "name": "Feralheart Wristguards",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 280064,
+     "name": "Withering Grips",
+     "enchant_id": "spell:1254750",
+     "enchant": "Mystic Heavy Armor Kit"
+    },
+    "Ring 1": {
+     "id": 275738,
+     "name": "Jereman's Bauble",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13213,
+     "name": "Smolderweb's Eye",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 276397,
+     "name": "Hand of the Zealous",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 23198,
+     "name": "Idol of Brutality",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797159829,
+    "source": "addon",
+    "points": {
+     "s16814": 5,
+     "s1223081": 4,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 2,
+     "s5570": 1,
+     "s16821": 2,
+     "s16909": 5,
+     "s16880": 1,
+     "s408248": 3,
+     "s408258": 5,
+     "s24858": 1,
+     "s17118": 3,
+     "s17106": 3,
+     "s17069": 5,
+     "s17003": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-13T11:03:49+00:00",
+    "slots": {
+     "Head": {
+      "id": 22267,
+      "name": "Spellweaver's Turban",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 12027,
+      "name": "Vermilion Necklace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 15067,
+      "name": "Ironfeather Shoulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 15066,
+      "name": "Ironfeather Breastplate",
+      "enchant_id": "spell:1254750",
+      "enchant": "Mystic Heavy Armor Kit"
+     },
+     "Waist": {
+      "id": 16685,
+      "name": "Magister's Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 252486,
+      "name": "Ironfeather Leggings",
+      "enchant_id": "spell:1254750",
+      "enchant": "Mystic Heavy Armor Kit"
+     },
+     "Feet": {
+      "id": 22231,
+      "name": "Kayser's Boots of Precision",
+      "enchant_id": "spell:1254750",
+      "enchant": "Mystic Heavy Armor Kit"
+     },
+     "Wrist": {
+      "id": 226796,
+      "name": "Feralheart Wristguards",
+      "enchant_id": "spell:1248665",
+      "enchant": "Enchant Bracer - Superior Deflection"
+     },
+     "Hands": {
+      "id": 280064,
+      "name": "Withering Grips",
+      "enchant_id": "spell:1254750",
+      "enchant": "Mystic Heavy Armor Kit"
+     },
+     "Ring 1": {
+      "id": 275738,
+      "name": "Jereman's Bauble",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 13213,
+      "name": "Smolderweb's Eye",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 276397,
+      "name": "Hand of the Zealous",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 23198,
+      "name": "Idol of Brutality",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "seen": [],
+   "race": "high-order-skyborne",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BbBw5EvrgJAG1ajAAQAB1LbACyrbADza7BFza68AqE-AGz0NBH41Ym8AqE-BI1K38AqE-BJ4vHM8Aol5BK48Hg8AqE-AL47D6AM46P2ANzJwAOy99AP46P7AQ47ONAS1Z-"
+  },
+  {
    "id": 24,
    "character": "Vakero Lechero",
    "spec": "Druid Balance",
@@ -47352,6 +47587,7 @@
     "Yun Sam": 145,
     "Ömeguita": 162,
     "calentitomc": 28,
+    "Ghettolola": 195,
     "Hectortillo": 159,
     "Inmo": 188,
     "Emar": 47,
@@ -47376,6 +47612,7 @@
     "Docma": 38,
     "Yolo": 144,
     "Apokka": 189,
+    "Vacachonda": 196,
     "Cille": 22,
     "Sacotico": 174,
     "arcash": 62,
