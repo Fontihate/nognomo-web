@@ -23,6 +23,8 @@
 .mj table{border-collapse:collapse;width:100%;max-width:680px;background:var(--bg2);border:1px solid var(--line)}
 .mj td,.mj th{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}.mj th{color:var(--dim);font-weight:600;font-size:13px}
 .mj td.n{text-align:right}.mj .cp{font-size:13px}
+.mj .mjr.combo{border-color:var(--gold);box-shadow:inset 4px 0 0 var(--gold)}.mj .mjr .ct{display:block;color:var(--gold);font-weight:700;margin-bottom:4px}
+.mj .wts{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0 0 6px}.mj .wts b{color:var(--ink)}
 </style></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a></nav></div></div></header>
@@ -54,6 +56,10 @@ function src(x) {
   }
   return out;
 }
+// Stats de wowsims (proto Stat) para «lo que vale cada stat»
+const STAT = {0:'Fuerza',1:'Agilidad',2:'Aguante',3:'Intelecto',4:'Sanación',5:'Daño de hechizos',13:'Espíritu',14:'Poder de ataque',15:'Poder de ataque a distancia',
+  16:'Poder de ataque feral',17:'Golpe',18:'Crítico',19:'Celeridad',20:'Penetración de armadura',21:'Pericia',22:'Defensa',23:'Bloqueo',24:'Valor de bloqueo',25:'Esquivar',
+  26:'Parada',27:'Armadura',31:'MP5',main_hand_dps:'DPS del arma (derecha)',off_hand_dps:'DPS del arma (izquierda)',ranged_dps:'DPS del arma a distancia'};
 const item = x => { const a = link(ITEM + x.id, x.n); a.className = 'q' + x.q; return a; };
 Promise.all(['mejoras.json', 'players.json', 'precios.json'].map(f => fetch(f, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null))).then(([M, P, pr]) => {
   PRICES = pr;
@@ -66,9 +72,11 @@ Promise.all(['mejoras.json', 'players.json', 'precios.json'].map(f => fetch(f, {
     'tps' in (d.best[0] || {}) ? 'Tanque: amenaza ganada y daño recibido que se quita (aguante). ' : '', link(Comun.profileHref(s), 'Volver al perfil'));
   const legend = el('div', 'legend', el('span', 'src raid', 'Raid · boss · probabilidad'), el('span', 'src tier', 'Tier (ficha)'), el('span', 'src ya', 'Ya se puede conseguir'), el('span', 'src', 'Ya conocida'));
   const top = Math.max(...d.best.map(gain), 1);
-  const best = el('div', 'fin', ...d.best.map(b => el('div', 'mjr', pct(b), el('div', '',
+  const best = el('div', 'fin', ...d.best.map(b => el('div', 'mjr' + (b.combo ? ' combo' : ''), pct(b), el('div', '',
+    ...(b.combo ? [el('span', 'ct', 'Su mejor equipo con lo nuevo: todo esto junto')] : []),
     ...b.items.flatMap((x, i) => [...(i ? [el('br')] : []), item(x), ' ', ...src(x)]),
     ...(b.drop.length ? [' ', el('span', 'src', 'sin ' + b.drop.map(es).join(', '))] : []),
+    ...(b.build ? [' ', el('span', 'src', 'con la build ' + b.build + ' de WoWSims')] : []),
     (() => { const bar = el('div', 'bar', el('i')); bar.firstChild.style.width = Math.max(0, gain(b) / top * 100) + '%'; return bar; })()))));
   const tier = Object.entries(d.tier).map(([n, L]) => {
     const ok = L.find(b => gain(b) > 0);
@@ -81,11 +89,17 @@ Promise.all(['mejoras.json', 'players.json', 'precios.json'].map(f => fetch(f, {
     sl.top.length ? el('ol', '', ...sl.top.map(x => el('li', gain(x) < 1 ? 'dim' : '', pct(x, 'span'), el('span', '', item(x), ...(x.two ? [' ', el('span', 'src', 'a dos manos')] : []), ' ', ...src(x)))))
       : el('p', 'muted', 'Nada nuevo que probar en este hueco.'))));
   const credit = PRICES ? [el('p', 'muted credit', `Precios de la casa de subastas de la Horda (EU, reinos PvP). `, (() => { const a = el('a', '', 'Data by Umbral Market'); a.href = UM; a.target = '_blank'; a.rel = 'noopener'; return a; })())] : [];
+  const W = Object.entries(d.weights || {}).filter(([k, v]) => STAT[k] && v > 0 && !(k >= 6 && k <= 11));
+  const ref = W.find(([k]) => STAT[k] && !/DPS/.test(STAT[k]))?.[1] || 1, refName = STAT[W.find(([k]) => !/DPS/.test(STAT[k]))?.[0]];
+  const weights = W.length ? [el('h2', '', 'Lo que vale cada stat con su equipo'),
+    el('p', 'muted', `Medido con WoWSims sobre su mejor equipo: cuánto da un punto de cada stat, con ${refName} = 1. Cuenta sus topes (golpe, pericia): con uno ya cubierto, ese stat vale poco. Con esto se decide qué piezas se simulan.`),
+    el('div', 'wts', ...W.sort((a, b) => b[1] - a[1]).map(([k, v]) => el('span', '', STAT[k] + ' ', el('b', '', (v / ref).toLocaleString('es-ES', {maximumFractionDigits: 2})))))] : [];
   panel.replaceChildren(legend,
     el('h2', '', 'Mejores mejoras'), el('p', 'muted', 'Simulación larga (25.000 combates), frente a su mejor equipo actual.'), best,
-    ...(tier.length ? [el('h2', '', 'Romper el conjunto'), el('p', 'muted', 'Cuánto da llevar 2, 3, 4… piezas de cada conjunto de tier frente a lo que lleva con el bonus de su conjunto. Las piezas entran de la que más da a la que menos.'), ...tier] : []),
+    ...(tier.length ? [el('h2', '', 'Romper el conjunto'), el('p', 'muted', 'Cuánto da llevar 2, 3, 4… piezas de cada conjunto de tier frente a lo que lleva con el bonus de su conjunto. De cada número de piezas, la mejor combinación de todas las probadas (primera vuelta, 1.000 combates).'), ...tier] : []),
     el('h2', '', `Las ${Math.max(...d.slots.map(x => x.top.length))} mejores por hueco`),
     el('p', 'muted', 'Primera vuelta (1.000 combates, con unas décimas de ruido). Las que dan menos de un 1 % salen apagadas: el perfil no las enseña.'), slots,
+    ...weights,
     el('p', 'muted', `Simulado el ${d.date.split('-').reverse().join('/')} · ${d.tested} pruebas · WoWSims. Los efectos que WoWSims no simula no cuentan, solo los stats de la pieza.`), ...credit);
 });
 }
