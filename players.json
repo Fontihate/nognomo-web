@@ -21913,6 +21913,254 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJh0oZAG46PqBH4vJizgOBI4vJo8A8MUBJ4vJl1jaBK4vJmzJcAL46P3AMzqaAN0c4AO46QXBP0Qu0oOBQzAQ8AonVBR0dQ8AhfbAS1No"
   },
   {
+   "id": 198,
+   "character": "Meuca Filde",
+   "spec": "Priest Shadow",
+   "tag": "SP",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB1Lb1UcAC1JlAD4vJrBF4vJw8AqFSAG4vJqBH1Mm8AqFSAI4vJvAJ4vJpBK4vJuzJcALzABAM465DAN45txAOzJwBP0Qu0oOBQzAF8AooFAR0dNAS1No",
+   "updated": "2026-12-13T23:21:25+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22149,
+     "name": "Beads of Ogre Mojo",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226955,
+     "name": "Virtuous Epaulets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226960,
+     "name": "Virtuous Gown",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226954,
+     "name": "Virtuous Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 22342,
+     "name": "Leggings of Torment",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226959,
+     "name": "Virtuous Slippers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226953,
+     "name": "Virtuous Wraps",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226958,
+     "name": "Virtuous Hands",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 13345,
+     "name": "Seal of Rivendare",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275043,
+     "name": "Bloodmaster's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 270225,
+     "name": "Jewel of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
+    },
+    "Main Hand": {
+     "id": 13349,
+     "name": "Scepter of the Unholy",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 19309,
+     "name": "Tome of Shadow Force",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 22408,
+     "name": "Ritssyn's Wand of Bad Mojo",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797203896,
+    "source": "addon",
+    "points": {
+     "s18551": 5,
+     "s14521": 3,
+     "s14751": 1,
+     "s1225132": 5,
+     "s15473": 1,
+     "s15259": 5,
+     "s1309950": 2,
+     "s15286": 1,
+     "s15257": 3,
+     "s1326159": 5,
+     "s15487": 1,
+     "s1225139": 2,
+     "s15407": 1,
+     "s17322": 2,
+     "s15275": 2,
+     "s15326": 5,
+     "s15260": 5,
+     "s1310076": 2
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-13T23:21:25+00:00",
+    "slots": {
+     "Head": {
+      "id": 22267,
+      "name": "Spellweaver's Turban",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Neck": {
+      "id": 22149,
+      "name": "Beads of Ogre Mojo",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 226955,
+      "name": "Virtuous Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226960,
+      "name": "Virtuous Gown",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Waist": {
+      "id": 226954,
+      "name": "Virtuous Cord",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 22342,
+      "name": "Leggings of Torment",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Feet": {
+      "id": 226959,
+      "name": "Virtuous Slippers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 226953,
+      "name": "Virtuous Wraps",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 226958,
+      "name": "Virtuous Hands",
+      "enchant_id": "spell:13948",
+      "enchant": "Enchant Gloves - Minor Haste"
+     },
+     "Ring 1": {
+      "id": 13345,
+      "name": "Seal of Rivendare",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 275043,
+      "name": "Bloodmaster's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 18510,
+      "name": "Hide of the Wild",
+      "enchant_id": "spell:20014",
+      "enchant": "Enchant Cloak - Greater Resistance"
+     },
+     "Main Hand": {
+      "id": 13349,
+      "name": "Scepter of the Unholy",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     },
+     "Off Hand": {
+      "id": 19309,
+      "name": "Tome of Shadow Force",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 22408,
+      "name": "Ritssyn's Wand of Bad Mojo",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "seen": [],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIgjAR8Bfxw5M6qiJAARBB1Lb1UcAC1JlAD4vJrBF4vJw8AqFSAG4vJqBH1Mm8AqFSAI4vJvAJ4vJpBK4vJuzJcALzABAM465DAN45txAOzJwBP0Qu0oOBQzAF8AooFAR0dNAS1No"
+  },
+  {
    "id": 33,
    "character": "Mommy Issu",
    "spec": "Mage Arcane",
