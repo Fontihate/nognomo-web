@@ -18,9 +18,9 @@
 // Perfil de un personaje: una pestaña por spec. En cada una, su mejor equipo comparado con las listas pre-BIS (fichas.js),
 // los talentos, lo que más le mejoraría y las otras piezas con las que se le ha visto.
 // Las piezas dejan de contar tras KEEP logs suyos seguidos sin ellas, como en equipo.py; si vuelven a salir, cuentan otra vez.
-const {CL,el,link,whIcon}=Comun, KEEP=3, ITEM='https://www.wowhead.com/forever/item='; // no WH: es una global de tooltips.js y no arrancaría
+const {CL,el,link}=Comun, KEEP=3, ITEM='https://www.wowhead.com/forever/item='; // no WH: es una global de tooltips.js y no arrancaría
 const kind=s=>s.replace(/ \d$/,''), day=t=>new Date(t).toLocaleDateString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',year:'numeric'});
-const item=x=>el('div','bi',whIcon(x.id),el('div','',link(ITEM+x.id,x.name),...(x.enchant?[el('span','tag',' · '+x.enchant)]:[])));
+const item=x=>el('div','bi',el('div','',link(ITEM+x.id,x.name),...(x.enchant?[el('span','tag',' · '+x.enchant)]:[])));
 const pct=v=>(v>0?'+':'')+v.toLocaleString('es-ES',{maximumFractionDigits:1})+' %';
 const gain=r=>'dps' in r?pct(r.dps)+' DPS':pct(r.tps)+' amenaza · '+pct(-r.dtps)+' aguante';
 const ROLE={dps:'DPS',tank:'Tank',healer:'Healer'},name=s=>s.spec.replace(/^\w+ /,'');
