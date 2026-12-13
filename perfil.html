@@ -41,7 +41,9 @@ function seen(s){
 }
 
 // Las listas de su spec, con la que más se parece primero: de ella salen las sugerencias, como en la ficha de antes
-function order(s,prebis){const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
+// PICK: la que se ha elegido en el desplegable de la ficha, por set
+const PICK={};let redraw=()=>{};
+function order(s,prebis){const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=all.find(l=>l.id===PICK[s.id])||closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
 
 // Las otras piezas: las SHOW primeras y un «Ver N más» para el resto, para que el centro de la ficha no la estire
 const SHOW=5;
@@ -52,12 +54,18 @@ function more(n){
     L.forEach(d=>d.hidden=!open);b.setAttribute('aria-expanded',open);b.textContent=open?'Ver menos':'Ver '+(n-SHOW)+' más'};
   return[b];
 }
+// Como en la ficha de antes: se puede comparar con otra lista de su spec
+function pick(s,lists){
+  const sel=el('select','',...lists.map(l=>{const o=el('option','',l.name);o.value=l.id;o.selected=l===lists[0];return o}));
+  sel.id='cmp';sel.setAttribute('aria-label','Lista pre-BIS');sel.onchange=()=>{PICK[s.id]=+sel.value;redraw();document.getElementById('cmp')?.focus()};
+  return sel;
+}
 function spec(s,sim,prebis,all){
   const lists=order(s,prebis),[ok,of]=total(s,lists),L=seen(s).filter(r=>!Object.values(s.slots).some(x=>x.name===r.x.name));
   const up=sim?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[];
   const old=s.role==='healer'?'./#healers-guild/'+s.id:`roles.html?set=${s.id}#${s.role}`;
   const src=sim?.gear?'Su mejor equipo de todo lo que tiene, según WoWSims ('+sim.date+')':sim?'Lo que lleva puesto: WoWSims no tiene otras piezas suyas que probar':s.role==='healer'?'Lo que lleva puesto':'Lo que lleva puesto (aún no está simulado)';
-  const score=of?el('div','score','Piezas BIS o parecidas',el('b','',ok+'/'+of),el('span','tag','lista: '+lists[0].name))
+  const score=of?el('div','score','Piezas BIS o parecidas',el('b','',ok+'/'+of),el('span','tag','lista: ',lists.length<2?lists[0].name:pick(s,lists)))
     :el('p','tag',s.role==='healer'?'Su puntuación frente al BIS de healers, de momento, en la ficha de antes':'Aún no hay lista pre-BIS de su spec');
   // Lo que más le mejoraría y las otras piezas van en el hueco del centro de la ficha (Andrés, 2026-12-13)
   const box=(title,...body)=>el('section','pbox',el('h3','',title),...body);
@@ -87,7 +95,7 @@ Promise.all([...['players.json','sims.json'].map(f=>fetch(f,{cache:'no-cache'}).
   document.title='NO GNOMO · '+sets[0].character;
   lead.textContent='Elige la spec: cada una va por separado.';
   const body=el('div',''),tabs=sets.map(s=>{const b=el('button','chip',name(s)+' · '+ROLE[s.role]);b.type='button';b.style.setProperty('--c',c?.[1]||'');b.style.setProperty('--f','#000');b.onclick=()=>show(s);return b});
-  const show=s=>{tabs.forEach((b,i)=>{b.classList.toggle('on',sets[i]===s);b.setAttribute('aria-pressed',sets[i]===s)});
+  const show=s=>{redraw=()=>show(s);tabs.forEach((b,i)=>{b.classList.toggle('on',sets[i]===s);b.setAttribute('aria-pressed',sets[i]===s)});
     history.replaceState(null,'','#'+s.id);body.replaceChildren(...spec(s,sims[s.id],d.prebis||[],all));window.$WowheadPower?.refreshLinks()};
   panel.replaceChildren(el('div','roster',...tabs),body);
   show(sets.find(s=>'#'+s.id===location.hash)||sets[0]);
