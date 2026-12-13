@@ -34990,8 +34990,8 @@
    "character": "Varannis Elcuras",
    "spec": "Priest Shadow",
    "tag": "Bis-PreRaid",
-   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHBC1Nj8AosBAD4vJrBF48HZ8AqFPAG4vJkBH4vJs8AqFPAI4vJvAJ4vJpBK4vJu8AqFPALyzhAM46P2AN46QWAOzJwAP46P7BQ0Ok8AooFAR1LNASzJS",
-   "updated": "2026-12-12T19:06:47+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHBC1Nj8AosBAD4vJrBF48HZ8AqFPAG4vJqBH4vJs8AqFPAI4vJvBJ4vJp8AhvwBK4vJu8AqFPALyzhAM46P2AN46QWAOzJwAP46P7BQ0Ok8AooFARzC0ASzJS",
+   "updated": "2026-12-13T16:04:44+00:00",
    "class": "priest",
    "slots": {
     "Head": {
@@ -35019,8 +35019,8 @@
      "enchant": "Mystic Thick Armor Kit"
     },
     "Waist": {
-     "id": 226948,
-     "name": "Virtuous Belt",
+     "id": 226954,
+     "name": "Virtuous Cord",
      "enchant_id": null,
      "enchant": null
     },
@@ -35039,8 +35039,8 @@
     "Wrist": {
      "id": 226953,
      "name": "Virtuous Wraps",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
      "id": 226958,
@@ -35085,8 +35085,8 @@
      "enchant": "Enchant Weapon - Revelation"
     },
     "Off Hand": {
-     "id": 22253,
-     "name": "Tome of the Lost",
+     "id": 13524,
+     "name": "Skull of Burning Shadows",
      "enchant_id": null,
      "enchant": null
     },
@@ -35098,7 +35098,7 @@
     }
    },
    "tree": {
-    "time": 1797102407,
+    "time": 1797177884,
     "source": "addon",
     "points": {
      "s18551": 5,
@@ -35123,7 +35123,7 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-12T19:06:47+00:00",
+    "at": "2026-12-13T16:04:44+00:00",
     "slots": {
      "Head": {
       "id": 18727,
@@ -35150,8 +35150,8 @@
       "enchant": "Mystic Thick Armor Kit"
      },
      "Waist": {
-      "id": 226948,
-      "name": "Virtuous Belt",
+      "id": 226954,
+      "name": "Virtuous Cord",
       "enchant_id": null,
       "enchant": null
      },
@@ -35170,8 +35170,8 @@
      "Wrist": {
       "id": 226953,
       "name": "Virtuous Wraps",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
      },
      "Hands": {
       "id": 226958,
@@ -35216,8 +35216,8 @@
       "enchant": "Enchant Weapon - Revelation"
      },
      "Off Hand": {
-      "id": 22253,
-      "name": "Tome of the Lost",
+      "id": 13524,
+      "name": "Skull of Burning Shadows",
       "enchant_id": null,
       "enchant": null
      },
@@ -35231,7 +35231,7 @@
    },
    "seen": [],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIgjAR8A4Zw5M6qiJAARAB0UHBC1Nj8AosBAD4vJrBF48HZ8AqFPAG4vJkBH4vJs8AqFPAI4vJvAJ4vJpBK4vJu8AqFPALyzhAM46P2AN46QWAOzJwAP46P7BQ0Ok8AooFAR1LNASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIgjAR8A4Zw5M6qiJAARAB0UHBC1Nj8AosBAD4vJrBF48HZ8AqFPAG4vJqBH4vJs8AqFPAI4vJvBJ4vJp8AhvwBK4vJu8AqFPALyzhAM46P2AN46QWAOzJwAP46P7BQ0Ok8AooFARzC0ASzJS"
   },
   {
    "id": 154,
