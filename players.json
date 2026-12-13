@@ -19833,6 +19833,243 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIOzJVAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQy5s0oiBRy0O0oiAS0Nz"
   },
   {
+   "id": 195,
+   "character": "Lin Dak",
+   "spec": "Shaman Enhancement",
+   "tag": "pre raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB0qGAC0a3ADzz9AF47TjAGz0BAH41aeBIzz-yIXAJzz_AKz0AAL46P2AMy8KAN0aQAOzJtAP1LdAQy_FAS46QQ",
+   "updated": "2026-12-13T10:56:16+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 20134,
+     "name": "Skyfury Helm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 19159,
+     "name": "Woven Ivy Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 16669,
+     "name": "Pauldrons of Elements",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 276739,
+     "name": "Cutthroat Chestguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 16673,
+     "name": "Cord of Elements",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252606,
+     "name": "Pristine Scorpid Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 16670,
+     "name": "Boots of Elements",
+     "enchant_id": "spell:9783",
+     "enchant": "Mithril Spurs"
+    },
+    "Wrist": {
+     "id": 16671,
+     "name": "Bindings of Elements",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 16672,
+     "name": "Gauntlets of Elements",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13098,
+     "name": "Painweaver Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 22269,
+     "name": "Shadow Prowler's Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13285,
+     "name": "The Blackrock Slicer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272432,
+     "name": "Totem of the Maelstrom",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797159376,
+    "source": "addon",
+    "points": {
+     "s16086": 2,
+     "s16040": 3,
+     "s16164": 1,
+     "s30160": 3,
+     "s16038": 3,
+     "s16035": 5,
+     "s425336": 1,
+     "s408498": 5,
+     "s1223031": 2,
+     "s17364": 1,
+     "s30812": 2,
+     "s16268": 1,
+     "s16256": 5,
+     "s1223030": 1,
+     "s16266": 3,
+     "s16262": 2,
+     "s16255": 5,
+     "s415140": 3,
+     "s17485": 3
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-13T10:56:16+00:00",
+    "slots": {
+     "Head": {
+      "id": 20134,
+      "name": "Skyfury Helm",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 19159,
+      "name": "Woven Ivy Necklace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 16669,
+      "name": "Pauldrons of Elements",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 276739,
+      "name": "Cutthroat Chestguard",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 16673,
+      "name": "Cord of Elements",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 252606,
+      "name": "Pristine Scorpid Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 16670,
+      "name": "Boots of Elements",
+      "enchant_id": "spell:9783",
+      "enchant": "Mithril Spurs"
+     },
+     "Wrist": {
+      "id": 16671,
+      "name": "Bindings of Elements",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 16672,
+      "name": "Gauntlets of Elements",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 13098,
+      "name": "Painweaver Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 13965,
+      "name": "Blackhand's Breadth",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 22269,
+      "name": "Shadow Prowler's Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 13285,
+      "name": "The Blackrock Slicer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 272432,
+      "name": "Totem of the Maelstrom",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "seen": [],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcJ4jH5CS4iyj44YxwCJAAAQAB0qGAC0a3ADzz9AF47TjAGz0BAH41aeBIzz-yIXAJzz_AKz0AAL46P2AMy8KAN0aQAOzJtAP1LdAQy_FAS46QQ"
+  },
+  {
    "id": 173,
    "character": "Lórd Kolmor",
    "spec": "Druid Feral Tank",
