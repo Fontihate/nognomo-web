@@ -43936,6 +43936,7 @@
    "k": "raid20",
    "note": "Lidera Nardur · Limpiar Last Boss Hyjal",
    "asis": {
+    "Faletelol": "Confirmados",
     "Brencor": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Gyoon": "Confirmados",
@@ -43972,6 +43973,7 @@
    "closes": 1797192000,
    "roster": false,
    "sets": {
+    "Faletelol": 59,
     "Brencor": 49,
     "Lenaoxton": 63,
     "Gyoon": 156,
