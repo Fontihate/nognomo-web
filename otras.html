@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NO GNOMO · Qué llevan otras guilds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css"><script src="comun.js"></script>
+<style>
+.og .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.og .ogs{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.og .ogs h3{margin:0 0 8px;font-size:14px;color:var(--gold);display:flex;justify-content:space-between}.og .ogs h3 small{color:var(--dim);font-weight:400}
+.og .ogr{display:grid;grid-template-columns:22px minmax(0,1fr) 46px;gap:2px 8px;align-items:center;padding:5px 0;border-top:1px solid var(--line);font-size:13.5px}.og .ogr:first-of-type{border-top:0}
+.og .ogr .k{color:var(--dim);font-size:12px;text-align:right}.og .ogr b{text-align:right;font-size:13px;color:var(--ink)}
+.og .ogr .bar2{grid-column:2/4;height:4px;border-radius:2px;background:var(--line);overflow:hidden}.og .ogr .bar2 i{display:block;height:100%;background:var(--c,var(--gold))}
+.og .ogr .meta{grid-column:2/4;font-size:11.5px;color:var(--dim)}.og .ogr .meta .yes{color:var(--ok);font-weight:600}
+.og .src{font-size:13px;color:var(--dim);margin:-6px 0 16px}
+</style></head><body>
+<header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="botin.html">Botín</a></nav></div></div></header>
+<main class="wrap og"><h1>Qué llevan otras guilds</h1>
+<p class="lead">Las piezas más llevadas por spec en logs de raid de otras guilds: el % es cuántos jugadores de esa spec la llevan. 5 por hueco; 10 en anillos y abalorios. Debajo, si está en nuestra lista pre-BIS, cuántos de los nuestros la llevan y el encantamiento que más le ponen.</p>
+<p class="src" id="src"></p>
+<div class="bar" id="classes"></div><div class="bar" id="specs"></div><div id="panel" role="status">Cargando…</div></main>
+<footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos: Warcraft Logs y Wowhead.</div></footer>
+<script>const whTooltips={colorLinks:true,iconizeLinks:true,renameLinks:false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" async></script>
+<script>
+const {CL,el,link,SLOTS}=Comun,$=id=>document.getElementById(id),ITEM='https://www.wowhead.com/forever/item=';
+const ORDER=[...new Set(SLOTS.map(s=>s.replace(/ \d$/,'')))];
+// Qué llevan otras guilds (otras.json, de otras.py en el bot, con los logs de /set logs-otra-guild). ?spec=Shaman%20Enhancement abre esa spec
+const ask=f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all([ask('otras.json'),ask('players.json')]).then(([d,p])=>{
+  const specs=Object.keys(d?.specs||{}),day=t=>new Date(t*1000).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'});
+  if(!specs.length){$('panel').textContent='Aún no hay logs de otras guilds. Los oficiales los añaden con /set logs-otra-guild en Discord.';return}
+  const n=Object.values(d.specs).reduce((a,s)=>a+s.n,0),first=d.logs.at(-1).time,last=d.logs[0].time;
+  $('src').textContent=`${d.logs.length} ${d.logs.length===1?'log':'logs'} (${day(first)===day(last)?day(last):day(first)+' – '+day(last)}) · ${n} jugadores`;
+  const want=new URLSearchParams(location.search).get('spec')||'';
+  let spec=specs.includes(want)?want:specs[0],cls=(d.specs[spec]||{}).class||want.split(' ')[0].toLowerCase();
+  const draw=()=>{
+    const mine=specs.filter(s=>d.specs[s].class===cls);if(!mine.includes(spec))spec=mine[0]||spec;
+    history.replaceState(null,'','?spec='+encodeURIComponent(spec));
+    $('classes').replaceChildren(...[...new Set(specs.map(s=>d.specs[s].class))].filter(k=>CL[k]).map(k=>Comun.chip(CL[k][0],'',k===cls,k,()=>{cls=k;draw()})));
+    $('specs').replaceChildren(...mine.map(s=>Comun.chip(s.replace(/^\w+ /,''),d.specs[s].n+' jug.',s===spec,cls,()=>{spec=s;draw()})));
+    const S=d.specs[spec];
+    if(!S){$('panel').textContent=`Aún no hay nadie de ${spec} en los logs de otras guilds.`;return}
+    // En nuestras listas pre-BIS de esa spec, y cuántos de los nuestros la llevan
+    const pre=new Set((p?.prebis||[]).filter(l=>l.spec===spec).flatMap(l=>Object.values(l.slots).map(x=>x.id)));
+    const ours=(p?.sets||[]).filter(s=>s.spec===spec),wear=id=>ours.filter(s=>Object.values(s.slots).some(x=>x.id===id)).length;
+    $('panel').replaceChildren(el('div','grid',...ORDER.filter(k=>S.slots[k]).map(k=>{
+      const box=el('section','ogs',el('h3','',k,el('small','',S.n+(S.n===1?' jugador':' jugadores'))));box.style.setProperty('--c',CL[cls][1]);
+      S.slots[k].forEach((x,i)=>{const pc=Math.round(x.n/S.n*100),bar=el('span','bar2',el('i',''));bar.firstChild.style.width=pc+'%';
+        const meta=[...(pre.has(x.id)?[el('span','yes','✓ en nuestra lista pre-BIS')]:[]),...(wear(x.id)?[`${wear(x.id)} de los nuestros`]:[]),...(x.ench?[x.ench]:[])];
+        box.append(el('div','ogr',el('span','k',i+1),link(ITEM+x.id,x.name),el('b','',pc+'%'),bar,...(meta.length?[el('span','meta',...meta.flatMap((m,j)=>j?[' · ',m]:[m]))]:[])))});
+      return box})));
+    window.$WowheadPower?.refreshLinks?.()};
+  draw();
+});
+</script></body></html>
