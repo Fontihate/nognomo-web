@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261213"></script><script src="fichas.js?v=20261213"></script>
 <style>
-.pf .card{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}.pf .card h2{margin:0 0 8px;font-size:18px}.pf .gp{margin-top:14px}.pf .mid .tag{margin:0}.pf .mid .lk{line-height:1.8}.pf .score b{display:block;font-size:34px;color:var(--c)}.pf .pbox{width:100%;text-align:left;background:#0e121bcc;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.pf .pbox h3{margin:0 0 6px;font-size:14px;color:var(--gold)}.pf .pbox .tag{margin:6px 0 0}.pf .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--line);font-size:13px}.pf .pr:first-of-type{border-top:0}.pf .pr b{white-space:nowrap;font-size:12.5px;color:var(--ok)}.pf .pr>.tag{margin:0;white-space:nowrap}.pf .pr .ic.sm,.pf .pr a[data-wh-iconize-link]{flex:none}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
+.pf .card{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}.pf .card h2{margin:0 0 8px;font-size:18px}.pf .gp{margin-top:14px}.pf .mid .tag{margin:0}.pf .mid .lk{line-height:1.8}.pf .score b{display:block;font-size:34px;color:var(--c)}.pf .pbox{width:100%;text-align:left;background:#0e121bcc;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.pf .pbox h3{margin:0 0 6px;font-size:14px;color:var(--gold)}.pf .pbox .tag{margin:6px 0 0}.pf .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--line);font-size:13px}.pf .pr:first-of-type{border-top:0}.pf .pr[hidden]{display:none}.pf .pr b{white-space:nowrap;font-size:12.5px;color:var(--ok)}.pf .pr>.tag{margin:0;white-space:nowrap}.pf .pr .ic.sm,.pf .pr a[data-wh-iconize-link]{flex:none}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
 .pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .roster{margin-top:8px}.pf .st{font-size:12px;font-weight:700;margin-left:6px}.pf .st-ok{color:var(--ok)}.pf .st-mid{color:var(--mid)}.pf .st-bad{color:var(--bad)}.pf .sub{margin:4px 0 0}
 @media(max-width:700px){.pf .t td,.pf .t th{padding:6px 5px;font-size:13px}.pf .hide-mo{display:none}}
 </style></head><body>
@@ -43,6 +43,15 @@ function seen(s){
 // Las listas de su spec, con la que más se parece primero: de ella salen las sugerencias, como en la ficha de antes
 function order(s,prebis){const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
 
+// Las otras piezas: las SHOW primeras y un «Ver N más» para el resto, para que el centro de la ficha no la estire
+const SHOW=5;
+function more(n){
+  if(n<=SHOW)return[];
+  const b=el('button','alts','Ver '+(n-SHOW)+' más');b.type='button';b.setAttribute('aria-expanded','false');
+  b.onclick=()=>{const open=b.getAttribute('aria-expanded')!=='true',L=[...b.parentNode.querySelectorAll('.pr')].slice(SHOW);
+    L.forEach(d=>d.hidden=!open);b.setAttribute('aria-expanded',open);b.textContent=open?'Ver menos':'Ver '+(n-SHOW)+' más'};
+  return[b];
+}
 function spec(s,sim,prebis,all){
   const lists=order(s,prebis),[ok,of]=total(s,lists),L=seen(s).filter(r=>!Object.values(s.slots).some(x=>x.name===r.x.name));
   const up=sim?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[];
@@ -62,8 +71,8 @@ function spec(s,sim,prebis,all){
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
     ...(up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]),
-    ...(L.length?[box('Otras piezas con las que se le ha visto',...L.map(r=>{const d=el('div','pr'+(r.since>=KEEP?' off':''),item(r.x),el('span','tag',r.slot+' · '+day(r.last)));
-      d.title=[...r.how].join(', ')+(r.since>=KEEP?' · ya no cuenta: '+r.since+' logs sin ella':'');return d}),
+    ...(L.length?[box('Otras piezas con las que se le ha visto',...L.map((r,i)=>{const d=el('div','pr'+(r.since>=KEEP?' off':''),item(r.x),el('span','tag',r.slot+' · '+day(r.last)));
+      d.title=[...r.how].join(', ')+(r.since>=KEEP?' · ya no cuenta: '+r.since+' logs sin ella':'');d.hidden=i>=SHOW;return d}),...more(L.length),
       el('p','tag','Deja de contar si no sale en '+KEEP+' logs suyos seguidos (en gris).'))]:[]));
   Comun.addSets(card,s);
   return [card,tal];
