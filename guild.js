@@ -83,7 +83,7 @@
     const sets = bot.sets.slice().sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 5).map(s => {
       const name = el('span', 'evn', s.character);
       name.style.color = CL[s.class]?.[1] || '';
-      return go('sets.html#set-' + s.id, 'ev', el('span', 'ed', day(s.updated.slice(0, 10))),
+      return go(Comun.profileHref(s), 'ev', el('span', 'ed', day(s.updated.slice(0, 10))),
         el('span', '', name, ' ', el('span', 'lead', `${s.spec} · ${s.tag}`)));
     });
     view.replaceChildren(el('div', 'hero', left, kpis),
@@ -96,7 +96,7 @@
 
   // Calendario: los apuntados que tienen set llevan a su equipo. index.html pinta los nombres; aquí se convierten en enlaces
   let data = null, shown = '';
-  const gearHref = s => !s.role || !s.wowhead ? 'sets.html#set-' + s.id : s.role === 'healer' ? './#healers-guild/' + s.id : `roles.html?set=${s.id}#${s.role}`;
+  const gearHref = Comun.profileHref;  // a su perfil, en esa spec
   function linkNames(box) {
     const event = data?.site.events?.find(e => e.id === shown);
     if (!event?.sets) return;

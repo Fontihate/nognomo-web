@@ -118,7 +118,8 @@ const Comun = (() => {
   // average, rate(set) → {p: 0 a 1 o null, n, unit, bad: piezas por cambiar, bare: sin encantar, of: texto bajo la barra, si hace falta}, slot(set, hueco), mid(set), tools(set), after(set),
   // best(set): los mejores cambios, si la página los sabe}
   // Pulsar un jugador abre su perfil (2026-12-12). La ficha de antes sigue en su dirección (roles.html?set=… o #healers-guild/…) hasta el 2026-12-27
-  const profile = s => location.href = 'perfil.html?pj=' + encodeURIComponent(s.character || s.name) + '#' + s.id;
+  const profileHref = s => 'perfil.html?pj=' + encodeURIComponent(s.character || s.name) + '#' + s.id;
+  const profile = s => location.href = profileHref(s);
   function roster(o) {
     const sets = o.sets.filter(s => !o.cls || s.class === o.cls), all = !o.cls && sets.length > 0;
     const s = all ? null : sets.find(x => x.id === o.id) || sets[0];
@@ -412,5 +413,5 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {whIcon, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();
