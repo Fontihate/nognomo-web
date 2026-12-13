@@ -37067,8 +37067,8 @@
    "character": "Yun Sam",
    "spec": "Warlock Affliction",
    "tag": "Prebis",
-   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0UABFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI7zHeBK0PH8AqFSAL46P2AM1OBANzJwAO46QWBP46P7zHCBQzJs8AooFBR1LN8AhfbAS1No",
-   "updated": "2026-12-13T11:37:37+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0UABFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI78AhvwBK0PH8AqFSAL46P2AM1OBANzJwAO46QWBP46P7zHCBQzJs8AooFBR1LN8AhfbAS1No",
+   "updated": "2026-12-13T20:07:28+00:00",
    "class": "warlock",
    "slots": {
     "Head": {
@@ -37116,8 +37116,8 @@
     "Wrist": {
      "id": 226907,
      "name": "Deathmist Bracers",
-     "enchant_id": "spell:13822",
-     "enchant": "Enchant Bracer - Intellect"
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
      "id": 18407,
@@ -37175,7 +37175,7 @@
     }
    },
    "tree": {
-    "time": 1797161857,
+    "time": 1797192448,
     "source": "addon",
     "points": {
      "s1316697": 1,
@@ -37199,7 +37199,7 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-13T11:37:37+00:00",
+    "at": "2026-12-13T20:07:28+00:00",
     "slots": {
      "Head": {
       "id": 22267,
@@ -37246,8 +37246,8 @@
      "Wrist": {
       "id": 226907,
       "name": "Deathmist Bracers",
-      "enchant_id": "spell:13822",
-      "enchant": "Enchant Bracer - Intellect"
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
      },
      "Hands": {
       "id": 18407,
@@ -37307,7 +37307,7 @@
    },
    "seen": [],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6kvi4DZhjJK0xjBCFAARAB1LbBC1Nj8AosBAD0UABFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI7zHeBK0PH8AqFSAL46P2AM1OBANzJwAO46QWBP46P7zHCBQzJs8AooFBR1LN8AhfbAS1No"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6kvi4DZhjJK0xjBCFAARAB1LbBC1Nj8AosBAD0UABFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI78AhvwBK0PH8AqFSAL46P2AM1OBANzJwAO46QWBP46P7zHCBQzJs8AooFBR1LN8AhfbAS1No"
   },
   {
    "id": 44,
