@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NO GNOMO · Mejoras con el equipo nuevo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261213"></script>
+<style>
+.mj .src{display:inline-block;font-size:13px;padding:1px 8px;border-radius:10px;border:1px solid var(--line);color:var(--dim);max-width:100%;overflow-wrap:anywhere}
+.mj .src.raid{color:var(--gold);border-color:#6b5a12}.mj .src.tier{color:#c98bff;border-color:#5b3d78}.mj .src.ya{color:var(--ok);border-color:#24603b}
+.mj .q1{color:#fff}.mj .q2{color:#1eff00}.mj .q3{color:#4a9eff}.mj .q4{color:#b36cff}.mj .q5{color:#ff8000}
+.mj .legend{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.mj .fin{display:grid;gap:10px}
+.mj .mjr{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.mj .pct{font-weight:700;font-size:19px;color:var(--ok);text-align:right}.mj .pct.neg{color:var(--bad)}.mj .pct.low{color:var(--dim)}
+.mj .pct small{display:block;font-size:12px;font-weight:600}
+.mj .bar{height:6px;background:var(--bg3);border-radius:3px;margin-top:6px}.mj .bar i{display:block;height:100%;background:var(--ok);border-radius:3px}
+.mj .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
+.mj .mjs{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.mj .mjs h3{margin:0 0 4px;font-size:15px;color:var(--gold)}
+.mj .now{font-size:13px;color:var(--dim);margin-bottom:8px}
+.mj ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mj li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;align-items:baseline}
+.mj li .pct{font-size:15px}.mj .dim{opacity:.55}
+.mj table{border-collapse:collapse;width:100%;max-width:680px;background:var(--bg2);border:1px solid var(--line)}
+.mj td,.mj th{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}.mj th{color:var(--dim);font-weight:600;font-size:13px}
+.mj td.n{text-align:right}.mj .cp{font-size:13px}
+</style></head><body>
+<header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a></nav></div></div></header>
+<main class="wrap mj"><h1 id="title">Mejoras con el equipo nuevo</h1>
+<p class="lead" id="lead">Cargando…</p>
+<div id="panel" role="status"></div></main>
+<footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Simulaciones: WoWSims. Datos de objetos: Wowhead.</div></footer>
+<script>
+// Mejoras de un set con el equipo nuevo de Forever (raids, tier, crafteo y subasta), de mejoras.json (simular.upgrades en el bot).
+// Página aparte del perfil para no llenarlo (Andrés, 2026-12-13); el perfil enlaza aquí. ?set=<número del set>
+{
+const {CL, el, link, gold} = Comun, ITEM = 'https://www.wowhead.com/forever/item=', UM = 'https://umbralmarket.com/forever';
+const ES = {'Head':'Cabeza','Neck':'Cuello','Shoulders':'Hombros','Back':'Espalda','Chest':'Pecho','Wrist':'Muñecas','Hands':'Manos','Waist':'Cintura','Legs':'Piernas','Feet':'Pies','Ring':'Anillos','Trinket':'Abalorios','Main Hand':'Armas','Off Hand':'Mano izquierda','Ranged':'Reliquia o rango'};
+const es = s => (ES[s.replace(/ \d$/, '')] || s).toLowerCase();
+const num = v => (v > 0 ? '+' : '') + v.toLocaleString('es-ES', {minimumFractionDigits: 2, maximumFractionDigits: 2}) + ' %';
+const gain = r => 'dps' in r ? r.dps : r.tps - r.dtps;  // como simular.gain
+const cls = r => gain(r) < 0 ? 'neg' : gain(r) < 1 ? 'low' : '';
+const pct = (r, tag = 'div') => el(tag, 'pct ' + cls(r), 'dps' in r ? num(r.dps) : el('span', '', num(r.tps), el('small', '', 'amenaza')), ...('dps' in r ? [] : [el('small', '', num(-r.dtps) + ' aguante')]));
+let PRICES = null;
+function src(x) {
+  const k = {raid: 'raid', tier: 'tier', crafteo: 'ya', subasta: 'ya'}[x.f] || '';
+  const t = x.f === 'raid' ? `${x.raid || 'Hyjal (sin confirmar)'} · ${x.boss}${x.ch ? ' · ' + x.ch.toLocaleString('es-ES') + ' %' : ''}`
+    : x.f === 'tier' ? 'Tier · ' + x.set : x.f === 'crafteo' ? 'Crafteo' : x.f === 'subasta' ? 'Subasta (BOE)' : 'Ya conocida';
+  const out = [el('span', 'src ' + k, t)];
+  const p = PRICES?.p[x.id];
+  if (p && (p[0] || p[1])) {
+    const a = el('a', 'cp', [p[0] && 'AH ' + gold(p[0]), p[1] && 'Craftear ' + gold(p[1])].filter(Boolean).join(' · '));
+    a.href = `${UM}/item/${x.id}`; a.target = '_blank'; a.rel = 'noopener'; out.push(' ', a);
+  }
+  return out;
+}
+const item = x => { const a = link(ITEM + x.id, x.n); a.className = 'q' + x.q; return a; };
+Promise.all(['mejoras.json', 'players.json', 'precios.json'].map(f => fetch(f, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null))).then(([M, P, pr]) => {
+  PRICES = pr;
+  const id = new URLSearchParams(location.search).get('set'), d = M?.[id], s = (P?.sets || []).find(x => String(x.id) === id);
+  const lead = document.getElementById('lead'), panel = document.getElementById('panel');
+  if (!d || !s) { lead.textContent = 'Este set aún no tiene simulación con el equipo nuevo. De momento solo hay unos pocos de prueba.'; return; }
+  const h = document.getElementById('title'); h.textContent = s.character + ' · ' + s.spec.replace(/^\w+ /, ''); h.style.color = CL[s.class]?.[1] || '';
+  document.title = 'NO GNOMO · Mejoras de ' + s.character;
+  lead.replaceChildren('Lo que le mejoraría el equipo nuevo de Forever: Hyjal Summit, Barrow Deeps, Onyxia, conjuntos de tier, crafteo y subasta. ',
+    'tps' in (d.best[0] || {}) ? 'Tanque: amenaza ganada y daño recibido que se quita (aguante). ' : '', link(Comun.profileHref(s), 'Volver al perfil'));
+  const legend = el('div', 'legend', el('span', 'src raid', 'Raid · boss · probabilidad'), el('span', 'src tier', 'Tier (ficha)'), el('span', 'src ya', 'Ya se puede conseguir'), el('span', 'src', 'Ya conocida'));
+  const top = Math.max(...d.best.map(gain), 1);
+  const best = el('div', 'fin', ...d.best.map(b => el('div', 'mjr', pct(b), el('div', '',
+    ...b.items.flatMap((x, i) => [...(i ? [el('br')] : []), item(x), ' ', ...src(x)]),
+    ...(b.drop.length ? [' ', el('span', 'src', 'sin ' + b.drop.map(es).join(', '))] : []),
+    (() => { const bar = el('div', 'bar', el('i')); bar.firstChild.style.width = Math.max(0, gain(b) / top * 100) + '%'; return bar; })()))));
+  const tier = Object.entries(d.tier).map(([n, L]) => {
+    const ok = L.find(b => gain(b) > 0);
+    return el('div', '', el('p', '', el('b', 'q4', n), ok ? ` · compensa a partir de ${ok.slots.length} piezas` : ' · no compensa con ninguna cantidad'),
+      el('div', 'scroll', el('table', '', el('tr', '', el('th', '', 'Piezas'), el('th', '', 'Huecos'), el('th', '', 'Frente a lo que lleva')),
+        ...L.map(b => el('tr', '', el('td', '', String(b.slots.length)), el('td', '', b.slots.map(es).join(', ')), el('td', 'n', pct(b, 'span')))))));
+  });
+  const slots = el('div', 'grid', ...d.slots.map(sl => el('div', 'mjs', el('h3', '', ES[sl.k] || sl.k),
+    el('div', 'now', 'Lleva: ', ...(sl.now.length ? sl.now.flatMap((x, i) => [...(i ? [', '] : []), item(x)]) : ['nada'])),
+    sl.top.length ? el('ol', '', ...sl.top.map(x => el('li', gain(x) < 1 ? 'dim' : '', pct(x, 'span'), el('span', '', item(x), ...(x.two ? [' ', el('span', 'src', 'a dos manos')] : []), ' ', ...src(x)))))
+      : el('p', 'muted', 'Nada nuevo que probar en este hueco.'))));
+  const credit = PRICES ? [el('p', 'muted credit', `Precios de la casa de subastas de la Horda (EU, reinos PvP). `, (() => { const a = el('a', '', 'Data by Umbral Market'); a.href = UM; a.target = '_blank'; a.rel = 'noopener'; return a; })())] : [];
+  panel.replaceChildren(legend,
+    el('h2', '', 'Mejores mejoras'), el('p', 'muted', 'Simulación larga (25.000 combates), frente a su mejor equipo actual.'), best,
+    ...(tier.length ? [el('h2', '', 'Romper el conjunto'), el('p', 'muted', 'Cuánto da llevar 2, 3, 4… piezas de cada conjunto de tier frente a lo que lleva con el bonus de su conjunto. Las piezas entran de la que más da a la que menos.'), ...tier] : []),
+    el('h2', '', `Las ${Math.max(...d.slots.map(x => x.top.length))} mejores por hueco`),
+    el('p', 'muted', 'Primera vuelta (1.000 combates, con unas décimas de ruido). Las que dan menos de un 1 % salen apagadas: el perfil no las enseña.'), slots,
+    el('p', 'muted', `Simulado el ${d.date.split('-').reverse().join('/')} · ${d.tested} pruebas · WoWSims. Los efectos que WoWSims no simula no cuentan, solo los stats de la pieza.`), ...credit);
+});
+}
+</script>
+</body></html>
