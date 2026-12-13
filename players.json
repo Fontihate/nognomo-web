@@ -10810,12 +10810,12 @@
    "spec": "Warrior Protection",
    "tag": "Equipo Tank",
    "url": "https://sixtyupgrades.com/forever/set/7na199HLMa9R3Fvd1BWYZW",
-   "updated": "2026-12-08T11:00:02+00:00",
+   "updated": "2026-12-13T17:18:47+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
-     "id": 16731,
-     "name": "Helm of Valor",
+     "id": 226869,
+     "name": "Faceguard of Heroism",
      "enchant_id": null,
      "enchant": null
     },
@@ -10838,8 +10838,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 13067,
-     "name": "Hydralick Armor",
+     "id": 12895,
+     "name": "Breastplate of the Chromatic Flight",
      "enchant_id": null,
      "enchant": null
     },
@@ -10918,11 +10918,11 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-08T11:00:02+00:00",
+    "at": "2026-12-13T17:18:47+00:00",
     "slots": {
      "Head": {
-      "id": 16731,
-      "name": "Helm of Valor",
+      "id": 226869,
+      "name": "Faceguard of Heroism",
       "enchant_id": null,
       "enchant": null
      },
@@ -10945,8 +10945,8 @@
       "enchant": null
      },
      "Chest": {
-      "id": 13067,
-      "name": "Hydralick Armor",
+      "id": 12895,
+      "name": "Breastplate of the Chromatic Flight",
       "enchant_id": null,
       "enchant": null
      },
@@ -11026,7 +11026,7 @@
    },
    "seen": [],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/undead/FQBgcAAAAARABz07AC47D4AD4vITAFy7rAGy82AHzCaAI4vIXAJ4vIRAK4vIWAL48GvAM0ddAN46QVAOzJtAP0UOAQy0OAR0dZASy1L"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/undead/FQBgcAAAAARAB4vIVAC47D4AD4vITAFy4_AGy82AHzCaAI4vIXAJ4vIRAK4vIWAL48GvAM0ddAN46QVAOzJtAP0UOAQy0OAR0dZASy1L"
   },
   {
    "id": 61,
