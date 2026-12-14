@@ -55633,6 +55633,22 @@
    }
   },
   {
+   "id": "rh-1582090767088885763",
+   "d": "2026-12-14",
+   "t": "20:00",
+   "n": "10 · BARROW DEEPS 2",
+   "k": "raid10",
+   "note": "Lidera Vicentarro · A FULL DE MANGO MALACATOUNA",
+   "asis": {
+    "Vicentarro": "Confirmados"
+   },
+   "closes": 1797274800,
+   "roster": false,
+   "sets": {
+    "Vicentarro": 161
+   }
+  },
+  {
    "id": "rh-1581999970117091423",
    "d": "2026-12-14",
    "t": "21:00",
@@ -55640,6 +55656,7 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Mommy Issu - Titat": "Confirmados",
     "Kay": "Confirmados",
     "Kolmor": "Confirmados",
     "Beren 🥔": "Confirmados",
@@ -55653,7 +55670,6 @@
     "Yolo": "Confirmados",
     "Nardur": "Confirmados",
     "Terrak": "Confirmados",
-    "Mommy Issu - Titat": "Confirmados",
     "Zeon": "Confirmados",
     "Muitox": "Confirmados",
     "sneats": "Confirmados",
@@ -55683,6 +55699,7 @@
     "Grem": 31,
     "Typhosy": 148,
     "Emsis": 43,
+    "Mommy Issu - Titat": 33,
     "Kay": 23,
     "Kolmor": 173,
     "Beren 🥔": 139,
@@ -55695,7 +55712,6 @@
     "Yolo": 144,
     "Nardur": 138,
     "Terrak": 20,
-    "Mommy Issu - Titat": 33,
     "Zeon": 15,
     "Muitox": 153,
     "sneats": 39,
