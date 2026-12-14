@@ -55640,6 +55640,7 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Kolmor": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Czecras": "Confirmados",
     "Cazalleta": "Confirmados",
@@ -55681,6 +55682,7 @@
     "Grem": 31,
     "Typhosy": 148,
     "Emsis": 43,
+    "Kolmor": 173,
     "Beren 🥔": 139,
     "Czecras": 171,
     "calentito chill": 28,
@@ -55941,6 +55943,22 @@
     "Cille": 22,
     "Radipwnz": 165,
     "Apokka": 190
+   }
+  },
+  {
+   "id": "rh-1582081629038452860",
+   "d": "2026-12-19",
+   "t": "23:00",
+   "n": "BURROW DEEPS PARA MAMIS PAPIS Y NOCTAMBULOS",
+   "k": "raid",
+   "note": "Lidera kak0mena (Islero) · PARA LOS QUE NO TIENEN MUCHO TIEMPO PARA RAIDEAR",
+   "asis": {
+    "kak0mena (Islero)": "Confirmados"
+   },
+   "closes": 1797717600,
+   "roster": false,
+   "sets": {
+    "kak0mena (Islero)": 200
    }
   },
   {
