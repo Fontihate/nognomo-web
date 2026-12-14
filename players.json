@@ -55401,6 +55401,7 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Terrak": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Kukucha": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
@@ -55417,14 +55418,17 @@
     "Sacotico": "Confirmados",
     "bladorz": "Confirmados",
     "chechu": "Confirmados",
+    "Grem": "Duda",
     "Typhosy": "Tarde",
     "Emsis": "Tarde"
    },
    "closes": 1797278400,
    "roster": false,
    "sets": {
+    "Grem": 31,
     "Typhosy": 148,
     "Emsis": 43,
+    "Terrak": 20,
     "Arcash/Deadkel": 62,
     "Kukucha": 16,
     "Mommy Issu - Titat": 33,
@@ -55654,6 +55658,24 @@
     "Kay": 23,
     "Terrak": 20,
     "Thila": 18
+   }
+  },
+  {
+   "id": "rh-1582027903292678165",
+   "d": "2026-12-20",
+   "t": "18:00",
+   "n": "10 · Typhosy Barrows Deep",
+   "k": "raid10",
+   "note": "Lidera Nardur · Bodypulls y caídas voladoras",
+   "asis": {
+    "Typhosy": "Confirmados",
+    "bladorz": "Confirmados"
+   },
+   "closes": 1797786000,
+   "roster": false,
+   "sets": {
+    "Typhosy": 148,
+    "bladorz": 58
    }
   },
   {
