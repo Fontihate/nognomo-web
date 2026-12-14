@@ -55401,6 +55401,7 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Yolo": "Confirmados",
     "Nardur": "Confirmados",
     "Terrak": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
@@ -55429,6 +55430,7 @@
     "Grem": 31,
     "Typhosy": 148,
     "Emsis": 43,
+    "Yolo": 144,
     "Nardur": 138,
     "Terrak": 20,
     "Arcash/Deadkel": 62,
@@ -55688,6 +55690,8 @@
    "k": "raid10",
    "note": "Lidera Nardur · Bodypulls y caídas voladoras",
    "asis": {
+    "skiizik": "Confirmados",
+    "Dormamu": "Confirmados",
     "Zeon": "Confirmados",
     "robuyo": "Confirmados",
     "Typhosy": "Confirmados",
@@ -55696,6 +55700,8 @@
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "skiizik": 150,
+    "Dormamu": 152,
     "Zeon": 15,
     "robuyo": 9,
     "Typhosy": 148,
