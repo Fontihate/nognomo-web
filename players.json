@@ -55740,6 +55740,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
    "asis": {
+    "Alejandro Sombritas": "Confirmados",
     "Cachu": "Confirmados",
     "Cazalleta": "Confirmados",
     "Cille": "Confirmados",
@@ -55749,6 +55750,7 @@
    "closes": 1797624000,
    "roster": false,
    "sets": {
+    "Alejandro Sombritas": 35,
     "Cille": 22,
     "Radipwnz": 165,
     "Apokka": 190
