@@ -55623,6 +55623,7 @@
    "k": "raid20",
    "note": "Lidera chechu",
    "asis": {
+    "Arcash/Deadkel": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Gangalee": "Confirmados",
     "Cille": "Confirmados",
@@ -55648,6 +55649,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Arcash/Deadkel": 62,
     "Lenaoxton": 63,
     "Gangalee": 29,
     "Cille": 22,
