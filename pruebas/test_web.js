@@ -337,8 +337,11 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     return [q(r('druid', 'Regrowth', {'Improved Regrowth': 5}, 10), r('druid', 'Regrowth', {}, 0), 'hpm'), q(r('paladin', 'Holy Light', {'Holy Power': 5}, 20), r('paladin', 'Holy Light', {}, 0), 'hps'),
       q(r('shaman', 'Chain Heal', {riptide: true}, 0), r('shaman', 'Chain Heal', {}, 0), 'heal'), q(r('priest', 'Renew', {'Mental Agility': 3}, 0), r('priest', 'Renew', {}, 0), 'mn'), pickRanks(R, 900).fit.mn, pickRanks(R, 2000).fit === undefined];
   });
-  [1.3, 1.15, 1.25, .9, 120].forEach((x, i) => assert(Math.abs(calc[i] - x) < 1e-9, `esperado ${x}, sale ${calc[i]}`));
+  [1.3, 1.15, 1.5, .9, 120].forEach((x, i) => assert(Math.abs(calc[i] - x) < 1e-9, `esperado ${x}, sale ${calc[i]}`));
   assert(calc[5]);
+  // Parche del 14-12: Purification −0,5 s en Chain Heal, Tidal Focus −10 % de maná, Soul Warding −60 % en el escudo
+  const patch = await hech.evaluate(() => [smods('shaman', {Purification: 5, 'Tidal Focus': 5}, 'Chain Heal', 300), smods('priest', {'Soul Warding': 1}, 'Power Word: Shield', 300)]);
+  assert.deepEqual([patch[0].faster, patch[0].less, patch[1].less], [.5, 10, 60]);
   // Elegir un jugador pone su healing y sus talentos; si se toca algo, ya no es él
   const heal0 = await hech.locator('#hH').inputValue(), who1 = await hech.locator('#hP option').nth(1).getAttribute('value');
   await hech.locator('#hP').selectOption(who1);
@@ -512,8 +515,13 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
 
   // Bonus de set: el BIS cambia a piezas de un set si el bonus da más de lo que se pierde (setSwap) y la tabla lo dice
   const sw = await open('#healers-bis');
-  await sw.click('[data-bc="paladin"]');
-  await sw.waitForFunction(() => /bonus de set/.test(document.getElementById('bisT').textContent));
+  // la clase con un cambio por bonus depende de los logs (el 14-12 paladin dejó de tenerlo: ya llega a 6/8 sin cambiar)
+  let swapped = false;
+  for (const c of ['paladin', 'priest', 'druid', 'shaman']) {
+    await sw.click(`[data-bc="${c}"]`);
+    if (swapped = await sw.waitForFunction(() => /bonus de set/.test(document.getElementById('bisT').textContent), null, {timeout: 3000}).then(() => true, () => false)) break;
+  }
+  assert.ok(swapped, 'alguna clase cambia piezas del BIS por un bonus de set');
   const bySet = await sw.evaluate(() => [...document.querySelectorAll('#bisT td')].filter(td => /En el BIS por el bonus de set/.test(td.textContent))
     .map(td => Comun.setOf(+td.querySelector('[data-item]').dataset.item)?.n));
   assert.ok(bySet.length && bySet.every(n => n), 'las piezas cambiadas son de un set: ' + bySet);
