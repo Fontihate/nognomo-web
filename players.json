@@ -55401,6 +55401,8 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Zeon": "Confirmados",
+    "Muitox": "Confirmados",
     "sneats": "Confirmados",
     "Anuth": "Confirmados",
     "robuyo": "Confirmados",
@@ -55418,6 +55420,8 @@
    "roster": false,
    "sets": {
     "Emsis": 43,
+    "Zeon": 15,
+    "Muitox": 153,
     "sneats": 39,
     "Anuth": 142,
     "robuyo": 8,
