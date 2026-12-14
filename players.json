@@ -55844,12 +55844,16 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Brencor": "Confirmados",
+    "YunSam": "Confirmados",
     "Corle": "Confirmados",
     "Emsis": "Confirmados"
    },
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "Brencor": 49,
+    "YunSam": 145,
     "Corle": 37,
     "Emsis": 43
    }
