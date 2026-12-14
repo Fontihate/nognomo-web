@@ -55401,6 +55401,7 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "sneats": "Confirmados",
     "Anuth": "Confirmados",
     "robuyo": "Confirmados",
     "Thila": "Confirmados",
@@ -55410,11 +55411,14 @@
     "Fuwar": "Confirmados",
     "Sacotico": "Confirmados",
     "bladorz": "Confirmados",
-    "chechu": "Confirmados"
+    "chechu": "Confirmados",
+    "Emsis": "Tarde"
    },
    "closes": 1797278400,
    "roster": false,
    "sets": {
+    "Emsis": 43,
+    "sneats": 39,
     "Anuth": 142,
     "robuyo": 8,
     "Thila": 32,
