@@ -55945,6 +55945,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "OMLesh": "Confirmados",
     "calentito chill": "Confirmados",
     "Talon": "Confirmados",
     "Muu Soliny": "Confirmados",
@@ -55960,6 +55961,7 @@
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "OMLesh": 164,
     "calentito chill": 28,
     "Muu Soliny": 157,
     "Yykk": 44,
@@ -55980,6 +55982,7 @@
    "k": "raid10",
    "note": "Lidera Nardur · Bodypulls y caídas voladoras",
    "asis": {
+    "Nardur": "Confirmados",
     "Hectortitas": "Confirmados",
     "Kukucha": "Confirmados",
     "Grem": "Confirmados",
@@ -55994,6 +55997,7 @@
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "Nardur": 138,
     "Hectortitas": 159,
     "Kukucha": 16,
     "Grem": 31,
