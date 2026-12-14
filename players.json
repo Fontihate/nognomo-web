@@ -55401,6 +55401,8 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Arcash/Deadkel": "Confirmados",
+    "Kukucha": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Zeon": "Confirmados",
     "Muitox": "Confirmados",
@@ -55423,6 +55425,8 @@
    "sets": {
     "Typhosy": 148,
     "Emsis": 43,
+    "Arcash/Deadkel": 62,
+    "Kukucha": 16,
     "Mommy Issu - Titat": 33,
     "Zeon": 15,
     "Muitox": 153,
