@@ -10886,8 +10886,8 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 18323,
-     "name": "Satyr's Bow",
+     "id": 278666,
+     "name": "Crystalstring Hornbow",
      "enchant_id": null,
      "enchant": null
     }
@@ -10993,8 +10993,8 @@
       "enchant": "Enchant Weapon - Crusader"
      },
      "Ranged": {
-      "id": 18323,
-      "name": "Satyr's Bow",
+      "id": 278666,
+      "name": "Crystalstring Hornbow",
       "enchant_id": null,
       "enchant": null
      }
@@ -11002,7 +11002,7 @@
    },
    "seen": [],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJzgFBCzgT8AorbAD46TdBFzJY0oZAG46PzBHza2zgFBI46Q98A8MUBJy5o0oKBKza30oNAL0ddAM46P4ANzJtAO1MRBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJzgFBCzgT8AorbAD46TdBFzJY0oZAG46PzBHza2zgFBI46Q98A8MUBJy5o0oKBKza30oNAL0ddAM46P4ANzJtAO1MRBP46P-8AhfjBQy5s0oiBRy5r0oiAS47xq"
   },
   {
    "id": 171,
