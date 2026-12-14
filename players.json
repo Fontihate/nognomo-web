@@ -55640,6 +55640,8 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Cazalleta": "Confirmados",
+    "calentito chill": "Confirmados",
     "Faletelol": "Confirmados",
     "Gyoon": "Confirmados",
     "Caramba": "Confirmados",
@@ -55647,8 +55649,6 @@
     "Yolo": "Confirmados",
     "Nardur": "Confirmados",
     "Terrak": "Confirmados",
-    "Arcash/Deadkel": "Confirmados",
-    "Kukucha": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Zeon": "Confirmados",
     "Muitox": "Confirmados",
@@ -55663,6 +55663,8 @@
     "Sacotico": "Confirmados",
     "bladorz": "Confirmados",
     "chechu": "Confirmados",
+    "Arcash/Deadkel": "Banquillo",
+    "Kukucha": "Duda",
     "Antha": "Duda",
     "Grem": "Duda",
     "Typhosy": "Tarde",
@@ -55671,10 +55673,13 @@
    "closes": 1797278400,
    "roster": false,
    "sets": {
+    "Arcash/Deadkel": 62,
+    "Kukucha": 16,
     "Antha": 46,
     "Grem": 31,
     "Typhosy": 148,
     "Emsis": 43,
+    "calentito chill": 28,
     "Faletelol": 59,
     "Gyoon": 156,
     "Caramba": 13,
@@ -55682,8 +55687,6 @@
     "Yolo": 144,
     "Nardur": 138,
     "Terrak": 20,
-    "Arcash/Deadkel": 62,
-    "Kukucha": 16,
     "Mommy Issu - Titat": 33,
     "Zeon": 15,
     "Muitox": 153,
@@ -55921,6 +55924,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Cille": "Confirmados",
     "Radipwnz": "Confirmados",
     "Apokka": "Confirmados"
@@ -55931,6 +55935,41 @@
     "Cille": 22,
     "Radipwnz": 165,
     "Apokka": 190
+   }
+  },
+  {
+   "id": "rh-1581955220437471316",
+   "d": "2026-12-20",
+   "t": "18:00",
+   "n": "10 · Emsis-tractorista-barrow deeps",
+   "k": "raid10",
+   "note": "Lidera Emsis",
+   "asis": {
+    "calentito chill": "Confirmados",
+    "Talon": "Confirmados",
+    "Muu Soliny": "Confirmados",
+    "Yykk": "Confirmados",
+    "Mommy Issu - Titat": "Confirmados",
+    "Czecras": "Confirmados",
+    "Caramba": "Confirmados",
+    "Brencor": "Confirmados",
+    "YunSam": "Confirmados",
+    "Corle": "Confirmados",
+    "Emsis": "Confirmados"
+   },
+   "closes": 1797786000,
+   "roster": false,
+   "sets": {
+    "calentito chill": 28,
+    "Muu Soliny": 157,
+    "Yykk": 44,
+    "Mommy Issu - Titat": 33,
+    "Czecras": 171,
+    "Caramba": 13,
+    "Brencor": 49,
+    "YunSam": 145,
+    "Corle": 37,
+    "Emsis": 43
    }
   },
   {
@@ -55965,39 +56004,6 @@
     "robuyo": 9,
     "Typhosy": 148,
     "bladorz": 58
-   }
-  },
-  {
-   "id": "rh-1581955220437471316",
-   "d": "2026-12-20",
-   "t": "18:00",
-   "n": "10 · Emsis-tractorista-barrow deeps",
-   "k": "raid10",
-   "note": "Lidera Emsis",
-   "asis": {
-    "Talon": "Confirmados",
-    "Muu Soliny": "Confirmados",
-    "Yykk": "Confirmados",
-    "Mommy Issu - Titat": "Confirmados",
-    "Czecras": "Confirmados",
-    "Caramba": "Confirmados",
-    "Brencor": "Confirmados",
-    "YunSam": "Confirmados",
-    "Corle": "Confirmados",
-    "Emsis": "Confirmados"
-   },
-   "closes": 1797786000,
-   "roster": false,
-   "sets": {
-    "Muu Soliny": 157,
-    "Yykk": 44,
-    "Mommy Issu - Titat": 33,
-    "Czecras": 171,
-    "Caramba": 13,
-    "Brencor": 49,
-    "YunSam": 145,
-    "Corle": 37,
-    "Emsis": 43
    }
   }
  ]
