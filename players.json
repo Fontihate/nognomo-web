@@ -55965,6 +55965,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
    "asis": {
+    "Cachu": "Confirmados",
     "Cazalleta": "Confirmados",
     "Cille": "Confirmados",
     "Radipwnz": "Confirmados",
@@ -55986,12 +55987,16 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · A FULL DE MANGO MALACATON",
    "asis": {
+    "Gangalee": "Confirmados",
+    "Vicentarro": "Confirmados",
     "Reckless": "Confirmados",
     "Critikarrier": "Confirmados"
    },
    "closes": 1797706800,
    "roster": false,
    "sets": {
+    "Gangalee": 29,
+    "Vicentarro": 161,
     "Reckless": 151,
     "Critikarrier": 34
    }
