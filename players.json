@@ -55361,6 +55361,7 @@
     "caRmo": 163,
     "OMLesh": 164,
     "Yun Sam": 145,
+    "kak0mena": 200,
     "Ömeguita": 162,
     "calentitomc": 28,
     "Ghettolola": 195,
@@ -55933,6 +55934,36 @@
    }
   },
   {
+   "id": "rh-1582027903292678165",
+   "d": "2026-12-20",
+   "t": "18:00",
+   "n": "10 · Typhosy Barrows Deep",
+   "k": "raid10",
+   "note": "Lidera Nardur · Bodypulls y caídas voladoras",
+   "asis": {
+    "Grem": "Confirmados",
+    "Vasilisk": "Confirmados",
+    "skiizik": "Confirmados",
+    "Dormamu": "Confirmados",
+    "Zeon": "Confirmados",
+    "robuyo": "Confirmados",
+    "Typhosy": "Confirmados",
+    "bladorz": "Confirmados"
+   },
+   "closes": 1797786000,
+   "roster": false,
+   "sets": {
+    "Grem": 31,
+    "Vasilisk": 154,
+    "skiizik": 150,
+    "Dormamu": 152,
+    "Zeon": 15,
+    "robuyo": 9,
+    "Typhosy": 148,
+    "bladorz": 58
+   }
+  },
+  {
    "id": "rh-1581955220437471316",
    "d": "2026-12-20",
    "t": "18:00",
@@ -55963,32 +55994,6 @@
     "YunSam": 145,
     "Corle": 37,
     "Emsis": 43
-   }
-  },
-  {
-   "id": "rh-1582027903292678165",
-   "d": "2026-12-20",
-   "t": "18:00",
-   "n": "10 · Typhosy Barrows Deep",
-   "k": "raid10",
-   "note": "Lidera Nardur · Bodypulls y caídas voladoras",
-   "asis": {
-    "skiizik": "Confirmados",
-    "Dormamu": "Confirmados",
-    "Zeon": "Confirmados",
-    "robuyo": "Confirmados",
-    "Typhosy": "Confirmados",
-    "bladorz": "Confirmados"
-   },
-   "closes": 1797786000,
-   "roster": false,
-   "sets": {
-    "skiizik": 150,
-    "Dormamu": 152,
-    "Zeon": 15,
-    "robuyo": 9,
-    "Typhosy": 148,
-    "bladorz": 58
    }
   }
  ]
