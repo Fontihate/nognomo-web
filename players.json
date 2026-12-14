@@ -55844,6 +55844,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Caramba": "Confirmados",
     "Brencor": "Confirmados",
     "YunSam": "Confirmados",
     "Corle": "Confirmados",
@@ -55852,6 +55853,7 @@
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "Caramba": 13,
     "Brencor": 49,
     "YunSam": 145,
     "Corle": 37,
