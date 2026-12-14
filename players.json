@@ -2125,9 +2125,9 @@
    "id": 178,
    "character": "Apoc Steel",
    "spec": "Paladin Retribution",
-   "tag": "Pre-raid avanzando.",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB1NrACz50AD4vJ5AFz02AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL0Q6AM0ERANzJtAO48HqAP0ThBQy0Q0oiAS1aD",
-   "updated": "2026-12-10T15:20:28+00:00",
+   "tag": "Pre Bis",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB1NrAC0L9BD4vJ51QkAF4vJ9AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL46P2AM0ERAN46QVAO1MRAP46P7BQy0Q0oiAS1aD",
+   "updated": "2026-12-14T22:14:29+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -2137,20 +2137,20 @@
      "enchant": null
     },
     "Neck": {
-     "id": 17044,
-     "name": "Will of the Martyr",
+     "id": 18205,
+     "name": "Eskhandar's Collar",
      "enchant_id": null,
      "enchant": null
     },
     "Shoulders": {
      "id": 226969,
      "name": "Soulforge Spaulders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22596",
+     "enchant": "Shadow Mantle of the Dawn"
     },
     "Chest": {
-     "id": 16726,
-     "name": "Lightforge Breastplate",
+     "id": 226973,
+     "name": "Soulforge Breastplate",
      "enchant_id": null,
      "enchant": null
     },
@@ -2185,8 +2185,8 @@
      "enchant": null
     },
     "Ring 1": {
-     "id": 18522,
-     "name": "Band of the Ogre King",
+     "id": 272406,
+     "name": "Channeler's Ring",
      "enchant_id": null,
      "enchant": null
     },
@@ -2197,20 +2197,20 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 280074,
-     "name": "Scalding Flamehoof",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 18689,
-     "name": "Phantasmal Cloak",
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
      "enchant_id": null,
      "enchant": null
     },
@@ -2228,33 +2228,32 @@
     }
    },
    "tree": {
-    "time": 1796916028,
+    "time": 1797286384,
     "source": "addon",
     "points": {
-     "s1311015": 1,
-     "s20127": 5,
-     "s20177": 5,
-     "s20925": 1,
-     "s20143": 3,
-     "s1224697": 2,
-     "s20468": 3,
-     "s20096": 5,
+     "s20224": 5,
+     "s1237268": 2,
+     "s20262": 5,
+     "s20257": 5,
      "s20189": 3,
-     "s20150": 2,
-     "s1328544": 1,
-     "s1310994": 1,
-     "s1311034": 3,
+     "s9453": 1,
+     "s1310735": 1,
+     "s20049": 3,
+     "s20066": 1,
+     "s20375": 1,
+     "s20111": 3,
      "s26022": 2,
      "s1311087": 1,
      "s1311074": 3,
      "s20117": 3,
      "s25956": 2,
-     "s20060": 5
+     "s20101": 5,
+     "s1311084": 5
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-10T15:20:28+00:00",
+    "at": "2026-12-14T22:14:29+00:00",
     "slots": {
      "Head": {
       "id": 22411,
@@ -2263,20 +2262,20 @@
       "enchant": null
      },
      "Neck": {
-      "id": 17044,
-      "name": "Will of the Martyr",
+      "id": 18205,
+      "name": "Eskhandar's Collar",
       "enchant_id": null,
       "enchant": null
      },
      "Shoulders": {
       "id": 226969,
       "name": "Soulforge Spaulders",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:22596",
+      "enchant": "Shadow Mantle of the Dawn"
      },
      "Chest": {
-      "id": 16726,
-      "name": "Lightforge Breastplate",
+      "id": 226973,
+      "name": "Soulforge Breastplate",
       "enchant_id": null,
       "enchant": null
      },
@@ -2311,8 +2310,8 @@
       "enchant": null
      },
      "Ring 1": {
-      "id": 18522,
-      "name": "Band of the Ogre King",
+      "id": 272406,
+      "name": "Channeler's Ring",
       "enchant_id": null,
       "enchant": null
      },
@@ -2323,20 +2322,20 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 13965,
-      "name": "Blackhand's Breadth",
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 280074,
-      "name": "Scalding Flamehoof",
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
       "enchant_id": null,
       "enchant": null
      },
      "Back": {
-      "id": 18689,
-      "name": "Phantasmal Cloak",
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
       "enchant_id": null,
       "enchant": null
      },
@@ -2356,7 +2355,7 @@
    },
    "seen": [],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L8A6KghhAAQAB1NrACz50AD4vJ5AFz02AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL0Q6AM0ERANzJtAO48HqAP0ThBQy0Q0oiAS1aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAAQAB1NrAC0L9BD4vJ51QkAF4vJ9AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL46P2AM0ERAN46QVAO1MRAP46P7BQy0Q0oiAS1aD"
   },
   {
    "id": 141,
