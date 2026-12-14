@@ -55682,12 +55682,14 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
    "asis": {
+    "Radipwnz": "Confirmados",
     "Cille": "Confirmados",
     "Apokka": "Confirmados"
    },
    "closes": 1797624000,
    "roster": false,
    "sets": {
+    "Radipwnz": 165,
     "Cille": 22,
     "Apokka": 190
    }
@@ -55700,6 +55702,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Talon": "Confirmados",
     "Muu Soliny": "Confirmados",
     "Yykk": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
