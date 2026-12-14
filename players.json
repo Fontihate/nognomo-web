@@ -55640,6 +55640,8 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · A FULL DE MANGO MALACATOUNA",
    "asis": {
+    "Faletelol": "Confirmados",
+    "Reckless": "Confirmados",
     "Gangalee": "Confirmados",
     "Critikarrier": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
@@ -55648,6 +55650,8 @@
    "closes": 1797274800,
    "roster": false,
    "sets": {
+    "Faletelol": 59,
+    "Reckless": 151,
     "Gangalee": 29,
     "Critikarrier": 34,
     "Arcash/Deadkel": 62,
