@@ -50411,6 +50411,24 @@
     "Terrak": 20,
     "Thila": 18
    }
+  },
+  {
+   "id": "rh-1581955220437471316",
+   "d": "2026-12-20",
+   "t": "18:00",
+   "n": "10 · Emsis-tractorista-barrow deeps",
+   "k": "raid10",
+   "note": "Lidera Emsis",
+   "asis": {
+    "Corle": "Confirmados",
+    "Emsis": "Confirmados"
+   },
+   "closes": 1797786000,
+   "roster": false,
+   "sets": {
+    "Corle": 37,
+    "Emsis": 43
+   }
   }
  ]
 }
