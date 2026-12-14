@@ -55401,6 +55401,8 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Faletelol": "Confirmados",
+    "Gyoon": "Confirmados",
     "Caramba": "Confirmados",
     "cicladosano": "Confirmados",
     "Yolo": "Confirmados",
@@ -55432,6 +55434,8 @@
     "Grem": 31,
     "Typhosy": 148,
     "Emsis": 43,
+    "Faletelol": 59,
+    "Gyoon": 156,
     "Caramba": 13,
     "cicladosano": 19,
     "Yolo": 144,
@@ -55687,6 +55691,38 @@
    }
   },
   {
+   "id": "rh-1581955220437471316",
+   "d": "2026-12-20",
+   "t": "18:00",
+   "n": "10 · Emsis-tractorista-barrow deeps",
+   "k": "raid10",
+   "note": "Lidera Emsis",
+   "asis": {
+    "Muu Soliny": "Confirmados",
+    "Yykk": "Confirmados",
+    "Mommy Issu - Titat": "Confirmados",
+    "Czecras": "Confirmados",
+    "Caramba": "Confirmados",
+    "Brencor": "Confirmados",
+    "YunSam": "Confirmados",
+    "Corle": "Confirmados",
+    "Emsis": "Confirmados"
+   },
+   "closes": 1797786000,
+   "roster": false,
+   "sets": {
+    "Muu Soliny": 157,
+    "Yykk": 44,
+    "Mommy Issu - Titat": 33,
+    "Czecras": 171,
+    "Caramba": 13,
+    "Brencor": 49,
+    "YunSam": 145,
+    "Corle": 37,
+    "Emsis": 43
+   }
+  },
+  {
    "id": "rh-1582027903292678165",
    "d": "2026-12-20",
    "t": "18:00",
@@ -55710,36 +55746,6 @@
     "robuyo": 9,
     "Typhosy": 148,
     "bladorz": 58
-   }
-  },
-  {
-   "id": "rh-1581955220437471316",
-   "d": "2026-12-20",
-   "t": "18:00",
-   "n": "10 · Emsis-tractorista-barrow deeps",
-   "k": "raid10",
-   "note": "Lidera Emsis",
-   "asis": {
-    "Yykk": "Confirmados",
-    "Mommy Issu - Titat": "Confirmados",
-    "Czecras": "Confirmados",
-    "Caramba": "Confirmados",
-    "Brencor": "Confirmados",
-    "YunSam": "Confirmados",
-    "Corle": "Confirmados",
-    "Emsis": "Confirmados"
-   },
-   "closes": 1797786000,
-   "roster": false,
-   "sets": {
-    "Yykk": 44,
-    "Mommy Issu - Titat": 33,
-    "Czecras": 171,
-    "Caramba": 13,
-    "Brencor": 49,
-    "YunSam": 145,
-    "Corle": 37,
-    "Emsis": 43
    }
   }
  ]
