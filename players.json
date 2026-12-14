@@ -12305,8 +12305,8 @@
    "character": "Dama Conrama",
    "spec": "Warrior Protection",
    "tag": "Prebis tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB4vIV1UeAC47ayAD0wFBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK0N20ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0a0oRASz5E",
-   "updated": "2026-12-09T14:30:27+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB4vIV1UeAC47D4AD4vITBF4vIY0ZRAG4vISBH4vIU0ZRBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0a0oRASz5E",
+   "updated": "2026-12-14T20:01:46+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -12316,14 +12316,14 @@
      "enchant": "Arcanum of Protection"
     },
     "Neck": {
-     "id": 277202,
-     "name": "Artifact Seeker's Pendant",
+     "id": 275736,
+     "name": "Horn of Ve'han",
      "enchant_id": null,
      "enchant": null
     },
     "Shoulders": {
-     "id": 20517,
-     "name": "Razorsteel Shoulders",
+     "id": 226867,
+     "name": "Pauldrons of Heroism",
      "enchant_id": null,
      "enchant": null
     },
@@ -12340,10 +12340,10 @@
      "enchant": null
     },
     "Legs": {
-     "id": 13498,
-     "name": "Handcrafted Mastersmith Leggings",
-     "enchant_id": "spell:22840",
-     "enchant": "Arcanum of Rapidity"
+     "id": 226868,
+     "name": "Legguards of Heroism",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Feet": {
      "id": 226871,
@@ -12358,8 +12358,8 @@
      "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
-     "id": 18326,
-     "name": "Razor Gauntlets",
+     "id": 226870,
+     "name": "Handguards of Heroism",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
@@ -12413,7 +12413,7 @@
     }
    },
    "tree": {
-    "time": 1796826627,
+    "time": 1797278474,
     "source": "addon",
     "points": {
      "s16493": 2,
@@ -12439,7 +12439,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-09T14:30:27+00:00",
+    "at": "2026-12-14T20:01:46+00:00",
     "slots": {
      "Head": {
       "id": 226869,
@@ -12448,14 +12448,14 @@
       "enchant": "Arcanum of Protection"
      },
      "Neck": {
-      "id": 277202,
-      "name": "Artifact Seeker's Pendant",
+      "id": 275736,
+      "name": "Horn of Ve'han",
       "enchant_id": null,
       "enchant": null
      },
      "Shoulders": {
-      "id": 20517,
-      "name": "Razorsteel Shoulders",
+      "id": 226867,
+      "name": "Pauldrons of Heroism",
       "enchant_id": null,
       "enchant": null
      },
@@ -12472,10 +12472,10 @@
       "enchant": null
      },
      "Legs": {
-      "id": 13498,
-      "name": "Handcrafted Mastersmith Leggings",
-      "enchant_id": "spell:22840",
-      "enchant": "Arcanum of Rapidity"
+      "id": 226868,
+      "name": "Legguards of Heroism",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
      },
      "Feet": {
       "id": 226871,
@@ -12490,8 +12490,8 @@
       "enchant": "Enchant Bracer - Superior Deflection"
      },
      "Hands": {
-      "id": 18326,
-      "name": "Razor Gauntlets",
+      "id": 226870,
+      "name": "Handguards of Heroism",
       "enchant_id": "spell:19057",
       "enchant": "Rugged Armor Kit"
      },
@@ -12547,7 +12547,7 @@
    },
    "seen": [],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBB4vIV1UeAC47ayAD0wFBF4vIY0ZRAG4vISBHzCa1UYBI4vIX8A8MUBJ4vIR8Aol5BK0N20ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0a0oRASz5E"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBB4vIV1UeAC47D4AD4vITBF4vIY0ZRAG4vISBH4vIU0ZRBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0a0oRASz5E"
   },
   {
    "id": 10,
