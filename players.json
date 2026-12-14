@@ -55979,6 +55979,24 @@
    }
   },
   {
+   "id": "rh-1582110899857002708",
+   "d": "2026-12-19",
+   "t": "20:00",
+   "n": "10 · BARROW DEEPS 2",
+   "k": "raid10",
+   "note": "Lidera Vicentarro · A FULL DE MANGO MALACATON",
+   "asis": {
+    "Reckless": "Confirmados",
+    "Critikarrier": "Confirmados"
+   },
+   "closes": 1797706800,
+   "roster": false,
+   "sets": {
+    "Reckless": 151,
+    "Critikarrier": 34
+   }
+  },
+  {
    "id": "rh-1582081629038452860",
    "d": "2026-12-19",
    "t": "22:00",
@@ -56004,7 +56022,6 @@
    "asis": {
     "Nardur": "Confirmados",
     "Hectortitas": "Confirmados",
-    "Kukucha": "Confirmados",
     "Grem": "Confirmados",
     "Vasilisk": "Confirmados",
     "skiizik": "Confirmados",
@@ -56019,7 +56036,6 @@
    "sets": {
     "Nardur": 138,
     "Hectortitas": 159,
-    "Kukucha": 16,
     "Grem": 31,
     "Vasilisk": 154,
     "skiizik": 150,
