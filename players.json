@@ -55844,6 +55844,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Czecras": "Confirmados",
     "Caramba": "Confirmados",
     "Brencor": "Confirmados",
     "YunSam": "Confirmados",
@@ -55853,6 +55854,7 @@
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "Czecras": 171,
     "Caramba": 13,
     "Brencor": 49,
     "YunSam": 145,
