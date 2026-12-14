@@ -55401,12 +55401,24 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Thila": "Confirmados",
+    "Dormamu": "Confirmados",
+    "Bily": "Confirmados",
+    "skiizik": "Confirmados",
+    "Fuwar": "Confirmados",
+    "Sacotico": "Confirmados",
     "bladorz": "Confirmados",
     "chechu": "Confirmados"
    },
    "closes": 1797278400,
    "roster": false,
    "sets": {
+    "Thila": 32,
+    "Dormamu": 184,
+    "Bily": 191,
+    "skiizik": 150,
+    "Fuwar": 51,
+    "Sacotico": 174,
     "bladorz": 5,
     "chechu": 166
    }
