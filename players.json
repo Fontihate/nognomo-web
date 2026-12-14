@@ -55401,6 +55401,7 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Nardur": "Confirmados",
     "Terrak": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Kukucha": "Confirmados",
@@ -55428,6 +55429,7 @@
     "Grem": 31,
     "Typhosy": 148,
     "Emsis": 43,
+    "Nardur": 138,
     "Terrak": 20,
     "Arcash/Deadkel": 62,
     "Kukucha": 16,
@@ -55661,6 +55663,24 @@
    }
   },
   {
+   "id": "rh-1582030171773341727",
+   "d": "2026-12-18",
+   "t": "21:00",
+   "n": "10 · Barrow deeps",
+   "k": "raid10",
+   "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
+   "asis": {
+    "Cille": "Confirmados",
+    "Apokka": "Confirmados"
+   },
+   "closes": 1797624000,
+   "roster": false,
+   "sets": {
+    "Cille": 22,
+    "Apokka": 190
+   }
+  },
+  {
    "id": "rh-1582027903292678165",
    "d": "2026-12-20",
    "t": "18:00",
@@ -55668,12 +55688,16 @@
    "k": "raid10",
    "note": "Lidera Nardur · Bodypulls y caídas voladoras",
    "asis": {
+    "Zeon": "Confirmados",
+    "robuyo": "Confirmados",
     "Typhosy": "Confirmados",
     "bladorz": "Confirmados"
    },
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "Zeon": 15,
+    "robuyo": 9,
     "Typhosy": 148,
     "bladorz": 58
    }
