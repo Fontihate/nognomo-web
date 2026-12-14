@@ -55424,6 +55424,7 @@
     "Sacotico": "Confirmados",
     "bladorz": "Confirmados",
     "chechu": "Confirmados",
+    "Antha": "Duda",
     "Grem": "Duda",
     "Typhosy": "Tarde",
     "Emsis": "Tarde"
@@ -55431,6 +55432,7 @@
    "closes": 1797278400,
    "roster": false,
    "sets": {
+    "Antha": 46,
     "Grem": 31,
     "Typhosy": 148,
     "Emsis": 43,
