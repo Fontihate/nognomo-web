@@ -55401,6 +55401,7 @@
    "k": "raid20",
    "note": "Lidera chechu · ULTIMO BOSS",
    "asis": {
+    "Mommy Issu - Titat": "Confirmados",
     "Zeon": "Confirmados",
     "Muitox": "Confirmados",
     "sneats": "Confirmados",
@@ -55414,12 +55415,15 @@
     "Sacotico": "Confirmados",
     "bladorz": "Confirmados",
     "chechu": "Confirmados",
+    "Typhosy": "Tarde",
     "Emsis": "Tarde"
    },
    "closes": 1797278400,
    "roster": false,
    "sets": {
+    "Typhosy": 148,
     "Emsis": 43,
+    "Mommy Issu - Titat": 33,
     "Zeon": 15,
     "Muitox": 153,
     "sneats": 39,
@@ -55656,6 +55660,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Yykk": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Czecras": "Confirmados",
     "Caramba": "Confirmados",
@@ -55667,6 +55672,7 @@
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "Yykk": 44,
     "Mommy Issu - Titat": 33,
     "Czecras": 171,
     "Caramba": 13,
