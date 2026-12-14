@@ -16065,14 +16065,14 @@
    "id": 146,
    "character": "Dreka Dranosh",
    "spec": "Hunter Marksmanship",
-   "tag": "pre-raid",
-   "url": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQABz0FACzgTAD47D5BF47Tj0ZRAG46PtAHz0GAIzJvAJz0JAK1MnAL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM",
-   "updated": "2026-12-08T11:49:47+00:00",
+   "tag": "Pre-raid",
+   "url": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQAB0PVACzgTAD47D5BF47Tj0ZRAG46PtAHza2AIzJvAJ0OnAKza3AL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM",
+   "updated": "2026-12-14T21:10:46+00:00",
    "class": "hunter",
    "slots": {
     "Head": {
-     "id": 16677,
-     "name": "Beaststalker's Cap",
+     "id": 18421,
+     "name": "Backwood Helm",
      "enchant_id": null,
      "enchant": null
     },
@@ -16101,8 +16101,8 @@
      "enchant": null
     },
     "Legs": {
-     "id": 16678,
-     "name": "Beaststalker's Pants",
+     "id": 15062,
+     "name": "Devilsaur Leggings",
      "enchant_id": null,
      "enchant": null
     },
@@ -16113,14 +16113,14 @@
      "enchant": null
     },
     "Wrist": {
-     "id": 16681,
-     "name": "Beaststalker's Bindings",
+     "id": 18375,
+     "name": "Bracers of the Eclipse",
      "enchant_id": null,
      "enchant": null
     },
     "Hands": {
-     "id": 22343,
-     "name": "Handguards of Savagery",
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
      "enchant_id": null,
      "enchant": null
     },
@@ -16167,13 +16167,36 @@
      "enchant": "Sniper Scope"
     }
    },
+   "tree": {
+    "time": 1797282602,
+    "source": "addon",
+    "points": {
+     "s19552": 5,
+     "s19574": 1,
+     "s19621": 5,
+     "s19590": 2,
+     "s19577": 1,
+     "s1293241": 1,
+     "s19598": 5,
+     "s19616": 5,
+     "s19596": 1,
+     "s1223755": 2,
+     "s19583": 3,
+     "s19485": 4,
+     "s1299346": 1,
+     "s415405": 2,
+     "s1223984": 5,
+     "s19426": 5,
+     "s1310661": 3
+    }
+   },
    "role": "dps",
    "subido": {
-    "at": "2026-12-08T11:49:47+00:00",
+    "at": "2026-12-14T21:10:46+00:00",
     "slots": {
      "Head": {
-      "id": 16677,
-      "name": "Beaststalker's Cap",
+      "id": 18421,
+      "name": "Backwood Helm",
       "enchant_id": null,
       "enchant": null
      },
@@ -16202,8 +16225,8 @@
       "enchant": null
      },
      "Legs": {
-      "id": 16678,
-      "name": "Beaststalker's Pants",
+      "id": 15062,
+      "name": "Devilsaur Leggings",
       "enchant_id": null,
       "enchant": null
      },
@@ -16214,14 +16237,14 @@
       "enchant": null
      },
      "Wrist": {
-      "id": 16681,
-      "name": "Beaststalker's Bindings",
+      "id": 18375,
+      "name": "Bracers of the Eclipse",
       "enchant_id": null,
       "enchant": null
      },
      "Hands": {
-      "id": 22343,
-      "name": "Handguards of Savagery",
+      "id": 15063,
+      "name": "Devilsaur Gauntlets",
       "enchant_id": null,
       "enchant": null
      },
@@ -16271,7 +16294,7 @@
    },
    "seen": [],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQABz0FACzgTAD47D5BF47Tj0ZRAG46PtAHz0GAIzJvAJz0JAK1MnAL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcQ8BRvh8A83qgJL1IKMAAAQAB0PVACzgTAD47D5BF47Tj0ZRAG46PtAHza2AIzJvAJ0OnAKza3AL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM"
   },
   {
    "id": 177,
