@@ -55987,6 +55987,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · A FULL DE MANGO MALACATON",
    "asis": {
+    "Arcash/Deadkel": "Confirmados",
     "Gangalee": "Confirmados",
     "Vicentarro": "Confirmados",
     "Reckless": "Confirmados",
@@ -55995,6 +55996,7 @@
    "closes": 1797706800,
    "roster": false,
    "sets": {
+    "Arcash/Deadkel": 62,
     "Gangalee": 29,
     "Vicentarro": 161,
     "Reckless": 151,
@@ -56005,9 +56007,9 @@
    "id": "rh-1582081629038452860",
    "d": "2026-12-19",
    "t": "22:00",
-   "n": "PUG DE KAKOMENA",
-   "k": "raid",
-   "note": "Lidera kak0mena (Islero) · PARA LOS QUE NO TIENEN MUCHO TIEMPO PARA RAIDEAR",
+   "n": "40 · PUG DE KAKOMENA",
+   "k": "raid40",
+   "note": "Lidera kak0mena (Islero) · DRAGONES DE ONYXIA (ATTUNEMENT)",
    "asis": {
     "kak0mena (Islero)": "Confirmados"
    },
