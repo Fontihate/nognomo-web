@@ -55640,11 +55640,17 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · A FULL DE MANGO MALACATOUNA",
    "asis": {
+    "Gangalee": "Confirmados",
+    "Critikarrier": "Confirmados",
+    "Arcash/Deadkel": "Confirmados",
     "Vicentarro": "Confirmados"
    },
    "closes": 1797274800,
    "roster": false,
    "sets": {
+    "Gangalee": 29,
+    "Critikarrier": 34,
+    "Arcash/Deadkel": 62,
     "Vicentarro": 161
    }
   },
@@ -55684,6 +55690,7 @@
     "Sacotico": "Confirmados",
     "bladorz": "Confirmados",
     "chechu": "Confirmados",
+    "xhe": "Tarde",
     "Arcash/Deadkel": "Banquillo",
     "Kukucha": "Duda",
     "Antha": "Duda",
@@ -55906,11 +55913,13 @@
   {
    "id": "rh-1577778893107232872",
    "d": "2026-12-15",
-   "t": "21:30",
+   "t": "19:30",
    "n": "10 · BARROW DEEPS",
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Emar": "Confirmados",
+    "Bily": "Confirmados",
     "DeliciouSeed": "Confirmados",
     "xhe": "Confirmados",
     "Brencor": "Confirmados",
@@ -55923,12 +55932,12 @@
     "Docma": "Confirmados",
     "Kay": "Confirmados",
     "Terrak": "Confirmados",
-    "Thila": "Confirmados",
-    "Bily": "Banquillo"
+    "Thila": "Confirmados"
    },
-   "closes": 1797366600,
+   "closes": 1797359400,
    "roster": true,
    "sets": {
+    "Emar": 47,
     "Bily": 191,
     "DeliciouSeed": 61,
     "Brencor": 49,
