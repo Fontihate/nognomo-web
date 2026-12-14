@@ -55352,7 +55352,7 @@
    "closes": 1793833140,
    "roster": false,
    "sets": {
-    "Txojanba": 54,
+    "Txojanba": 55,
     "Kolmor": 173,
     "Stenald": 36,
     "Apocsteel": 178,
@@ -55805,7 +55805,7 @@
     "Critikarrier": "Confirmados"
    },
    "closes": 1797278400,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Inmo": 188,
     "Eliohs": 177,
