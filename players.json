@@ -55921,15 +55921,15 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
    "asis": {
-    "Radipwnz": "Confirmados",
     "Cille": "Confirmados",
+    "Radipwnz": "Confirmados",
     "Apokka": "Confirmados"
    },
    "closes": 1797624000,
    "roster": false,
    "sets": {
-    "Radipwnz": 165,
     "Cille": 22,
+    "Radipwnz": 165,
     "Apokka": 190
    }
   },
@@ -55941,6 +55941,8 @@
    "k": "raid10",
    "note": "Lidera Nardur · Bodypulls y caídas voladoras",
    "asis": {
+    "Hectortitas": "Confirmados",
+    "Kukucha": "Confirmados",
     "Grem": "Confirmados",
     "Vasilisk": "Confirmados",
     "skiizik": "Confirmados",
@@ -55953,6 +55955,8 @@
    "closes": 1797786000,
    "roster": false,
    "sets": {
+    "Hectortitas": 159,
+    "Kukucha": 16,
     "Grem": 31,
     "Vasilisk": 154,
     "skiizik": 150,
