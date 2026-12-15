@@ -24058,8 +24058,8 @@
    "character": "Islero Miura",
    "spec": "Druid Feral Tank",
    "tag": "inicial",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB0yDAC47D4AD45ryAF0ZChgGzcs1-DAH47NTAIz0rAJ4vHMAKzk8ALyEdAM47FXANy4OAOydSAP47FZAQ48fUAS44DT",
-   "updated": "2026-12-14T15:57:54+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB0yDAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANy4OAOydSAP47FZAQ48fUAS44DT",
+   "updated": "2026-12-15T19:33:31+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -24075,8 +24075,8 @@
      "enchant": null
     },
     "Shoulders": {
-     "id": 270098,
-     "name": "Dank Shoulderpads",
+     "id": 14503,
+     "name": "Death's Clutch",
      "enchant_id": null,
      "enchant": null
     },
@@ -24087,8 +24087,8 @@
      "enchant": null
     },
     "Waist": {
-     "id": 15180,
-     "name": "Praetorian Girdle of the Champion",
+     "id": 226797,
+     "name": "Feralheart Waistguard",
      "enchant_id": null,
      "enchant": null
     },
@@ -24099,8 +24099,8 @@
      "enchant": null
     },
     "Feet": {
-     "id": 16715,
-     "name": "Wildheart Boots",
+     "id": 15426,
+     "name": "Peerless Boots of Arcane Protection",
      "enchant_id": null,
      "enchant": null
     },
@@ -24111,8 +24111,8 @@
      "enchant": null
     },
     "Hands": {
-     "id": 15708,
-     "name": "Blight Leather Gloves",
+     "id": 226802,
+     "name": "Feralheart Grips",
      "enchant_id": null,
      "enchant": null
     },
@@ -24160,7 +24160,7 @@
     }
    },
    "tree": {
-    "time": 1797263744,
+    "time": 1797363191,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -24187,7 +24187,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-14T15:57:54+00:00",
+    "at": "2026-12-15T19:33:31+00:00",
     "slots": {
      "Head": {
       "id": 20643,
@@ -24202,8 +24202,8 @@
       "enchant": null
      },
      "Shoulders": {
-      "id": 270098,
-      "name": "Dank Shoulderpads",
+      "id": 14503,
+      "name": "Death's Clutch",
       "enchant_id": null,
       "enchant": null
      },
@@ -24214,8 +24214,8 @@
       "enchant": null
      },
      "Waist": {
-      "id": 15180,
-      "name": "Praetorian Girdle of the Champion",
+      "id": 226797,
+      "name": "Feralheart Waistguard",
       "enchant_id": null,
       "enchant": null
      },
@@ -24226,8 +24226,8 @@
       "enchant": null
      },
      "Feet": {
-      "id": 16715,
-      "name": "Wildheart Boots",
+      "id": 15426,
+      "name": "Peerless Boots of Arcane Protection",
       "enchant_id": null,
       "enchant": null
      },
@@ -24238,8 +24238,8 @@
       "enchant": null
      },
      "Hands": {
-      "id": 15708,
-      "name": "Blight Leather Gloves",
+      "id": 226802,
+      "name": "Feralheart Grips",
       "enchant_id": null,
       "enchant": null
      },
@@ -24289,7 +24289,7 @@
    },
    "seen": [],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQAB0yDAC47D4AD45ryAF0ZChgGzcs1-DAH47NTAIz0rAJ4vHMAKzk8ALyEdAM47FXANy4OAOydSAP47FZAQ48fUAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQAB0yDAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANy4OAOydSAP47FZAQ48fUAS44DT"
   },
   {
    "id": 23,
