@@ -59376,6 +59376,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Ömeguita": "Confirmados",
     "Grem": "Confirmados",
     "Emar": "Confirmados",
     "Bily": "Confirmados",
@@ -59396,6 +59397,7 @@
    "closes": 1797359400,
    "roster": true,
    "sets": {
+    "Ömeguita": 162,
     "Grem": 31,
     "Emar": 47,
     "Bily": 191,
