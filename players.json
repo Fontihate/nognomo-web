@@ -7948,10 +7948,10 @@
   {
    "id": 183,
    "character": "Busta Grimes",
-   "spec": "Rogue Combat",
+   "spec": "Rogue Subtlety",
    "tag": "pre-raid",
-   "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtBC1Jm8AosDAD4vHqBF4vHpzJVAG46PrAHza2BI4vHv8A8MUBJ4vHu8Aok3BKza30oMALyEdAM0ERANzJtAO0aQBPy_88AhfjBQy5s0oiBRwRTzJXAS0aD",
-   "updated": "2026-12-15T21:06:26+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtBC1Jm8AosDAD4vHqBF4vHpzJVAG46PrAHza2BI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM0ERAN0c5AO1MRBPy_88AhfjBQy5s0oiBR0dc0oiAS0aD",
+   "updated": "2026-12-15T21:07:09+00:00",
    "class": "rogue",
    "slots": {
     "Head": {
@@ -8009,8 +8009,8 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 9533,
-     "name": "Masons Fraternity Ring",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -8021,14 +8021,14 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 19120,
-     "name": "Rune of the Guard Captain",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
@@ -8045,10 +8045,10 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 2163,
-     "name": "Shadowblade",
-     "enchant_id": "spell:13943",
-     "enchant": "Enchant Weapon - Greater Striking"
+     "id": 19324,
+     "name": "The Lobotomizer",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 19107,
@@ -8058,35 +8058,35 @@
     }
    },
    "tree": {
-    "time": 1797017251,
+    "time": 1797368721,
     "source": "addon",
     "points": {
-     "s14128": 2,
-     "s14983": 1,
+     "s1329256": 1,
+     "s14156": 2,
      "s14138": 5,
-     "s14144": 2,
      "s14165": 3,
      "s14162": 3,
-     "s13750": 1,
-     "s30919": 2,
-     "s13960": 5,
-     "s13877": 1,
-     "s18427": 3,
-     "s13743": 2,
-     "s14251": 1,
-     "s13742": 2,
      "s13705": 3,
-     "s13713": 3,
-     "s1329284": 5,
      "s13732": 2,
-     "s1329265": 2,
-     "s1310711": 1,
-     "s13715": 2
+     "s14183": 1,
+     "s14082": 2,
+     "s14185": 1,
+     "s16511": 1,
+     "s1329286": 5,
+     "s14171": 3,
+     "s13981": 2,
+     "s14278": 1,
+     "s13976": 3,
+     "s13975": 3,
+     "s1224782": 2,
+     "s14057": 5,
+     "s1316709": 1,
+     "s1310728": 2
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-15T21:06:26+00:00",
+    "at": "2026-12-15T21:07:09+00:00",
     "slots": {
      "Head": {
       "id": 226829,
@@ -8143,8 +8143,8 @@
       "enchant": "Enchant Gloves - Greater Agility"
      },
      "Ring 1": {
-      "id": 9533,
-      "name": "Masons Fraternity Ring",
+      "id": 19325,
+      "name": "Don Julio's Band",
       "enchant_id": null,
       "enchant": null
      },
@@ -8155,14 +8155,14 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 13965,
-      "name": "Blackhand's Breadth",
+      "id": 19289,
+      "name": "Darkmoon Card: Maelstrom",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 19120,
-      "name": "Rune of the Guard Captain",
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
       "enchant_id": null,
       "enchant": null
      },
@@ -8179,10 +8179,10 @@
       "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 2163,
-      "name": "Shadowblade",
-      "enchant_id": "spell:13943",
-      "enchant": "Enchant Weapon - Greater Striking"
+      "id": 19324,
+      "name": "The Lobotomizer",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Ranged": {
       "id": 19107,
@@ -8194,7 +8194,7 @@
    },
    "seen": [],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcJ4Mv5CT7Hy66Bwzx9JAAARAB4vHtBC1Jm8AosDAD4vHqBF4vHpzJVAG46PrAHza2BI4vHv8A8MUBJ4vHu8Aok3BKza30oMALyEdAM0ERANzJtAO0aQBPy_88AhfjBQy5s0oiBRwRTzJXAS0aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcI0_4BG4RvjS1Ci7DAwpJAARAB4vHtBC1Jm8AosDAD4vHqBF4vHpzJVAG46PrAHza2BI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM0ERAN0c5AO1MRBPy_88AhfjBQy5s0oiBR0dc0oiAS0aD"
   },
   {
    "id": 28,
