@@ -55623,6 +55623,8 @@
    "k": "raid20",
    "note": "Lidera chechu",
    "asis": {
+    "vak3ro": "Confirmados",
+    "Gloul": "Confirmados",
     "xhe": "Confirmados",
     "Vicentarro": "Confirmados",
     "Varannis": "Confirmados",
@@ -55652,6 +55654,8 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "vak3ro": 24,
+    "Gloul": 169,
     "Vicentarro": 161,
     "Varannis": 167,
     "Arcash/Deadkel": 62,
