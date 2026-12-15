@@ -447,7 +447,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       assert.ok(await tal.isHidden(), 'los talentos empiezan plegados');
       await tb.click();
       assert.ok(await tal.isVisible() && await tb.getAttribute('aria-expanded') === 'true', 'el botón abre los talentos');
-      assert.equal(await u.getByText('Ficha de antes').count(), 1, 'la ficha de antes sigue a mano 15 días');
+      assert.equal(await u.getByText('Ficha de antes', {exact: true}).count(), 1, 'la ficha de antes sigue a mano 15 días');
       // las otras piezas van en el centro de la ficha; las que ya no cuentan, en gris
       const row = u.locator('#panel .mid .pr', {hasText: 'Anillo viejo'});
       // en healers deja de contar; en DPS y tanks, lo visto cuenta siempre (2026-12-15)
@@ -488,6 +488,30 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   const home = await open('#inicio');
   await home.getByText('Últimos sets').waitFor();
   assert.match(await text(home, '#ayuda'), /Bladorz[^]*WoWSims[^]*Warcraft Logs/);
+
+  // Las listas de fase 1 de healers (/set fase1) se eligen en BIS; sin ninguna, no hay selector
+  {
+    const d = JSON.parse(fs.readFileSync('/web/players.json')), h = d.sets.find(s => s.role === 'healer' && s.slots.Head);
+    const CLASS = h.class, other = ['druid', 'paladin', 'priest', 'shaman'].find(c => c !== CLASS);
+    d.prebis = [...d.prebis.filter(l => l.role !== 'healer'), {id: 9001, class: CLASS, role: 'healer', spec: h.spec, name: 'Prueba <b> · Fase 1', slots: h.slots}];
+    const f = await open('sets.html');
+    await f.route('**/players.json', r => r.fulfill({json: d}));
+    await f.goto(N + '#healers-bis');
+    await f.click(`[data-bc="${other}"]`);
+    assert.equal(await f.locator('#bList').count(), 0);
+    await f.click(`[data-bc="${CLASS}"]`);
+    assert.ok(await f.locator('#bisT').isVisible());
+    await f.selectOption('#bList', '9001');
+    assert.match(await text(f, '#bisGP'), /Prueba <b> · Fase 1/, 'el nombre, como texto');
+    assert.ok((await text(f, '#bisGP')).includes(h.slots.Head.name));
+    assert.ok(!/sin encantar|NaN/.test(await text(f, '#bisGP')));
+    assert.ok(await f.locator('#bisT').isHidden(), 'la tabla de alternativas es solo de la pre-raid');
+    await f.selectOption('#bList', '');
+    assert.ok(await f.locator('#bisT').isVisible());
+    await f.goto(N + 'perfil.html?pj=' + encodeURIComponent(h.character) + '#' + h.id);
+    await f.locator('#panel .gp').waitFor();
+    assert.ok(!/Prueba/.test(await text(f, '#panel')), 'el perfil no se compara con ella');
+  }
 
   // Bonus de set: el BIS cambia a piezas de un set si el bonus da más de lo que se pierde (setSwap) y la tabla lo dice
   const sw = await open('#healers-bis');

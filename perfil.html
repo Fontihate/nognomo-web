@@ -44,7 +44,8 @@ function seen(s){
 // Las listas de su spec, con la que más se parece primero: de ella salen las sugerencias, como en la ficha de antes
 // PICK: la que se ha elegido en el desplegable de la ficha, por set
 const PICK={};let redraw=()=>{};
-function order(s,prebis){const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=all.find(l=>l.id===PICK[s.id])||closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
+// En healers las listas subidas son de fase 1 y solo se ven en su BIS: el perfil no las usa para decir qué está mal
+function order(s,prebis){if(s.role==='healer')return[];const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=all.find(l=>l.id===PICK[s.id])||closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
 
 // Las otras piezas: las SHOW primeras y un «Ver N más» para el resto, para que el centro de la ficha no la estire
 const SHOW=5;

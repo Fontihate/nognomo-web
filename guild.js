@@ -46,7 +46,11 @@
       return {...s, alts, name: s.character, cls: s.class, planner: s.wowhead, gear: toGear(s, site.bis[s.class]), short: own.short, talents: own.talents,
         stats: own.planner === s.url ? own.stats : {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
     });
-    return {...site, players, items: {...bot.items, ...site.items},
+    // Las listas de fase 1 que suben los oficiales (/set fase1), tal cual: sin compararlas con la nuestra
+    const lists = (bot.prebis || []).filter(l => l.role === 'healer' && site.bis[l.class]).map(l => ({...l,
+      gear: Object.fromEntries(Object.entries(toGear(l, site.bis[l.class])).map(([n, g]) => [n, {
+        item: g.item.t ? {...g.item, st: 'ok'} : g.item, ench: g.ench.id ? {...g.ench, st: ''} : {st: '', txt: ''}}]))}));
+    return {...site, players, lists, items: {...bot.items, ...site.items},
       events: [...(site.events || []), ...(bot.events || [])]};
   }
 
