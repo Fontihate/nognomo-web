@@ -550,6 +550,44 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     await nope.getByText(/Este set aún no tiene (simulación con el equipo nuevo|página de mejoras)/).waitFor();
   }
 
+  // Plan de equipo (plan.html): se llega desde el perfil, en DPS con una columna y en tanks con dos
+  {
+    const d = JSON.parse(fs.readFileSync('/web/players.json')), it = (id, n, more) => ({id, n, q: 4, ...more});
+    const plans = {}, psims = {};
+    for (const role of ['dps', 'tank']) {
+      const x = d.sets.find(y => y.role === role && y.slots.Head), v = (a, b) => role === 'dps' ? {dps: a} : {tps: a, dtps: b};
+      const head = x.slots.Head;
+      plans[x.id] = {url: x.url, key: x.key, at: 1797340000, version: 'v1', base: v(1000, 500), enchanted: v(2, -1), gear: {Head: it(head.id, head.name), Neck: it(2, 'Cuello guardado')},
+        enchants: [{slot: 'Head', item: head.name, had: null, enchant: 'Enchant Head - X', ...v(2, -1)}],
+        steps: [{part: 'rápido', total: v(1, 1), change: {Neck: it(3, 'Cuello <b>', {o: 'Crafteo', e: 'rápido'})}},
+          {part: 'raid', total: v(5, -4), change: {Neck: it(4, 'Cuello de raid', {o: 'Hyjal Summit · trash', e: 'raid'})}},
+          {part: 'rápido', total: v(6, -4), change: {Waist: it(5, 'Cinto', {own: 1})}},
+          {part: 'junto', total: v(10, -10), change: {Head: it(6, 'Casco', {o: 'Hyjal Summit · trash', e: 'raid'}), Feet: it(7, 'Botas', {o: 'Reputación · X', e: 'lento'}), 'Off Hand': null}}]};
+      psims[x.id] = {url: x.url, key: x.key, version: 'v1', date: '2026-12-15', best: [], tested: 1, slots: {}, plan: 1};
+      const p = await open('sets.html');
+      await p.route('**/planes.json', r => r.fulfill({json: plans}));
+      await p.route('**/sims.json', r => r.fulfill({json: psims}));
+      await p.goto(N + 'perfil.html?pj=' + encodeURIComponent(x.character) + '#' + x.id);
+      await p.getByRole('link', {name: 'Plan de equipo'}).click();
+      await p.waitForSelector('.plan .st');
+      const t = await text(p, '#panel');
+      assert.match(t, /1000[^]*1122/, 'base y objetivo');
+      assert.equal(await p.locator('.plan .st').first().locator('.ga').count(), 0, 'lo que ya tiene y no lleva');
+      assert.equal(await p.locator('.plan .st').nth(1).locator('.ga').count(), role === 'dps' ? 1 : 2, role);
+      assert.deepEqual(await p.locator('.plan h2').allTextContents(), ['0. Con lo que ya tienes', '1. Lo rápido', '2. Lo que buscas en raid', '3. El cambio grande: estas 2, a la vez', 'Qué te interesa de cada boss']);
+      assert.match(t, /Cuello <b>[^]*Provisional: luego va Cuello de raid[^]*quitas Cuello <b>[^]*Cinto[^]*Ya la tienes/);
+      assert.equal(await p.locator('.plan .bo').count(), 1);
+      if (role === 'tank') assert.equal(await p.locator('.plan .st').nth(3).locator('.ga b.up').count(), 2, 'menos daño recibido es bueno');
+      assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'plan: no cabe en el móvil');
+      plans[x.id].key = 'otra';
+      await p.reload();
+      await p.getByText(/Su equipo ha cambiado/).waitFor();
+      delete plans[x.id];
+      await p.reload();
+      await p.getByText(/aún no está calculado/).waitFor();
+    }
+  }
+
   // Sin los datos del bot, lo demás sigue
   const off = await open('#healers-guild', true);
   await off.waitForFunction(() => /Nadie ha subido/.test(document.getElementById('players').textContent));

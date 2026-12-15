@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NO GNOMO · Plan de equipo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261215"></script>
+<style>
+main.plan{max-width:980px}
+.plan .q1{color:#fff}.plan .q2{color:#1eff00}.plan .q3{color:#4a9eff}.plan .q4{color:#b36cff}.plan .q5{color:#ff8000}
+.plan .ic{width:40px;height:40px}
+.plan .pg{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:18px 0 8px}
+.plan .pg b{font-size:34px;line-height:1;font-variant-numeric:tabular-nums}.plan .pg span{display:block;color:var(--dim);font-size:14px}
+.plan .pg>div:last-child{text-align:right}.plan .pg>div:last-child b{color:var(--gold)}
+.plan .br{height:12px;background:var(--bg3);border-radius:6px;display:flex;overflow:hidden}.plan .br i{display:block;height:100%}
+.plan .key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--dim);margin-top:8px}.plan .key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.plan h2{margin:36px 0 4px}.plan .ex{color:var(--dim);margin:0 0 12px;max-width:70ch}
+.plan ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.plan .st{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+.plan .nu{font-weight:700;font-size:20px;color:var(--dim);text-align:center}.plan .ps{display:grid;gap:10px}.plan .pz{display:flex;gap:12px;align-items:center;min-width:0;overflow-wrap:anywhere}
+.plan .sl{color:var(--dim);font-size:13.5px}.plan .o{font-size:13.5px}.plan .o.raid{color:#e8b86a}.plan .o.f{color:#7fd69c}.plan .o.l{color:#8fb8ff}
+.plan .gs{display:flex;gap:20px}.plan .ga{text-align:right;white-space:nowrap;min-width:74px}.plan .ga b{display:block;font-size:20px;color:var(--dim)}.plan .ga b.up{color:var(--ok)}.plan .ga b.dn{color:var(--bad)}
+.plan .ga span{font-size:13.5px;color:var(--dim);font-variant-numeric:tabular-nums}
+.plan .bk{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:16px}.plan .bh{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px}
+.plan .bg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:12px 20px}
+.plan .bs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px}.plan .bo{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.plan .bo h3{margin:0;font-size:16px}.plan .bo .pz{margin-top:10px}.plan .old{color:var(--mid)}
+@media(max-width:600px){.plan .st{grid-template-columns:24px minmax(0,1fr);gap:10px;padding:12px}.plan .st>.gs{grid-column:2}.plan .st .ga{display:flex;gap:8px;align-items:baseline;text-align:left;min-width:0;flex-wrap:wrap}.plan .ga b{font-size:17px}}
+</style></head><body>
+<header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a></nav></div></div></header>
+<main class="wrap plan"><h1 id="title">Plan de equipo</h1><p class="lead" id="lead">Cargando…</p><div id="panel" role="status"></div></main>
+<footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Simulaciones: WoWSims. Datos de objetos: Wowhead.</div></footer>
+<script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" async></script>
+<script>
+// El plan de equipo de un set (planes.json: simular.plans en el bot): qué ponerse primero, qué después y de dónde sale.
+// Diseño de la maqueta que aprobó Andrés el 2026-12-15. En tanks, dos columnas: amenaza y daño recibido. ?set=<número del set>
+{
+const {CL, el, link} = Comun;
+const ES = {'Head':'Cabeza','Neck':'Cuello','Shoulders':'Hombros','Back':'Espalda','Chest':'Pecho','Wrist':'Muñecas','Hands':'Manos','Waist':'Cintura','Legs':'Piernas','Feet':'Pies','Ring':'Anillo','Trinket':'Abalorio','Main Hand':'Arma','Off Hand':'Mano izquierda','Ranged':'Reliquia o rango'};
+const es = s => ES[s.replace(/ \d$/, '')] || s, whole = v => Math.round(v).toLocaleString('es-ES');
+const pct = v => (v > 0 ? '+' : '') + v.toLocaleString('es-ES', {maximumFractionDigits: 1}) + ' %';
+const STATS = {dps: {n: 'DPS', up: 1}, tps: {n: 'amenaza', up: 1}, dtps: {n: 'daño recibido', up: -1}};
+const name = x => { const a = link('https://www.wowhead.com/forever/item=' + x.id, x.n); a.className = 'q' + x.q; return a; };
+const icon = x => el('div', 'ic', Comun.whIcon(x.id));
+const piece = (x, ...more) => el('div', 'pz', icon(x), el('div', '', el('b', '', name(x)), ...more));
+const origin = x => el('span', 'o ' + (x.own ? 'f' : {'rápido': 'f', lento: 'l'}[x.e] || 'raid'), x.own ? 'Ya la tienes' : x.o || 'Origen por confirmar');
+// cuánto cambia (en los dos sentidos: en daño recibido, bajar es bueno) y en cuánto se queda
+function gains(keys, from, to) {
+  return el('div', 'gs', ...keys.map(k => {
+    const d = to[k] - from[k], small = Math.abs(d) < .5;
+    return el('div', 'ga', el('b', small ? '' : d * STATS[k].up > 0 ? 'up' : 'dn', small ? '≈ 0' : (d > 0 ? '+' : '−') + whole(Math.abs(d))), el('span', '', whole(to[k]) + ' ' + STATS[k].n));
+  }));
+}
+Promise.all(['planes.json', 'players.json'].map(f => fetch(f, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null))).then(([M, P]) => {
+  const id = new URLSearchParams(location.search).get('set'), d = M?.[id], s = (P?.sets || []).find(x => String(x.id) === id);
+  const lead = document.getElementById('lead'), panel = document.getElementById('panel'), h = document.getElementById('title');
+  if (!s) { lead.textContent = 'Este set no existe o se ha borrado.'; return; }
+  h.textContent = s.character + ' · ' + s.spec.replace(/^\w+ /, ''); h.style.color = CL[s.class]?.[1] || ''; document.title = 'NO GNOMO · Plan de ' + s.character;
+  const back = link(Comun.profileHref(s), 'Volver al perfil'); back.removeAttribute('target');
+  if (!d) { lead.replaceChildren(s.role === 'healer' ? 'El plan de los healers aún no está hecho. ' : 'Su plan aún no está calculado: el servidor los va haciendo uno a uno. ', back); return; }
+  lead.replaceChildren('Plan de equipo: qué ponerte primero, qué después y de dónde sale. ', back);
+  const keys = Object.keys(d.base), at = (from, t) => Object.fromEntries(keys.map(k => [k, from[k] * (1 + (t[k] || 0) / 100)]));
+  const ench = d.enchants.length ? at(d.base, d.enchanted) : d.base, values = d.steps.map(t => at(ench, t.total)), end = values.at(-1) || ench;
+  // Las partes van seguidas: lo rápido que solo compensa con algo de raid puesto sale en la de raid, en su sitio
+  // y lo rápido que se calculó con lo lento, pero va antes de la primera reputación, es de lo rápido
+  const raid = d.steps.findIndex(t => t.part === 'raid' || t.part === 'junto'), slow = d.steps.findIndex(t => Object.values(t.change).some(x => x && !x.own && x.e === 'lento'));
+  const part = (t, i) => t.part !== 'junto' && raid >= 0 && i >= raid ? 'raid' : t.part === 'lento' && (slow < 0 || i < slow) ? 'rápido' : t.part;
+  const free = raid < 0 ? end : raid ? values[raid - 1] : ench;
+
+  const head = keys.flatMap(k => {
+    const u = STATS[k], unit = k === 'dps' ? 'DPS' : u.n + ' por segundo', goal = (end[k] / d.base[k] - 1) * 100, w = v => v / end[k] * 100;
+    const top = el('div', 'pg', el('div', '', el('b', '', whole(d.base[k])), el('span', '', unit + ' con lo mejor que ya tienes')),
+      el('div', '', el('b', '', whole(end[k])), el('span', '', `${unit} con tu equipo objetivo (${pct(goal)})`)));
+    if (u.up < 0 || end[k] <= d.base[k]) return [top];
+    const have = el('i'), go = el('i'), bar = el('div', 'br', have, go), key = (c, t) => { const i = el('i'); i.style.background = c; return el('span', '', i, t); };
+    have.style.cssText = `width:${w(d.base[k])}%;background:var(--gold)`; go.style.cssText = `width:${Math.max(0, w(free[k] - d.base[k]))}%;background:var(--ok)`;
+    bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', `Llevas el ${Math.floor(w(d.base[k]))} % de tu objetivo`);
+    return [top, bar, el('div', 'key', key('var(--gold)', `Ya tienes el ${Math.floor(w(d.base[k]))} %`),
+      ...(free[k] > d.base[k] ? [key('var(--ok)', `Sin raid llegas a ${whole(free[k])} (${Math.floor(w(free[k]))} %)`)] : []), ...(raid >= 0 ? [key('var(--bg3)', 'El resto, en raid')] : []))];
+  });
+
+  // 0. Lo que ya tiene: piezas sin poner y encantamientos
+  const worn = new Set(Object.values(s.slots || {}).map(x => x.name));
+  const put = Object.entries(d.gear || {}).filter(([, x]) => !worn.has(x.n));
+  const short = t => t.replace(/^Enchant /, '');
+  const zero = put.length + d.enchants.length ? [el('ol', '',
+    ...put.map(([sl, x]) => el('li', 'st', el('span', 'nu', '★'), piece(x, ' ', el('span', 'sl', es(sl)), el('div', 'o f', 'Ya la tienes: póntela')))),
+    ...d.enchants.map(x => el('li', 'st', el('span', 'nu', '✦'), el('div', 'pz', ...(d.gear?.[x.slot] ? [icon(d.gear[x.slot])] : []), el('div', '', el('b', '', short(x.enchant)), ' ', el('span', 'sl', es(x.slot) + ': ' + x.item),
+      el('div', 'sl', x.had ? 'Ahora lleva ' + short(x.had) : 'Sin encantar'))), gains(keys, d.base, at(d.base, x)))))] : [];
+
+  // 1-4. Los pasos, cada uno contando con los anteriores
+  const now = Object.fromEntries(Object.entries(d.gear || {}).map(([k, x]) => [k, x.n]));
+  const cards = d.steps.map((t, i) => {
+    const pieces = Object.entries(t.change).filter(([, x]) => x).map(([sl, x]) => {
+      const later = d.steps.slice(i + 1).map(z => z.change[sl]).find(Boolean), was = now[sl];
+      return piece(x, ' ', el('span', 'sl', es(sl) + (was ? ' · quitas ' + was : '')), el('div', '', origin(x), ...(later ? [el('span', 'sl', ' · Provisional: luego va ' + later.n)] : [])));
+    });
+    for (const [sl, x] of Object.entries(t.change)) x ? now[sl] = x.n : delete now[sl];
+    return {part: part(t, i), pieces, gain: gains(keys, values[i - 1] || ench, values[i])};
+  });
+  let sec = 0, n = 0;
+  const title = t => el('h2', '', `${sec++}. ${t}`), ex = t => el('p', 'ex', t);
+  const block = (p, t, text) => { const L = cards.filter(c => c.part === p); return L.length ? [title(t), ex(text), el('ol', '', ...L.map(c => el('li', 'st', el('span', 'nu', String(++n)), el('div', 'ps', ...c.pieces), c.gain)))] : []; };
+  const zeroTitle = zero.length ? [title('Con lo que ya tienes'), ex(d.enchants.length ? `Encantar lo que llevas: ${keys.map(k => pct(d.enchanted[k]) + ' de ' + STATS[k].n).join(' y ')} en total, sin conseguir ninguna pieza.` : 'Piezas tuyas que rinden más que las que llevas.')] : (sec = 1, []);
+  const parts = [...block('rápido', 'Lo rápido', 'Comprar, craftear, mazmorras y misiones. Cada número cuenta con que ya llevas lo anterior.'),
+    ...block('lento', 'Lo lento', 'Reputaciones y PvP. Merecen la pena, pero llevan tiempo: ve haciéndolas mientras tanto.'),
+    ...block('raid', 'Lo que buscas en raid', 'Si cae algo de más abajo antes, cógelo igual: el orden dice qué te da más.')];
+  const all = cards.filter(c => c.part === 'junto').flatMap(c => [title(c.pieces.length > 1 ? `El cambio grande: estas ${c.pieces.length}, a la vez` : 'El último cambio'),
+    ex('Por separado no compensan, casi siempre porque rompes un bonus de conjunto. Guárdalas y póntelas cuando las tengas todas.'), el('div', 'bk', el('div', 'bh', el('b', '', 'Todas juntas'), c.gain), el('div', 'bg', ...c.pieces))]);
+
+  // Lo mismo, por boss
+  const boss = new Map();
+  for (const t of d.steps) for (const [sl, x] of Object.entries(t.change)) if (x && !x.own && x.e === 'raid') { const o = x.o || 'Raid · boss por confirmar'; boss.set(o, [...(boss.get(o) || []), [sl, x]]); }
+  const where = [...boss].sort((a, b) => b[1].length - a[1].length).map(([o, L]) => { const [r, ...b] = o.split(' · '), t = b.join(' · ') || r;
+    return el('div', 'bo', el('h3', '', t[0].toUpperCase() + t.slice(1)), el('span', 'sl', r), ...L.map(([sl, x]) => piece(x, el('div', 'sl', es(sl))))); });
+  const stale = d.url !== s.url || (d.key || '') !== (s.key || '');
+  panel.replaceChildren(...(stale ? [el('p', 'old', 'Su equipo ha cambiado después de calcularlo. El servidor lo vuelve a calcular solo.')] : []), ...head, ...zeroTitle, ...zero, ...parts, ...all,
+    ...(d.steps.length ? [] : [el('p', 'ex', 'No hemos encontrado ninguna pieza que le mejore.')]),
+    ...(where.length ? [el('h2', '', 'Qué te interesa de cada boss'), ex('Lo mismo, para mirarlo durante la raid.'), el('div', 'bs', ...where)] : []),
+    el('p', 'muted', `Calculado el ${Comun.simAt(d)}, ${!d.talents || d.talents.source === 'wowsims' ? 'con los talentos de WoWSims (no tenemos los suyos)' : 'con sus talentos'}. Cuenta como suyo todo lo que se le ha visto en algún set o log. Sin piezas de la Alianza ni reputaciones de Warsong, Arathi y Darkspear.`));
+  window.$WowheadPower?.refreshLinks();
+});
+}
+</script>
+</body></html>
