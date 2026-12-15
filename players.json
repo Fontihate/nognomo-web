@@ -34021,8 +34021,8 @@
    "character": "Radipwnz Latóxica",
    "spec": "Rogue Combat",
    "tag": "pre raid",
-   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAB0nwAC1JmAD4vHqAFzJYAG46PrBHza28AqFUBI4vHvyIXAJ4vHuBKza30oMAL0QkAM46P4ANzJtAO48HhAPy_8AQ48G9ARzmeAS0aD",
-   "updated": "2026-12-09T20:48:44+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAB0nwBC1Jm8AosDAD4vHqAFz0xAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0QkAM46P4AN48HhAOy95BPy_88AhfjBQy5s0oiBRy5r0oiBS0aDyyL",
+   "updated": "2026-12-15T16:08:09+00:00",
    "class": "rogue",
    "slots": {
     "Head": {
@@ -34034,8 +34034,8 @@
     "Neck": {
      "id": 22150,
      "name": "Beads of Ogre Might",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
      "id": 226826,
@@ -34044,8 +34044,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 13944,
-     "name": "Tombstone Breastplate",
+     "id": 16721,
+     "name": "Shadowcraft Tunic",
      "enchant_id": null,
      "enchant": null
     },
@@ -34064,14 +34064,14 @@
     "Feet": {
      "id": 226831,
      "name": "Darkmantle Footpads",
-     "enchant_id": "spell:9783",
-     "enchant": "Mithril Spurs"
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 15063,
@@ -34092,76 +34092,73 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
+     "id": 280065,
+     "name": "Behemoth Bones",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 280065,
-     "name": "Behemoth Bones",
+     "id": 13209,
+     "name": "Seal of the Dawn",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
      "id": 13340,
      "name": "Cape of the Black Baron",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 280029,
-     "name": "Cinderedge Crescent",
-     "enchant_id": null,
-     "enchant": null
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 15806,
-     "name": "Mirah's Song",
-     "enchant_id": null,
-     "enchant": null
+     "id": 12939,
+     "name": "Dal'Rend's Tribal Guardian",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 19107,
      "name": "Bloodseeker",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:12459",
+     "enchant": "Deadly Scope"
     }
    },
    "tree": {
-    "time": 1796849324,
+    "time": 1797350880,
     "source": "addon",
     "points": {
+     "s1329328": 1,
+     "s16513": 4,
      "s14177": 1,
      "s14128": 2,
-     "s14168": 2,
-     "s1329256": 1,
      "s14983": 2,
+     "s14156": 3,
      "s14138": 5,
-     "s13741": 3,
+     "s14165": 3,
      "s14162": 3,
+     "s1224716": 1,
+     "s30919": 2,
+     "s13960": 1,
+     "s13877": 1,
+     "s18427": 3,
      "s13743": 2,
+     "s13742": 2,
+     "s13705": 3,
+     "s1329284": 5,
      "s13732": 2,
-     "s14183": 1,
-     "s14082": 2,
-     "s14185": 1,
-     "s30894": 2,
-     "s16511": 1,
-     "s14079": 3,
-     "s14171": 3,
-     "s13981": 2,
-     "s14278": 1,
-     "s13976": 3,
-     "s13975": 1,
-     "s1224782": 2,
-     "s14057": 3,
-     "s13958": 2,
-     "s1310728": 1
+     "s1329265": 2,
+     "s1310711": 1,
+     "s13715": 2
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-09T20:48:44+00:00",
+    "at": "2026-12-15T16:08:09+00:00",
     "slots": {
      "Head": {
       "id": 19984,
@@ -34172,8 +34169,8 @@
      "Neck": {
       "id": 22150,
       "name": "Beads of Ogre Might",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1249059",
+      "enchant": "Enchant Necklace - Agility"
      },
      "Shoulders": {
       "id": 226826,
@@ -34182,8 +34179,8 @@
       "enchant": null
      },
      "Chest": {
-      "id": 13944,
-      "name": "Tombstone Breastplate",
+      "id": 16721,
+      "name": "Shadowcraft Tunic",
       "enchant_id": null,
       "enchant": null
      },
@@ -34202,14 +34199,14 @@
      "Feet": {
       "id": 226831,
       "name": "Darkmantle Footpads",
-      "enchant_id": "spell:9783",
-      "enchant": "Mithril Spurs"
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
      },
      "Wrist": {
       "id": 226830,
       "name": "Darkmantle Bracers",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1248599",
+      "enchant": "Enchant Bracer - Superior Agility"
      },
      "Hands": {
       "id": 15063,
@@ -34230,46 +34227,46 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 13965,
-      "name": "Blackhand's Breadth",
+      "id": 280065,
+      "name": "Behemoth Bones",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 280065,
-      "name": "Behemoth Bones",
+      "id": 13209,
+      "name": "Seal of the Dawn",
       "enchant_id": null,
       "enchant": null
      },
      "Back": {
       "id": 13340,
       "name": "Cape of the Black Baron",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
      },
      "Main Hand": {
-      "id": 280029,
-      "name": "Cinderedge Crescent",
-      "enchant_id": null,
-      "enchant": null
+      "id": 12940,
+      "name": "Dal'Rend's Sacred Charge",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 15806,
-      "name": "Mirah's Song",
-      "enchant_id": null,
-      "enchant": null
+      "id": 12939,
+      "name": "Dal'Rend's Tribal Guardian",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Ranged": {
       "id": 19107,
       "name": "Bloodseeker",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:12459",
+      "enchant": "Deadly Scope"
      }
     }
    },
    "seen": [],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcL68xiphH7HviQ4LA67DAqJAARAB0nwAC1JmAD4vHqAFzJYAG46PrBHza28AqFUBI4vHvyIXAJ4vHuBKza30oMAL0QkAM46P4ANzJtAO48HhAPy_8AQ48G9ARzmeAS0aD"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcO1H64L3hS7H3655wzwAtAAARAB0nwBC1Jm8AosDAD4vHqAFz0xAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0QkAM46P4AN48HhAOy95BPy_88AhfjBQy5s0oiBRy5r0oiBS0aDyyL"
   },
   {
    "id": 47,
