@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · DPS y Tanks</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261213"></script><script src="fichas.js?v=20261213"></script><script src="guild.js"></script></head><body>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261215"></script><script src="fichas.js?v=20261215"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="botin.html">Botín</a></nav></div>
 <nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tCons">Consumibles</a></nav></div></header>
@@ -78,7 +78,7 @@ clear.length?table(...part('',clear)):el('p','',dps?'Nada que merezca la pena ca
 ...(alt?[el('details','alt',el('summary','',`Alternativas (${alt}): ganan en una cosa y pierden en otra`),
 table(...part('Para ir más ofensivo: más amenaza, menos aguante',threat),...part('Para ir más defensivo: más aguante, menos amenaza',tough)))]:[]),
 el('p','muted',`Se han probado ${sim.tested} cambios con piezas de las listas y de otros jugadores de su ${pure?'clase':'spec'}, contra un solo boss y con los talentos, la rotación y los buffs estándar`+(BUILD[sim.build]?` (build: ${BUILD[sim.build]}). `:'. '),
-link('https://github.com/wowsims/forever','WoWSims '+sim.version),' · '+sim.date.split('-').reverse().join('/')))]}
+'Calculado el '+Comun.simAt(sim)+'. ',link('https://github.com/wowsims/forever','Qué es WoWSims')))]}
 // Cada paso queda en el historial («atrás» vuelve al resumen) y en la dirección, para poder compartirla: ?set=18#tank o ?class=druid#tank
 const here=()=>location.pathname+(st.id?'?set='+st.id:st.cls?'?class='+st.cls:'')+location.hash;
 function go(){history.pushState({...st},'',here());draw()}

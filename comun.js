@@ -414,5 +414,12 @@ const Comun = (() => {
   }
   if (typeof document !== 'undefined' && document.addEventListener) for (const e of ['mouseover', 'focusin', 'focusout']) document.addEventListener(e, e === 'focusout' ? () => tip({target: {}}) : tip);
 
-  return {whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  // Cuándo y con qué versión se simuló. Los de antes del 2026-12-15 no guardan la hora
+  const simAt = s => {
+    const d = s.at && new Date(s.at * 1000);
+    return (d ? d.toLocaleDateString('es-ES') + ' a las ' + d.toLocaleTimeString('es-ES', {hour: '2-digit', minute: '2-digit'}) : s.date.split('-').reverse().join('/'))
+      + (s.version ? ' con WoWSims ' + s.version : '');
+  };
+
+  return {simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
 })();

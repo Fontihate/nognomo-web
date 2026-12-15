@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · Perfil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261213"></script><script src="fichas.js?v=20261213"></script>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261215"></script><script src="fichas.js?v=20261215"></script>
 <style>
 .pf .card{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}.pf .card h2{margin:0 0 8px;font-size:18px}.pf .gp{margin-top:14px}.pf .mid .tag{margin:0}.pf .mid .lk{line-height:1.8}.pf .score b{display:block;font-size:34px;color:var(--c)}.pf .pbox{width:100%;text-align:left;background:#0e121bcc;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.pf .pbox h3{margin:0 0 6px;font-size:14px;color:var(--gold)}.pf .pbox .tag{margin:6px 0 0}.pf .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--line);font-size:13px}.pf .pr:first-of-type{border-top:0}.pf .pr[hidden]{display:none}.pf .pr b{white-space:nowrap;font-size:12.5px;color:var(--ok)}.pf .pr>.tag{margin:0;white-space:nowrap}.pf .pr .ic.sm,.pf .pr a[data-wh-iconize-link]{flex:none}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
 .pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .roster{margin-top:8px}.pf .st{font-size:12px;font-weight:700;margin-left:6px}.pf .st-ok{color:var(--ok)}.pf .st-mid{color:var(--mid)}.pf .st-bad{color:var(--bad)}.pf .sub{margin:4px 0 0}
@@ -64,7 +64,7 @@ function spec(s,sim,prebis,all){
   const lists=order(s,prebis),[ok,of]=total(s,lists),L=seen(s).filter(r=>!Object.values(s.slots).some(x=>x.name===r.x.name));
   const up=sim?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[];
   const old=s.role==='healer'?'./#healers-guild/'+s.id:`roles.html?set=${s.id}#${s.role}`;
-  const src=sim?.gear?'Su mejor equipo de todo lo que tiene, según WoWSims ('+sim.date+')':sim?'Lo que lleva puesto: WoWSims no tiene otras piezas suyas que probar':s.role==='healer'?'Lo que lleva puesto':'Lo que lleva puesto (aún no está simulado)';
+  const src=sim?.gear?'Su mejor equipo de todo lo que tiene, calculado el '+Comun.simAt(sim):sim?'Lo que lleva puesto: no hay otras piezas suyas que probar. Calculado el '+Comun.simAt(sim):s.role==='healer'?'Lo que lleva puesto':'Lo que lleva puesto (aún no está simulado)';
   const score=of?el('div','score','Piezas BIS o parecidas',el('b','',ok+'/'+of),el('span','tag','lista: ',lists.length<2?lists[0].name:pick(s,lists)))
     :el('p','tag',s.role==='healer'?'Su puntuación frente al BIS de healers, de momento, en la ficha de antes':'Aún no hay lista pre-BIS de su spec');
   // Lo que más le mejoraría y las otras piezas van en el hueco del centro de la ficha (Andrés, 2026-12-13)
