@@ -54124,6 +54124,7 @@
    "k": "raid20",
    "note": "Lidera chechu",
    "asis": {
+    "Ömeguita": "Confirmados",
     "Caramba": "Confirmados",
     "Yykk": "Confirmados",
     "vak3ro": "Confirmados",
@@ -54157,6 +54158,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Ömeguita": 162,
     "Caramba": 13,
     "Yykk": 44,
     "vak3ro": 24,
@@ -54334,12 +54336,14 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "kak0mena (Islero)": "Confirmados",
     "Gyoon": "Confirmados",
     "Paris": "Confirmados"
    },
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "kak0mena (Islero)": 200,
     "Gyoon": 156,
     "Paris": 140
    }
