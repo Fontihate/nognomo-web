@@ -59643,6 +59643,8 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Squalol": "Confirmados",
+    "Varannis": "Confirmados",
     "Pendregon": "Confirmados",
     "Gloul": "Confirmados",
     "Javixo": "Confirmados",
@@ -59656,6 +59658,8 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Squalol": 53,
+    "Varannis": 167,
     "Gloul": 169,
     "Axx": 141,
     "kak0mena (Islero)": 200,
