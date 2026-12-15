@@ -228,7 +228,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   }
 
   // Botín (oculto: nada lo enlaza, 2026-12-15): wishlists e historial (lo que publica botin.web(), sin prios); el filtro busca personaje y objeto
-  const loot = JSON.parse(fs.readFileSync('/web/players.json')), [w1, w2, w3] = loot.sets.map(s => s.character);
+  const loot = JSON.parse(fs.readFileSync('/web/players.json')), [w1, w2, w3] = [...new Set(loot.sets.map(s => s.character))];
   loot.botin = {wish: {[w1]: {1: [[13209, 0, ''], [19019, 1, 'para tanquear']], 2: [[18348, 0, '']]}, [w2]: {1: [[11815, 0, '']]}},
     loot: [['2026-12-11 22:10:00', w3, 13209, 0, '', 'Hyjal'], ['2026-12-11 21:40:00', w1, 11815, 1, '', 'Onyxia'], ['2026-12-09 21:00:00', w2, 18348, 0, '', '']],
     names: {13209: 'Seal of the Dawn', 19019: 'Thunderfury', 18348: "Quel'Serrar", 11815: 'Hand of Justice'}};

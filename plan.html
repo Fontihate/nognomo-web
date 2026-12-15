@@ -103,7 +103,7 @@ Promise.all(['planes.json', 'players.json'].map(f => fetch(f, {cache: 'no-cache'
   const block = (p, t, text) => { const L = cards.filter(c => c.part === p); return L.length ? [title(t), ex(text), el('ol', '', ...L.map(c => el('li', 'st', el('span', 'nu', String(++n)), el('div', 'ps', ...c.pieces), c.gain)))] : []; };
   const zeroTitle = zero.length ? [title('Con lo que ya tienes'), ex(d.enchants.length ? `Encantar lo que llevas: ${keys.map(k => pct(d.enchanted[k]) + ' de ' + STATS[k].n).join(' y ')} en total, sin conseguir ninguna pieza.` : 'Piezas tuyas que rinden más que las que llevas.')] : (sec = 1, []);
   const parts = [...block('rápido', 'Lo rápido', 'Comprar, craftear, mazmorras y misiones. Cada número cuenta con que ya llevas lo anterior.'),
-    ...block('lento', 'Lo lento', 'Reputaciones y PvP. Merecen la pena, pero llevan tiempo: ve haciéndolas mientras tanto.'),
+    ...block('lento', 'Lo lento', 'Reputaciones, PvP y las misiones del Dungeon Set 2. Merecen la pena, pero llevan tiempo: ve haciéndolas mientras tanto.'),
     ...block('raid', 'Lo que buscas en raid', 'Si cae algo de más abajo antes, cógelo igual: el orden dice qué te da más.')];
   const all = cards.filter(c => c.part === 'junto').flatMap(c => [title(c.pieces.length > 1 ? `El cambio grande: estas ${c.pieces.length}, a la vez` : 'El último cambio'),
     ex('Por separado no compensan, casi siempre porque rompes un bonus de conjunto. Guárdalas y póntelas cuando las tengas todas.'), el('div', 'bk', el('div', 'bh', el('b', '', 'Todas juntas'), c.gain), el('div', 'bg', ...c.pieces))]);
