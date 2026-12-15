@@ -61126,6 +61126,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Grem": "Confirmados",
     "Emar": "Confirmados",
     "Bily": "Confirmados",
     "DeliciouSeed": "Confirmados",
@@ -61145,6 +61146,7 @@
    "closes": 1797359400,
    "roster": true,
    "sets": {
+    "Grem": 31,
     "Emar": 47,
     "Bily": 191,
     "DeliciouSeed": 61,
