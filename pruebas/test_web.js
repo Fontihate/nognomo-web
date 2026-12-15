@@ -39,7 +39,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     ['tank', 'roles.html#tank', '#panel', '#classes'], ['dps', 'roles.html#dps', '#panel', '#classes']]) {
     const p = await open(url), title = panel + ' .mid h2';
     await p.waitForSelector(panel + ' .pl');
-    assert.equal(await p.locator(panel + ' .pl').count(), sets.filter(s => s.role === role).length, role);
+    assert.equal(await p.locator(panel + ' .pl').count(), new Set(sets.filter(s => s.role === role).map(s => s.character)).size, role + ': una fila por jugador');
     assert.match(await text(p, panel + ' .dash'), /\d por cambiar( · \d+ sin encantar)?/, role);
     const row = p.locator(panel + ' .pl').last(), name = await row.locator('b').first().textContent();
     await row.click(); // abre su perfil; la ficha de antes sigue en su dirección
@@ -382,12 +382,16 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     one.key = r[one.id].key = 'k';
     r[one.id].gear = {...one.slots, Back: {id: 1, name: 'Capa elegida', enchant: null, enchant_id: null}};
     r[one.id].alts = {Back: [{id: 2, name: 'Capa de antes', ...(role === 'dps' ? {dps: -1.23} : {tps: -1.23, dtps: 0.4})}]};
+    r[one.id].alts.Back.push({id: 3, name: 'Capa de otra spec'}, r[one.id].alts.Back[0]); // ni lo de sus otras specs ni repetidas
+    one.seen = [[1, 1, {}, {Back: [{id: 2, name: 'Capa de antes'}]}]];
     const u = await open('sets.html');
     await u.route('**/players.json', x => x.fulfill({json: d}));
     await u.route('**/sims.json', x => x.fulfill({json: r}));
     await u.goto(N + `roles.html?set=${one.id}#${role}`);
     await u.waitForSelector('#panel .alts');
     const back = u.locator('#panel .slot', {hasText: 'Capa elegida'});
+    assert.match(await back.textContent(), /\+1 opción/);
+    assert.doesNotMatch(await back.textContent(), /otra spec/);
     assert.match(await back.textContent(), role === 'dps' ? /Capa de antes−1,2 % DPS/ : /Capa de antes−1,2 % amenaza · \+0,4 % daño recibido/);
     await back.locator('.alts').click({position: {x: 5, y: 5}});
     const b = await back.locator('.stbox').boundingBox();

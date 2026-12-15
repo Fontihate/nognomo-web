@@ -19,6 +19,8 @@ const Comun = (() => {
     if (/^https?:\/\//.test(href)) a.href = href;
     a.target = '_blank';
     a.rel = 'noopener';
+    // Hay ítems que cambian con el nivel del jugador: sin esto, el tooltip de Wowhead enseña uno más bajo (Ashleaf Treads, 2026-12-15)
+    if (/\/item=/.test(href)) a.dataset.wowhead = 'lvl=60';
     return a;
   }
   // Solo para HTML que monta la propia web, con los textos ya escapados
@@ -88,15 +90,21 @@ const Comun = (() => {
       ...(bare ? [el('p', '', el('b', '', 'Sin encantar: '), bare + (bare === 1 ? ' pieza' : ' piezas'))] : []), ...(any ? [b] : []));
   }
 
-  // Resumen de «Todos»: un bloque por clase, por spec y de mejor a peor
+  // Resumen de «Todos»: un bloque por clase, por spec y de mejor a peor. Una fila por jugador, con la spec que más juega según sus
+  // logs (si empatan, la mejor equipada); las demás, en las pestañas de su perfil (Andrés, 2026-12-15)
   function dash(sets, o) {
-    const rows = sets.map(s => ({s, ...o.rate(s)})), rated = rows.filter(r => r.p !== null);
+    const by = new Map(), logs = r => r.s.seen?.length || 0;
+    for (const r of sets.map(s => ({s, ...o.rate(s)}))) by.set(r.s.character, [...(by.get(r.s.character) || []), r]);
+    const rows = [...by.values()].map(L => {
+      const [main, ...rest] = L.sort((a, b) => logs(b) - logs(a) || b.p - a.p);
+      return {...main, rest: rest.map(r => r.s)};
+    }), rated = rows.filter(r => r.p !== null);
     const kpi = (n, text) => el('div', 'kpi', el('b', '', n), el('span', '', text));
-    const row = ({s, p, n, unit, bad, bare}) => {
+    const row = ({s, p, n, unit, bad, bare, rest}) => {
       const left = [bad && bad + ' por cambiar', bare && bare + ' sin encantar'].filter(Boolean).join(' · ');
       const fill = el('i', '');
       fill.style.width = Math.min(100, p * 100) + '%';
-      const b = el('button', 'pl', el('span', '', el('b', '', s.character), ' ', el('small', '', label(s, sets))),
+      const b = el('button', 'pl', el('span', '', el('b', '', s.character), ' ', el('small', '', label(s, sets) + (rest.length ? ' · también ' + rest.map(x => label(x, sets)).join(', ') : ''))),
         el('span', 'n', n, ' ', el('small', '', unit)), el('span', 'pb', fill),
         ...(left ? [el('span', 'miss', left)] : []));
       b.onclick = () => profile(s);
@@ -421,5 +429,5 @@ const Comun = (() => {
       + (s.version ? ' con WoWSims ' + s.version : '');
   };
 
-  return {simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, people, sheet, roster};
+  return {simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
 })();

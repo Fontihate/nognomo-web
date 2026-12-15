@@ -72,11 +72,14 @@ const WHB='https://www.wowhead.com/forever/';
 const DOT={ok:'BIS o equivalente',mid:'Mejorable',bad:'Cambiar',nd:'Sin lista para comparar'};
 const pc=v=>(Math.abs(v)<.05?'':v>0?'+':'−')+Math.abs(v).toFixed(1).replace('.',',')+' %';
 function ench(x,cls){const {el,link}=Comun,BASE=WHB;const m=/^spell:(\d+)$/.exec(x.enchant_id||'');return m?link(BASE+'spell='+m[1],x.enchant,cls):el('span',cls,x.enchant)}
+// Lo que se le ha visto en esta spec: el enlace que subió y sus logs. Las piezas de sus otras specs cuentan al calcular su mejor equipo, pero
+// no salen como opción (Andrés, 2026-12-15: en un Balance salía el equipo de Feral)
+const wornIn=s=>new Set([s.subido?.slots,...(s.seen||[]).flatMap(([,,slots,others])=>[slots,...Object.values(others)])].flatMap(g=>Object.values(g||{})).map(x=>x.name));
 function slot(gear,n,lists,all){const {el,link}=Comun,BASE=WHB;const x=gear.slots[n],c=check(gear,n,lists),we=lists.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
 const dot=el('i','d-'+state);dot.title=DOT[state];
 const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
 if(x?.enchant)si.append(ench(x,'en'));
 if(bare(gear,n,lists))si.append(el('span','en miss','— sin encantar —'),el('div','sv','Encantar con: ',ench(we)));
 if(c.want)si.append(el('div','sv',c.st==='mid'?'Opción mejor: ':x?'Cambiar por: ':'Poner: ',link(BASE+'item='+c.want.id,c.want.name),...(gear.character&&ownedBy(gear,all).has(c.want.name)?[' (ya la tiene)']:[])));
-const alts=gear.alts?.[n]||[];if(alts.length)si.append(Comun.options(alts.map(y=>[link(BASE+'item='+y.id,y.name),'dps' in y?pc(y.dps)+' DPS':'tps' in y?`${pc(y.tps)} amenaza · ${pc(y.dtps)} daño recibido`:''])));
+const worn=wornIn(gear),alts=(gear.alts?.[n]||[]).filter((y,i,L)=>worn.has(y.name)&&L.findIndex(z=>z.name===y.name)===i);if(alts.length)si.append(Comun.options(alts.map(y=>[link(BASE+'item='+y.id,y.name),'dps' in y?pc(y.dps)+' DPS':'tps' in y?`${pc(y.tps)} amenaza · ${pc(y.dtps)} daño recibido`:''])));
 return el('div','slot',el('div','ic',...(x?[Comun.whIcon(x.id)]:[]),dot),si)}
