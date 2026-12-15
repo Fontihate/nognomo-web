@@ -59423,6 +59423,7 @@
    "k": "raid20",
    "note": "Lidera chechu",
    "asis": {
+    "Apokka": "Confirmados",
     "Ömeguita": "Confirmados",
     "Caramba": "Confirmados",
     "Yykk": "Confirmados",
@@ -59457,6 +59458,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Apokka": 189,
     "Ömeguita": 162,
     "Caramba": 13,
     "Yykk": 44,
