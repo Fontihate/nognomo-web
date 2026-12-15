@@ -46088,6 +46088,348 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L8A6KghhAARBB4vKNzgIBC47D48AosEBDzS41QnBF4vKQ0oZAG4vKKBH4vKM8AqFSBI4vKP0oUBJ4vKJ8Aol5BK4vKO8AqFSALyl1AM1MjANzJuAO46QYBP0Qf0oOBQ1NP0oiBR1MgzzPAS46QT"
   },
   {
+   "id": 206,
+   "character": "Terrak Verdugofiel",
+   "spec": "Paladin Retribution",
+   "tag": "",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB4vKAACzgTAD4vJ5AF4vJ9AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL0ddAM1MjAN1MRAO46QYBP46P_0oOBQ0db0oiAS46QT",
+   "updated": "2026-12-15T16:16:42+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 226976,
+     "name": "Soulforge Greathelm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226969,
+     "name": "Soulforge Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226973,
+     "name": "Soulforge Breastplate",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 226971,
+     "name": "Soulforge Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226972,
+     "name": "Soulforge Legplates",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226974,
+     "name": "Soulforge Warboots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226970,
+     "name": "Soulforge Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226975,
+     "name": "Soulforge Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272440,
+     "name": "Defender's Grip Stabilizer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272415,
+     "name": "Stalwart Cloak",
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
+    },
+    "Main Hand": {
+     "id": 19323,
+     "name": "The Unstoppable Force",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 272435,
+     "name": "Libram of Law",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797351402,
+    "source": "log",
+    "points": {
+     "e130362": 3,
+     "e130025": 1,
+     "e130026": 5,
+     "e130028": 5,
+     "e130421": 1,
+     "e130422": 3,
+     "e130423": 1,
+     "e130425": 1,
+     "e130426": 3,
+     "e130428": 2,
+     "e130429": 1,
+     "e130430": 3,
+     "e130432": 3,
+     "e130433": 2,
+     "e130434": 2,
+     "e130435": 5,
+     "e137880": 5,
+     "e141292": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-15T20:11:47+00:00",
+    "slots": {
+     "Head": {
+      "id": 226976,
+      "name": "Soulforge Greathelm",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 15411,
+      "name": "Mark of Fordring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 226969,
+      "name": "Soulforge Spaulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226973,
+      "name": "Soulforge Breastplate",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 226971,
+      "name": "Soulforge Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226972,
+      "name": "Soulforge Legplates",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 226974,
+      "name": "Soulforge Warboots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 226970,
+      "name": "Soulforge Bracers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 226975,
+      "name": "Soulforge Gauntlets",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 19325,
+      "name": "Don Julio's Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 22339,
+      "name": "Rune Band of Wizardry",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 272440,
+      "name": "Defender's Grip Stabilizer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272415,
+      "name": "Stalwart Cloak",
+      "enchant_id": "spell:20014",
+      "enchant": "Enchant Cloak - Greater Resistance"
+     },
+     "Main Hand": {
+      "id": 19323,
+      "name": "The Unstoppable Force",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
+     },
+     "Ranged": {
+      "id": 272435,
+      "name": "Libram of Law",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "y3kJZH8dvFmMYCQ9",
+   "seen": [
+    [
+     1797351402,
+     1,
+     {
+      "Head": {
+       "id": 226976,
+       "name": "Soulforge Greathelm",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 15411,
+       "name": "Mark of Fordring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 226969,
+       "name": "Soulforge Spaulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272415,
+       "name": "Stalwart Cloak",
+       "enchant_id": "spell:20014",
+       "enchant": "Enchant Cloak - Greater Resistance"
+      },
+      "Chest": {
+       "id": 226973,
+       "name": "Soulforge Breastplate",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Wrist": {
+       "id": 226970,
+       "name": "Soulforge Bracers",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 226975,
+       "name": "Soulforge Gauntlets",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Waist": {
+       "id": 226971,
+       "name": "Soulforge Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226972,
+       "name": "Soulforge Legplates",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 226974,
+       "name": "Soulforge Warboots",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 1": {
+       "id": 19325,
+       "name": "Don Julio's Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 22339,
+       "name": "Rune Band of Wizardry",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 22321,
+       "name": "Heart of Wyrmthalak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272440,
+       "name": "Defender's Grip Stabilizer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 19323,
+       "name": "The Unstoppable Force",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 272435,
+       "name": "Libram of Law",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAAQAB4vKAACzgTAD4vJ5AF4vJ9AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL0ddAM1MjAN1MRAO46QYBP46P_0oOBQ0db0oiAS46QT"
+  },
+  {
    "id": 32,
    "character": "Thila Astralweaver",
    "spec": "Druid Balance",
@@ -49718,6 +50060,365 @@
    ],
    "race": "troll",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcL1HwgjBDR8A4Rw5M6qgJAARBB1Lb1UcBC1Nj8AosBBD1Ns1QlBF48HZ8AqFPBG41xn8AjHDBHy9S8AqFPBI41yB8A8MUBJ41xT8AhvwBKy-l8AqFPAL46P2AM1OBAN46QWAOzJwBP46P70oOBQzAF8AooFBR0Ns8AhfbASzJS"
+  },
+  {
+   "id": 207,
+   "character": "Ukma Dorian",
+   "spec": "Warlock Affliction",
+   "tag": "",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAByX-ACyrqAD0TZBF0wSzICAGz0eAHyohAIz0gAJz0fAK08mALyrmAM0FIAN0wWAO1LcBPyyRzGSAQyYsARyXyAS45rk",
+   "updated": "2026-12-15T16:16:42+00:00",
+   "class": "warlock",
+   "slots": {
+    "Head": {
+     "id": 10782,
+     "name": "Hakkari Shroud",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12042,
+     "name": "Marsh Chain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 18681,
+     "name": "Burial Shawl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 20530,
+     "name": "Robes of Servitude",
+     "enchant_id": "spell:13858",
+     "enchant": "Enchant Chest - Superior Stamina"
+    },
+    "Waist": {
+     "id": 16702,
+     "name": "Dreadmist Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 11841,
+     "name": "Senior Designer's Pantaloons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 16704,
+     "name": "Dreadmist Sandals",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 16703,
+     "name": "Dreadmist Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 21318,
+     "name": "Earth Warder's Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 12038,
+     "name": "Lagrave's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 17768,
+     "name": "Woodseed Hoop",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 20534,
+     "name": "Abyss Shard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 12465,
+     "name": "Nightfall Drape",
+     "enchant_id": "spell:13746",
+     "enchant": "Enchant Cloak - Greater Defense"
+    },
+    "Main Hand": {
+     "id": 10828,
+     "name": "Dire Nail",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 10770,
+     "name": "Mordresh's Lifeless Skull",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 270084,
+     "name": "Master Hunter's Wand",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797351402,
+    "source": "log",
+    "points": {
+     "e130633": 3,
+     "e130619": 5,
+     "e130630": 1,
+     "e130632": 2,
+     "e130637": 5,
+     "e130639": 1,
+     "e130640": 5,
+     "e130641": 3,
+     "e130642": 1,
+     "e130644": 2,
+     "e130646": 1,
+     "e130647": 3,
+     "e130649": 2,
+     "e130651": 2,
+     "e130654": 5,
+     "e130655": 5,
+     "e137874": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-15T20:11:47+00:00",
+    "slots": {
+     "Head": {
+      "id": 10782,
+      "name": "Hakkari Shroud",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 12042,
+      "name": "Marsh Chain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 18681,
+      "name": "Burial Shawl",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 20530,
+      "name": "Robes of Servitude",
+      "enchant_id": "spell:13858",
+      "enchant": "Enchant Chest - Superior Stamina"
+     },
+     "Waist": {
+      "id": 16702,
+      "name": "Dreadmist Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 11841,
+      "name": "Senior Designer's Pantaloons",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 16704,
+      "name": "Dreadmist Sandals",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 16703,
+      "name": "Dreadmist Bracers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 21318,
+      "name": "Earth Warder's Gloves",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 12038,
+      "name": "Lagrave's Seal",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 17768,
+      "name": "Woodseed Hoop",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 20534,
+      "name": "Abyss Shard",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 22268,
+      "name": "Draconic Infused Emblem",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 12465,
+      "name": "Nightfall Drape",
+      "enchant_id": "spell:13746",
+      "enchant": "Enchant Cloak - Greater Defense"
+     },
+     "Main Hand": {
+      "id": 10828,
+      "name": "Dire Nail",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Off Hand": {
+      "id": 10770,
+      "name": "Mordresh's Lifeless Skull",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 270084,
+      "name": "Master Hunter's Wand",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "y3kJZH8dvFmMYCQ9",
+   "seen": [
+    [
+     1797351402,
+     1,
+     {
+      "Head": {
+       "id": 10782,
+       "name": "Hakkari Shroud",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 12042,
+       "name": "Marsh Chain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 18681,
+       "name": "Burial Shawl",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 12465,
+       "name": "Nightfall Drape",
+       "enchant_id": "spell:13746",
+       "enchant": "Enchant Cloak - Greater Defense"
+      },
+      "Chest": {
+       "id": 20530,
+       "name": "Robes of Servitude",
+       "enchant_id": "spell:13858",
+       "enchant": "Enchant Chest - Superior Stamina"
+      },
+      "Wrist": {
+       "id": 16703,
+       "name": "Dreadmist Bracers",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 21318,
+       "name": "Earth Warder's Gloves",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Waist": {
+       "id": 16702,
+       "name": "Dreadmist Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 11841,
+       "name": "Senior Designer's Pantaloons",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 16704,
+       "name": "Dreadmist Sandals",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 1": {
+       "id": 12038,
+       "name": "Lagrave's Seal",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 17768,
+       "name": "Woodseed Hoop",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 20534,
+       "name": "Abyss Shard",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 22268,
+       "name": "Draconic Infused Emblem",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 10828,
+       "name": "Dire Nail",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Off Hand": {
+       "id": 10770,
+       "name": "Mordresh's Lifeless Skull",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 270084,
+       "name": "Master Hunter's Wand",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6kvi4DZhjJK0xjBCFAARAByX-ACyrqAD0TZBF0wSzICAGz0eAHyohAIz0gAJz0fAK08mALyrmAM0FIAN0wWAO1LcBPyyRzGSAQyYsARyXyAS45rk"
   },
   {
    "id": 196,
