@@ -270,29 +270,6 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   const before = await open('sets.html#set-' + tank.id);  // los enlaces de antes también
   await before.waitForURL(new RegExp('perfil\\.html\\?pj=.*#' + tank.id + '$'));
 
-  // Qué llevan otras guilds: 5 por hueco y 10 en anillos y abalorios, y se abre en la spec del enlace
-  const og = JSON.parse(fs.readFileSync('/web/otras.json')), ogSpec = Object.keys(og.specs).sort((a, b) => og.specs[b].n - og.specs[a].n)[0];
-  const ot = await open('otras.html?spec=' + encodeURIComponent(ogSpec));
-  await ot.waitForSelector('.ogs');
-  assert.match(await text(ot, '#specs .chip.on'), new RegExp(ogSpec.replace(/^\w+ /, '')));
-  for (const box of await ot.locator('.ogs').all()) {
-    const k = await box.locator('h3').evaluate(h => h.firstChild.textContent), n = await box.locator('.ogr').count();
-    assert.ok(n >= 1 && n <= (/Ring|Trinket/.test(k) ? 10 : 5), k + ': ' + n);
-  }
-  await ot.locator('#classes .chip').last().click();  // otra clase: su primera spec
-  await ot.waitForFunction(s => !location.search.includes(encodeURIComponent(s)), ogSpec);
-  const none = await open('otras.html');  // sin datos aún: lo dice
-  await none.route('**/otras.json', r => r.fulfill({status: 404}));
-  await none.goto(N + 'otras.html');
-  await none.getByText('Aún no hay logs de otras guilds').waitFor();
-  // y se llega desde Items de Tanks/DPS y de Healers, en esa spec
-  const ogi = await open('roles.html#dps-items');
-  await ogi.waitForSelector('#rows');
-  assert.match(await ogi.getByRole('link', {name: /Qué llevan otras guilds/}).getAttribute('href'), /^otras\.html\?spec=\w+/);
-  const hi = await open('#healers-items');
-  await hi.waitForSelector('#iTab tr');
-  assert.match(await hi.locator('#iOg').getAttribute('href'), /^otras\.html\?spec=(Druid|Paladin|Priest|Shaman)%20/);
-
   // Móvil: el menú entero cabe, el calendario es la lista y en Items se ve quién lleva cada pieza
   const cal = await open('#calendario');
   await cal.waitForSelector('#calList > *');

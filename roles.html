@@ -50,8 +50,7 @@ const q=el('input','in');q.type='search';q.placeholder='Filtrar por nombre';q.va
 const ck=el('input','');ck.type='checkbox';ck.checked=flt.guild;ck.onchange=()=>{flt.guild=ck.checked;fill()};
 const group=el('button','chip','Agrupar por slot');group.onclick=()=>{flt.k='';fill()};
 const cnt=el('span','muted'),box=el('div','');box.id='rows';
-const og=el('a','chip','Qué llevan otras guilds →');og.href='otras.html?spec='+encodeURIComponent((sets[0]||lists[0]).spec);
-$('panel').replaceChildren(...(lists.length+total<2?[el('p','muted','Aquí solo hay una lista o un jugador, así que todo sale al 100%. Será útil cuando se suban más sets de esta spec.')]:[]),el('div','bar',sel,q,el('label','ck',ck,'Solo de la guild'),group,cnt,og),box);fill()}
+$('panel').replaceChildren(...(lists.length+total<2?[el('p','muted','Aquí solo hay una lista o un jugador, así que todo sale al 100%. Será útil cuando se suban más sets de esta spec.')]:[]),el('div','bar',sel,q,el('label','ck',ck,'Solo de la guild'),group,cnt),box);fill()}
 const named=l=>PURE.includes(l.class)?short(l)+' · '+l.name:l.name;
 // Las specs con varias builds en wowsims: se dice con cuál se ha simulado
 const BUILD={'rogue-combat':'Sinister Strike','rogue-combat-backstab':'Backstab','sm_ruin':'SM/Ruin','aff_wrack':'Wrack','warrior-fury':'dos armas','warrior-fury-2h':'arma a dos manos','sv':'Turret','sv_weave':'Weave','sv_melee':'Melee','mage-frost-incin':'Frost Incin','mage-frost-med':'Frost Med','demo_fire_brand':'Fire Brand','demo_shadow_brand':'Shadow Brand'};
