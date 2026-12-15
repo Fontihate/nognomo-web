@@ -59895,6 +59895,7 @@
    "k": "raid20",
    "note": "Lidera chechu",
    "asis": {
+    "Stenald": "Confirmados",
     "Talon": "Confirmados",
     "HEREJE": "Confirmados",
     "Apokka": "Confirmados",
@@ -59932,6 +59933,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Stenald": 36,
     "HEREJE": 27,
     "Apokka": 189,
     "Ömeguita": 162,
