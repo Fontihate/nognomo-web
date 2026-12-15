@@ -534,31 +534,6 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   await sw.waitForFunction(() => /Vestments of the Virtuous\s*6\/8/.test(document.querySelector('#bisGP .stbox.sets')?.innerText || ''));
   assert.ok(await sw.evaluate(() => Comun.setOf(226945).b.some(([n, , v]) => n === 4 && v && v[3] === 20)), 'el bonus de efecto de Virtuous cuenta como 20 MP5');
 
-  // Mejoras de equipo (mejoras.html): se llega desde el perfil y enseña las mejores, por hueco y, si es equipo nuevo, su origen
-  // uno cuya simulación sigue valiendo: si el set cambió después (otro enlace, piezas de un log), la web no la enseña (join)
-  const mj = fs.existsSync('/web/mejoras.json') ? JSON.parse(fs.readFileSync('/web/mejoras.json')) : {}, sm = JSON.parse(fs.readFileSync('/web/sims.json'));
-  const mjId = Object.keys(mj).find(id => sets.some(x => String(x.id) === id && sm[id]?.url === x.url && (sm[id].key || '') === (x.key || '')));
-  if (mjId) {
-    const pl = sets.find(x => String(x.id) === mjId);
-    const pf = await open('perfil.html?pj=' + encodeURIComponent(pl.character) + '#' + mjId);
-    await pf.getByRole('link', {name: /^Mejoras (con el equipo nuevo|de equipo)/}).click();
-    await pf.waitForURL(/mejoras\.html\?set=/);
-    await pf.waitForSelector('.mj .mjr');
-    assert.match(await text(pf, '#title'), new RegExp(pl.character));
-    assert.equal(await pf.locator('.mj .mjr').count(), mj[mjId].best.length);
-    for (const box of await pf.locator('.mj .mjs').all()) assert.ok(await box.locator('li').count() <= 5);
-    const fresh = Object.values(mj[mjId].slots).some(x => x.top.some(y => y.f));  // equipo nuevo: retirado el 13-12, hasta el hotfix
-    assert.equal(await pf.locator('.mj .mjs .src.raid').count() > 0, fresh && Object.values(mj[mjId].slots).some(x => x.top.some(y => y.f === 'raid')));
-    assert.equal(await pf.locator('.mj .legend').count(), fresh ? 1 : 0);
-    for (const f of ['mejoras', 'plan']) {  // volver al perfil (no iba: 2026-12-15)
-      await pf.goto(N + f + '.html?set=' + mjId);
-      await pf.getByRole('link', {name: 'Volver al perfil'}).click();
-      await pf.waitForURL(u => u.pathname.endsWith('perfil.html') && u.hash === '#' + mjId);
-    }
-    const nope = await open('mejoras.html?set=999999');
-    await nope.getByText(/Este set aún no tiene (simulación con el equipo nuevo|página de mejoras)/).waitFor();
-  }
-
   // Plan de equipo (plan.html): se llega desde el perfil, en DPS con una columna y en tanks con dos
   {
     const d = JSON.parse(fs.readFileSync('/web/players.json')), it = (id, n, more) => ({id, n, q: 4, ...more});
@@ -571,7 +546,8 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
         steps: [{part: 'rápido', total: v(1, 1), change: {Neck: it(3, 'Cuello <b>', {o: 'Crafteo', e: 'rápido'})}},
           {part: 'raid', total: v(5, -4), change: {Neck: it(4, 'Cuello de raid', {o: 'Hyjal Summit · trash', e: 'raid'})}},
           {part: 'rápido', total: v(6, -4), change: {Waist: it(5, 'Cinto', {own: 1})}},
-          {part: 'junto', total: v(10, -10), change: {Head: it(6, 'Casco', {o: 'Hyjal Summit · trash', e: 'raid'}), Feet: it(7, 'Botas', {o: 'Reputación · X', e: 'lento'}), 'Off Hand': null}}]};
+          {part: 'junto', total: v(10, -10), change: {Head: it(6, 'Casco', {o: 'Hyjal Summit · trash', e: 'raid'}), Feet: it(7, 'Botas', {o: 'Reputación · X', e: 'lento'}), 'Off Hand': null}}],
+        slots: [{k: 'Neck', top: [it(4, 'Cuello de raid', {o: 'Hyjal Summit · trash', e: 'raid', ...v(4, -3)})]}], weights: {0: .1, 17: .05, main_hand_dps: .3}};
       psims[x.id] = {url: x.url, key: x.key, version: 'v1', date: '2026-12-15', best: [], tested: 1, slots: {}, plan: 1};
       const p = await open('sets.html');
       await p.route('**/planes.json', r => r.fulfill({json: plans}));
@@ -588,6 +564,15 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       assert.equal(await p.locator('.plan .bo').count(), 1);
       if (role === 'tank') assert.equal(await p.locator('.plan .st').nth(3).locator('.ga b.up').count(), 2, 'menos daño recibido es bueno');
       assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'plan: no cabe en el móvil');
+      assert.equal(await p.locator('.plan details[open]').count(), 0, 'plegadas');
+      await p.getByText('Alternativas: las mejores').click();
+      assert.match(await text(p, '.plan .hu'), role === 'dps' ? /Cuello\+4 %Cuello de raidHyjal/ : /Cuello de raid\+4 % amenaza · -3 % daño recibidoHyjal/);
+      await p.getByText('Lo que vale cada stat').click();
+      assert.match(await text(p, '.plan .wts'), /DPS del arma \(derecha\) 3Fuerza 1Golpe 0,5/);
+      assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'plan desplegado: no cabe en el móvil');
+      await p.getByRole('link', {name: 'Volver al perfil'}).click();  // no iba: 2026-12-15
+      await p.waitForURL(u => u.pathname.endsWith('perfil.html') && u.hash === '#' + x.id);
+      await p.goBack();
       plans[x.id].key = 'otra';
       await p.reload();
       await p.getByText(/Su equipo ha cambiado/).waitFor();

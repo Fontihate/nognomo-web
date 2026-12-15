@@ -81,8 +81,6 @@ function spec(s,sim,prebis,all){
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
     ...(sim?.plan?[(()=>{const a=el('a','chip','Plan de equipo');a.href='plan.html?set='+s.id;return a})()]:[]),
-    // Las mejoras, en su propia página (mejoras.html) para no llenar el perfil (Andrés, 2026-12-13)
-    ...(sim?.nuevo?[(()=>{const a=el('a','chip','Mejoras de equipo');a.href='mejoras.html?set='+s.id;return a})()]:[]),
     ...(up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]),
     ...(L.length?[box('Otras piezas con las que se le ha visto',...L.map((r,i)=>{const d=el('div','pr'+(r.since>=KEEP?' off':''),item(r.x),el('span','tag',r.slot+' · '+day(r.last)));
       d.title=[...r.how].join(', ')+(r.since>=KEEP?' · ya no cuenta: '+r.since+' logs sin ella':'');d.hidden=i>=SHOW;return d}),...more(L.length),

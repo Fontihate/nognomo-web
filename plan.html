@@ -23,6 +23,10 @@ main.plan{max-width:980px}
 .plan .bg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:12px 20px}
 .plan .bs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px}.plan .bo{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
 .plan .bo h3{margin:0;font-size:16px}.plan .bo .pz{margin-top:10px}.plan .old{color:var(--mid)}
+.plan details{background:var(--bg2);border:1px solid var(--line);border-radius:8px;margin:10px 0;padding:0 16px}.plan summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}.plan details[open]{padding-bottom:16px}
+.plan .hu{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px 28px}.plan .hu h3{margin:0 0 4px;font-size:15px;color:var(--gold)}.plan .hu ol{gap:8px}
+.plan .hu li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:baseline;overflow-wrap:anywhere}.plan .hu li>b{text-align:right;color:var(--ok)}.plan .hu li.two{display:block}
+.plan .wts{display:flex;flex-wrap:wrap;gap:6px 18px}.plan .wts span{color:var(--dim)}.plan .wts b{color:var(--ink)}
 @media(max-width:600px){.plan .st{grid-template-columns:24px minmax(0,1fr);gap:10px;padding:12px}.plan .st>.gs{grid-column:2}.plan .st .ga{display:flex;gap:8px;align-items:baseline;text-align:left;min-width:0;flex-wrap:wrap}.plan .ga b{font-size:17px}}
 </style></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
@@ -35,15 +39,33 @@ main.plan{max-width:980px}
 // El plan de equipo de un set (planes.json: simular.plans en el bot): qué ponerse primero, qué después y de dónde sale.
 // Diseño de la maqueta que aprobó Andrés el 2026-12-15. En tanks, dos columnas: amenaza y daño recibido. ?set=<número del set>
 {
-const {CL, el, link} = Comun;
+const {CL, el, link, gold} = Comun, UM = 'https://umbralmarket.com/forever';
 const ES = {'Head':'Cabeza','Neck':'Cuello','Shoulders':'Hombros','Back':'Espalda','Chest':'Pecho','Wrist':'Muñecas','Hands':'Manos','Waist':'Cintura','Legs':'Piernas','Feet':'Pies','Ring':'Anillo','Trinket':'Abalorio','Main Hand':'Arma','Off Hand':'Mano izquierda','Ranged':'Reliquia o rango'};
 const es = s => ES[s.replace(/ \d$/, '')] || s, whole = v => Math.round(v).toLocaleString('es-ES');
-const pct = v => (v > 0 ? '+' : '') + v.toLocaleString('es-ES', {maximumFractionDigits: 1}) + ' %';
+const pct = n => { const v = Math.round(n * 10) / 10 || 0; return (v > 0 ? '+' : '') + v.toLocaleString('es-ES', {maximumFractionDigits: 1}) + ' %'; };
 const STATS = {dps: {n: 'DPS', up: 1}, tps: {n: 'amenaza', up: 1}, dtps: {n: 'daño recibido', up: -1}};
 const name = x => { const a = link('https://www.wowhead.com/forever/item=' + x.id, x.n); a.className = 'q' + x.q; return a; };
 const icon = x => el('div', 'ic', Comun.whIcon(x.id));
+const ex = t => el('p', 'ex', t);
 const piece = (x, ...more) => el('div', 'pz', icon(x), el('div', '', el('b', '', name(x)), ...more));
 const origin = x => el('span', 'o ' + (x.own ? 'f' : {'rápido': 'f', lento: 'l'}[x.e] || 'raid'), x.own ? 'Ya la tienes' : x.o || 'Origen por confirmar');
+// Stats de wowsims (proto Stat) para «lo que vale cada stat»
+const STAT = {0:'Fuerza',1:'Agilidad',2:'Aguante',3:'Intelecto',4:'Sanación',5:'Daño de hechizos',13:'Espíritu',14:'Poder de ataque',15:'Poder de ataque a distancia',
+  16:'Poder de ataque feral',17:'Golpe',18:'Crítico',19:'Celeridad',20:'Penetración de armadura',21:'Pericia',22:'Defensa',23:'Bloqueo',24:'Valor de bloqueo',25:'Esquivar',
+  26:'Parada',27:'Armadura',31:'MP5',main_hand_dps:'DPS del arma (derecha)',off_hand_dps:'DPS del arma (izquierda)',ranged_dps:'DPS del arma a distancia'};
+// Plegado al final (Andrés, 2026-12-15; antes, en mejoras.html): las mejores por hueco y lo que vale cada stat
+function extras(d, keys, prices) {
+  const fold = (t, ...kids) => el('details', '', el('summary', '', t), ...kids), out = (href, t) => { const a = link(href, t); a.className = 'sl'; return a; };
+  const price = x => { const [ah, craft] = prices?.p[x.id] || []; return ah || craft ? [' · ', out(`${UM}/item/${x.id}`, [ah && 'AH ' + gold(ah), craft && 'Craftear ' + gold(craft)].filter(Boolean).join(' · '))] : []; };
+  const li = x => el('li', keys.length > 1 ? 'two' : '', ...(keys.length > 1 ? [] : [el('b', '', pct(x[keys[0]]))]),  // tanks: sus dos números, bajo el nombre
+    el('span', '', name(x), ...(keys.length > 1 ? [el('br'), el('span', 'sl', keys.map(k => pct(x[k]) + ' ' + STATS[k].n).join(' · '))] : []), ...(x.two ? [el('span', 'sl', ' · a dos manos')] : []), el('br'), origin(x), ...price(x)));
+  const W = Object.entries(d.weights || {}).filter(([k, v]) => STAT[k] && v > 0).sort((a, b) => b[1] - a[1]), ref = W.find(([k]) => !/dps/.test(k));
+  return [...(d.slots?.length ? [fold('Alternativas: las mejores piezas de cada hueco', ex('Por si no te cae la del plan. Cada una, sola, frente a lo mejor que ya tienes; con unas décimas de margen.'),
+      el('div', 'hu', ...d.slots.map(sl => el('div', '', el('h3', '', es(sl.k)), el('ol', '', ...sl.top.map(li))))),
+      ...(prices ? [el('p', 'muted', 'Precios de la casa de subastas de la Horda (EU, reinos PvP). ', out(UM, 'Data by Umbral Market'))] : []))] : []),
+    ...(ref ? [fold('Lo que vale cada stat con tu equipo', ex(`Para comparar una pieza que no salga aquí: cuánto da un punto de cada stat, con ${STAT[ref[0]]} = 1. Cuenta los topes: con el golpe ya cubierto, más golpe vale poco.`),
+      el('div', 'wts', ...W.map(([k, v]) => el('span', '', STAT[k] + ' ', el('b', '', (v / ref[1]).toLocaleString('es-ES', {maximumFractionDigits: 2}))))))] : [])];
+}
 // cuánto cambia (en los dos sentidos: en daño recibido, bajar es bueno) y en cuánto se queda
 function gains(keys, from, to) {
   return el('div', 'gs', ...keys.map(k => {
@@ -51,7 +73,7 @@ function gains(keys, from, to) {
     return el('div', 'ga', el('b', small ? '' : d * STATS[k].up > 0 ? 'up' : 'dn', small ? '≈ 0' : (d > 0 ? '+' : '−') + whole(Math.abs(d))), el('span', '', whole(to[k]) + ' ' + STATS[k].n));
   }));
 }
-Promise.all(['planes.json', 'players.json'].map(f => fetch(f, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null))).then(([M, P]) => {
+Promise.all(['planes.json', 'players.json', 'precios.json'].map(f => fetch(f, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null))).then(([M, P, prices]) => {
   const id = new URLSearchParams(location.search).get('set'), d = M?.[id], s = (P?.sets || []).find(x => String(x.id) === id);
   const lead = document.getElementById('lead'), panel = document.getElementById('panel'), h = document.getElementById('title');
   if (!s) { lead.textContent = 'Este set no existe o se ha borrado.'; return; }
@@ -99,7 +121,7 @@ Promise.all(['planes.json', 'players.json'].map(f => fetch(f, {cache: 'no-cache'
     return {part: part(t, i), pieces, gain: gains(keys, values[i - 1] || ench, values[i])};
   });
   let sec = 0, n = 0;
-  const title = t => el('h2', '', `${sec++}. ${t}`), ex = t => el('p', 'ex', t);
+  const title = t => el('h2', '', `${sec++}. ${t}`);
   const block = (p, t, text) => { const L = cards.filter(c => c.part === p); return L.length ? [title(t), ex(text), el('ol', '', ...L.map(c => el('li', 'st', el('span', 'nu', String(++n)), el('div', 'ps', ...c.pieces), c.gain)))] : []; };
   const zeroTitle = zero.length ? [title('Con lo que ya tienes'), ex(d.enchants.length ? `Encantar lo que llevas: ${keys.map(k => pct(d.enchanted[k]) + ' de ' + STATS[k].n).join(' y ')} en total, sin conseguir ninguna pieza.` : 'Piezas tuyas que rinden más que las que llevas.')] : (sec = 1, []);
   const parts = [...block('rápido', 'Lo rápido', 'Comprar, craftear, mazmorras y misiones. Cada número cuenta con que ya llevas lo anterior.'),
@@ -116,7 +138,7 @@ Promise.all(['planes.json', 'players.json'].map(f => fetch(f, {cache: 'no-cache'
   const stale = d.url !== s.url || (d.key || '') !== (s.key || '');
   panel.replaceChildren(...(stale ? [el('p', 'old', 'Su equipo ha cambiado después de calcularlo. El servidor lo vuelve a calcular solo.')] : []), ...head, ...zeroTitle, ...zero, ...parts, ...all,
     ...(d.steps.length ? [] : [el('p', 'ex', 'No hemos encontrado ninguna pieza que le mejore.')]),
-    ...(where.length ? [el('h2', '', 'Qué te interesa de cada boss'), ex('Lo mismo, para mirarlo durante la raid.'), el('div', 'bs', ...where)] : []),
+    ...(where.length ? [el('h2', '', 'Qué te interesa de cada boss'), ex('Lo mismo, para mirarlo durante la raid.'), el('div', 'bs', ...where)] : []), ...extras(d, keys, prices),
     el('p', 'muted', `Calculado el ${Comun.simAt(d)}, ${!d.talents || d.talents.source === 'wowsims' ? 'con los talentos de WoWSims (no tenemos los suyos)' : 'con sus talentos'}. Cuenta como suyo todo lo que se le ha visto en algún set o log. Sin piezas de la Alianza ni reputaciones de Warsong, Arathi y Darkspear.`));
   window.$WowheadPower?.refreshLinks();
 });
