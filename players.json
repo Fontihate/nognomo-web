@@ -63443,6 +63443,32 @@
    }
   },
   {
+   "id": "rh-1582536021478998027",
+   "d": "2026-12-16",
+   "t": "21:00",
+   "n": "40 · Onyxia",
+   "k": "raid40",
+   "note": "Lidera Kolmor",
+   "asis": {
+    "Reckless": "Confirmados",
+    "Gangalee": "Confirmados",
+    "Muitox": "Confirmados",
+    "Axx": "Confirmados",
+    "Critikarrier": "Confirmados",
+    "Kolmor": "Confirmados"
+   },
+   "closes": 1797451200,
+   "roster": false,
+   "sets": {
+    "Reckless": 151,
+    "Gangalee": 29,
+    "Muitox": 153,
+    "Axx": 141,
+    "Critikarrier": 34,
+    "Kolmor": 173
+   }
+  },
+  {
    "id": "rh-1582030171773341727",
    "d": "2026-12-18",
    "t": "21:00",
@@ -63519,40 +63545,6 @@
    }
   },
   {
-   "id": "rh-1582027903292678165",
-   "d": "2026-12-20",
-   "t": "18:00",
-   "n": "10 · Typhosy Barrows Deep",
-   "k": "raid10",
-   "note": "Lidera Nardur · Bodypulls y caídas voladoras",
-   "asis": {
-    "Nardur": "Confirmados",
-    "Hectortitas": "Confirmados",
-    "Grem": "Confirmados",
-    "Vasilisk": "Confirmados",
-    "skiizik": "Confirmados",
-    "Dormamu": "Confirmados",
-    "Zeon": "Confirmados",
-    "robuyo": "Confirmados",
-    "Typhosy": "Confirmados",
-    "bladorz": "Confirmados"
-   },
-   "closes": 1797786000,
-   "roster": true,
-   "sets": {
-    "Nardur": 138,
-    "Hectortitas": 159,
-    "Grem": 31,
-    "Vasilisk": 154,
-    "skiizik": 150,
-    "Dormamu": 152,
-    "Zeon": 15,
-    "robuyo": 9,
-    "Typhosy": 148,
-    "bladorz": 58
-   }
-  },
-  {
    "id": "rh-1581955220437471316",
    "d": "2026-12-20",
    "t": "18:00",
@@ -63591,6 +63583,40 @@
     "YunSam": 145,
     "Corle": 37,
     "Emsis": 43
+   }
+  },
+  {
+   "id": "rh-1582027903292678165",
+   "d": "2026-12-20",
+   "t": "18:00",
+   "n": "10 · Typhosy Barrows Deep",
+   "k": "raid10",
+   "note": "Lidera Nardur · Bodypulls y caídas voladoras",
+   "asis": {
+    "Nardur": "Confirmados",
+    "Hectortitas": "Confirmados",
+    "Grem": "Confirmados",
+    "Vasilisk": "Confirmados",
+    "skiizik": "Confirmados",
+    "Dormamu": "Confirmados",
+    "Zeon": "Confirmados",
+    "robuyo": "Confirmados",
+    "Typhosy": "Confirmados",
+    "bladorz": "Confirmados"
+   },
+   "closes": 1797786000,
+   "roster": true,
+   "sets": {
+    "Nardur": 138,
+    "Hectortitas": 159,
+    "Grem": 31,
+    "Vasilisk": 154,
+    "skiizik": 150,
+    "Dormamu": 152,
+    "Zeon": 15,
+    "robuyo": 9,
+    "Typhosy": 148,
+    "bladorz": 58
    }
   },
   {
