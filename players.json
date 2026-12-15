@@ -63450,6 +63450,9 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Cybersylux": "Confirmados",
+    "Mommy Issu - Titat": "Confirmados",
+    "Fuwar": "Confirmados",
     "Typhosy": "Confirmados",
     "Vasilisk": "Confirmados",
     "Thila": "Confirmados",
@@ -63465,11 +63468,18 @@
     "Muitox": "Confirmados",
     "Axx": "Confirmados",
     "Critikarrier": "Confirmados",
-    "Kolmor": "Confirmados"
+    "Kolmor": "Confirmados",
+    "Paris": "Duda",
+    "Dormamu": "Duda"
    },
    "closes": 1797451200,
    "roster": false,
    "sets": {
+    "Paris": 140,
+    "Dormamu": 152,
+    "Cybersylux": 146,
+    "Mommy Issu - Titat": 33,
+    "Fuwar": 51,
     "Typhosy": 148,
     "Vasilisk": 154,
     "Thila": 32,
