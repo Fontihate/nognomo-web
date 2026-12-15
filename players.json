@@ -59860,7 +59860,7 @@
     "Txojanba": "Banquillo"
    },
    "closes": 1797364800,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Apokka": 189,
     "Txojanba": 54,
@@ -59928,6 +59928,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · A FULL DE MANGO MALACATON",
    "asis": {
+    "Faletelol": "Confirmados",
     "Apocsteel": "Confirmados",
     "Cazalleta": "Confirmados",
     "Rega": "Confirmados",
@@ -59940,6 +59941,7 @@
    "closes": 1797706800,
    "roster": false,
    "sets": {
+    "Faletelol": 59,
     "Apocsteel": 178,
     "Arcash/Deadkel": 62,
     "Gangalee": 29,
@@ -60056,18 +60058,18 @@
     "Axx": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Guiko": "Confirmados",
-    "kak0mena (Islero)": "Confirmados",
     "Gyoon": "Confirmados",
-    "Paris": "Confirmados"
+    "Paris": "Confirmados",
+    "kak0mena (Islero)": "Banquillo"
    },
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "kak0mena (Islero)": 200,
     "Squalol": 53,
     "Varannis": 167,
     "Gloul": 169,
     "Axx": 141,
-    "kak0mena (Islero)": 200,
     "Gyoon": 156,
     "Paris": 140
    }
