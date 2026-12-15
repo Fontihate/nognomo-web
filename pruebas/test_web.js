@@ -429,8 +429,9 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   // Perfil: su mejor equipo por spec y las piezas vistas; una pieza que no sale en 3 logs suyos deja de contar
   {
     const d = JSON.parse(fs.readFileSync('/web/players.json')), one = d.sets.find(s => s.subido);
-    if (one) {
+    for (const role of one ? ['healer', 'dps'] : []) {
       const mine = d.sets.filter(s => s.character === one.character);
+      mine[0].role = role;
       const t = Date.parse('2030-01-01') / 1000, x = {id: 2, name: 'Anillo viejo'}, y = {id: 1, name: 'Anillo de prueba'};
       mine[0].seen = [[t, 1, {'Ring 1': y, 'Ring 2': x}, {'Trinket 1': [3, 4, 5, 6, 7].map(i => ({id: i, name: 'Abalorio ' + i}))}], ...[1, 2, 3].map(i => [t + i * 86400, 1, {'Ring 1': y}, {}])];
       const u = await open('index.html');
@@ -449,8 +450,9 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       assert.equal(await u.getByText('Ficha de antes').count(), 1, 'la ficha de antes sigue a mano 15 días');
       // las otras piezas van en el centro de la ficha; las que ya no cuentan, en gris
       const row = u.locator('#panel .mid .pr', {hasText: 'Anillo viejo'});
-      assert.match(await row.getAttribute('title'), /ya no cuenta: 3 logs sin ella/);
-      assert.match(await row.getAttribute('class'), /\boff\b/);
+      // en healers deja de contar; en DPS y tanks, lo visto cuenta siempre (2026-12-15)
+      assert.equal(/ya no cuenta: 3 logs sin ella/.test(await row.getAttribute('title')), role === 'healer');
+      assert.equal(/\boff\b/.test(await row.getAttribute('class')), role === 'healer');
       assert.ok(!/off/.test(await u.locator('#panel .mid .pr', {hasText: 'Anillo de prueba'}).getAttribute('class')), 'la que sigue saliendo cuenta');
       // más de 5 otras piezas: el resto, con «Ver N más»
       const other = u.locator('#panel .pbox', {hasText: 'Otras piezas'}), vis = () => other.locator('.pr:visible').count();

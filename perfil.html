@@ -17,7 +17,8 @@
 <script>
 // Perfil de un personaje: una pestaña por spec. En cada una, su mejor equipo comparado con las listas pre-BIS (fichas.js),
 // los talentos, lo que más le mejoraría y las otras piezas con las que se le ha visto.
-// Las piezas dejan de contar tras KEEP logs suyos seguidos sin ellas, como en equipo.py; si vuelven a salir, cuentan otra vez.
+// En DPS y tanks, todo lo que se le ha visto cuenta siempre (Andrés, 2026-12-15). En healers, aún no: una pieza deja de contar tras KEEP
+// logs suyos seguidos sin ella, como en equipo.py; si vuelve a salir, cuenta otra vez.
 const {CL,el,link}=Comun, KEEP=3, ITEM='https://www.wowhead.com/forever/item='; // no WH: es una global de tooltips.js y no arrancaría
 const kind=s=>s.replace(/ \d$/,''), day=t=>new Date(t).toLocaleDateString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',year:'numeric'});
 const item=x=>el('div','bi',el('div','',link(ITEM+x.id,x.name),...(x.enchant?[el('span','tag',' · '+x.enchant)]:[])));
@@ -36,7 +37,7 @@ function seen(s){
     for(const[n,x]of Object.entries(slots))add(x,n,t*1000,raid?'Log de raid':'Log');
     for(const[n,L]of Object.entries(others))for(const x of L)add(x,n,t*1000,raid?'Log de raid':'Log')}
   const L=[...logs].sort();
-  for(const r of out.values())r.since=L.filter(t=>t>r.last).length;
+  for(const r of out.values())r.since=s.role==='healer'?L.filter(t=>t>r.last).length:0;
   return [...out.values()].sort((a,b)=>(a.since>=KEEP)-(b.since>=KEEP)||SLOTS.findIndex(s=>kind(s)===a.slot)-SLOTS.findIndex(s=>kind(s)===b.slot)||b.last-a.last);
 }
 
@@ -83,7 +84,7 @@ function spec(s,sim,prebis,all){
     ...(up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]),
     ...(L.length?[box('Otras piezas con las que se le ha visto',...L.map((r,i)=>{const d=el('div','pr'+(r.since>=KEEP?' off':''),item(r.x),el('span','tag',r.slot+' · '+day(r.last)));
       d.title=[...r.how].join(', ')+(r.since>=KEEP?' · ya no cuenta: '+r.since+' logs sin ella':'');d.hidden=i>=SHOW;return d}),...more(L.length),
-      el('p','tag','Deja de contar si no sale en '+KEEP+' logs suyos seguidos (en gris).'))]:[]));
+      el('p','tag',s.role==='healer'?'Deja de contar si no sale en '+KEEP+' logs suyos seguidos (en gris).':'Todas cuentan como suyas al calcular su mejor equipo.'))]:[]));
   Comun.addSets(card,s);
   return [card,tal];
 }
