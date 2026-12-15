@@ -59745,7 +59745,7 @@
     "chechu": "Confirmados"
    },
    "closes": 1797357600,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Muu Soliny": 157,
     "Reckless": 151,
@@ -59900,6 +59900,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
    "asis": {
+    "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Anuth": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
