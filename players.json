@@ -47721,8 +47721,8 @@
    "character": "Vasilisk Um",
    "spec": "Shaman Restoration",
    "tag": "Prebis pocho",
-   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB41ZxAC0UDAD4vKjAF4vKoAGzS5AH4vKkAI4vKnAJzJxAK4vKmALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARy91AS1aA",
-   "updated": "2026-12-13T17:03:59+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB41ZxBC0UD8AosBAD4vKjBF4vKozI9AGzS5BH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKmzJcALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARzmdAS1aA",
+   "updated": "2026-12-15T17:03:18+00:00",
    "class": "shaman",
    "slots": {
     "Head": {
@@ -47734,8 +47734,8 @@
     "Neck": {
      "id": 18723,
      "name": "Animated Chain Necklace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
      "id": 227011,
@@ -47746,8 +47746,8 @@
     "Chest": {
      "id": 227016,
      "name": "Tunic of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13917",
+     "enchant": "Enchant Chest - Superior Intellect"
     },
     "Waist": {
      "id": 14553,
@@ -47758,26 +47758,26 @@
     "Legs": {
      "id": 227012,
      "name": "Leggings of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Feet": {
      "id": 227015,
      "name": "Greaves of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 13969,
      "name": "Loomguard Armbraces",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
     "Hands": {
      "id": 227014,
      "name": "Grasp of The Five Thunders",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 16058,
@@ -47816,8 +47816,8 @@
      "enchant": null
     },
     "Off Hand": {
-     "id": 13205,
-     "name": "Rhombeard Protector",
+     "id": 15805,
+     "name": "Penelope's Rose",
      "enchant_id": null,
      "enchant": null
     },
@@ -47829,29 +47829,29 @@
     }
    },
    "tree": {
-    "time": 1797181439,
-    "source": "log",
+    "time": 1797351458,
+    "source": "addon",
     "points": {
-     "e129390": 5,
-     "e129416": 5,
-     "e129384": 1,
-     "e129385": 5,
-     "e129386": 1,
-     "e129387": 3,
-     "e129388": 1,
-     "e129389": 5,
-     "e129391": 3,
-     "e129392": 1,
-     "e129393": 3,
-     "e129394": 3,
-     "e129398": 5,
-     "e129399": 5,
-     "e129413": 5
+     "s16255": 5,
+     "s17485": 5,
+     "s408521": 1,
+     "s16178": 5,
+     "s16188": 1,
+     "s29206": 3,
+     "s16190": 1,
+     "s16179": 5,
+     "s16187": 5,
+     "s16176": 3,
+     "s408510": 1,
+     "s16181": 3,
+     "s1223033": 3,
+     "s16194": 5,
+     "s16182": 5
     }
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-09T15:58:01+00:00",
+    "at": "2026-12-15T17:03:18+00:00",
     "slots": {
      "Head": {
       "id": 252561,
@@ -47862,8 +47862,8 @@
      "Neck": {
       "id": 18723,
       "name": "Animated Chain Necklace",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
      },
      "Shoulders": {
       "id": 227011,
@@ -47874,8 +47874,8 @@
      "Chest": {
       "id": 227016,
       "name": "Tunic of The Five Thunders",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:13917",
+      "enchant": "Enchant Chest - Superior Intellect"
      },
      "Waist": {
       "id": 14553,
@@ -47886,26 +47886,26 @@
      "Legs": {
       "id": 227012,
       "name": "Leggings of The Five Thunders",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
      },
      "Feet": {
       "id": 227015,
       "name": "Greaves of The Five Thunders",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
      },
      "Wrist": {
       "id": 13969,
       "name": "Loomguard Armbraces",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:23802",
+      "enchant": "Enchant Bracer - Healing Power"
      },
      "Hands": {
       "id": 227014,
       "name": "Grasp of The Five Thunders",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:13948",
+      "enchant": "Enchant Gloves - Minor Haste"
      },
      "Ring 1": {
       "id": 16058,
@@ -47944,8 +47944,8 @@
       "enchant": null
      },
      "Off Hand": {
-      "id": 13205,
-      "name": "Rhombeard Protector",
+      "id": 15805,
+      "name": "Penelope's Rose",
       "enchant_id": null,
       "enchant": null
      },
@@ -47957,26 +47957,6 @@
      }
     }
    },
-   "key": "e3e0a53eec9a",
-   "alts": {
-    "Chest": [
-     {
-      "id": 227024,
-      "name": "Chain of The Five Thunders",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Trinket 2": [
-     {
-      "id": 11302,
-      "name": "Uther's Strength",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "3hxwMrjY6TKncp72",
    "seen": [
     [
      1797181439,
@@ -48098,7 +48078,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARAB41ZxAC0UDAD4vKjAF4vKoAGzS5AH4vKkAI4vKnAJzJxAK4vKmALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARy91AS1aA"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARAB41ZxBC0UD8AosBAD4vKjBF4vKozI9AGzS5BH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKmzJcALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARzmdAS1aA"
   },
   {
    "id": 145,
@@ -55992,31 +55972,6 @@
    "ic": -1,
    "icon": "inv_misc_cape_18"
   },
-  "11302": {
-   "n": "Uther's Strength",
-   "q": 3,
-   "sl": "Trinket",
-   "sub": "",
-   "v": [
-    18,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 52,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_jewelry_talisman_06"
-  },
   "11819": {
    "n": "Second Wind",
    "q": 3,
@@ -58241,31 +58196,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_belt_16"
-  },
-  "227024": {
-   "n": "Chain of The Five Thunders",
-   "q": 4,
-   "sl": "Chest",
-   "sub": "",
-   "v": [
-    18,
-    17,
-    0,
-    0,
-    1.0,
-    17
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 60,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_chest_chain_11"
   },
   "252486": {
    "n": "Ironfeather Leggings",
