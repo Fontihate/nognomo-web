@@ -550,6 +550,11 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     const fresh = Object.values(mj[mjId].slots).some(x => x.top.some(y => y.f));  // equipo nuevo: retirado el 13-12, hasta el hotfix
     assert.equal(await pf.locator('.mj .mjs .src.raid').count() > 0, fresh && Object.values(mj[mjId].slots).some(x => x.top.some(y => y.f === 'raid')));
     assert.equal(await pf.locator('.mj .legend').count(), fresh ? 1 : 0);
+    for (const f of ['mejoras', 'plan']) {  // volver al perfil (no iba: 2026-12-15)
+      await pf.goto(N + f + '.html?set=' + mjId);
+      await pf.getByRole('link', {name: 'Volver al perfil'}).click();
+      await pf.waitForURL(u => u.pathname.endsWith('perfil.html') && u.hash === '#' + mjId);
+    }
     const nope = await open('mejoras.html?set=999999');
     await nope.getByText(/Este set aún no tiene (simulación con el equipo nuevo|página de mejoras)/).waitFor();
   }

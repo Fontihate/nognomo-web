@@ -73,9 +73,10 @@ Promise.all(['mejoras.json', 'players.json', 'precios.json'].map(f => fetch(f, {
   const h = document.getElementById('title'); h.textContent = s.character + ' · ' + s.spec.replace(/^\w+ /, ''); h.style.color = CL[s.class]?.[1] || '';
   document.title = 'NO GNOMO · Mejoras de ' + s.character;
   const all = [...d.best.flatMap(b => b.items), ...d.slots.flatMap(x => x.top)], fresh = all.some(x => x.f);
+  const back = el('a', '', 'Volver al perfil'); back.href = Comun.profileHref(s);  // link() es solo para otras webs
   lead.replaceChildren(fresh ? 'Lo que le mejoraría el equipo nuevo de Forever: Hyjal Summit, Barrow Deeps, Onyxia, conjuntos de tier, crafteo y subasta. '
     : 'Lo que más le mejoraría con las piezas que ya conocemos: las listas de su spec, lo que llevan otros jugadores de su spec y las de fase 1 (Hyjal Summit, Barrow Deeps y Onyxia). Cuenta como suyo todo lo que se le ha visto en algún set o log. Sin piezas de la Alianza ni reputaciones de Warsong, Arathi y Darkspear. ',
-    'tps' in (d.best[0] || {}) ? 'Tanque: amenaza ganada y daño recibido que se quita (aguante). ' : '', link(Comun.profileHref(s), 'Volver al perfil'));
+    'tps' in (d.best[0] || {}) ? 'Tanque: amenaza ganada y daño recibido que se quita (aguante). ' : '', back);
   const legend = fresh ? el('div', 'legend', el('span', 'src raid', 'Raid · boss'), el('span', 'src tier', 'Tier (ficha)'), el('span', 'src ya', 'Ya se puede conseguir'), el('span', 'src', 'Ya conocida')) : '';
   const top = Math.max(...d.best.map(gain), 1);
   const best = el('div', 'fin', ...d.best.map(b => el('div', 'mjr' + (b.combo ? ' combo' : ''), pct(b), el('div', '',

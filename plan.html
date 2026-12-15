@@ -56,7 +56,7 @@ Promise.all(['planes.json', 'players.json'].map(f => fetch(f, {cache: 'no-cache'
   const lead = document.getElementById('lead'), panel = document.getElementById('panel'), h = document.getElementById('title');
   if (!s) { lead.textContent = 'Este set no existe o se ha borrado.'; return; }
   h.textContent = s.character + ' · ' + s.spec.replace(/^\w+ /, ''); h.style.color = CL[s.class]?.[1] || ''; document.title = 'NO GNOMO · Plan de ' + s.character;
-  const back = link(Comun.profileHref(s), 'Volver al perfil'); back.removeAttribute('target');
+  const back = el('a', '', 'Volver al perfil'); back.href = Comun.profileHref(s);  // link() es solo para otras webs
   if (!d) { lead.replaceChildren(s.role === 'healer' ? 'El plan de los healers aún no está hecho. ' : 'Su plan aún no está calculado: el servidor los va haciendo uno a uno. ', back); return; }
   lead.replaceChildren('Plan de equipo: qué ponerte primero, qué después y de dónde sale. ', back);
   const keys = Object.keys(d.base), at = (from, t) => Object.fromEntries(keys.map(k => [k, from[k] * (1 + (t[k] || 0) / 100)]));
