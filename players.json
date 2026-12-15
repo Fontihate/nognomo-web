@@ -53284,6 +53284,118 @@
    }
   },
   {
+   "id": 198,
+   "class": "paladin",
+   "spec": "Paladin Holy",
+   "role": "healer",
+   "name": "Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB47rHzgMBCwGD8AosCAD47rXBF47t2zI9AG47r3BH47tozgMBI48VE8A8MUBJ47sR1jaBK47tnzJcAL47vCAM0PDAN0OjAOyoYAPz6WBQ47v38AooFBR476-8AhvvAS476w",
+   "slots": {
+    "Head": {
+     "id": 278247,
+     "name": "Hood of Twisted Renewal",
+     "enchant_id": "spell:15404",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 1443,
+     "name": "Jeweled Amulet of Cainwyn",
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
+    },
+    "Shoulders": {
+     "id": 278263,
+     "name": "Spritewing Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 17078,
+     "name": "Sapphiron Drape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 278422,
+     "name": "Gloomhide Chestguard",
+     "enchant_id": "spell:13917",
+     "enchant": "Enchant Chest - Superior Intellect"
+    },
+    "Wrist": {
+     "id": 278321,
+     "name": "Snowdrift Bindings",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 278407,
+     "name": "Gloves of Flourishing Grace",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Waist": {
+     "id": 278295,
+     "name": "Girdle of Soothing Winds",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278408,
+     "name": "Chaps of Faded Reverie",
+     "enchant_id": "spell:15404",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280932,
+     "name": "Justice Treads",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Ring 1": {
+     "id": 278498,
+     "name": "Astraea's Promise",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 18403,
+     "name": "Dragonslayer's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18371,
+     "name": "Mindtap Talisman",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11832,
+     "name": "Burst of Knowledge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 278551,
+     "name": "Matron's Call",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 279262,
+     "name": "Evergreen Shield",
+     "enchant_id": "spell:1220623",
+     "enchant": "Enchant Shield - Critical Strike"
+    },
+    "Ranged": {
+     "id": 279248,
+     "name": "Libram of Infusion",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 175,
    "class": "paladin",
    "spec": "Paladin Protection",
@@ -55820,6 +55932,31 @@
    "ic": -1,
    "icon": "inv_chest_cloth_26"
   },
+  "1443": {
+   "n": "Jeweled Amulet of Cainwyn",
+   "q": 4,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    18,
+    18,
+    10,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_amulet_01"
+  },
   "9469": {
    "n": "Gahz'rilla Scale Armor",
    "q": 3,
@@ -56570,6 +56707,31 @@
    "ic": -1,
    "icon": "inv_shoulder_01"
   },
+  "17078": {
+   "n": "Sapphiron Drape",
+   "q": 4,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    17,
+    11,
+    0,
+    0,
+    0.5,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_16"
+  },
   "17707": {
    "n": "Gemshard Heart",
    "q": 3,
@@ -56769,6 +56931,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_belt_26"
+  },
+  "18403": {
+   "n": "Dragonslayer's Signet",
+   "q": 4,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    7,
+    11,
+    0,
+    0,
+    1.0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_27"
   },
   "18469": {
    "n": "Royal Seal of Eldre'Thalas",
@@ -58620,6 +58807,81 @@
    "ic": -1,
    "icon": "inv_hammer_02"
   },
+  "278247": {
+   "n": "Hood of Twisted Renewal",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    29,
+    22,
+    16,
+    0,
+    2.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_06"
+  },
+  "278263": {
+   "n": "Spritewing Mantle",
+   "q": 4,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    30,
+    25,
+    0,
+    0,
+    1.0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_05"
+  },
+  "278295": {
+   "n": "Girdle of Soothing Winds",
+   "q": 4,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    15,
+    24,
+    0,
+    0,
+    1.0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_17"
+  },
   "278305": {
    "n": "Wand of Pale Light",
    "q": 4,
@@ -58645,6 +58907,106 @@
    "ic": -1,
    "icon": "inv_wand_1h_raidhyjalc60_d_01"
   },
+  "278321": {
+   "n": "Snowdrift Bindings",
+   "q": 4,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    18,
+    12,
+    0,
+    0,
+    0.5,
+    18
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_18"
+  },
+  "278407": {
+   "n": "Gloves of Flourishing Grace",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    26,
+    13,
+    0,
+    0,
+    1.0,
+    23
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_06"
+  },
+  "278408": {
+   "n": "Chaps of Faded Reverie",
+   "q": 4,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    62,
+    19,
+    0,
+    10,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_cloth_06"
+  },
+  "278422": {
+   "n": "Gloomhide Chestguard",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    68,
+    21,
+    15,
+    0,
+    1.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_plate07"
+  },
   "278448": {
    "n": "Lucid Slumber Leggings",
    "q": 4,
@@ -58669,6 +59031,106 @@
    "set": "",
    "ic": -1,
    "icon": "inv_pants_cloth_02"
+  },
+  "278498": {
+   "n": "Astraea's Promise",
+   "q": 4,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    40,
+    0,
+    19,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 75,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_31"
+  },
+  "278551": {
+   "n": "Matron's Call",
+   "q": 4,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    176,
+    5,
+    10,
+    0,
+    0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_mace_08"
+  },
+  "279248": {
+   "n": "Libram of Infusion",
+   "q": 4,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_book_13"
+  },
+  "279262": {
+   "n": "Evergreen Shield",
+   "q": 4,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    23,
+    0,
+    0,
+    0,
+    1.0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shield_1h_raidhyjalc60_d_01"
   },
   "279491": {
    "n": "Stagspeaker Sash",
@@ -58744,6 +59206,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_plate09"
+  },
+  "280932": {
+   "n": "Justice Treads",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    27,
+    12,
+    0,
+    5,
+    0.9,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boot_plate_raidpaladinhyjalc60_d_01"
   }
  },
  "botin": {
@@ -59563,6 +60050,47 @@
    }
   },
   {
+   "id": "rh-1581955220437471316",
+   "d": "2026-12-20",
+   "t": "18:00",
+   "n": "10 · Emsis-tractorista-barrow deeps",
+   "k": "raid10",
+   "note": "Lidera Emsis",
+   "asis": {
+    "Kilya": "Confirmados",
+    "Beren 🥔": "Confirmados",
+    "OMLesh": "Confirmados",
+    "calentito chill": "Confirmados",
+    "Talon": "Confirmados",
+    "Muu Soliny": "Confirmados",
+    "Yykk": "Confirmados",
+    "Mommy Issu - Titat": "Confirmados",
+    "Czecras": "Confirmados",
+    "Caramba": "Confirmados",
+    "Brencor": "Confirmados",
+    "YunSam": "Confirmados",
+    "Corle": "Confirmados",
+    "Emsis": "Confirmados"
+   },
+   "closes": 1797786000,
+   "roster": false,
+   "sets": {
+    "Kilya": 11,
+    "Beren 🥔": 139,
+    "OMLesh": 164,
+    "calentito chill": 28,
+    "Muu Soliny": 157,
+    "Yykk": 44,
+    "Mommy Issu - Titat": 33,
+    "Czecras": 171,
+    "Caramba": 13,
+    "Brencor": 49,
+    "YunSam": 145,
+    "Corle": 37,
+    "Emsis": 43
+   }
+  },
+  {
    "id": "rh-1582027903292678165",
    "d": "2026-12-20",
    "t": "18:00",
@@ -59594,45 +60122,6 @@
     "robuyo": 9,
     "Typhosy": 148,
     "bladorz": 58
-   }
-  },
-  {
-   "id": "rh-1581955220437471316",
-   "d": "2026-12-20",
-   "t": "18:00",
-   "n": "10 · Emsis-tractorista-barrow deeps",
-   "k": "raid10",
-   "note": "Lidera Emsis",
-   "asis": {
-    "Beren 🥔": "Confirmados",
-    "OMLesh": "Confirmados",
-    "calentito chill": "Confirmados",
-    "Talon": "Confirmados",
-    "Muu Soliny": "Confirmados",
-    "Yykk": "Confirmados",
-    "Mommy Issu - Titat": "Confirmados",
-    "Czecras": "Confirmados",
-    "Caramba": "Confirmados",
-    "Brencor": "Confirmados",
-    "YunSam": "Confirmados",
-    "Corle": "Confirmados",
-    "Emsis": "Confirmados"
-   },
-   "closes": 1797786000,
-   "roster": false,
-   "sets": {
-    "Beren 🥔": 139,
-    "OMLesh": 164,
-    "calentito chill": 28,
-    "Muu Soliny": 157,
-    "Yykk": 44,
-    "Mommy Issu - Titat": 33,
-    "Czecras": 171,
-    "Caramba": 13,
-    "Brencor": 49,
-    "YunSam": 145,
-    "Corle": 37,
-    "Emsis": 43
    }
   },
   {
