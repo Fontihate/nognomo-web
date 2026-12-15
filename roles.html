@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261215"></script><script src="fichas.js?v=20261215"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
-<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="botin.html">Botín</a></nav></div>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a></nav></div>
 <nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tCons">Consumibles</a></nav></div></header>
 <main class="wrap"><h1 id="title"></h1><p class="lead" id="lead"></p>
 <div class="bar" id="classes"></div><div class="roster" id="roster"></div><div id="panel" role="status">Cargando…</div>
@@ -87,7 +87,7 @@ $('usage').replaceChildren();$('roster').classList.remove('people');
 const role=location.hash.startsWith('#tank')?'tank':'dps',bis=location.hash.endsWith('-bis'),items=location.hash.endsWith('-items');
 document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===role));
 $('tGuild').href='#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis&&!items);$('tBis').classList.toggle('on',bis);$('tItems').href='#'+role+'-items';$('tItems').classList.toggle('on',items);
-$('title').textContent=bis?'Listas pre-BIS · '+NAME[role]:NAME[role]+' de la guild';document.title='NO GNOMO · '+NAME[role];
+$('title').textContent=bis?'Listas BIS · '+NAME[role]:NAME[role]+' de la guild';document.title='NO GNOMO · '+NAME[role];
 $('lead').textContent=bis?'Listas de la guild para cada spec, con su encantamiento y lo que lleva cada jugador.':'';
 const cons=location.hash.endsWith('-cons'),cl=D.cons.lists.filter(l=>l.role===role);
 $('tCons').hidden=!cl.length;$('tCons').href='#'+role+'-cons';$('tCons').classList.toggle('on',cons);
@@ -114,7 +114,7 @@ box:{lead:$('lead'),classes:$('classes'),roster:$('roster'),panel:$('panel'),leg
 pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},average:'piezas BIS de media',
 rate:s=>{const L=of(s),[n,m]=total(s,L);return{p:m?n/m:null,n:m?`${n}/${m}`:'',unit:m?'BIS':'sin lista',bad:m-n,bare:SLOTS.filter(k=>bare(s,k,L)).length}},
 slot:(s,n)=>slot(s,n,order(s),D.sets),after:s=>[...Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)})),...simView(s)],best,
-mid:s=>[of(s).length?score(total(s,of(s)),of(s).map(l=>[named(l),`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista pre-BIS de ${s.spec} para comparar.`)],
+mid:s=>[of(s).length?score(total(s,of(s)),of(s).map(l=>[named(l),`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista de ${s.spec} para comparar.`)],
 tools:s=>{if(!s||of(s).length<2)return[];const sel=el('select','',...of(s).map(l=>{const o=el('option','',named(l));o.value=l.id;o.selected=l===order(s)[0];return o}));
 sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};return[el('label','ft pick','Sugerir piezas de',sel)]}});
 }else{
@@ -123,9 +123,9 @@ $('classes').replaceChildren(Comun.chips(chip('Todos','',!st.cls,'',()=>st.cls='
 const lists=D.prebis.filter(x=>x.role===role&&CL[x.class]&&(!st.cls||x.class===st.cls));
 const l=lists.find(x=>x.id===st.list)||lists[0];
 $('roster').replaceChildren(...lists.map(x=>chip(x.name,x.spec,x===l,x.class,()=>st.list=x.id)));
-if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas pre-BIS aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
+if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
 const who=D.sets.filter(x=>x.role===role&&of(x).includes(l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
-panel(l,l.name,'Pre-BIS · '+l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
+panel(l,l.name,l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
 link(l.wowhead,'Abrir en el gear planner de Wowhead →'));Comun.addPrices($('panel'));
 const more=el('a','hgo',`Ver los ítems más usados de ${l.spec} →`);more.href=`#${role}-items`;more.onclick=()=>{st.cls=l.class;st.spec=l.spec};$('usage').replaceChildren(more);
 }

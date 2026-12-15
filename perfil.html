@@ -57,7 +57,7 @@ function more(n){
 // Como en la ficha de antes: se puede comparar con otra lista de su spec
 function pick(s,lists){
   const sel=el('select','',...lists.map(l=>{const o=el('option','',l.name);o.value=l.id;o.selected=l===lists[0];return o}));
-  sel.id='cmp';sel.setAttribute('aria-label','Lista pre-BIS');sel.onchange=()=>{PICK[s.id]=+sel.value;redraw();document.getElementById('cmp')?.focus()};
+  sel.id='cmp';sel.setAttribute('aria-label','Lista para comparar');sel.onchange=()=>{PICK[s.id]=+sel.value;redraw();document.getElementById('cmp')?.focus()};
   return sel;
 }
 function spec(s,sim,prebis,all){
@@ -66,7 +66,7 @@ function spec(s,sim,prebis,all){
   const old=s.role==='healer'?'./#healers-guild/'+s.id:`roles.html?set=${s.id}#${s.role}`;
   const src=sim?.gear?'Su mejor equipo de todo lo que tiene, calculado el '+Comun.simAt(sim):sim?'Lo que lleva puesto: no hay otras piezas suyas que probar. Calculado el '+Comun.simAt(sim):s.role==='healer'?'Lo que lleva puesto':'Lo que lleva puesto (aún no está simulado)';
   const score=of?el('div','score','Piezas BIS o parecidas',el('b','',ok+'/'+of),el('span','tag','lista: ',lists.length<2?lists[0].name:pick(s,lists)))
-    :el('p','tag',s.role==='healer'?'Su puntuación frente al BIS de healers, de momento, en la ficha de antes':'Aún no hay lista pre-BIS de su spec');
+    :el('p','tag',s.role==='healer'?'Su puntuación frente al BIS de healers, de momento, en la ficha de antes':'Aún no hay lista de su spec');
   // Lo que más le mejoraría y las otras piezas van en el hueco del centro de la ficha (Andrés, 2026-12-13)
   const box=(title,...body)=>el('section','pbox',el('h3','',title),...body);
   const [tal]=Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)}));

@@ -227,7 +227,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     assert.ok(rows.length > 10 && rows.every(L => L.every((x, i) => !i || x <= L[i - 1])), sc + ': opciones sin ordenar ' + JSON.stringify(rows));
   }
 
-  // Botín: wishlists e historial (lo que publica botin.web(), sin prios); el filtro busca personaje y objeto
+  // Botín (oculto: nada lo enlaza, 2026-12-15): wishlists e historial (lo que publica botin.web(), sin prios); el filtro busca personaje y objeto
   const loot = JSON.parse(fs.readFileSync('/web/players.json')), [w1, w2, w3] = loot.sets.map(s => s.character);
   loot.botin = {wish: {[w1]: {1: [[13209, 0, ''], [19019, 1, 'para tanquear']], 2: [[18348, 0, '']]}, [w2]: {1: [[11815, 0, '']]}},
     loot: [['2026-12-11 22:10:00', w3, 13209, 0, '', 'Hyjal'], ['2026-12-11 21:40:00', w1, 11815, 1, '', 'Onyxia'], ['2026-12-09 21:00:00', w2, 18348, 0, '', '']],
@@ -248,7 +248,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   await bt.fill('#f', 'hand of');
   assert.equal(await text(bt, '#count'), '1 wishlist · 1 objeto repartido');
   assert(await bt.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'botín: se sale de la pantalla en el móvil');
-  assert.equal(await bt.locator('nav.main a').last().textContent(), 'Botín');
+  assert.equal(await bt.locator('a[href*="botin"]').count(), 0);
 
   // Healers: un ítem que no está en icons.webp sale con el icono de wowhead
   const bot = JSON.parse(fs.readFileSync('/web/players.json')), healer = bot.sets.find(s => s.role === 'healer');
