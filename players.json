@@ -55623,6 +55623,8 @@
    "k": "raid20",
    "note": "Lidera chechu",
    "asis": {
+    "Caramba": "Confirmados",
+    "Yykk": "Confirmados",
     "vak3ro": "Confirmados",
     "Gloul": "Confirmados",
     "xhe": "Confirmados",
@@ -55654,6 +55656,8 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Caramba": 13,
+    "Yykk": 44,
     "vak3ro": 24,
     "Gloul": 169,
     "Vicentarro": 161,
