@@ -59638,6 +59638,8 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Axx": "Confirmados",
+    "Inspector Debilleteras": "Confirmados",
     "Guiko": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Gyoon": "Confirmados",
@@ -59646,6 +59648,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Axx": 141,
     "kak0mena (Islero)": 200,
     "Gyoon": 156,
     "Paris": 140
