@@ -23556,8 +23556,8 @@
    "character": "Gyoon Sito",
    "spec": "Druid Restoration",
    "tag": "Equipo actual",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB41ZxBC0UD8AosCADz0uBF1LgzE_AG4vG8AHyohAIy_CBJ4vG-1jaBK4vHAzJcAL46P3AMy9aAN0QGAOyoLAP0QuBQzAQ8AonVBRzmd8AhfbAS46QN",
-   "updated": "2026-12-14T15:59:06+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBFzAC8AqFSAG4vG8BH4vHDzgOAI4vG9BJ4vG-1jaBK4vHAzJcALy9aAM46P3AN0QGAOyoLBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN",
+   "updated": "2026-12-16T01:53:43+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -23573,16 +23573,16 @@
      "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
-     "id": 16718,
-     "name": "Wildheart Spaulders",
-     "enchant_id": "spell:22597",
-     "enchant": "Nature Mantle of the Dawn"
+     "id": 226785,
+     "name": "Feralheart Mantle",
+     "enchant_id": null,
+     "enchant": null
     },
     "Chest": {
-     "id": 22272,
-     "name": "Forest's Embrace",
-     "enchant_id": "spell:13663",
-     "enchant": "Enchant Chest - Greater Intellect"
+     "id": 13346,
+     "name": "Robes of the Exalted",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 226780,
@@ -23591,16 +23591,16 @@
      "enchant": null
     },
     "Legs": {
-     "id": 11841,
-     "name": "Senior Designer's Pantaloons",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
+     "id": 226787,
+     "name": "Feralheart Pants",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Feet": {
-     "id": 13282,
-     "name": "Ogreseer Tower Boots",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
+     "id": 226781,
+     "name": "Feralheart Sandals",
+     "enchant_id": null,
+     "enchant": null
     },
     "Wrist": {
      "id": 226782,
@@ -23615,14 +23615,14 @@
      "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
-     "id": 272407,
-     "name": "Blessed Band of Light",
+     "id": 13178,
+     "name": "Rosewine Circle",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 13178,
-     "name": "Rosewine Circle",
+     "id": 272407,
+     "name": "Blessed Band of Light",
      "enchant_id": null,
      "enchant": null
     },
@@ -23664,37 +23664,37 @@
     }
    },
    "tree": {
-    "time": 1797263946,
-    "source": "log",
+    "time": 1797385970,
+    "source": "addon",
     "points": {
-     "e129618": 5,
-     "e129569": 2,
-     "e129570": 1,
-     "e129571": 3,
-     "e129572": 1,
-     "e129573": 5,
-     "e129574": 3,
-     "e129576": 5,
-     "e129578": 1,
-     "e129580": 3,
-     "e129581": 1,
-     "e129582": 5,
-     "e129583": 3,
-     "e129584": 5,
-     "e129587": 2,
-     "e129588": 1,
-     "e129617": 5
+     "s16814": 3,
+     "s1223081": 5,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s17123": 2,
+     "s408120": 1,
+     "s1309631": 3,
+     "s18562": 1,
+     "s17074": 5,
+     "s17111": 3,
+     "s17104": 5,
+     "s1328621": 1,
+     "s17106": 3,
+     "s17116": 1,
+     "s17069": 5,
+     "s17063": 5,
+     "s17003": 5
     }
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-13T11:19:06+00:00",
+    "at": "2026-12-16T01:53:43+00:00",
     "slots": {
      "Head": {
       "id": 252561,
       "name": "Living Crown",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:15406",
+      "enchant": "Lesser Arcane Amalgamation"
      },
      "Neck": {
       "id": 18723,
@@ -23703,16 +23703,16 @@
       "enchant": "Enchant Necklace - Healing Power"
      },
      "Shoulders": {
-      "id": 16718,
-      "name": "Wildheart Spaulders",
+      "id": 226785,
+      "name": "Feralheart Mantle",
       "enchant_id": null,
       "enchant": null
      },
      "Chest": {
-      "id": 22272,
-      "name": "Forest's Embrace",
-      "enchant_id": "spell:13663",
-      "enchant": "Enchant Chest - Greater Intellect"
+      "id": 13346,
+      "name": "Robes of the Exalted",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
      },
      "Waist": {
       "id": 226780,
@@ -23721,14 +23721,14 @@
       "enchant": null
      },
      "Legs": {
-      "id": 11841,
-      "name": "Senior Designer's Pantaloons",
-      "enchant_id": null,
-      "enchant": null
+      "id": 226787,
+      "name": "Feralheart Pants",
+      "enchant_id": "spell:15406",
+      "enchant": "Lesser Arcane Amalgamation"
      },
      "Feet": {
-      "id": 13282,
-      "name": "Ogreseer Tower Boots",
+      "id": 226781,
+      "name": "Feralheart Sandals",
       "enchant_id": null,
       "enchant": null
      },
@@ -23745,14 +23745,14 @@
       "enchant": "Enchant Gloves - Minor Haste"
      },
      "Ring 1": {
-      "id": 272407,
-      "name": "Blessed Band of Light",
+      "id": 13178,
+      "name": "Rosewine Circle",
       "enchant_id": null,
       "enchant": null
      },
      "Ring 2": {
-      "id": 13178,
-      "name": "Rosewine Circle",
+      "id": 272407,
+      "name": "Blessed Band of Light",
       "enchant_id": null,
       "enchant": null
      },
@@ -23771,8 +23771,8 @@
      "Back": {
       "id": 18510,
       "name": "Hide of the Wild",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20014",
+      "enchant": "Enchant Cloak - Greater Resistance"
      },
      "Main Hand": {
       "id": 13360,
@@ -23794,18 +23794,6 @@
      }
     }
    },
-   "key": "7ccbaee17fb5",
-   "alts": {
-    "Chest": [
-     {
-      "id": 13346,
-      "name": "Robes of the Exalted",
-      "enchant_id": "spell:1254770",
-      "enchant": "Mystic Rugged Armor Kit"
-     }
-    ]
-   },
-   "log": "fa6GcFKzRnQDbZ8p",
    "seen": [
     [
      1797263946,
@@ -24027,7 +24015,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI7fxgBAQ8BlHl4646gJAARBB41ZxzgOBC0UD8AosCBDz0u1QlBF1LgzE_AG4vG8BHyoh8AqFSBIy_C8A8MUBJ4vG-1jaBK4vHAzJcAL46P3AMy9aAN0QGAOyoLBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI7fxgBAQ8BlHl4646gJAARBB41ZxzgOBC0UD8AosCAD4vHBBFzAC8AqFSAG4vG8BH4vHDzgOAI4vG9BJ4vG-1jaBK4vHAzJcALy9aAM46P3AN0QGAOyoLBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 197,
@@ -59648,31 +59636,6 @@
    "ic": -1,
    "icon": "inv_jewelry_amulet_07"
   },
-  "11841": {
-   "n": "Senior Designer's Pantaloons",
-   "q": 3,
-   "sl": "Legs",
-   "sub": "",
-   "v": [
-    37,
-    7,
-    18,
-    0,
-    0,
-    8
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 55,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_pants_09"
-  },
   "11923": {
    "n": "The Hammer of Grace",
    "q": 3,
@@ -59922,31 +59885,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_armorkit_18"
-  },
-  "13282": {
-   "n": "Ogreseer Tower Boots",
-   "q": 3,
-   "sl": "Feet",
-   "sub": "",
-   "v": [
-    26,
-    13,
-    13,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 59,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_boots_05"
   },
   "13346": {
    "n": "Robes of the Exalted",
