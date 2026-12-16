@@ -55,6 +55,9 @@ const Comun = (() => {
     return d;
   }
   // Última vez que cambió el set, en hora de España
+  // Cómo llegó el set: los enlaces ya no se admiten (Andrés, 2026-12-16), pero quedan sets de antes
+  const from = s => s.source === 'log' ? 'Equipo sacado de sus logs' : s.source === 'addon' ? 'Equipo subido con el addon'
+    : s.source ? 'Equipo subido con un enlace de ' + s.source[0].toUpperCase() + s.source.slice(1) : '';
   const fecha = iso => new Date(iso).toLocaleString('es-ES', {timeZone: 'Europe/Madrid', day: 'numeric', month: 'short',
     year: 'numeric', hour: '2-digit', minute: '2-digit'});
 
@@ -150,7 +153,7 @@ const Comun = (() => {
     const ficha = () => {
       const [score, ...more] = o.mid(s);
       const p = sheet(s.class, s.character, [`${s.spec} · ${s.tag}`, el('br'), 'Actualizado: ' + fecha(s.updated)], n => o.slot(s, n), score, ...more,
-        ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), link(s.url, 'Set original →'),
+        ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), el('span', 'muted', from(s)),
         ...(s.log ? [link('https://forever.warcraftlogs.com/reports/' + s.log, 'Último log (Warcraft Logs) →')] : []));
       score.after(todo(p, o.rate(s), o.best?.(s) || []), ...(tools.length ? [el('div', 'tools', ...tools)] : []));
       addSets(p, s);
@@ -429,5 +432,5 @@ const Comun = (() => {
       + (s.version ? ' con WoWSims ' + s.version : '');
   };
 
-  return {simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
+  return {from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
 })();

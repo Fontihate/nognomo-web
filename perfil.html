@@ -34,7 +34,7 @@ function seen(s){
   const out=new Map(),add=(x,slot,t,how)=>{const k=x.name;const r=out.get(k)||{x,slot:kind(slot),last:0,how:new Set()};
     if(t>=r.last){r.last=t;r.x=x}r.how.add(how);out.set(k,r)};
   const logs=new Set();
-  if(s.subido)for(const[n,x]of Object.entries(s.subido.slots))add(x,n,Date.parse(s.subido.at),'La subió él');
+  if(s.subido)for(const[n,x]of Object.entries(s.subido.slots))add(x,n,Date.parse(s.subido.at),s.source==='log'?'Log':'La subió él');
   for(const[t,raid,slots,others]of s.seen||[]){logs.add(t*1000);
     for(const[n,x]of Object.entries(slots))add(x,n,t*1000,raid?'Log de raid':'Log');
     for(const[n,L]of Object.entries(others))for(const x of L)add(x,n,t*1000,raid?'Log de raid':'Log')}
@@ -130,7 +130,7 @@ function spec(s,sim,prebis,all,P){
   const tb=el('button','chip',(tal.querySelector('h3')?.textContent||'Talentos').replace(/^Talentos/,'Ver talentos'));tb.type='button';tb.setAttribute('aria-expanded','false');
   tb.onclick=()=>{tal.hidden=!tal.hidden;tb.setAttribute('aria-expanded',!tal.hidden);tb.classList.toggle('on',!tal.hidden);if(!tal.hidden)tal.scrollIntoView({behavior:'smooth',block:'nearest'})};
   const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · ')],n=>P?planSlot(s,n,P,lists):slot(s,n,lists,all),
-    P?nota(s,P,lists):score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),link(s.url,'Set original'),
+    P?nota(s,P,lists):score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),Comun.from(s),
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
     ...(sim?.plan?[(()=>{const a=el('a','chip','Plan de equipo');a.href='plan.html?set='+s.id;return a})()]:[]),
