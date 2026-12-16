@@ -67214,6 +67214,8 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Vicentarro": "Confirmados",
+    "Rega": "Confirmados",
     "Txojanba": "Confirmados",
     "Cazalleta": "Confirmados",
     "HEREJE": "Confirmados",
@@ -67278,6 +67280,7 @@
    "sets": {
     "cicladosano": 19,
     "Dormamu": 152,
+    "Vicentarro": 161,
     "Txojanba": 54,
     "Cazalleta": 208,
     "HEREJE": 27,
