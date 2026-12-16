@@ -28380,27 +28380,87 @@
    "character": "Kuku Chad",
    "spec": "Warrior Fury",
    "tag": "Prebis",
-   "url": "https://sixtyupgrades.com/forever/set/ko9TrxyMNtCr2rcKHEHhQa",
-   "updated": "2026-12-16T10:23:39+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIOzJVAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL0ddAM46P4ANzJtAO1MRBP47ts8AhfjBQy5s0oiBRy0O0oiAS0Nz",
+   "updated": "2026-12-15T18:12:03+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
      "id": 12640,
      "name": "Lionheart Helm",
      "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcanum of Voracity"
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
-     "id": 279498,
-     "name": "Locket of Forbidden Love",
+     "id": 15411,
+     "name": "Mark of Fordring",
      "enchant_id": "spell:1249019",
      "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
-     "id": 280903,
-     "name": "Shoulders of Glory",
+     "id": 226858,
+     "name": "Spaulders of Heroism",
      "enchant_id": "spell:22593",
      "enchant": "Flame Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 226862,
+     "name": "Breastplate of Heroism",
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
+    },
+    "Waist": {
+     "id": 272403,
+     "name": "Valiant's Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226859,
+     "name": "Legplates of Heroism",
+     "enchant_id": "spell:15397",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 226857,
+     "name": "Battleboots of Heroism",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226863,
+     "name": "Bracers of Heroism",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 226861,
+     "name": "Gauntlets of Heroism",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
     },
     "Back": {
      "id": 278412,
@@ -28408,81 +28468,21 @@
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
-    "Chest": {
-     "id": 278452,
-     "name": "Warplate of Burden",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Wrist": {
-     "id": 278549,
-     "name": "Bracers of Royal Authority",
-     "enchant_id": "spell:20010",
-     "enchant": "Enchant Bracer - Superior Strength"
-    },
-    "Hands": {
-     "id": 278537,
-     "name": "Great-Horn Gauntlets",
-     "enchant_id": "spell:20013",
-     "enchant": "Enchant Gloves - Greater Strength"
-    },
-    "Waist": {
-     "id": 278303,
-     "name": "Shattering Star Girdle",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 278486,
-     "name": "Mortal King Legguards",
-     "enchant_id": "spell:15397",
-     "enchant": "Lesser Arcanum of Voracity"
-    },
-    "Feet": {
-     "id": 280900,
-     "name": "Greaves of Glory",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
-    },
-    "Ring 1": {
-     "id": 278311,
-     "name": "Ring of Last Light",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 19325,
-     "name": "Don Julio's Band",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 22321,
-     "name": "Heart of Wyrmthalak",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Main Hand": {
-     "id": 17068,
-     "name": "Deathbringer",
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 278220,
-     "name": "Stormwraith's Talon",
+     "id": 12590,
+     "name": "Felstriker",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 278666,
-     "name": "Crystalstring Hornbow",
+     "id": 18323,
+     "name": "Satyr's Bow",
      "enchant_id": null,
      "enchant": null
     }
@@ -28514,25 +28514,85 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-16T10:23:39+00:00",
+    "at": "2026-12-16T12:16:11+00:00",
     "slots": {
      "Head": {
       "id": 12640,
       "name": "Lionheart Helm",
       "enchant_id": "spell:15397",
-      "enchant": "Lesser Arcanum of Voracity"
+      "enchant": "Lesser Arcane Amalgamation"
      },
      "Neck": {
-      "id": 279498,
-      "name": "Locket of Forbidden Love",
+      "id": 15411,
+      "name": "Mark of Fordring",
       "enchant_id": "spell:1249019",
       "enchant": "Enchant Necklace - Strength"
      },
      "Shoulders": {
-      "id": 280903,
-      "name": "Shoulders of Glory",
+      "id": 226858,
+      "name": "Spaulders of Heroism",
       "enchant_id": "spell:22593",
       "enchant": "Flame Mantle of the Dawn"
+     },
+     "Chest": {
+      "id": 226862,
+      "name": "Breastplate of Heroism",
+      "enchant_id": "spell:13941",
+      "enchant": "Enchant Chest - Stats"
+     },
+     "Waist": {
+      "id": 272403,
+      "name": "Valiant's Waistguard",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226859,
+      "name": "Legplates of Heroism",
+      "enchant_id": "spell:15397",
+      "enchant": "Lesser Arcane Amalgamation"
+     },
+     "Feet": {
+      "id": 226857,
+      "name": "Battleboots of Heroism",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226863,
+      "name": "Bracers of Heroism",
+      "enchant_id": "spell:20010",
+      "enchant": "Enchant Bracer - Superior Strength"
+     },
+     "Hands": {
+      "id": 226861,
+      "name": "Gauntlets of Heroism",
+      "enchant_id": "spell:20013",
+      "enchant": "Enchant Gloves - Greater Strength"
+     },
+     "Ring 1": {
+      "id": 19325,
+      "name": "Don Julio's Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 272408,
+      "name": "Cutthroat's Signet",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 13965,
+      "name": "Blackhand's Breadth",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
+      "enchant_id": null,
+      "enchant": null
      },
      "Back": {
       "id": 278412,
@@ -28540,86 +28600,38 @@
       "enchant_id": "spell:1219587",
       "enchant": "Enchant Cloak - Agility"
      },
-     "Chest": {
-      "id": 278452,
-      "name": "Warplate of Burden",
-      "enchant_id": "spell:20025",
-      "enchant": "Enchant Chest - Greater Stats"
-     },
-     "Wrist": {
-      "id": 278549,
-      "name": "Bracers of Royal Authority",
-      "enchant_id": "spell:20010",
-      "enchant": "Enchant Bracer - Superior Strength"
-     },
-     "Hands": {
-      "id": 278537,
-      "name": "Great-Horn Gauntlets",
-      "enchant_id": "spell:20013",
-      "enchant": "Enchant Gloves - Greater Strength"
-     },
-     "Waist": {
-      "id": 278303,
-      "name": "Shattering Star Girdle",
-      "enchant_id": null,
-      "enchant": null
-     },
-     "Legs": {
-      "id": 278486,
-      "name": "Mortal King Legguards",
-      "enchant_id": "spell:15397",
-      "enchant": "Lesser Arcanum of Voracity"
-     },
-     "Feet": {
-      "id": 280900,
-      "name": "Greaves of Glory",
-      "enchant_id": "spell:1328948",
-      "enchant": "Enchant Boots - Speed"
-     },
-     "Ring 1": {
-      "id": 278311,
-      "name": "Ring of Last Light",
-      "enchant_id": null,
-      "enchant": null
-     },
-     "Ring 2": {
-      "id": 19325,
-      "name": "Don Julio's Band",
-      "enchant_id": null,
-      "enchant": null
-     },
-     "Trinket 1": {
-      "id": 22321,
-      "name": "Heart of Wyrmthalak",
-      "enchant_id": null,
-      "enchant": null
-     },
-     "Trinket 2": {
-      "id": 13965,
-      "name": "Blackhand's Breadth",
-      "enchant_id": null,
-      "enchant": null
-     },
      "Main Hand": {
-      "id": 17068,
-      "name": "Deathbringer",
+      "id": 12940,
+      "name": "Dal'Rend's Sacred Charge",
       "enchant_id": "spell:20034",
       "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 278220,
-      "name": "Stormwraith's Talon",
+      "id": 12590,
+      "name": "Felstriker",
       "enchant_id": "spell:20034",
       "enchant": "Enchant Weapon - Crusader"
      },
      "Ranged": {
-      "id": 278666,
-      "name": "Crystalstring Hornbow",
+      "id": 18323,
+      "name": "Satyr's Bow",
       "enchant_id": null,
       "enchant": null
      }
     }
    },
+   "key": "aaa040a51b3c",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "wpqt3FGZfY8Xr6BM",
    "seen": [
     [
      1797358323,
@@ -29564,7 +29576,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBBy1AzgFBC47-q8AorbBD48Un1QhBF47uU0oZAG47r_BH47u2zgFBI48Uk8A8MUBJ47v10oKBK47vp0oNAL47sHAM0ddAN1MRAOzJtBP47ts8AhfjBQz6M0oiBR47qs0oiAS47xq"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIOzJVAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL0ddAM46P4ANzJtAO1MRBP47ts8AhfjBQy5s0oiBRy0O0oiAS0Nz"
   },
   {
    "id": 195,
@@ -67202,6 +67214,7 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Paris": "Confirmados",
     "sneats": "Confirmados",
     "Apokka": "Confirmados",
     "Varannis": "Confirmados",
@@ -67252,14 +67265,13 @@
     "Axx": "Confirmados",
     "Critikarrier": "Confirmados",
     "Kolmor": "Confirmados",
-    "Paris": "Duda",
     "Dormamu": "Duda"
    },
    "closes": 1797451200,
    "roster": false,
    "sets": {
-    "Paris": 140,
     "Dormamu": 152,
+    "Paris": 140,
     "sneats": 39,
     "Apokka": 189,
     "Varannis": 167,
@@ -67318,6 +67330,9 @@
    "k": "raid10",
    "note": "Lidera Thila",
    "asis": {
+    "TeHacheCe": "Confirmados",
+    "Lenaoxton": "Confirmados",
+    "Docma": "Confirmados",
     "Thila": "Confirmados",
     "Ömeguita": "Confirmados",
     "Emar": "Confirmados",
@@ -67326,6 +67341,9 @@
    "closes": 1797507420,
    "roster": false,
    "sets": {
+    "TeHacheCe": 50,
+    "Lenaoxton": 63,
+    "Docma": 38,
     "Thila": 18,
     "Ömeguita": 162,
     "Emar": 47,
