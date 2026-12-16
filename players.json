@@ -75510,6 +75510,28 @@
    }
   },
   {
+   "id": "rh-1582871658509897820",
+   "d": "2026-12-19",
+   "t": "20:00",
+   "n": "10 · BARROW DEEPS 2",
+   "k": "raid10",
+   "note": "Lidera Vicentarro · MINICUNGUEO FUERA, COMISIONES FUERA, OKUPAS FUERA",
+   "asis": {
+    "Stenald": "Confirmados",
+    "Arcash/Deadkel": "Confirmados",
+    "Critikarrier": "Confirmados",
+    "Vicentarro": "Confirmados"
+   },
+   "closes": 1797706800,
+   "roster": false,
+   "sets": {
+    "Stenald": 215,
+    "Arcash/Deadkel": 62,
+    "Critikarrier": 34,
+    "Vicentarro": 202
+   }
+  },
+  {
    "id": "rh-1582110899857002708",
    "d": "2026-12-19",
    "t": "20:00",
