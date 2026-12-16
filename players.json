@@ -67214,6 +67214,7 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Txojanba": "Confirmados",
     "Cazalleta": "Confirmados",
     "HEREJE": "Confirmados",
     "robuyo": "Confirmados",
@@ -67277,6 +67278,7 @@
    "sets": {
     "cicladosano": 19,
     "Dormamu": 152,
+    "Txojanba": 54,
     "Cazalleta": 208,
     "HEREJE": 27,
     "robuyo": 8,
@@ -67340,6 +67342,7 @@
    "k": "raid10",
    "note": "Lidera Thila",
    "asis": {
+    "Txojanba": "Confirmados",
     "Kay": "Confirmados",
     "Bily": "Confirmados",
     "Axx": "Confirmados",
@@ -67355,6 +67358,7 @@
    "closes": 1797507420,
    "roster": false,
    "sets": {
+    "Txojanba": 54,
     "Kay": 23,
     "Bily": 191,
     "Axx": 141,
