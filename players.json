@@ -67349,6 +67349,7 @@
    "k": "raid10",
    "note": "Lidera Thila",
    "asis": {
+    "Minicunga": "Confirmados",
     "Txojanba": "Confirmados",
     "Kay": "Confirmados",
     "Bily": "Confirmados",
@@ -67450,6 +67451,7 @@
    "k": "raid40",
    "note": "Lidera kak0mena (Islero) · DRAGONES DE ONYXIA (ATTUNEMENT)",
    "asis": {
+    "Minicunga": "Confirmados",
     "kak0mena (Islero)": "Confirmados"
    },
    "closes": 1797714000,
