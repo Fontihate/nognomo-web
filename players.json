@@ -63550,6 +63550,9 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Faletelol": "Confirmados",
+    "Talon": "Confirmados",
+    "xhe": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Hectortitas": "Confirmados",
     "Cybersylux": "Confirmados",
@@ -63579,6 +63582,7 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Faletelol": 59,
     "Beren 🥔": 139,
     "Hectortitas": 159,
     "Cybersylux": 146,
