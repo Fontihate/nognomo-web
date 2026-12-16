@@ -67214,6 +67214,9 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "robuyo": "Confirmados",
+    "TeHacheCe": "Confirmados",
+    "Dayn": "Confirmados",
     "Paris": "Confirmados",
     "sneats": "Confirmados",
     "Apokka": "Confirmados",
@@ -67271,6 +67274,9 @@
    "roster": false,
    "sets": {
     "Dormamu": 152,
+    "robuyo": 8,
+    "TeHacheCe": 50,
+    "Dayn": 10,
     "Paris": 140,
     "sneats": 39,
     "Apokka": 189,
@@ -67421,7 +67427,6 @@
    "k": "raid40",
    "note": "Lidera kak0mena (Islero) · DRAGONES DE ONYXIA (ATTUNEMENT)",
    "asis": {
-    "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados"
    },
    "closes": 1797714000,
@@ -67513,7 +67518,6 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
-    "Talon": "Confirmados",
     "Squalol": "Confirmados",
     "Varannis": "Confirmados",
     "Pendregon": "Confirmados",
