@@ -67338,6 +67338,7 @@
    "k": "raid10",
    "note": "Lidera Thila",
    "asis": {
+    "Sacotico": "Confirmados",
     "TeHacheCe": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Docma": "Confirmados",
@@ -67349,6 +67350,7 @@
    "closes": 1797507420,
    "roster": false,
    "sets": {
+    "Sacotico": 174,
     "TeHacheCe": 50,
     "Lenaoxton": 63,
     "Docma": 38,
