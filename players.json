@@ -54627,12 +54627,12 @@
    }
   },
   {
-   "id": 165,
+   "id": 200,
    "class": "hunter",
    "spec": "Hunter Beast Mastery",
    "role": "dps",
    "name": "Turret · Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC0PE8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47up8Aok3BK47qd0oMAL47t6AM0ddAN1MRAO0aQBP47rT8AhfjBQ47xt2idBS46Sy8A22K",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC47rf8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47vD8Aok3BK47qd0oMAL47uBAM0ddANzJtAO1MRBP472S8AhfjBQ47xt2idBS47qr8A22K",
    "slots": {
     "Head": {
      "id": 252605,
@@ -54641,8 +54641,8 @@
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
-     "id": 18404,
-     "name": "Onyxia Tooth Pendant",
+     "id": 278271,
+     "name": "Seed of Unreason",
      "enchant_id": "spell:1249059",
      "enchant": "Enchant Necklace - Agility"
     },
@@ -54677,8 +54677,8 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 278473,
-     "name": "Sky-Shorn Bracers",
+     "id": 278499,
+     "name": "Kindred Bands",
      "enchant_id": "spell:1248599",
      "enchant": "Enchant Bracer - Superior Agility"
     },
@@ -54689,8 +54689,8 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 278426,
-     "name": "Gloomrunner's Ring",
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
      "enchant_id": null,
      "enchant": null
     },
@@ -54701,20 +54701,20 @@
      "enchant": null
     },
     "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
      "id": 22321,
      "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 19120,
-     "name": "Rune of the Guard Captain",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Back": {
-     "id": 278259,
-     "name": "Phantom Commander Cloak",
+     "id": 278962,
+     "name": "Omenfur Pelt",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
@@ -54725,8 +54725,8 @@
      "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
-     "id": 272594,
-     "name": "Premier High Warlord's Recurve",
+     "id": 278219,
+     "name": "Featherstorm Longbow",
      "enchant_id": "spell:1307050",
      "enchant": "SAF-T Ultra Precision Scope"
     }
@@ -54945,12 +54945,12 @@
    }
   },
   {
-   "id": 166,
+   "id": 201,
    "class": "hunter",
    "spec": "Hunter Marksmanship",
    "role": "dps",
    "name": "Turret · Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC0PE8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47up8Aok3BK47qd0oMAL47t6AM0ddAN1MRAO0aQBP47rT8AhfjBQ47xt2idBS46Sy8A22K",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC47rf8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47vD8Aok3BK47qd0oMAL47uBAM0ddANzJtAO1MRBP472S8AhfjBQ47xt2idBS47qr8A22K",
    "slots": {
     "Head": {
      "id": 252605,
@@ -54959,8 +54959,8 @@
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
-     "id": 18404,
-     "name": "Onyxia Tooth Pendant",
+     "id": 278271,
+     "name": "Seed of Unreason",
      "enchant_id": "spell:1249059",
      "enchant": "Enchant Necklace - Agility"
     },
@@ -54995,8 +54995,8 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 278473,
-     "name": "Sky-Shorn Bracers",
+     "id": 278499,
+     "name": "Kindred Bands",
      "enchant_id": "spell:1248599",
      "enchant": "Enchant Bracer - Superior Agility"
     },
@@ -55007,8 +55007,8 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 278426,
-     "name": "Gloomrunner's Ring",
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
      "enchant_id": null,
      "enchant": null
     },
@@ -55019,20 +55019,20 @@
      "enchant": null
     },
     "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
      "id": 22321,
      "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 19120,
-     "name": "Rune of the Guard Captain",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Back": {
-     "id": 278259,
-     "name": "Phantom Commander Cloak",
+     "id": 278962,
+     "name": "Omenfur Pelt",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
@@ -55043,8 +55043,8 @@
      "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
-     "id": 272594,
-     "name": "Premier High Warlord's Recurve",
+     "id": 278219,
+     "name": "Featherstorm Longbow",
      "enchant_id": "spell:1307050",
      "enchant": "SAF-T Ultra Precision Scope"
     }
@@ -55269,12 +55269,12 @@
    }
   },
   {
-   "id": 168,
+   "id": 203,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee · Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB47u41UYBC0PE8AosDAD48UhBF41Yj0oZAG47w4BH47uE1UYBI48Ue8A8MUBJ47up8Aok3BK47qdzJcAL47uBAM0ddAN1MRAO0aQBPy_88AhfjBQ46S10oiBR0O41jYBS47xq8A22K",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB47u41UYBC0L98AosDAD48UhBF47130oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK47qdzJcAL47uBAM0ddAN1MRAO0c5BP0L88AhfjBQz6MzIqBR0L61jYBS47xq8A22K",
    "slots": {
     "Head": {
      "id": 278488,
@@ -55283,8 +55283,8 @@
      "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
-     "id": 18404,
-     "name": "Onyxia Tooth Pendant",
+     "id": 18205,
+     "name": "Eskhandar's Collar",
      "enchant_id": "spell:1249059",
      "enchant": "Enchant Necklace - Agility"
     },
@@ -55295,14 +55295,14 @@
      "enchant": null
     },
     "Chest": {
-     "id": 252483,
-     "name": "Dawn Armor",
+     "id": 278935,
+     "name": "Scarletfang Vest",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
-     "id": 278616,
-     "name": "Winterhide Cinch",
+     "id": 278308,
+     "name": "Moonsplitter Cord",
      "enchant_id": null,
      "enchant": null
     },
@@ -55319,8 +55319,8 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 278473,
-     "name": "Sky-Shorn Bracers",
+     "id": 278499,
+     "name": "Kindred Bands",
      "enchant_id": "spell:1248599",
      "enchant": "Enchant Bracer - Superior Agility"
     },
@@ -55349,26 +55349,26 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 19120,
-     "name": "Rune of the Guard Captain",
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 13340,
-     "name": "Cape of the Black Baron",
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 272597,
-     "name": "Premier High Warlord's Right Claw",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
+     "id": 17068,
+     "name": "Deathbringer",
+     "enchant_id": "spell:13898",
+     "enchant": "Enchant Weapon - Fiery Weapon"
     },
     "Off Hand": {
-     "id": 18392,
-     "name": "Distracting Dagger",
+     "id": 18202,
+     "name": "Eskhandar's Left Claw",
      "enchant_id": "spell:23800",
      "enchant": "Enchant Weapon - Agility"
     },
@@ -55599,12 +55599,12 @@
    }
   },
   {
-   "id": 167,
+   "id": 202,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Turret · Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC0PE8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47up8Aok3BK47qd0oMAL47t6AM0ddAN1MRAO0aQBP47rT8AhfjBQ47xt2idBS46Sy8A22K",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC47rf8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47vD8Aok3BK47qd0oMAL47uBAM0ddANzJtAO1MRBP472S8AhfjBQ47xt2idBS47qr8A22K",
    "slots": {
     "Head": {
      "id": 252605,
@@ -55613,8 +55613,8 @@
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
-     "id": 18404,
-     "name": "Onyxia Tooth Pendant",
+     "id": 278271,
+     "name": "Seed of Unreason",
      "enchant_id": "spell:1249059",
      "enchant": "Enchant Necklace - Agility"
     },
@@ -55649,8 +55649,8 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 278473,
-     "name": "Sky-Shorn Bracers",
+     "id": 278499,
+     "name": "Kindred Bands",
      "enchant_id": "spell:1248599",
      "enchant": "Enchant Bracer - Superior Agility"
     },
@@ -55661,8 +55661,8 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 278426,
-     "name": "Gloomrunner's Ring",
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
      "enchant_id": null,
      "enchant": null
     },
@@ -55673,20 +55673,20 @@
      "enchant": null
     },
     "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
      "id": 22321,
      "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 19120,
-     "name": "Rune of the Guard Captain",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Back": {
-     "id": 278259,
-     "name": "Phantom Commander Cloak",
+     "id": 278962,
+     "name": "Omenfur Pelt",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
@@ -55697,8 +55697,8 @@
      "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
-     "id": 272594,
-     "name": "Premier High Warlord's Recurve",
+     "id": 278219,
+     "name": "Featherstorm Longbow",
      "enchant_id": "spell:1307050",
      "enchant": "SAF-T Ultra Precision Scope"
     }
@@ -55917,12 +55917,12 @@
    }
   },
   {
-   "id": 164,
+   "id": 199,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Weave · Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC0PE8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47up8Aok3BK47qd0oMAL0ddAM47uBAN1MRAO0aQBP47rT8AhfjBQ47w22idBS47qr8A22K",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC47rf8AosDAD48UhBF48Ug0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47vD8Aok3BK47qd0oMAL47uBAM0ddAN1MRAOzJtBP47rT8AhfjBQ47w22idBS47xq8A22K",
    "slots": {
     "Head": {
      "id": 252605,
@@ -55931,8 +55931,8 @@
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
-     "id": 18404,
-     "name": "Onyxia Tooth Pendant",
+     "id": 278271,
+     "name": "Seed of Unreason",
      "enchant_id": "spell:1249059",
      "enchant": "Enchant Necklace - Agility"
     },
@@ -55943,8 +55943,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 252483,
-     "name": "Dawn Armor",
+     "id": 280896,
+     "name": "Wildstalker's Breastplate",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
@@ -55967,8 +55967,8 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 278473,
-     "name": "Sky-Shorn Bracers",
+     "id": 278499,
+     "name": "Kindred Bands",
      "enchant_id": "spell:1248599",
      "enchant": "Enchant Bracer - Superior Agility"
     },
@@ -55979,14 +55979,14 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 19325,
-     "name": "Don Julio's Band",
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 278433,
-     "name": "Loop of Lingering Echoes",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -55997,8 +55997,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 19120,
-     "name": "Rune of the Guard Captain",
+     "id": 13965,
+     "name": "Blackhand's Breadth",
      "enchant_id": null,
      "enchant": null
     },
@@ -56015,8 +56015,8 @@
      "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
-     "id": 278219,
-     "name": "Featherstorm Longbow",
+     "id": 278666,
+     "name": "Crystalstring Hornbow",
      "enchant_id": "spell:1307050",
      "enchant": "SAF-T Ultra Precision Scope"
     }
@@ -56129,12 +56129,12 @@
    }
   },
   {
-   "id": 172,
+   "id": 204,
    "class": "mage",
    "spec": "Mage Arcane",
    "role": "dps",
    "name": "Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB48Nn1UcBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47tV1UcBI48Nk8AqFSBJ47qi8AhvwBK48Nj8AgCaAL46P2AM47tbAN1LcAO47sAAP47vrBQ1NP8AooFBRz6L8AhfbAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47vY1UcBI48Nk8AqFSBJ48Jw8AhvwBK48Nj8AgCaAL46P2AM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280455,
@@ -56167,8 +56167,8 @@
      "enchant": null
     },
     "Legs": {
-     "id": 278389,
-     "name": "Wildweave Pants",
+     "id": 278520,
+     "name": "Moonscribe Trousers",
      "enchant_id": "spell:22844",
      "enchant": "Arcanum of Focus"
     },
@@ -56179,8 +56179,8 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Wrist": {
-     "id": 278210,
-     "name": "Moonwake Bands",
+     "id": 280208,
+     "name": "Bracers of the Unmade King",
      "enchant_id": "spell:1220624",
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
@@ -56203,8 +56203,8 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 22268,
-     "name": "Draconic Infused Emblem",
+     "id": 272438,
+     "name": "Weakness Analyzer",
      "enchant_id": null,
      "enchant": null
     },
@@ -56215,22 +56215,16 @@
      "enchant": null
     },
     "Back": {
-     "id": 278539,
-     "name": "Astral Veil",
+     "id": 278270,
+     "name": "Decayer's Drape",
      "enchant_id": null,
      "enchant": null
     },
     "Main Hand": {
-     "id": 22383,
-     "name": "Sageblade",
-     "enchant_id": "spell:1248805",
-     "enchant": "Enchant Weapon - Revelation"
-    },
-    "Off Hand": {
-     "id": 17067,
-     "name": "Ancient Cornerstone Grimoire",
-     "enchant_id": "spell:1219579",
-     "enchant": "Enchant Off-Hand - Wisdom"
+     "id": 278229,
+     "name": "Soulrip Staff",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
     },
     "Ranged": {
      "id": 278226,
@@ -57113,11 +57107,117 @@
    }
   },
   {
-   "id": 178,
+   "id": 206,
    "class": "paladin",
    "spec": "Paladin Retribution",
    "role": "dps",
-   "name": "Pre-BiS",
+   "name": "Unsealed Wrath P1 · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47ur8AosBAD48VBBF48VA0oZAG47sEBH48U_1UYBI48U-0oXBJ48Jz8AhvwBK48U98AolgAL47sHAM471pAN1MRAO45ujBP47uO8AhfjBQ47qp0oiAS1aD",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 278475,
+     "name": "Gorget of Remorse",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 280929,
+     "name": "Justice Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280928,
+     "name": "Justice Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280927,
+     "name": "Justice Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280926,
+     "name": "Justice Greaves",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 280211,
+     "name": "Bracers of Borrowed Power",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 280925,
+     "name": "Justice Gauntlets",
+     "enchant_id": "spell:1248640",
+     "enchant": "Enchant Gloves - Superior Strength"
+    },
+    "Ring 1": {
+     "id": 278311,
+     "name": "Ring of Last Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278921,
+     "name": "Ring of Violet Diamonds",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 270275,
+     "name": "Cleansed Vilebranch Medallion",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278217,
+     "name": "Wyr'raendor, the Rotcleaver",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 205,
+   "class": "paladin",
+   "spec": "Paladin Retribution",
+   "role": "dps",
+   "name": "Unsealed Wrath · Pre-BiS",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBCzgT8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM46P2AN1MRAO46QVBP46P78AhfjBQpn0oiAS1aD",
    "slots": {
     "Head": {
@@ -63450,6 +63550,7 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Hectortitas": "Confirmados",
     "Cybersylux": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Fuwar": "Confirmados",
@@ -63477,6 +63578,7 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Hectortitas": 159,
     "Cybersylux": 146,
     "Mommy Issu - Titat": 33,
     "Fuwar": 51,
