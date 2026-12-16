@@ -50202,8 +50202,8 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI47tp0ZRBJ4vHM8Aol5BK4vHS0ZRALyzgAM43RYAN46QVAO0lEBPyznzEjBQ48Hb8AonYAS1Z-",
-   "updated": "2026-12-15T16:16:42+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDBD4vHO1QlBF4vHU0ZRAGy-kBH4vHP0ZRBI47tp0ZRBJ4vHM8Aol5BK4vHS0ZRALyzgAM43RYAN46QVAO48HcBP0PN0oPBQ48Hb8AonYAS1Z-",
+   "updated": "2026-12-16T17:48:18+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -50231,8 +50231,8 @@
      "enchant": "Rugged Armor Kit"
     },
     "Waist": {
-     "id": 226797,
-     "name": "Feralheart Waistguard",
+     "id": 13252,
+     "name": "Cloudrunner Girdle",
      "enchant_id": null,
      "enchant": null
     },
@@ -50279,16 +50279,16 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 19812,
-     "name": "Rune of the Dawn",
+     "id": 280060,
+     "name": "Lucky Shovelnose Tuft",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 12551,
-     "name": "Stoneshield Cloak",
-     "enchant_id": "spell:13635",
-     "enchant": "Enchant Cloak - Defense"
+     "id": 18413,
+     "name": "Cloak of Warding",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
     },
     "Main Hand": {
      "id": 280059,
@@ -50304,34 +50304,34 @@
     }
    },
    "tree": {
-    "time": 1797351402,
-    "source": "log",
+    "time": 1797443278,
+    "source": "addon",
     "points": {
-     "e129587": 2,
-     "e129578": 1,
-     "e129582": 5,
-     "e129584": 5,
-     "e129589": 2,
-     "e129598": 5,
-     "e129600": 3,
-     "e129601": 2,
-     "e129602": 2,
-     "e129603": 2,
-     "e129604": 1,
-     "e129606": 2,
-     "e129608": 2,
-     "e129609": 1,
-     "e129610": 2,
-     "e129612": 3,
-     "e129614": 4,
-     "e129615": 1,
-     "e129616": 1,
-     "e129618": 5
+     "s1223081": 5,
+     "s1223082": 2,
+     "s16819": 2,
+     "s16934": 5,
+     "s16947": 3,
+     "s16940": 2,
+     "s16929": 2,
+     "s17002": 2,
+     "s1238122": 1,
+     "s16942": 2,
+     "s16998": 2,
+     "s1328617": 1,
+     "s1223242": 2,
+     "s16972": 3,
+     "s417051": 4,
+     "s17007": 1,
+     "s407995": 1,
+     "s1328621": 1,
+     "s17069": 5,
+     "s17003": 5
     }
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-15T16:07:57+00:00",
+    "at": "2026-12-16T17:48:18+00:00",
     "slots": {
      "Head": {
       "id": 226801,
@@ -50348,8 +50348,8 @@
      "Shoulders": {
       "id": 226798,
       "name": "Feralheart Pauldrons",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:22597",
+      "enchant": "Nature Mantle of the Dawn"
      },
      "Chest": {
       "id": 226804,
@@ -50358,8 +50358,8 @@
       "enchant": "Rugged Armor Kit"
      },
      "Waist": {
-      "id": 226797,
-      "name": "Feralheart Waistguard",
+      "id": 13252,
+      "name": "Cloudrunner Girdle",
       "enchant_id": null,
       "enchant": null
      },
@@ -50406,16 +50406,16 @@
       "enchant": null
      },
      "Trinket 2": {
-      "id": 19812,
-      "name": "Rune of the Dawn",
+      "id": 280060,
+      "name": "Lucky Shovelnose Tuft",
       "enchant_id": null,
       "enchant": null
      },
      "Back": {
-      "id": 12551,
-      "name": "Stoneshield Cloak",
-      "enchant_id": "spell:13635",
-      "enchant": "Enchant Cloak - Defense"
+      "id": 18413,
+      "name": "Cloak of Warding",
+      "enchant_id": "spell:20015",
+      "enchant": "Enchant Cloak - Superior Defense"
      },
      "Main Hand": {
       "id": 280059,
@@ -50431,18 +50431,6 @@
      }
     }
    },
-   "key": "1772a06478b3",
-   "alts": {
-    "Trinket 2": [
-     {
-      "id": 280060,
-      "name": "Lucky Shovelnose Tuft",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "y3kJZH8dvFmMYCQ9",
    "seen": [
     [
      1797351402,
@@ -50652,7 +50640,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcG0vyT8A6Jw6CIgxABI4kvgBAAQBB4vHRzgIBC47D48AosDBD4vHO1QlBF4vHU0ZRAG4vHNBH4vHP0ZRBI47tp0ZRBJ4vHM8Aol5BK4vHS0ZRALyzgAM43RYAN46QVAO0lEBPyznzEjBQ48Hb8AonYAS1Z-"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcG0vyT8A6Jw6CIgxABI4kvgBAAQBB4vHRzgIBC47D48AosDBD4vHO1QlBF4vHU0ZRAGy-kBH4vHP0ZRBI47tp0ZRBJ4vHM8Aol5BK4vHS0ZRALyzgAM43RYAN46QVAO48HcBP0PN0oPBQ48Hb8AonYAS1Z-"
   },
   {
    "id": 155,
@@ -67132,7 +67120,7 @@
     "Docma": 38,
     "Kay": 23,
     "Terrak": 20,
-    "Thila": 18
+    "Thila": 32
    }
   },
   {
@@ -67374,7 +67362,7 @@
     "TeHacheCe": 50,
     "Lenaoxton": 63,
     "Docma": 38,
-    "Thila": 18,
+    "Thila": 32,
     "Ömeguita": 162,
     "Emar": 47,
     "Terrak": 20
