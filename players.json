@@ -67257,6 +67257,7 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Kukucha": "Confirmados",
     "Ömeguita": "Confirmados",
     "Yykk": "Confirmados",
     "Brencor": "Confirmados",
@@ -67307,6 +67308,7 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Kukucha": 16,
     "Ömeguita": 162,
     "Yykk": 44,
     "Brencor": 49,
