@@ -5,6 +5,7 @@
    "character": "Alahorda Drohala",
    "spec": "Warrior Fury",
    "tag": "actual",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJAC47TkAD0wFBFz060oaAG46PzBHzCa0ZRBIy7uyIXAJy5oAK0UCAL0ddAM0ERAN46QVAOzJtBPy_88AhfjBQ0Z_0oiBRtH0oiAS0aD",
    "updated": "2026-12-13T21:20:42+00:00",
    "class": "warrior",
@@ -254,6 +255,7 @@
    "character": "Alahorda Drohala",
    "spec": "Warrior Protection",
    "tag": "Actual",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB1NrBCynL8AosEADy9OBFz060oaAGy82BHzCa0ZRBIy7uyIXBJ48Hd8Aol5BKzSd0oNAL48GvAM0ddAN46QVAOzJtBP472S8AhfjBQtH0oiBR0dZ0oRAS0US",
    "updated": "2026-12-13T21:21:33+00:00",
    "class": "warrior",
@@ -503,6 +505,7 @@
    "character": "Alejandro Sombritas",
    "spec": "Priest Shadow",
    "tag": "Pre-Bis",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/priest/troll/FQBgcAAAAAQAB1LbBCy5h8AosBAD4vJrBF48HZ8AqFSAG0PFBH4vJs8AqFSBI4vJv8A8MUBJ41xT8AhvwBK0PH8AqFSAL46P2AM47JJANzJwAO46QWBP46P70oOBQ0OR8AhfcASzJS",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "priest",
@@ -856,6 +859,7 @@
    "character": "Anderx Cursed",
    "spec": "Warlock Affliction",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbAC1NjADzMABFzMp8AqFSAGyPvBH1Mm8AqFSBI46SK8A8MUBJ46SL0oLBK0PH8AqFSALyzhAM1OBAN1LcAO46QWAP46P7AQzJsBR0dN8AhfbASzJS",
    "updated": "2026-12-10T20:04:23+00:00",
    "class": "warlock",
@@ -1215,6 +1219,7 @@
    "character": "Antha Theßeast",
    "spec": "Hunter Beast Mastery",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQAB41adBCzgT8AosDAD0TeBF41YjzJVAG46PtAHza2BIzJv0oXBJ4vIl8Aok3BKza30oMAL0ERAM46P4ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "hunter",
@@ -1890,6 +1895,7 @@
    "character": "Antha Theßeast",
    "spec": "Hunter Marksmanship",
    "tag": "Pre raid",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/5Sm66KPxcWRT5HJyn9FaRA",
    "updated": "2026-12-07T11:33:14+00:00",
    "class": "hunter",
@@ -2102,6 +2108,7 @@
    "character": "Anuth Bonkseeker",
    "spec": "Shaman Elemental",
    "tag": "Current",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcBC1Nj8AosBBD4vKb1QhBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AqFSAL46P2AM1MjAN0QHAO46QWBP46P7zHCBQzJs8AooFBR1Mg0oQAS1Z_A",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "shaman",
@@ -2460,6 +2467,7 @@
    "character": "Apoc Steel",
    "spec": "Paladin Retribution",
    "tag": "Pre Bis",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB1NrAC0L9BD4vJ51QkAF4vJ9AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL46P2AM0ERAN46QVAO1MRAP46P7BQy0Q0oiAS1aD",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "paladin",
@@ -2821,6 +2829,7 @@
    "character": "Ardi Beltza",
    "spec": "Warlock Affliction",
    "tag": "1",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG46PpBH1Mm1UcBI0KW8A8MUBJ41xT8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS",
    "updated": "2026-12-11T18:11:22+00:00",
    "class": "warlock",
@@ -3056,6 +3065,7 @@
    "character": "Berengario Tractorista",
    "spec": "Paladin Protection",
    "tag": "Def capped",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/2mnCaXPm16oWkaSRzTGAKr",
    "updated": "2026-12-11T17:20:35+00:00",
    "class": "paladin",
@@ -3594,6 +3604,7 @@
    "character": "Berengario Tractorista",
    "spec": "Paladin Retribution",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB1Nr1UYBC1Nj8AosBAD4vJ5BF4vJ9zJVAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWALyzhAM46P2AN46QVAO45txBP46P78AhfjBQzAE0oiAS46QT",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "paladin",
@@ -4572,6 +4583,7 @@
    "character": "Bily Dákid",
    "spec": "Priest Discipline",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJj1UcBC0UD8AosCAD4vJnBF4vJh0oZAG47-jBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaBK4vJmzJcAL1MeAM46P3AN0QFAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS1No",
    "updated": "2026-12-09T23:00:23+00:00",
    "class": "priest",
@@ -5040,6 +5052,7 @@
    "character": "Bily Dákid",
    "spec": "Priest Holy",
    "tag": "Release",
+   "source": "wowhead",
    "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJjAC0UDADzMbAF4vJhAG46PqAH4vJiAI4vJoAJ4vJlAK4vJmAL1MeAM46P3AN46QXAO0QFAP0QuAQzAQARzmdAS1LO",
    "updated": "2026-12-15T16:16:42+00:00",
    "class": "priest",
@@ -6199,6 +6212,7 @@
    "character": "Bladorz Almighty",
    "spec": "Paladin Protection",
    "tag": "Protection OS - 440 Defense",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKN1UcBC47D48AosEAD4vKLBF4vKQ0oaAGzT8BHzT_8AqFSBIzT98AqFSAJ4063BKzT-8AqFSAL1MbAM46P5AN46QYAOyoCAPy6HBQ0Jg0oiBRy0azzPAS1aD",
    "updated": "2026-12-13T17:03:59+00:00",
    "class": "paladin",
@@ -6570,6 +6584,7 @@
    "character": "Bladorz Almighty",
    "spec": "Paladin Protection",
    "tag": "Protection OS spell",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKN1UcBC47D48AosEAD4vKLBF4vKQ0oaAG4vKKBH4vKM8AqFSBI4vKP8AqFSBJ4vKJ8AhvwBK4vKO8AqFSALyl1AM1MjAN46QYAOyoCAPy6HBQ0Jg0oiBR1MgzzPAS1aD",
    "updated": "2026-12-11T17:20:35+00:00",
    "class": "paladin",
@@ -6963,6 +6978,7 @@
    "character": "Bladorz Almighty",
    "spec": "Paladin Retribution",
    "tag": "preBiS w/ hit",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM1MjAN1MRAO46QVBP46P78AhfjBQy0Q0oiAS1aD",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "paladin",
@@ -7956,6 +7972,7 @@
    "character": "Brencor Grewerd",
    "spec": "Paladin Holy",
    "tag": "Pre-Bis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/ckmcUTqbbqNnSdEfsknA3C",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "paladin",
@@ -8459,6 +8476,7 @@
    "character": "Busta Grimes",
    "spec": "Rogue Subtlety",
    "tag": "pre-raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtBC1Jm8AosDAD4vHqBF4vHpzJVAG46PrAHza2BI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM0ERAN0c5AO1MRBPy_88AhfjBQy5s0oiBR0dc0oiAS0aD",
    "updated": "2026-12-15T21:07:09+00:00",
    "class": "rogue",
@@ -8710,6 +8728,7 @@
    "character": "Calentito Chill",
    "spec": "Priest Shadow",
    "tag": "pre bis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/eijwVzHycnaQ3gST7Ac4Eu",
    "updated": "2026-12-11T22:09:02+00:00",
    "class": "priest",
@@ -9088,6 +9107,7 @@
    "character": "Carmo Najh",
    "spec": "Hunter Marksmanship",
    "tag": "pre-raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQAB41adACzgTAD0TeBF41Yj8AqFQAG46PtBH0UQ8AqFQBIzJvzJPBJ4vIlxpDBK1Nq0oMAL46P4AMy8KAN1MRAOzJtBPy_8zIaAQ48FGBS0aDyyM",
    "updated": "2026-12-13T01:55:04+00:00",
    "class": "hunter",
@@ -9322,6 +9342,7 @@
    "character": "Cazalleta Man",
    "spec": "Warlock Affliction",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC0Tj8AosBAD0TZBFzMY8AqFPAGyluBHy9S8AqFPBIyoO8A8MUBJz0fxkBBK0PH8AqFSALyzhAM46P2AN46QWAO0QDBP46P7xo7BQ0Ok8AooFBR1LN8AhfbASzJS",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "warlock",
@@ -9700,6 +9721,7 @@
    "character": "Chechu Lin",
    "spec": "Paladin Protection",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB4vKNACynLAD4vKLBFzUA8AqFPAG4vKKAH4vKMBI4vKP8A8MUAJ4vKJBKzT-8AqFPAL0NrAM1MjANy9TAO0FOBP46P78AhfjAQ0JgBRzAfyIVAS46QT",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "paladin",
@@ -10061,6 +10083,7 @@
    "character": "Chechu Lin",
    "spec": "Paladin Retribution",
    "tag": "PreBis",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB4vKA1UYBC1Jm8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL46P2AM1MjANzJtAO46QVAP46P7BQyoBzIqAS46QT",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "paladin",
@@ -10740,6 +10763,7 @@
    "character": "Cicladosano Forever",
    "spec": "Hunter Marksmanship",
    "tag": "Set release",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/mAQRGENe6ii9Wtj1cz1aXq",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "hunter",
@@ -11877,6 +11901,7 @@
    "character": "Cille Pala",
    "spec": "Paladin Retribution",
    "tag": "Pre-raid",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/2LEcfXGEsJDjwudM7Hcpu3",
    "updated": "2026-12-06T20:01:57+00:00",
    "class": "paladin",
@@ -12089,6 +12114,7 @@
    "character": "Comandante Vicentarro",
    "spec": "Shaman Enhancement",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB48HsACzgTAD47D5AFzJYAG4vKqAHy6DAIzJvAJ4vKpAK4vKuAL465EAMy-BANzJtAO46QVAP0rbAQy6JAS1Z_A",
    "updated": "2026-12-09T16:52:00+00:00",
    "class": "shaman",
@@ -12430,6 +12456,7 @@
    "character": "Comandante Vicentarro",
    "spec": "Shaman Restoration",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARABy6AACzuVAD46yuAF48GtAG4vKqAH0OyAIzJiAJzJxAK0Q_ALy9aAM46P3ANyoLAO0QHAP0O1AQzAQARzSgAS1Z_A",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "shaman",
@@ -12787,6 +12814,7 @@
    "character": "Corle One",
    "spec": "Hunter Beast Mastery",
    "tag": "Previs hunter BM",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/dyYfxVXn8Yt2XGmUTYeMnM",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "hunter",
@@ -13447,6 +13475,7 @@
    "character": "Critika Chonda",
    "spec": "Warrior Fury",
    "tag": "fury pve prebis p1",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/qrbMQ91tExdToRWZt8DWRr",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "warrior",
@@ -13956,6 +13985,7 @@
    "character": "Czere Zas",
    "spec": "Warrior Protection",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB1NrBC47D48AosEADz09BFzgV0oaAG46RgBHzCa0ZRBI46Re8A8MUBJ46Rf8Aol5BK46Rh0oMAL0ddAM46P4AN0HVAO1MRBP46P_8AhfjBQzme8AonYBRy0a0oRAS0Nz",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "warrior",
@@ -15121,6 +15151,7 @@
    "character": "Dama Conrama",
    "spec": "Warrior Fury",
    "tag": "Prebis",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYBCzgT8AorbADy5fBF4vIOzJVAG46PzBHzCa1UYBI4vIJ8A8MUBJy5o0oKBK4vIN0oNAL46P4AM0ddANzJtAO46QVBPy_88AhfjBQy5s0oiBRy5r0oiAS0Nz",
    "updated": "2026-12-15T16:16:42+00:00",
    "class": "warrior",
@@ -15618,6 +15649,7 @@
    "character": "Dama Conrama",
    "spec": "Warrior Protection",
    "tag": "Prebis tank",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB4vIV1UeAC47D4AD4vITBF4vIY0ZRAG4vISBH4vIU0ZRBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0a0oRASz5E",
    "updated": "2026-12-14T20:01:46+00:00",
    "class": "warrior",
@@ -15867,6 +15899,7 @@
    "character": "Dayn Spain",
    "spec": "Priest Holy",
    "tag": "Prebis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/dBWiUXdBv4LFCNz2rjvW1M",
    "updated": "2026-12-16T11:25:52+00:00",
    "class": "priest",
@@ -16678,6 +16711,7 @@
    "character": "Deadkel Betrayer",
    "spec": "Warrior Protection",
    "tag": "Equipo Tank",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/7na199HLMa9R3Fvd1BWYZW",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "warrior",
@@ -17054,6 +17088,7 @@
    "character": "Delicious Seed",
    "spec": "Warrior Arms",
    "tag": "pre-bis",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB0wJzgFBCzgT8AorbADy5fBF46Q_0oZAG46PzBHza2zgFBIy7u0oXBJ48Hd0oKBKza30oNAL43RbAM0ERAN0aQAOzJtAP0N4BQ0aC0oiASy1L",
    "updated": "2026-12-11T19:09:25+00:00",
    "class": "warrior",
@@ -17501,6 +17536,7 @@
    "character": "Divino Tinto",
    "spec": "Paladin Protection",
    "tag": "tank",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB1NrzgIBC47D48AosEBDzS41QhBFzUA0oaAGzT8BHzT_8AqFPBIzT90oUBJ4vKJ8Aol5BKzT-8AqFPAL46P5AM1OBAN46QYAOy99BP46P70oOBQ1NP0oiBRy0azzPAS1aD",
    "updated": "2026-12-13T14:40:41+00:00",
    "class": "paladin",
@@ -17750,6 +17786,7 @@
    "character": "Docma Orange",
    "spec": "Druid Feral DPS",
    "tag": "Prebis Feral Gato",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/7rZWoyu6BYMoYhbsGXZHuJ",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "druid",
@@ -18245,6 +18282,7 @@
    "character": "Dormamu Lock",
    "spec": "Warlock Affliction",
    "tag": "Preraid affly",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC0Tj8AosBAD0TZBFzMY8AqFPAG46PpBHy9S1UcBIyoO8A8MUBJ0Qh8AhvwBK0PH8AqFPAL1MjAM46P2AN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "warlock",
@@ -19017,6 +19055,7 @@
    "character": "Dormamu Lock",
    "spec": "Warlock Demonology",
    "tag": "Pre-raid Demon",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD0UA1QlBF48HZ8AqFPAG46PpBHy9S1UcBIyoO8A8MUBJ0Qh8AhvwBK4vI_8AqFPAL1MjAM46P2AN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS",
    "updated": "2026-12-09T23:00:23+00:00",
    "class": "warlock",
@@ -19538,6 +19577,7 @@
    "character": "Dormamu Lock",
    "spec": "Warlock Destruction",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD0UA1QlBF48HZ8AqFPAG46PpBH0OK8AqFPBIyoO8A8MUBJ0Qh8AhvwBK4vI_8AqFPAL1MjAM46P2AN45txAO46QWBP46P70oOBQ0RG8AhfcASzJS",
    "updated": "2026-12-09T23:00:23+00:00",
    "class": "warlock",
@@ -19982,6 +20022,7 @@
    "character": "Dreka Dranosh",
    "spec": "Hunter Marksmanship",
    "tag": "Pre-raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQAB0PVACzgTAD47D5BF47Tj0ZRAG46PtAHza2AIzJvAJ0OnAKza3AL46P4AM43RZANzJtAO48HhAPy_8AQ48FGBS0aDyyM",
    "updated": "2026-12-14T21:10:46+00:00",
    "class": "hunter",
@@ -20217,6 +20258,7 @@
    "character": "Eliohs Totems",
    "spec": "Shaman Enhancement",
    "tag": "pre-raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB0qGACysnAD4vKbBFzJYzJVAG4vKqBH41Ym8AqFPBI4vKv8AqFPBJ4vKpzJTBK4vKezJcAL0ERAMzABAN1MRAOzJtBP46P78AhfjBQwDP0oiAS46QQ",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "shaman",
@@ -20570,6 +20612,7 @@
    "character": "Emsis Main",
    "spec": "Shaman Elemental",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKlzfMAC1NjAD4vKbBF4vKo0ocAG4vKgAH4vKdAI4vKfAJ4vKZAK4vKeALzqaAM465DANzJwAO45txAP0QuAQ490aAR47PIAS44DU",
    "updated": "2026-12-09T23:00:23+00:00",
    "class": "shaman",
@@ -21039,6 +21082,7 @@
    "character": "Emsis Main",
    "spec": "Shaman Restoration",
    "tag": "Release",
+   "source": "wowhead",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy81AD4vKjAF4vKoAG4vKiAH4vKkAI4vKnAJzJxAK4vKmAL1MeAMzqaAN46QXAO0QHAP0QuAQzAQAR0EWAS1aA",
    "updated": "2026-12-13T19:40:02+00:00",
    "class": "shaman",
@@ -22157,6 +22201,7 @@
    "character": "Falete Mandokiriano",
    "spec": "Druid Restoration",
    "tag": "resto gear",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/uM1MqNyjcLUJcdxPEfCcXw",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "druid",
@@ -22526,6 +22571,7 @@
    "character": "Fu Ladin",
    "spec": "Paladin Holy",
    "tag": "Preraid",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/kNKrWZgJp55fkJrzY5u9TS",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "paladin",
@@ -23475,6 +23521,7 @@
    "character": "Gloul Sorolu",
    "spec": "Rogue Subtlety",
    "tag": "pre-raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAByp1ACyp9ADzayAF41YjAG46PrAHza2AIz0nAJ4vHuAKza3AL45sHAMyEdANzJtAO48HhAPylKAQy5sARwRTAS48G0",
    "updated": "2026-12-09T23:46:07+00:00",
    "class": "rogue",
@@ -23728,6 +23775,7 @@
    "character": "Grem Hunt",
    "spec": "Hunter Marksmanship",
    "tag": "prebis fk mm",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/ay6n5GxwrAW9WqTgA4oQjW",
    "updated": "2026-12-15T16:16:42+00:00",
    "class": "hunter",
@@ -24815,6 +24863,7 @@
    "character": "Gyoon Sito",
    "spec": "Druid Restoration",
    "tag": "Equipo actual",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBFzAC8AqFSAG4vG8BH4vHDzgOAI4vG9BJ4vG-1jaBK4vHAzJcALy9aAM46P3AN0QGAOyoLBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN",
    "updated": "2026-12-16T01:53:43+00:00",
    "class": "druid",
@@ -25280,9 +25329,10 @@
    "id": 197,
    "character": "Hectortitas Gorditas",
    "spec": "Warrior Fury",
-   "tag": "",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB0wJ1UYBC1Jm8AorbADy5fBFyp2zJVAGzJnBHza21UYBI4vIJ8A8MUBJzA4zJTBKza30oNALzAdAM46P4ANzJtAO46QVBPy_88AhfjBQ48G90oiBR1MS0oiAS48G0",
-   "updated": "2026-12-14T15:59:06+00:00",
+   "tag": "Fury",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcAAAAARBB0wJ1UYBC1Jm8AorbADy5fBF4vIOzJVAGzJnBHza21UYBI4vIJ8A8MUBJzA4zJTBKza30oNAL46P4AMzAdANzJtAO46QVBPy_88AhfjBQ48G90oiBR1MS0oiAS48G0",
+   "updated": "2026-12-16T15:00:18+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -25304,8 +25354,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 11926,
-     "name": "Deathdealer Breastplate",
+     "id": 226862,
+     "name": "Breastplate of Heroism",
      "enchant_id": "spell:13941",
      "enchant": "Enchant Chest - Stats"
     },
@@ -25340,14 +25390,14 @@
      "enchant": "Enchant Gloves - Greater Strength"
     },
     "Ring 1": {
-     "id": 13373,
-     "name": "Band of Flesh",
+     "id": 272408,
+     "name": "Cutthroat's Signet",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 272408,
-     "name": "Cutthroat's Signet",
+     "id": 13373,
+     "name": "Band of Flesh",
      "enchant_id": null,
      "enchant": null
     },
@@ -25389,33 +25439,30 @@
     }
    },
    "tree": {
-    "time": 1797263946,
-    "source": "log",
+    "time": 1797433180,
+    "source": "addon",
     "points": {
-     "e130657": 1,
-     "e130658": 3,
-     "e130660": 1,
-     "e130661": 5,
-     "e130662": 2,
-     "e130663": 5,
-     "e130667": 5,
-     "e130669": 5,
-     "e130677": 2,
-     "e130679": 1,
-     "e130680": 3,
-     "e130681": 1,
-     "e130682": 2,
-     "e130683": 3,
-     "e130684": 3,
-     "e130686": 3,
-     "e130688": 3,
-     "e130707": 2,
-     "e141298": 1
+     "s16462": 4,
+     "s12317": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s23922": 1,
+     "s29787": 3,
+     "s16538": 5,
+     "s12312": 2,
+     "s12809": 1,
+     "s1310317": 1,
+     "s12797": 3,
+     "s12975": 1,
+     "s1310316": 2,
+     "s12297": 5,
+     "s12298": 5,
+     "s12792": 3
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-13T19:31:13+00:00",
+    "at": "2026-12-16T15:00:18+00:00",
     "slots": {
      "Head": {
       "id": 20521,
@@ -25436,8 +25483,8 @@
       "enchant": null
      },
      "Chest": {
-      "id": 11926,
-      "name": "Deathdealer Breastplate",
+      "id": 226862,
+      "name": "Breastplate of Heroism",
       "enchant_id": "spell:13941",
       "enchant": "Enchant Chest - Stats"
      },
@@ -25472,14 +25519,14 @@
       "enchant": "Enchant Gloves - Greater Strength"
      },
      "Ring 1": {
-      "id": 13373,
-      "name": "Band of Flesh",
+      "id": 272408,
+      "name": "Cutthroat's Signet",
       "enchant_id": null,
       "enchant": null
      },
      "Ring 2": {
-      "id": 272408,
-      "name": "Cutthroat's Signet",
+      "id": 13373,
+      "name": "Band of Flesh",
       "enchant_id": null,
       "enchant": null
      },
@@ -25521,18 +25568,6 @@
      }
     }
    },
-   "key": "3cceaad8467b",
-   "alts": {
-    "Chest": [
-     {
-      "id": 226862,
-      "name": "Breastplate of Heroism",
-      "enchant_id": "spell:13941",
-      "enchant": "Enchant Chest - Stats"
-     }
-    ]
-   },
-   "log": "fa6GcFKzRnQDbZ8p",
    "seen": [
     [
      1797263946,
@@ -25753,23 +25788,24 @@
      {}
     ]
    ],
-   "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwIiS4gag8Bg_oh5AAARBB0wJ1UYBC1Jm8AorbADy5fBFyp2zJVAGzJnBHza21UYBI4vIJ8A8MUBJzA4zJTBKza30oNALzAdAM46P4ANzJtAO46QVBPy_88AhfjBQ48G90oiBR1MS0oiAS48G0"
+   "race": "high-order-skyborne",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcCEI4gXgFS4gah56wirJAARBB0wJ1UYBC1Jm8AorbADy5fBF4vIOzJVAGzJnBHza21UYBI4vIJ8A8MUBJzA4zJTBKza30oNAL46P4AMzAdANzJtAO46QVBPy_88AhfjBQ48G90oiBR1MS0oiAS48G0"
   },
   {
    "id": 159,
    "character": "Hectortitas Gorditas",
    "spec": "Warrior Protection",
    "tag": "Tank",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcAAAAARAB1NrAC47D4ADz09AFzgVAGzJnAHzCaAIz0-AJ4vIRAK4vIWAL46P4AMzAdAN0QCAOzJtAP0ThAQ48G9BRzAfyIVAS48G0",
-   "updated": "2026-12-15T20:00:50+00:00",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcAAAAARBB48Uu1UeBC47D48AosDAD4vITBF4vIY8A2z7AGy82BH4vIU8A2z7BI4vIX8A8MUBJ4vIR0oLBK4vIW8A2z7AL46P4AMzAdANy95AO46QVBP46P_8AhfjBQ48G90oiBRy0a0oRAS48G0",
+   "updated": "2026-12-16T14:58:04+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
-     "id": 22411,
-     "name": "Helm of the Executioner",
-     "enchant_id": null,
-     "enchant": null
+     "id": 280910,
+     "name": "Greathelm of Glory",
+     "enchant_id": "spell:22846",
+     "enchant": "Arcanum of Protection"
     },
     "Neck": {
      "id": 275736,
@@ -25778,34 +25814,34 @@
      "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
-     "id": 16733,
-     "name": "Spaulders of Valor",
+     "id": 226867,
+     "name": "Pauldrons of Heroism",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 15413,
-     "name": "Ornate Adamantium Breastplate",
-     "enchant_id": null,
-     "enchant": null
+     "id": 226872,
+     "name": "Chestguard of Heroism",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
     },
     "Waist": {
-     "id": 13959,
-     "name": "Omokk's Girth Restrainer",
+     "id": 13142,
+     "name": "Brigam Girdle",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 13498,
-     "name": "Handcrafted Mastersmith Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "id": 226868,
+     "name": "Legguards of Heroism",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
     },
     "Feet": {
-     "id": 16734,
-     "name": "Boots of Valor",
-     "enchant_id": null,
-     "enchant": null
+     "id": 226871,
+     "name": "Sabatons of Heroism",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 226865,
@@ -25832,22 +25868,22 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 18466,
-     "name": "Royal Seal of Eldre'Thalas",
+     "id": 13209,
+     "name": "Seal of the Dawn",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 18689,
-     "name": "Phantasmal Cloak",
-     "enchant_id": null,
-     "enchant": null
+     "id": 272415,
+     "name": "Stalwart Cloak",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
      "id": 280029,
@@ -25856,10 +25892,10 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 13375,
-     "name": "Crest of Retribution",
-     "enchant_id": "spell:9781",
-     "enchant": "Mithril Shield Spike"
+     "id": 12602,
+     "name": "Draconian Deflector",
+     "enchant_id": "spell:20017",
+     "enchant": "Enchant Shield - Greater Stamina"
     },
     "Ranged": {
      "id": 280020,
@@ -25869,84 +25905,84 @@
     }
    },
    "tree": {
-    "time": 1797364850,
-    "source": "log",
+    "time": 1797433029,
+    "source": "addon",
     "points": {
-     "e130661": 5,
-     "e130667": 5,
-     "e130669": 5,
-     "e130687": 4,
-     "e130689": 1,
-     "e130691": 3,
-     "e130692": 5,
-     "e130694": 2,
-     "e130695": 1,
-     "e130696": 1,
-     "e130699": 3,
-     "e130700": 1,
-     "e130701": 2,
-     "e130705": 5,
-     "e130706": 5,
-     "e137848": 3
+     "s16462": 4,
+     "s12317": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s23922": 1,
+     "s29787": 3,
+     "s16538": 5,
+     "s12312": 2,
+     "s12809": 1,
+     "s1310317": 1,
+     "s12797": 3,
+     "s12975": 1,
+     "s1310316": 2,
+     "s12297": 5,
+     "s12298": 5,
+     "s12792": 3
     }
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-09T16:20:00+00:00",
+    "at": "2026-12-16T14:58:04+00:00",
     "slots": {
      "Head": {
-      "id": 22411,
-      "name": "Helm of the Executioner",
-      "enchant_id": null,
-      "enchant": null
+      "id": 280910,
+      "name": "Greathelm of Glory",
+      "enchant_id": "spell:22846",
+      "enchant": "Arcanum of Protection"
      },
      "Neck": {
       "id": 275736,
       "name": "Horn of Ve'han",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1249059",
+      "enchant": "Enchant Necklace - Agility"
      },
      "Shoulders": {
-      "id": 16733,
-      "name": "Spaulders of Valor",
+      "id": 226867,
+      "name": "Pauldrons of Heroism",
       "enchant_id": null,
       "enchant": null
      },
      "Chest": {
-      "id": 15413,
-      "name": "Ornate Adamantium Breastplate",
-      "enchant_id": null,
-      "enchant": null
+      "id": 226872,
+      "name": "Chestguard of Heroism",
+      "enchant_id": "spell:1306907",
+      "enchant": "Wild Leather Armor Kit"
      },
      "Waist": {
-      "id": 13959,
-      "name": "Omokk's Girth Restrainer",
+      "id": 13142,
+      "name": "Brigam Girdle",
       "enchant_id": null,
       "enchant": null
      },
      "Legs": {
-      "id": 13498,
-      "name": "Handcrafted Mastersmith Leggings",
-      "enchant_id": null,
-      "enchant": null
+      "id": 226868,
+      "name": "Legguards of Heroism",
+      "enchant_id": "spell:1306907",
+      "enchant": "Wild Leather Armor Kit"
      },
      "Feet": {
-      "id": 16734,
-      "name": "Boots of Valor",
-      "enchant_id": null,
-      "enchant": null
+      "id": 226871,
+      "name": "Sabatons of Heroism",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
      },
      "Wrist": {
       "id": 226865,
       "name": "Wristguards of Heroism",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20011",
+      "enchant": "Enchant Bracer - Superior Stamina"
      },
      "Hands": {
       "id": 226870,
       "name": "Handguards of Heroism",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1306907",
+      "enchant": "Wild Leather Armor Kit"
      },
      "Ring 1": {
       "id": 272408,
@@ -25961,34 +25997,34 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 18466,
-      "name": "Royal Seal of Eldre'Thalas",
+      "id": 13209,
+      "name": "Seal of the Dawn",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 13965,
-      "name": "Blackhand's Breadth",
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
       "enchant_id": null,
       "enchant": null
      },
      "Back": {
-      "id": 18689,
-      "name": "Phantasmal Cloak",
-      "enchant_id": null,
-      "enchant": null
+      "id": 272415,
+      "name": "Stalwart Cloak",
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
      },
      "Main Hand": {
       "id": 280029,
       "name": "Cinderedge Crescent",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 13375,
-      "name": "Crest of Retribution",
-      "enchant_id": "spell:9781",
-      "enchant": "Mithril Shield Spike"
+      "id": 12602,
+      "name": "Draconian Deflector",
+      "enchant_id": "spell:20017",
+      "enchant": "Enchant Shield - Greater Stamina"
      },
      "Ranged": {
       "id": 280020,
@@ -25998,100 +26034,6 @@
      }
     }
    },
-   "key": "9a70bd12604d",
-   "alts": {
-    "Head": [
-     {
-      "id": 280910,
-      "name": "Greathelm of Glory",
-      "enchant_id": "spell:22846",
-      "enchant": "Arcanum of Protection"
-     }
-    ],
-    "Shoulders": [
-     {
-      "id": 226867,
-      "name": "Pauldrons of Heroism",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Back": [
-     {
-      "id": 272415,
-      "name": "Stalwart Cloak",
-      "enchant_id": "spell:1219587",
-      "enchant": "Enchant Cloak - Agility"
-     }
-    ],
-    "Chest": [
-     {
-      "id": 226872,
-      "name": "Chestguard of Heroism",
-      "enchant_id": "spell:1306907",
-      "enchant": "Wild Leather Armor Kit"
-     }
-    ],
-    "Waist": [
-     {
-      "id": 13142,
-      "name": "Brigam Girdle",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Legs": [
-     {
-      "id": 226868,
-      "name": "Legguards of Heroism",
-      "enchant_id": "spell:1306907",
-      "enchant": "Wild Leather Armor Kit"
-     }
-    ],
-    "Feet": [
-     {
-      "id": 226871,
-      "name": "Sabatons of Heroism",
-      "enchant_id": "spell:1328948",
-      "enchant": "Enchant Boots - Speed"
-     }
-    ],
-    "Trinket 2": [
-     {
-      "id": 272437,
-      "name": "Adaptive Combat Assistant",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 17774,
-      "name": "Mark of the Chosen",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 19120,
-      "name": "Rune of the Guard Captain",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 13209,
-      "name": "Seal of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Off Hand": [
-     {
-      "id": 12602,
-      "name": "Draconian Deflector",
-      "enchant_id": "spell:20017",
-      "enchant": "Enchant Shield - Greater Stamina"
-     }
-    ]
-   },
-   "log": "3thAPrvcgVb49wLF",
    "seen": [
     [
      1797364850,
@@ -26225,13 +26167,14 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcCEI4gXgFS4gah56wirJAARAB1NrBC47D48AosDADz09AFzgVAGzJnAHzCaAIz0-BJ4vIR0oLBK4vIW8A2z7AL46P4AMzAdAN0QCAOzJtAP0ThBQ48G90oiBRzAfyIVAS48G0"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/high-order-skyborne/FQBgcCEI4gXgFS4gah56wirJAARBB48Uu1UeBC47D48AosDAD4vITBF4vIY8A2z7AGy82BH4vIU8A2z7BI4vIX8A8MUBJ4vIR0oLBK4vIW8A2z7AL46P4AMzAdANy95AO46QVBP46P_8AhfjBQ48G90oiBRy0a0oRAS48G0"
   },
   {
    "id": 188,
    "character": "Inmo Chill",
    "spec": "Mage Arcane",
    "tag": "pre-raid-realistic",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAARAB1LbAC1NjAD0TZAF48HZAGz0NAHz0PAI0KWAJz0LAKz0MAL46P2AM47D6AN46QWAOzJwAP46P7BQzJs8AooFAR1LNAS1No",
    "updated": "2026-12-12T17:42:32+00:00",
    "class": "mage",
@@ -26594,6 +26537,7 @@
    "character": "Islero Miura",
    "spec": "Druid Feral Tank",
    "tag": "inicial",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB0yDAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANy4OAOydSAP47FZAQ48fUAS44DT",
    "updated": "2026-12-15T19:33:31+00:00",
    "class": "druid",
@@ -26832,6 +26776,7 @@
    "character": "Kay Lock",
    "spec": "Warlock Affliction",
    "tag": "Prebis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/jfkuChJAYzzzwEAewMLjFa",
    "updated": "2026-12-15T16:16:42+00:00",
    "class": "warlock",
@@ -27827,6 +27772,7 @@
    "character": "Kay Lock",
    "spec": "Warlock Demonology",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBADzSqBF48HZ8AqFSAG46PpBHy9S8AqFSBIyoO8A8MUBJ0Qh8AhvwBK0PH8AqFSAL1MjAM1OBAN45txAO46QWAP46P7BQzJR8AhfcASzJS",
    "updated": "2026-12-10T17:53:06+00:00",
    "class": "warlock",
@@ -28168,6 +28114,7 @@
    "character": "Kilya Bb",
    "spec": "Paladin Retribution",
    "tag": "Prebis DPS",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/6dgsNn8dXPjf776X8xjKn5",
    "updated": "2026-12-11T20:54:12+00:00",
    "class": "paladin",
@@ -28380,6 +28327,7 @@
    "character": "Kuku Chad",
    "spec": "Warrior Fury",
    "tag": "Prebis",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIOzJVAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL0ddAM46P4ANzJtAO1MRBP47ts8AhfjBQy5s0oiBRy0O0oiAS0Nz",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "warrior",
@@ -29583,6 +29531,7 @@
    "character": "Lin Dak",
    "spec": "Shaman Enhancement",
    "tag": "pre raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB0qGAC0a3ADzz9AF47TjAGz0BAH41aeBIzz-yIXAJzz_AKz0AAL46P2AMy8KAN0aQAOzJtAP1LdAQy_FAS46QQ",
    "updated": "2026-12-13T10:56:16+00:00",
    "class": "shaman",
@@ -29820,6 +29769,7 @@
    "character": "Lórd Kolmor",
    "spec": "Druid Feral Tank",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AosEBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHT8A8MUBJ4vHM8Aol5BK4vHS0ZRALyzgAM0ddAN46QVAO0HVBP46P_0oPBQ0db0oiAS1Z-",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "druid",
@@ -31055,6 +31005,7 @@
    "character": "Meuca Filde",
    "spec": "Priest Holy",
    "tag": "Pre-raid bis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/7zNNWb7wRAFNg4DiRLz2GK",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "priest",
@@ -31425,6 +31376,7 @@
    "character": "Meuca Filde",
    "spec": "Priest Shadow",
    "tag": "SP",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB1Lb1UcAC1JlAD4vJrBF4vJw8AqFSAG4vJqBH1Mm8AqFSAI4vJvAJ4vJpBK4vJuzJcALzABAM465DAN45txAOzJwBP0Qu0oOBQzAF8AooFAR0dNAS1No",
    "updated": "2026-12-13T23:21:25+00:00",
    "class": "priest",
@@ -31673,6 +31625,7 @@
    "character": "Mommy Issu",
    "spec": "Mage Arcane",
    "tag": "prebis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/a1vBfJt3rTTSHvimjPXJ6r",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "mage",
@@ -32344,6 +32297,7 @@
    "character": "Mommy Issu",
    "spec": "Mage Frost",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG46PpBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSALyzhAM46P2ANzJwAO1LcBP46P7zGSBQzJR8AooFAS0OC",
    "updated": "2026-12-11T17:20:35+00:00",
    "class": "mage",
@@ -32688,6 +32642,7 @@
    "character": "Momö Ayase",
    "spec": "Shaman Enhancement",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQAB48GzAC1JmAD4vKrAFzTzAG4vKqAH4vKsAI4vKvAJ4vKpAK4vKuAL1OBAM45sHANy95AO0aQAP48HNAQy6JAS1Nb",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "shaman",
@@ -33031,6 +32986,7 @@
    "character": "Momö Ayase",
    "spec": "Shaman Restoration",
    "tag": "Prebis 07/12/2026",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/iHxey1rREM6uygyxghA3Vo",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "shaman",
@@ -33449,6 +33405,7 @@
    "character": "Muitox Gorditox",
    "spec": "Shaman Elemental",
    "tag": "PRO",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB4vKa1UcACysnAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8A8MUBJ4vKZ8AhvwBK4vKe8AollAL46P2AM1MjAN46QWAO0lEAP46P7BQ0Jg8AooFAR1MgAS1Z_A",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "shaman",
@@ -34639,6 +34596,7 @@
    "character": "Muu Soliny",
    "spec": "Druid Restoration",
    "tag": "Resto",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARAB1NnACzJoAD1K6AF1LgAG4vG8AHy92AI1LHBJ4vG-1jaBK4vHAzJcALyp-AM46P3AN0c4AOy5iAP0QuBQzAQ8AonVBRzmd8AhfaAS46QN",
    "updated": "2026-12-11T23:26:47+00:00",
    "class": "druid",
@@ -34886,6 +34844,7 @@
    "character": "Mütten Roshi",
    "spec": "Warlock Affliction",
    "tag": "pre-raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAARAByDeACy5hAD1NsAF0wSAGy0NAH1L_AI48EDAJ4vI7AKz0hAL49ubAM465DAN0wWAO46yXAP0aRAQzJsAR0TnAS47Fd",
    "updated": "2026-12-10T18:49:39+00:00",
    "class": "warlock",
@@ -35133,6 +35092,7 @@
    "character": "Nardur Picual",
    "spec": "Druid Restoration",
    "tag": "BiS",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/x7xmbhX1fwrpNDxoKngLGe",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "druid",
@@ -36398,6 +36358,7 @@
    "character": "Ninioburbuja Pompapiedra",
    "spec": "Paladin Retribution",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB1KvAC1JmAD4vJ5AF0FRAG4vJ7AH4vJ8AI4vJ-BJ4vJ68AhvwBK4vJ_0oNAL46P2AM46P4ANyoHAOzJtAP46P7BQy_F0oiAS46QT",
    "updated": "2026-12-11T16:47:36+00:00",
    "class": "paladin",
@@ -36740,6 +36701,7 @@
    "character": "Not Gangalee",
    "spec": "Rogue Combat",
    "tag": "PreBis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/skAbBn5Qx9kt9Aqnr2UBZs",
    "updated": "2026-12-06T23:42:26+00:00",
    "class": "rogue",
@@ -36964,6 +36926,7 @@
    "character": "Not Gangalee",
    "spec": "Rogue Subtlety",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAB4vHtACzgTAD4vHqAF41YjAG46PrAHza2BI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN1MRAO48HhBP46P-8AhfjBQ1NQ0oiBRy0O0oiAS0Nz",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "rogue",
@@ -37347,6 +37310,7 @@
    "character": "Not Hereje",
    "spec": "Druid Feral DPS",
    "tag": "pre-raid",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/bZ4QZpDFdYA4QcVAxf3z9r",
    "updated": "2026-12-06T23:16:41+00:00",
    "class": "druid",
@@ -37559,6 +37523,7 @@
    "character": "Paris Healton",
    "spec": "Paladin Retribution",
    "tag": "Pre raid gear",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/3MAkPzY2m2MU2naVUSfT5j",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "paladin",
@@ -38014,6 +37979,7 @@
    "character": "Radipwnz Latóxica",
    "spec": "Rogue Combat",
    "tag": "pre raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAB0nwBC1Jm8AosDAD4vHqAFz0xAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0QkAM46P4AN48HhAOy95BPy_88AhfjBQy5s0oiBRy5r0oiBS0aDyyL",
    "updated": "2026-12-16T01:07:32+00:00",
    "class": "rogue",
@@ -38376,6 +38342,7 @@
    "character": "Rata Chetuda",
    "spec": "Priest Shadow",
    "tag": "shadow",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/ewYev1j4zHhNTtn1BQxKsd",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "priest",
@@ -38755,6 +38722,7 @@
    "character": "Ratón Omsk",
    "spec": "Mage Arcane",
    "tag": "pre-bis",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARAB0UHAC0olADylIAFy_iAG46PpAH48HiAIz0gAJ1MJAKz0MAL1OBAMyrmAN45txAO47ToAP0aRAQ0EXAR1LNAS490c",
    "updated": "2026-12-14T21:42:57+00:00",
    "class": "mage",
@@ -39003,6 +38971,7 @@
    "character": "Reckless Strike",
    "spec": "Warlock Affliction",
    "tag": "newprebis",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD4vJABF48HZ8AqFSAG4vI5BH4vI-8AqFSBI4vI88AqFSBJ4vI78AhvwBK4vI_8AqFSAL1OBAM46P2AN46QWAO45txAP477FBQ1NP1S9AR0dNASzJS",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "warlock",
@@ -39485,6 +39454,7 @@
    "character": "Robuyo Moo",
    "spec": "Druid Feral DPS",
    "tag": "Prebis DPS",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/89ppaFJmZ2hEh9kRSnAzUm",
    "updated": "2026-12-10T17:53:06+00:00",
    "class": "druid",
@@ -39845,6 +39815,7 @@
    "character": "Robuyo Moo",
    "spec": "Druid Feral Tank",
    "tag": "Feral Tank",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/w94ybCqz7Y5oSh8Bh3u86D",
    "updated": "2026-12-13T17:03:59+00:00",
    "class": "druid",
@@ -40229,6 +40200,7 @@
    "character": "Ruba Xd",
    "spec": "Mage Arcane",
    "tag": "Pre Bis Arcane",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD4vJY1QlBFzMo8AqFSAG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhAN46QWAOzJwAP46P7BQ1Mf8AooFASzJS",
    "updated": "2026-12-11T11:11:47+00:00",
    "class": "mage",
@@ -40466,6 +40438,7 @@
    "character": "Ruba Xd",
    "spec": "Mage Fire",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD4vJY1QlBFzMo8AqFSAG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL1MjAM46P2ANzJwAO46QWAP46P7BQ1Mf8AooFASzJS",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "mage",
@@ -40931,6 +40904,7 @@
    "character": "Saco Tico",
    "spec": "Rogue Combat",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QkBF4vHp0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN1MRAOyoHBPy_88AhfjBQymE0oiBRzAY0oiAS0Nz",
    "updated": "2026-12-15T16:16:42+00:00",
    "class": "rogue",
@@ -41806,6 +41780,7 @@
    "character": "Saco Tico",
    "spec": "Rogue Subtlety",
    "tag": "Prebis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/86GW8vFMfZHTEMMoTUQ7yr",
    "updated": "2026-12-15T16:16:42+00:00",
    "class": "rogue",
@@ -42993,6 +42968,7 @@
    "character": "Señor Caramba",
    "spec": "Warrior Fury",
    "tag": "Prebis DPS",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/1FVN4xbCAAxNBpeVkdtWBT",
    "updated": "2026-12-06T18:50:03+00:00",
    "class": "warrior",
@@ -43242,6 +43218,7 @@
    "character": "Skiizik Iaoshu",
    "spec": "Rogue Combat",
    "tag": "pre-raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Ag6TBK4vHs0oMAL0ddAM46P4AN1MRAO48HhBPy_88AhfjBQy5s0oiBRy5r0oiASy1L",
    "updated": "2026-12-13T17:03:59+00:00",
    "class": "rogue",
@@ -43973,6 +43950,7 @@
    "character": "Skiizik Iaoshu",
    "spec": "Rogue Subtlety",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4AN1MRAO48HhBPy_88AhfjBQy5s0oiBRy5r0oiASy1L",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "rogue",
@@ -45036,6 +45014,7 @@
    "character": "Sneat Poty",
    "spec": "Mage Arcane",
    "tag": "preBIS",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/cDiet3Rsw3s6KsnCSooAnq",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "mage",
@@ -45788,6 +45767,7 @@
    "character": "Squalol Sql",
    "spec": "Warlock Affliction",
    "tag": "Pre-raid",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/96WWQ4ofXzs1qA2nwgj3Wj",
    "updated": "2026-12-07T14:08:03+00:00",
    "class": "warlock",
@@ -46000,6 +45980,7 @@
    "character": "Swæpxy Gødx",
    "spec": "Rogue Assassination",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBPy_88AhfjBQ0dc0oiBRzAY0oiAS0Nz",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "rogue",
@@ -46582,6 +46563,7 @@
    "character": "Swæpxy Gødx",
    "spec": "Rogue Combat",
    "tag": "BiS Pre-Raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ERAM46P4AN46vsAO1MRBPy_88AhfjAQ48G1ARzAYAS0Nz",
    "updated": "2026-12-08T09:39:54+00:00",
    "class": "rogue",
@@ -46806,6 +46788,7 @@
    "character": "Swæpxy Gødx",
    "spec": "Rogue Subtlety",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBPy_88AhfjBQsL0oiBRtH0oiAS0Nz",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "rogue",
@@ -47290,6 +47273,7 @@
    "character": "Súper Stenald",
    "spec": "Mage Fire",
    "tag": "Prebis dps - release",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcAAAAAQAB4vJXBC1Nj8AosBAD4vJYBF4vJU8AqFSAG46PpBH4vJV8AqFSBI4vJT8AqFSBJ46RX0oLBK4vJS8AqFSALzABAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS",
    "updated": "2026-12-12T10:34:51+00:00",
    "class": "mage",
@@ -47527,6 +47511,7 @@
    "character": "Tehachece Hunt",
    "spec": "Hunter Marksmanship",
    "tag": "preraid",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/9wkzv1kbUEhpGc8n34g7Cn",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "hunter",
@@ -48096,6 +48081,7 @@
    "character": "Terrak Verdugofiel",
    "spec": "Paladin Protection",
    "tag": "Defense 440 y hit 8% para bosses",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/vEhBjnm51EXSUPGPxnKZjt",
    "updated": "2026-12-11T13:09:26+00:00",
    "class": "paladin",
@@ -48320,6 +48306,7 @@
    "character": "Terrak Verdugofiel",
    "spec": "Paladin Protection",
    "tag": "Spell tank para pulls o adds en bosses",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/hszwuQ3uECSNRZtM8xxpkZ",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "paladin",
@@ -49062,6 +49049,7 @@
    "character": "Terrak Verdugofiel",
    "spec": "Paladin Retribution",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB4vKAACzgTAD4vJ5AF4vJ9AG4vJ7AH4vJ8AI4vJ-AJ4vJ6AK4vJ_AL0ddAM1MjAN1MRAO46QYBP46P_0oOBQ0db0oiAS46QT",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "paladin",
@@ -49507,6 +49495,7 @@
    "character": "Thila Astralweaver",
    "spec": "Druid Balance",
    "tag": "Equipado / release",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB4vG11UcBC1Nj8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO0lEAP46P7BQzJs8AooFAR1LNAS46QO",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "druid",
@@ -50212,6 +50201,7 @@
    "character": "Thila Astralweaver",
    "spec": "Druid Feral Tank",
    "tag": "Prebis Release Tank",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB4vHRzgIBC47D48AosDAD4vHOBF4vHU0ZRAG4vHNBH4vHP0ZRBI47tp0ZRBJ4vHM8Aol5BK4vHS0ZRALyzgAM43RYAN46QVAO0lEBPyznzEjBQ48Hb8AonYAS1Z-",
    "updated": "2026-12-15T16:16:42+00:00",
    "class": "druid",
@@ -50669,6 +50659,7 @@
    "character": "Torvik Lock",
    "spec": "Warlock Affliction",
    "tag": "pre-raid (trinkets rotativos dependiendo boss)",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMY8AqFSAG0ZyBH1Mm1UcBI0KW8A8MUBJzUF8AhvwBK0PH8AqFSAL1MjAM1OBAN46QWAOzJwBP46P70oOBQzJR8AhfcAS1No",
    "updated": "2026-12-15T18:12:03+00:00",
    "class": "warlock",
@@ -51689,6 +51680,7 @@
    "character": "Typhosy Thelegend",
    "spec": "Priest Holy",
    "tag": "PreRaidHeal",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/qbZn941MhjkNkaSpozvAHE",
    "updated": "2026-12-09T23:00:23+00:00",
    "class": "priest",
@@ -52160,6 +52152,7 @@
    "character": "Typhosy Thelegend",
    "spec": "Priest Shadow",
    "tag": "PreRaid",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/tcSYv6drTUgzZ75DDoFoNm",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "priest",
@@ -53139,6 +53132,7 @@
    "character": "Ukma Dorian",
    "spec": "Warlock Affliction",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAByX-ACyrqAD0TZBF0wSzICAGz0eAHyohAIz0gAJz0fAK08mALyrmAM0FIAN0wWAO1LcBPyyRzGSAQyYsARyXyAS45rk",
    "updated": "2026-12-15T16:16:42+00:00",
    "class": "warlock",
@@ -53498,6 +53492,7 @@
    "character": "Vacatxonda Lainsaciable",
    "spec": "Druid Balance",
    "tag": "Pre raid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQAB1LbACyrbADza7BFza68AqE-AGz0NBH41Ym8AqE-BI1K38AqE-BJ4vHM8Aol5BK48Hg8AqE-AL47D6AM46P2ANzJwAOy99AP46P7AQ47ONAS1Z-",
    "updated": "2026-12-13T11:03:49+00:00",
    "class": "druid",
@@ -53733,6 +53728,7 @@
    "character": "Vakero Lechero",
    "spec": "Druid Balance",
    "tag": "pre-raid",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/gZKaMghw6D3qkQxJrVsrbG",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "druid",
@@ -54177,6 +54173,7 @@
    "character": "Varannis Elcuras",
    "spec": "Priest Shadow",
    "tag": "Bis-PreRaid",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB0UHBC1Nj8AosBAD4vJrBF48HZ8AqFPAG4vJqBH4vJs8AqFPAI4vJvBJ4vJp8AhvwBK4vJu8AqFPALyzhAM46P2AN46QWAOzJwAP46P7BQ0Ok8AooFARzC0ASzJS",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "priest",
@@ -54538,6 +54535,7 @@
    "character": "Vasilisk Um",
    "spec": "Shaman Restoration",
    "tag": "Prebis pocho",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB41ZxBC0UD8AosBAD4vKjBF4vKozI9AGzS5BH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKmzJcALzqaAM46P3AN46QXAO0OjAP0QuAQ47OUARzmdAS1aA",
    "updated": "2026-12-15T20:00:50+00:00",
    "class": "shaman",
@@ -55013,6 +55011,7 @@
    "character": "Yun Sam",
    "spec": "Warlock Affliction",
    "tag": "Prebis",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0UABFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI78AhvwBK0PH8AqFSAL46P2AM1OBANzJwAO46QWBP46P7zHCBQzJs8AooFBR1LN8AhfbAS1No",
    "updated": "2026-12-13T20:07:28+00:00",
    "class": "warlock",
@@ -55260,6 +55259,7 @@
    "character": "Yy Kk",
    "spec": "Druid Restoration",
    "tag": "Release",
+   "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBF46TS0oaAG46fsBH41Ym1UcBI46fq8A8MUBJ46fp0oLBK46fr8AqFPAL1MeAMzqaAN46QXAO0c4BP0Qu0oOBQzAQ8AonVAR0dQAS46QN",
    "updated": "2026-12-16T10:32:57+00:00",
    "class": "druid",
@@ -55619,6 +55619,7 @@
    "character": "Zeon Zz",
    "spec": "Rogue Assassination",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4AN0aQAO1MRBPy_88AhfjBQy0O0oiBR0O40oiAS0Nz",
    "updated": "2026-12-13T17:03:59+00:00",
    "class": "rogue",
@@ -56211,6 +56212,7 @@
    "character": "Zeon Zz",
    "spec": "Rogue Combat",
    "tag": "Prebis",
+   "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/dAhWWKf4Yj1BkZm5BKtxXb",
    "updated": "2026-12-06T18:52:11+00:00",
    "class": "rogue",
@@ -56435,6 +56437,7 @@
    "character": "Zeon Zz",
    "spec": "Rogue Subtlety",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF4vHpzJVAG46PrBH4vHr8AqFUBI4vHv8A8MUBJ4vHu8Aok3BK4vHs0oMAL0ddAM46P4AN0QBAO0aQBPy_88AhfjBQy0O0oiBR0O40oiAS0Nz",
    "updated": "2026-12-14T15:59:06+00:00",
    "class": "rogue",
@@ -57167,6 +57170,7 @@
    "character": "Ömeguita Nøtgødx",
    "spec": "Shaman Elemental",
    "tag": "",
+   "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB1LbACy5hAD1K6AF0OlAG4vKiAH0OqBI0KW0ZRAJ4vKhAK46TJAL465DAM0KXANyoYAO46vsAP0aRAQ48P_AR1MgAS46QR",
    "updated": "2026-12-09T16:52:00+00:00",
    "class": "shaman",
