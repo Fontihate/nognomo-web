@@ -67344,7 +67344,7 @@
   {
    "id": "rh-1582723324671299605",
    "d": "2026-12-17",
-   "t": "12:37",
+   "t": "21:00",
    "n": "10 · Barrows Deep, pero bien",
    "k": "raid10",
    "note": "Lidera Thila",
@@ -67362,8 +67362,8 @@
     "Emar": "Confirmados",
     "Terrak": "Confirmados"
    },
-   "closes": 1797507420,
-   "roster": false,
+   "closes": 1797537600,
+   "roster": true,
    "sets": {
     "Txojanba": 54,
     "Kay": 23,
