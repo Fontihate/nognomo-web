@@ -1,55 +1,81 @@
 {
  "Warrior Fury": {
+  "Shattering Star Girdle": [
+   {
+    "id": 278308,
+    "n": "Moonsplitter Cord"
+   },
+   {
+    "id": 278616,
+    "n": "Winterhide Cinch"
+   },
+   {
+    "id": 272403,
+    "n": "Valiant's Waistguard"
+   },
+   {
+    "id": 13959,
+    "n": "Omokk's Girth Restrainer"
+   }
+  ],
   "Cloak of the Unerring": [
    {
     "id": 18204,
     "n": "Eskhandar's Pelt"
+   },
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
    }
   ],
   "Stormwraith's Talon": [
-   {
-    "id": 278224,
-    "n": "Yjn'raathma, Sword of the Still Wind"
-   },
-   {
-    "id": 278447,
-    "n": "Sacred Glade Talwar"
-   },
    {
     "id": 278218,
     "n": "Rumination"
    },
    {
-    "id": 871,
-    "n": "Flurry Axe"
-   }
-  ],
-  "Crystalstring Hornbow": [
-   {
-    "id": 278260,
-    "n": "Wraithfang Knives"
+    "id": 278224,
+    "n": "Yjn'raathma, Sword of the Still Wind"
    },
    {
-    "id": 18323,
-    "n": "Satyr's Bow"
+    "id": 871,
+    "n": "Flurry Axe"
+   },
+   {
+    "id": 278447,
+    "n": "Sacred Glade Talwar"
    }
   ],
-  "Warplate of Burden": [
+  "Blackhand's Breadth": [
    {
-    "id": 278509,
-    "n": "Vest of the Lightless Sky"
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
    }
   ],
-  "Bearclaw Bracers": [
+  "Heart of Wyrmthalak": [
    {
-    "id": 278549,
-    "n": "Bracers of Royal Authority"
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
    }
   ],
-  "Ring of Last Light": [
+  "Great-Horn Gauntlets": [
    {
-    "id": 19325,
-    "n": "Don Julio's Band"
+    "id": 278239,
+    "n": "Grips of Fading Life"
+   }
+  ],
+  "Deathbringer": [
+   {
+    "id": 278218,
+    "n": "Rumination"
    }
   ],
   "Shoulders of Glory": [
@@ -58,42 +84,114 @@
     "n": "Thundercrest Pauldrons"
    }
   ],
-  "Shattering Star Girdle": [
+  "Ring of Last Light": [
    {
-    "id": 278308,
-    "n": "Moonsplitter Cord"
-   },
-   {
-    "id": 272403,
-    "n": "Valiant's Waistguard"
+    "id": 278433,
+    "n": "Loop of Lingering Echoes"
    }
   ],
-  "Heart of Wyrmthalak": [
+  "Cutthroat's Signet": [
    {
-    "id": 10725,
-    "n": "Gnomish Battle Chicken"
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 260219,
+    "n": "Engraved Band"
+   },
+   {
+    "id": 13098,
+    "n": "Painweaver Band"
+   }
+  ],
+  "Howler's Furs": [
+   {
+    "id": 13340,
+    "n": "Cape of the Black Baron"
+   }
+  ],
+  "Furbolg Berserker's Boots": [
+   {
+    "id": 226857,
+    "n": "Battleboots of Heroism"
+   }
+  ],
+  "Bloodseeker": [
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Dark Warder's Pauldrons": [
+   {
+    "id": 12927,
+    "n": "Truestrike Shoulders"
+   },
+   {
+    "id": 20517,
+    "n": "Razorsteel Shoulders"
+   }
+  ],
+  "Battleborn Armbraces": [
+   {
+    "id": 13400,
+    "n": "Vambraces of the Sadist"
+   }
+  ],
+  "Valiant's Waistguard": [
+   {
+    "id": 13959,
+    "n": "Omokk's Girth Restrainer"
+   }
+  ],
+  "Flurry Axe": [
+   {
+    "id": 279261,
+    "n": "Greenhammer"
+   },
+   {
+    "id": 279259,
+    "n": "Ironwood Blade"
+   },
+   {
+    "id": 12590,
+    "n": "Felstriker"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 260219,
+    "n": "Engraved Band"
+   },
+   {
+    "id": 13098,
+    "n": "Painweaver Band"
+   },
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   }
+  ],
+  "Persuader": [
+   {
+    "id": 1728,
+    "n": "Teebu's Blazing Longsword"
+   }
+  ],
+  "Hand of Justice": [
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
    },
    {
     "id": 19289,
     "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
-   }
-  ],
-  "Blackhand's Breadth": [
-   {
-    "id": 10725,
-    "n": "Gnomish Battle Chicken"
-   },
-   {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
    }
   ]
  },
@@ -3443,6 +3541,382 @@
    {
     "id": 18467,
     "n": "Royal Seal of Eldre'Thalas"
+   }
+  ]
+ },
+ "Warrior Arms": {
+  "Blackblade of Shahram": [
+   {
+    "id": 278478,
+    "n": "Temerabor, Greatsword of Reckoning"
+   },
+   {
+    "id": 647,
+    "n": "Destiny"
+   },
+   {
+    "id": 278661,
+    "n": "Hexcalibur"
+   },
+   {
+    "id": 278614,
+    "n": "Strataspike"
+   }
+  ],
+  "Shattering Star Girdle": [
+   {
+    "id": 278308,
+    "n": "Moonsplitter Cord"
+   },
+   {
+    "id": 278616,
+    "n": "Winterhide Cinch"
+   }
+  ],
+  "Timbermaw Tunic": [
+   {
+    "id": 278452,
+    "n": "Warplate of Burden"
+   },
+   {
+    "id": 278509,
+    "n": "Vest of the Lightless Sky"
+   }
+  ],
+  "Darkmoon Card: Maelstrom": [
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   }
+  ],
+  "Heart of Wyrmthalak": [
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   }
+  ],
+  "Cloak of the Unerring": [
+   {
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
+   }
+  ],
+  "Loop of Lingering Echoes": [
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   },
+   {
+    "id": 284716,
+    "n": "Band of the Better Half"
+   }
+  ],
+  "Onyxia Tooth Pendant": [
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
+   }
+  ],
+  "Legplates of Glory": [
+   {
+    "id": 278319,
+    "n": "Leggings of the White Summit"
+   }
+  ],
+  "Grips of Fading Life": [
+   {
+    "id": 280209,
+    "n": "Gloves of Stolen Divinity"
+   }
+  ],
+  "Blackhand's Breadth": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   }
+  ],
+  "Cutthroat's Signet": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   }
+  ],
+  "Valiant's Waistguard": [
+   {
+    "id": 19044,
+    "n": "Might of the Timbermaw"
+   }
+  ]
+ },
+ "Warrior Protection": {
+  "The Immovable Object": [
+   {
+    "id": 278216,
+    "n": "Bulwark of Lost Seasons"
+   },
+   {
+    "id": 278992,
+    "n": "Barrow Bastion"
+   },
+   {
+    "id": 278658,
+    "n": "Crystalline Rampart"
+   },
+   {
+    "id": 279262,
+    "n": "Evergreen Shield"
+   }
+  ],
+  "Shattering Star Girdle": [
+   {
+    "id": 278497,
+    "n": "Cord of Ancient Burden"
+   },
+   {
+    "id": 272403,
+    "n": "Valiant's Waistguard"
+   },
+   {
+    "id": 13502,
+    "n": "Handcrafted Mastersmith Girdle"
+   },
+   {
+    "id": 226866,
+    "n": "Waistguard of Heroism"
+   }
+  ],
+  "Ironfoe": [
+   {
+    "id": 278220,
+    "n": "Stormwraith's Talon"
+   },
+   {
+    "id": 280207,
+    "n": "Amalgamation Splitter"
+   },
+   {
+    "id": 12590,
+    "n": "Felstriker"
+   },
+   {
+    "id": 278447,
+    "n": "Sacred Glade Talwar"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 284716,
+    "n": "Band of the Better Half"
+   },
+   {
+    "id": 278269,
+    "n": "Basaltus' Seal"
+   },
+   {
+    "id": 278921,
+    "n": "Ring of Violet Diamonds"
+   },
+   {
+    "id": 278433,
+    "n": "Loop of Lingering Echoes"
+   }
+  ],
+  "Legplates of Glory": [
+   {
+    "id": 278486,
+    "n": "Mortal King Legguards"
+   }
+  ],
+  "Crystalstring Hornbow": [
+   {
+    "id": 278540,
+    "n": "Starlight Throwing Knives"
+   },
+   {
+    "id": 19107,
+    "n": "Bloodseeker"
+   },
+   {
+    "id": 12651,
+    "n": "Blackcrow"
+   }
+  ],
+  "Cloak of the Unerring": [
+   {
+    "id": 278259,
+    "n": "Phantom Commander Cloak"
+   },
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
+   }
+  ],
+  "Gloomrunner's Ring": [
+   {
+    "id": 284716,
+    "n": "Band of the Better Half"
+   },
+   {
+    "id": 278269,
+    "n": "Basaltus' Seal"
+   },
+   {
+    "id": 278921,
+    "n": "Ring of Violet Diamonds"
+   }
+  ],
+  "Bearclaw Bracers": [
+   {
+    "id": 278549,
+    "n": "Bracers of Royal Authority"
+   },
+   {
+    "id": 278300,
+    "n": "Astral Bindings"
+   }
+  ],
+  "Gorget of Remorse": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   },
+   {
+    "id": 278323,
+    "n": "Great Bear's Mark"
+   }
+  ],
+  "Pauldrons of Glory": [
+   {
+    "id": 278297,
+    "n": "Thundercrest Pauldrons"
+   }
+  ],
+  "Girdle of Extracted Answers": [
+   {
+    "id": 272403,
+    "n": "Valiant's Waistguard"
+   },
+   {
+    "id": 13502,
+    "n": "Handcrafted Mastersmith Girdle"
+   },
+   {
+    "id": 272512,
+    "n": "Premier Legionnaire's Mortarplate Girdle"
+   },
+   {
+    "id": 226866,
+    "n": "Waistguard of Heroism"
+   }
+  ],
+  "Gauntlets of Heroism": [
+   {
+    "id": 279264,
+    "n": "Heavy Thorium Gauntlets"
+   },
+   {
+    "id": 272513,
+    "n": "Premier Champion's Mortarplate Gauntlets"
+   },
+   {
+    "id": 14525,
+    "n": "Boneclenched Gauntlets"
+   },
+   {
+    "id": 16737,
+    "n": "Gauntlets of Valor"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Heart of Wyrmthalak": [
+   {
+    "id": 18466,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 280060,
+    "n": "Lucky Shovelnose Tuft"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 17774,
+    "n": "Mark of the Chosen"
+   }
+  ],
+  "Satyr's Bow": [
+   {
+    "id": 12651,
+    "n": "Blackcrow"
+   },
+   {
+    "id": 280020,
+    "n": "Deep Jungle Rifle"
+   },
+   {
+    "id": 19107,
+    "n": "Bloodseeker"
+   }
+  ],
+  "Battleborn Armbraces": [
+   {
+    "id": 280010,
+    "n": "Gargantuan Wristguards"
+   }
+  ],
+  "Handguards of Heroism": [
+   {
+    "id": 279264,
+    "n": "Heavy Thorium Gauntlets"
+   },
+   {
+    "id": 272513,
+    "n": "Premier Champion's Mortarplate Gauntlets"
+   }
+  ],
+  "Horn of Ve'han": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Stalwart Cloak": [
+   {
+    "id": 272414,
+    "n": "Howler's Furs"
+   },
+   {
+    "id": 13397,
+    "n": "Stoneskin Gargoyle Cape"
+   },
+   {
+    "id": 287044,
+    "n": "Predator's Shroud"
    }
   ]
  }
