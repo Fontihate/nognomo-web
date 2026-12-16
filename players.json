@@ -67218,6 +67218,7 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Dormamu": "Confirmados",
     "Vicentarro": "Confirmados",
     "Rega": "Confirmados",
     "Txojanba": "Confirmados",
@@ -67276,8 +67277,7 @@
     "Critikarrier": "Confirmados",
     "Kolmor": "Confirmados",
     "TeHacheCe": "Banquillo",
-    "cicladosano": "Banquillo",
-    "Dormamu": "Duda"
+    "cicladosano": "Banquillo"
    },
    "closes": 1797451200,
    "roster": false,

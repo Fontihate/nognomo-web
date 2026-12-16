@@ -2079,5 +2079,1011 @@
     "n": "Premier Legionnaire's Satin Bracers"
    }
   ]
+ },
+ "Rogue Assassination": {
+  "Phantom Commander Cloak": [
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
+   },
+   {
+    "id": 278215,
+    "n": "Drape of the Black Thorn"
+   }
+  ],
+  "Bands of the Abyss": [
+   {
+    "id": 278502,
+    "n": "Stillwind's Bindings"
+   }
+  ],
+  "Seed of Unreason": [
+   {
+    "id": 18404,
+    "n": "Onyxia Tooth Pendant"
+   },
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   }
+  ],
+  "Darkmoon Card: Maelstrom": [
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   }
+  ],
+  "Loop of Lingering Echoes": [
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   }
+  ],
+  "Heart of Wyrmthalak": [
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   }
+  ],
+  "Hand of Justice": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 19120,
+    "n": "Rune of the Guard Captain"
+   }
+  ],
+  "Cutthroat's Signet": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 275976,
+    "n": "Watcher's Signet of Ferocity"
+   }
+  ],
+  "Howler's Furs": [
+   {
+    "id": 13340,
+    "n": "Cape of the Black Baron"
+   }
+  ],
+  "Satyr's Bow": [
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
+   },
+   {
+    "id": 12651,
+    "n": "Blackcrow"
+   },
+   {
+    "id": 19107,
+    "n": "Bloodseeker"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Distracting Dagger": [
+   {
+    "id": 12783,
+    "n": "Heartseeker"
+   },
+   {
+    "id": 13368,
+    "n": "Bonescraper"
+   },
+   {
+    "id": 19099,
+    "n": "Glacial Blade"
+   },
+   {
+    "id": 280021,
+    "n": "Tooth of the Matriarch"
+   }
+  ]
+ },
+ "Rogue Combat": {
+  "Phantom Commander Cloak": [
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
+   },
+   {
+    "id": 278215,
+    "n": "Drape of the Black Thorn"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 278426,
+    "n": "Gloomrunner's Ring"
+   },
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   }
+  ],
+  "Grimstitch Chestpiece": [
+   {
+    "id": 278935,
+    "n": "Scarletfang Vest"
+   }
+  ],
+  "Seed of Unreason": [
+   {
+    "id": 18404,
+    "n": "Onyxia Tooth Pendant"
+   },
+   {
+    "id": 278475,
+    "n": "Gorget of Remorse"
+   },
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
+   }
+  ],
+  "Stillwind's Bindings": [
+   {
+    "id": 278435,
+    "n": "Bands of the Abyss"
+   },
+   {
+    "id": 18375,
+    "n": "Bracers of the Eclipse"
+   }
+  ],
+  "Loop of Lingering Echoes": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   },
+   {
+    "id": 278426,
+    "n": "Gloomrunner's Ring"
+   }
+  ],
+  "Hand of Justice": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 19120,
+    "n": "Rune of the Guard Captain"
+   }
+  ],
+  "Cutthroat's Signet": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 275976,
+    "n": "Watcher's Signet of Ferocity"
+   }
+  ],
+  "Howler's Furs": [
+   {
+    "id": 13340,
+    "n": "Cape of the Black Baron"
+   }
+  ],
+  "Satyr's Bow": [
+   {
+    "id": 12653,
+    "n": "Riphook"
+   },
+   {
+    "id": 12651,
+    "n": "Blackcrow"
+   },
+   {
+    "id": 19107,
+    "n": "Bloodseeker"
+   },
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
+   }
+  ],
+  "Distracting Dagger": [
+   {
+    "id": 279261,
+    "n": "Greenhammer"
+   },
+   {
+    "id": 13368,
+    "n": "Bonescraper"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Heart of Wyrmthalak": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   }
+  ],
+  "Persuader": [
+   {
+    "id": 1728,
+    "n": "Teebu's Blazing Longsword"
+   }
+  ]
+ },
+ "Rogue Subtlety": {
+  "Persuader": [
+   {
+    "id": 17068,
+    "n": "Deathbringer"
+   },
+   {
+    "id": 278218,
+    "n": "Rumination"
+   },
+   {
+    "id": 278555,
+    "n": "Deepscar Knucklebreaker"
+   },
+   {
+    "id": 17075,
+    "n": "Vis'kag the Bloodletter"
+   }
+  ],
+  "Phantom Commander Cloak": [
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
+   },
+   {
+    "id": 278215,
+    "n": "Drape of the Black Thorn"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   },
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 278426,
+    "n": "Gloomrunner's Ring"
+   }
+  ],
+  "Bands of the Abyss": [
+   {
+    "id": 278502,
+    "n": "Stillwind's Bindings"
+   }
+  ],
+  "Seed of Unreason": [
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
+   }
+  ],
+  "Heart of Wyrmthalak": [
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   }
+  ],
+  "Darkmoon Card: Maelstrom": [
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 278939,
+    "n": "The Hanging Thread"
+   }
+  ],
+  "Loop of Lingering Echoes": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 278426,
+    "n": "Gloomrunner's Ring"
+   },
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   }
+  ],
+  "Eskhandar's Left Claw": [
+   {
+    "id": 871,
+    "n": "Flurry Axe"
+   }
+  ],
+  "Hand of Justice": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 19120,
+    "n": "Rune of the Guard Captain"
+   }
+  ],
+  "Cutthroat's Signet": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 275976,
+    "n": "Watcher's Signet of Ferocity"
+   }
+  ],
+  "Satyr's Bow": [
+   {
+    "id": 12653,
+    "n": "Riphook"
+   },
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
+   },
+   {
+    "id": 12651,
+    "n": "Blackcrow"
+   },
+   {
+    "id": 280020,
+    "n": "Deep Jungle Rifle"
+   }
+  ],
+  "Howler's Furs": [
+   {
+    "id": 13340,
+    "n": "Cape of the Black Baron"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Flurry Axe": [
+   {
+    "id": 12590,
+    "n": "Felstriker"
+   },
+   {
+    "id": 13368,
+    "n": "Bonescraper"
+   },
+   {
+    "id": 18392,
+    "n": "Distracting Dagger"
+   }
+  ]
+ },
+ "Shaman Elemental": {
+  "Crystalline Rampart": [
+   {
+    "id": 17067,
+    "n": "Ancient Cornerstone Grimoire"
+   }
+  ],
+  "Weakness Analyzer": [
+   {
+    "id": 18471,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   }
+  ],
+  "Starcaller Cord": [
+   {
+    "id": 18405,
+    "n": "Belt of the Archmage"
+   }
+  ],
+  "Warden's Signet of Brilliance": [
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 278921,
+    "n": "Ring of Violet Diamonds"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   }
+  ],
+  "Royal Seal of Eldre'Thalas": [
+   {
+    "id": 13968,
+    "n": "Eye of the Beast"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 22268,
+    "n": "Draconic Infused Emblem"
+   }
+  ],
+  "Rune Band of Wizardry": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   }
+  ]
+ },
+ "Shaman Enhancement": {
+  "Prism of Duality": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 272437,
+    "n": "Adaptive Combat Assistant"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   }
+  ],
+  "Spiritcaller Boots": [
+   {
+    "id": 280953,
+    "n": "Spiritcaller Treads"
+   },
+   {
+    "id": 278501,
+    "n": "Blackthorne Boots"
+   },
+   {
+    "id": 278301,
+    "n": "Phasewalkers"
+   },
+   {
+    "id": 278930,
+    "n": "Stillwater Striders"
+   }
+  ],
+  "Onyxia Tooth Pendant": [
+   {
+    "id": 278271,
+    "n": "Seed of Unreason"
+   },
+   {
+    "id": 278475,
+    "n": "Gorget of Remorse"
+   },
+   {
+    "id": 278546,
+    "n": "Shockseed Amulet"
+   },
+   {
+    "id": 15411,
+    "n": "Mark of Fordring"
+   }
+  ],
+  "Belt of the Archmage": [
+   {
+    "id": 278616,
+    "n": "Winterhide Cinch"
+   },
+   {
+    "id": 278392,
+    "n": "Grovemender's Cinch"
+   },
+   {
+    "id": 278295,
+    "n": "Girdle of Soothing Winds"
+   },
+   {
+    "id": 278416,
+    "n": "Belt of Faded Steps"
+   }
+  ],
+  "Spiritcaller Gloves": [
+   {
+    "id": 278496,
+    "n": "Starbreaker Gauntlets"
+   },
+   {
+    "id": 279485,
+    "n": "Gloves of Unbound Thought"
+   },
+   {
+    "id": 278205,
+    "n": "Longwatch Handguards"
+   },
+   {
+    "id": 227022,
+    "n": "Fists of The Five Thunders"
+   }
+  ],
+  "Astral Veil": [
+   {
+    "id": 17078,
+    "n": "Sapphiron Drape"
+   },
+   {
+    "id": 278215,
+    "n": "Drape of the Black Thorn"
+   },
+   {
+    "id": 278514,
+    "n": "Shroud of Bygone Thrones"
+   },
+   {
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
+   }
+  ],
+  "Auroral Epaulets": [
+   {
+    "id": 280956,
+    "n": "Spiritcaller Spaulders"
+   },
+   {
+    "id": 279482,
+    "n": "Mantle of Malignant Ascension"
+   },
+   {
+    "id": 278263,
+    "n": "Spritewing Mantle"
+   },
+   {
+    "id": 280962,
+    "n": "Spiritcaller Mantle"
+   }
+  ],
+  "Abysswalker Greathammer": [
+   {
+    "id": 278217,
+    "n": "Wyr'raendor, the Rotcleaver"
+   },
+   {
+    "id": 278427,
+    "n": "Worldspine Maul"
+   }
+  ],
+  "Chain of the Dark Elder": [
+   {
+    "id": 278307,
+    "n": "Starshaper Vestments"
+   },
+   {
+    "id": 278931,
+    "n": "Breastplate of the Drowned Moon"
+   },
+   {
+    "id": 280955,
+    "n": "Spiritcaller Armor"
+   },
+   {
+    "id": 278275,
+    "n": "Cuirass of the Broken Oath"
+   }
+  ],
+  "Loop of Lingering Echoes": [
+   {
+    "id": 284716,
+    "n": "Band of the Better Half"
+   }
+  ],
+  "Heart of Wyrmthalak": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 272437,
+    "n": "Adaptive Combat Assistant"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   }
+  ],
+  "Totem of the Maelstrom": [
+   {
+    "id": 272433,
+    "n": "Burning Totem"
+   },
+   {
+    "id": 22395,
+    "n": "Totem of Rage"
+   },
+   {
+    "id": 23199,
+    "n": "Totem of the Storm"
+   }
+  ],
+  "Blackhand's Breadth": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 272437,
+    "n": "Adaptive Combat Assistant"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 10455,
+    "n": "Chained Essence of Eranikus"
+   }
+  ],
+  "Ironfeather Leggings": [
+   {
+    "id": 252606,
+    "n": "Pristine Scorpid Leggings"
+   }
+  ],
+  "Black Dragonscale Helm": [
+   {
+    "id": 227002,
+    "n": "Coif of The Five Thunders"
+   }
+  ],
+  "Bands of The Five Thunders": [
+   {
+    "id": 227001,
+    "n": "Bindings of The Five Thunders"
+   }
+  ],
+  "Gauntlets of The Five Thunders": [
+   {
+    "id": 227022,
+    "n": "Fists of The Five Thunders"
+   },
+   {
+    "id": 20133,
+    "n": "Skyfury Gauntlets"
+   }
+  ]
+ },
+ "Warlock Affliction": {
+  "Shawl of the Seventh Vision": [
+   {
+    "id": 278280,
+    "n": "Tempestwing Circlet"
+   },
+   {
+    "id": 278615,
+    "n": "Crown of the Hollow Queen"
+   },
+   {
+    "id": 22267,
+    "n": "Spellweaver's Turban"
+   }
+  ],
+  "Band of the Bound Wyrm": [
+   {
+    "id": 278921,
+    "n": "Ring of Violet Diamonds"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   }
+  ],
+  "Demonheart Gloves": [
+   {
+    "id": 278413,
+    "n": "Mirewoven Mitts"
+   }
+  ],
+  "Astral Veil": [
+   {
+    "id": 17078,
+    "n": "Sapphiron Drape"
+   }
+  ],
+  "Royal Seal of Eldre'Thalas": [
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   }
+  ],
+  "Therazane's Touch": [
+   {
+    "id": 13353,
+    "n": "Book of the Dead"
+   },
+   {
+    "id": 19309,
+    "n": "Tome of Shadow Force"
+   }
+  ],
+  "Rune Band of Wizardry": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 13001,
+    "n": "Maiden's Circle"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 13001,
+    "n": "Maiden's Circle"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   }
+  ],
+  "Nacreous Shell Necklace": [
+   {
+    "id": 18691,
+    "n": "Dark Advisor's Pendant"
+   },
+   {
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
+   },
+   {
+    "id": 23125,
+    "n": "Chains of the Lich"
+   },
+   {
+    "id": 22149,
+    "n": "Beads of Ogre Mojo"
+   }
+  ],
+  "Burial Shawl": [
+   {
+    "id": 19050,
+    "n": "Mantle of the Timbermaw"
+   },
+   {
+    "id": 14112,
+    "n": "Felcloth Shoulders"
+   }
+  ],
+  "Eye of the Beast": [
+   {
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
+   },
+   {
+    "id": 20534,
+    "n": "Abyss Shard"
+   }
+  ],
+  "Arcanoweave Cloak": [
+   {
+    "id": 279269,
+    "n": "Fel Cape"
+   }
+  ],
+  "Gloves of Spell Mastery": [
+   {
+    "id": 18407,
+    "n": "Felcloth Gloves"
+   }
+  ],
+  "Sublime Wristguards": [
+   {
+    "id": 272555,
+    "n": "Premier Legionnaire's Felweave Bracers"
+   }
+  ],
+  "Omnicast Boots": [
+   {
+    "id": 18102,
+    "n": "Dragonrider Boots"
+   },
+   {
+    "id": 272554,
+    "n": "Premier Centurion's Felweave Boots"
+   },
+   {
+    "id": 275606,
+    "n": "Venomspew Footpads"
+   }
+  ],
+  "Weakness Analyzer": [
+   {
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
+   }
+  ],
+  "Don Mauricio's Band of Domination": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 13001,
+    "n": "Maiden's Circle"
+   },
+   {
+    "id": 272406,
+    "n": "Channeler's Ring"
+   },
+   {
+    "id": 22339,
+    "n": "Rune Band of Wizardry"
+   }
+  ],
+  "Eye of Orgrimmar": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 272406,
+    "n": "Channeler's Ring"
+   },
+   {
+    "id": 13001,
+    "n": "Maiden's Circle"
+   },
+   {
+    "id": 22339,
+    "n": "Rune Band of Wizardry"
+   }
+  ],
+  "Felcloth Gloves": [
+   {
+    "id": 14146,
+    "n": "Gloves of Spell Mastery"
+   }
+  ],
+  "Skul's Ghastly Touch": [
+   {
+    "id": 13938,
+    "n": "Bonecreeper Stylus"
+   }
+  ],
+  "Dark Advisor's Pendant": [
+   {
+    "id": 23125,
+    "n": "Chains of the Lich"
+   },
+   {
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
+   }
+  ]
  }
 }
