@@ -67221,7 +67221,7 @@
     "Docma": 38,
     "Kay": 23,
     "Terrak": 20,
-    "Thila": 32
+    "Thila": 18
    }
   },
   {
@@ -67369,7 +67369,7 @@
     "cicladosano": "Banquillo"
    },
    "closes": 1797451200,
-   "roster": false,
+   "roster": true,
    "sets": {
     "TeHacheCe": 50,
     "cicladosano": 19,
@@ -67463,7 +67463,7 @@
     "TeHacheCe": 50,
     "Lenaoxton": 63,
     "Docma": 38,
-    "Thila": 32,
+    "Thila": 18,
     "Ömeguita": 162,
     "Emar": 47,
     "Terrak": 20
