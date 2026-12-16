@@ -474,6 +474,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
         await b.click();
         const cmp = u.locator('#cmp');
         if (!await cmp.count()) continue;
+        if (await u.locator('.cmpl').count()) await u.locator('.cmpl summary').click();  // DPS y tanks con plan: plegada (2026-12-16)
         const v = await cmp.locator('option').nth(1).getAttribute('value');
         await cmp.selectOption(v);
         assert.equal(await u.locator('#cmp').inputValue(), v, 'el desplegable cambia la lista');
@@ -556,6 +557,17 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.route('**/planes.json', r => r.fulfill({json: plans}));
       await p.route('**/sims.json', r => r.fulfill({json: psims}));
       await p.goto(N + 'perfil.html?pj=' + encodeURIComponent(x.character) + '#' + x.id);
+      // cuánto rinde frente a lo mejor sin raid (cuenta el «Cinto», que va detrás de la raid), y sin encantar el pecho nadie está listo (Andrés, 2026-12-16)
+      assert.match(await text(p, '.nota'), /Rinde al96 %/);
+      const bare = JSON.parse(JSON.stringify(d)), y = bare.sets.find(z => z.id === x.id);
+      for (const n of ['Head', 'Chest']) y.slots[n] = {id: 1, name: 'Pieza ' + n};
+      await p.route('**/players.json', r => r.fulfill({json: bare}));
+      await p.reload();
+      assert.equal(await text(p, '.fase'), 'Preparándose');
+      assert.match(await text(p, '.falta >> nth=0'), /encantar: .*Chest/);
+      assert.ok(!/Head/.test(await text(p, '.falta >> nth=0')), 'la cabeza se perdona');
+      await p.unroute('**/players.json');
+      await p.reload();
       await p.getByRole('link', {name: 'Plan de equipo'}).click();
       await p.waitForSelector('.plan .st');
       const t = await text(p, '#panel');

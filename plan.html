@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · Plan de equipo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261215b"></script>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261216a"></script>
 <style>
 main.plan{max-width:980px}
 .plan .q1{color:#fff}.plan .q2{color:#1eff00}.plan .q3{color:#4a9eff}.plan .q4{color:#b36cff}.plan .q5{color:#ff8000}
@@ -73,10 +73,11 @@ function gains(keys, from, to) {
     return el('div', 'ga', el('b', small ? '' : d * STATS[k].up > 0 ? 'up' : 'dn', small ? '≈ 0' : (d > 0 ? '+' : '−') + whole(Math.abs(d))), el('span', '', whole(to[k]) + ' ' + STATS[k].n));
   }));
 }
-Promise.all(['planes.json', 'players.json', 'precios.json'].map(f => fetch(f, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null))).then(([M, P, prices]) => {
+Promise.all(['planes.json', 'players.json', 'precios.json', 'empates.json'].map(f => fetch(f, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null))).then(([M, P, prices, T]) => {
   const id = new URLSearchParams(location.search).get('set'), d = M?.[id], s = (P?.sets || []).find(x => String(x.id) === id);
   const lead = document.getElementById('lead'), panel = document.getElementById('panel'), h = document.getElementById('title');
   if (!s) { lead.textContent = 'Este set no existe o se ha borrado.'; return; }
+  const ties = T?.[s.spec] || {};  // piezas que rinden casi igual (empates.json, a mano; de momento, Fury)
   h.textContent = s.character + ' · ' + s.spec.replace(/^\w+ /, ''); h.style.color = CL[s.class]?.[1] || ''; document.title = 'NO GNOMO · Plan de ' + s.character;
   const back = el('a', '', 'Volver al perfil'); back.href = Comun.profileHref(s);  // link() es solo para otras webs
   if (!d) { lead.replaceChildren(s.role === 'healer' ? 'El plan de los healers aún no está hecho. ' : 'Su plan aún no está calculado: el servidor los va haciendo uno a uno. ', back); return; }
@@ -117,7 +118,7 @@ Promise.all(['planes.json', 'players.json', 'precios.json'].map(f => fetch(f, {c
   const cards = d.steps.map((t, i) => {
     const pieces = Object.entries(t.change).filter(([, x]) => x).map(([sl, x]) => {
       const later = d.steps.slice(i + 1).map(z => z.change[sl]).find(Boolean), was = now[sl];
-      return piece(x, ' ', el('span', 'sl', es(sl) + (was ? ' · quitas ' + was : '')), el('div', '', origin(x), ...(later ? [el('span', 'sl', ' · Provisional: luego va ' + later.n)] : [])));
+      return piece(x, ' ', el('span', 'sl', es(sl) + (was ? ' · quitas ' + was : '')), el('div', '', origin(x), ...(ties[x.n] && !later ? [el('div', 'sl', 'También vale: ' + ties[x.n].map(y => y.n).join(', '))] : []), ...(later ? [el('span', 'sl', ' · Provisional: luego va ' + later.n)] : [])));
     });
     for (const [sl, x] of Object.entries(t.change)) x ? now[sl] = x.n : delete now[sl];
     return {part: part(t, i), pieces, gain: gains(keys, values[i - 1] || ench, values[i])};

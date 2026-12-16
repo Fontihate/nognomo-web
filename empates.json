@@ -1,0 +1,100 @@
+{
+ "Warrior Fury": {
+  "Cloak of the Unerring": [
+   {
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
+   }
+  ],
+  "Stormwraith's Talon": [
+   {
+    "id": 278224,
+    "n": "Yjn'raathma, Sword of the Still Wind"
+   },
+   {
+    "id": 278447,
+    "n": "Sacred Glade Talwar"
+   },
+   {
+    "id": 278218,
+    "n": "Rumination"
+   },
+   {
+    "id": 871,
+    "n": "Flurry Axe"
+   }
+  ],
+  "Crystalstring Hornbow": [
+   {
+    "id": 278260,
+    "n": "Wraithfang Knives"
+   },
+   {
+    "id": 18323,
+    "n": "Satyr's Bow"
+   }
+  ],
+  "Warplate of Burden": [
+   {
+    "id": 278509,
+    "n": "Vest of the Lightless Sky"
+   }
+  ],
+  "Bearclaw Bracers": [
+   {
+    "id": 278549,
+    "n": "Bracers of Royal Authority"
+   }
+  ],
+  "Ring of Last Light": [
+   {
+    "id": 19325,
+    "n": "Don Julio's Band"
+   }
+  ],
+  "Shoulders of Glory": [
+   {
+    "id": 278297,
+    "n": "Thundercrest Pauldrons"
+   }
+  ],
+  "Shattering Star Girdle": [
+   {
+    "id": 278308,
+    "n": "Moonsplitter Cord"
+   },
+   {
+    "id": 272403,
+    "n": "Valiant's Waistguard"
+   }
+  ],
+  "Heart of Wyrmthalak": [
+   {
+    "id": 10725,
+    "n": "Gnomish Battle Chicken"
+   },
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   }
+  ],
+  "Blackhand's Breadth": [
+   {
+    "id": 10725,
+    "n": "Gnomish Battle Chicken"
+   },
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   }
+  ]
+ }
+}

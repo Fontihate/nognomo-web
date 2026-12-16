@@ -2,10 +2,12 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · Perfil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261215b"></script><script src="fichas.js?v=20261215b"></script>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261216a"></script><script src="fichas.js?v=20261215b"></script>
 <style>
 .pf .card{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}.pf .card h2{margin:0 0 8px;font-size:18px}.pf .gp{margin-top:14px}.pf .mid .tag{margin:0}.pf .mid .lk{line-height:1.8}.pf .score b{display:block;font-size:34px;color:var(--c)}.pf .pbox{width:100%;text-align:left;background:#0e121bcc;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.pf .pbox h3{margin:0 0 6px;font-size:14px;color:var(--gold)}.pf .pbox .tag{margin:6px 0 0}.pf .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--line);font-size:13px}.pf .pr:first-of-type{border-top:0}.pf .pr[hidden]{display:none}.pf .pr b{font-size:12.5px;color:var(--ok);text-align:right;flex:0 1 auto;max-width:45%}.pf .pr>.tag{margin:0;white-space:nowrap}.pf .pr .ic.sm,.pf .pr a[data-wh-iconize-link]{flex:none}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
 .pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .roster{margin-top:8px}.pf .st{font-size:12px;font-weight:700;margin-left:6px}.pf .st-ok{color:var(--ok)}.pf .st-mid{color:var(--mid)}.pf .st-bad{color:var(--bad)}.pf .sub{margin:4px 0 0}
+.pf .pr>:first-child{min-width:0}.pf .nota{width:100%}.pf .fase{display:inline-block;margin:2px 0 10px;padding:5px 14px;border-radius:99px;font-weight:700;border:1px solid}.pf .f2{color:var(--ok)}.pf .f1{color:var(--mid)}.pf .f0{color:var(--ink)}.pf .falta{margin:0 0 10px;color:#ff8a80;font-size:13px}.pf .nota>b{display:block;font-size:40px;line-height:1.1;color:var(--c)}.pf .nota .br{height:10px;margin:10px 0 8px;border-radius:99px;background:var(--bg3);overflow:hidden}.pf .nota .br i{display:block;height:100%;background:var(--c)}.pf .nota .es{display:grid;grid-template-columns:1fr auto auto auto;gap:3px 14px;font-size:13px;text-align:right}.pf .nota .es>:nth-child(4n+1){text-align:left;color:var(--dim)}.pf .nota .es .tag{margin:0}
+.pf .slot .ic i.d-mid::after{content:"↑"}.pf .slot .su{color:var(--mid);font-size:12px}.pf .slot .su b{font-weight:600}.pf .cmpl{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:0 16px}.pf .cmpl summary{cursor:pointer;font-weight:600;padding:12px 0}.pf .cmpl[open]{padding-bottom:14px}
 @media(max-width:700px){.pf .t td,.pf .t th{padding:6px 5px;font-size:13px}.pf .hide-mo{display:none}}
 </style></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
@@ -62,7 +64,59 @@ function pick(s,lists){
   sel.id='cmp';sel.setAttribute('aria-label','Lista para comparar');sel.onchange=()=>{PICK[s.id]=+sel.value;redraw();document.getElementById('cmp')?.focus()};
   return sel;
 }
-function spec(s,sim,prebis,all){
+// --- DPS y tanks con plan: cuánto rinde frente a lo mejor que puede llevar sin raid, en vez de cuántas piezas coinciden con una lista (Andrés, 2026-12-16)
+let TIES={}; // empates.json, {spec: {pieza: [otras que rinden un 0,5 % menos o mejor en su lugar]}}: a mano, de momento solo Fury
+const KEYS={dps:['DPS',1],tps:['Amenaza',1],dtps:['Daño recibido',-1]},sum=t=>'dps' in t?t.dps:t.tps-t.dtps,whole=v=>Math.round(v).toLocaleString('es-ES');
+const isRaid=t=>t.part==='raid'||t.part==='junto';
+// Lo que puede llevar sin raid: también los pasos sin raid que el plan pone detrás de uno de raid, si ese hueco no lo ocupa ya la raid
+function free(P){const raid=new Set();return moves(P).filter(t=>{const L=Object.keys(t.change);if(isRaid(t)){L.forEach(n=>raid.add(n));return false}return!L.some(n=>raid.has(n))})}
+const add=L=>L.reduce((a,t)=>Object.fromEntries(Object.keys(t.gain).map(k=>[k,(a[k]||0)+t.gain[k]])),{});
+// Listo para raid (Andrés, 2026-12-16): sin los encantamientos, nadie; solo se perdonan cabeza, pantalones y hombros
+const FORGIVEN=['Head','Legs','Shoulders'],READY=95,GO=90;
+const score=P=>{const f=add(free(P));return Math.min(100,Math.floor(100/((1+sum(P.enchanted)/100)*(1+('dps' in f||'tps' in f?sum(f):0)/100))+.5))};
+function phase(s,P,lists){const L=Object.keys(s.slots),un=L.filter(n=>!FORGIVEN.includes(n)&&bare(s,n,lists)),v=score(P);
+  const gap=SLOTS.filter(n=>!s.slots[n]&&(n!=='Off Hand'||free(P).some(t=>t.change[n])));
+  const go=!un.length&&!gap.length;
+  return{v,un,gap,k:!go||v<GO?0:v<READY?1:2}}
+// lo que da un paso por encima del anterior, en palabras; lo que no llega a un 0,3 % no se dice, si hay otra cosa que decir
+function words(d){const L=Object.keys(KEYS).filter(k=>k in d).map(k=>[k,d[k]]),big=L.filter(([,v])=>Math.abs(v)>=.3);
+  return(big.length?big:L.slice().sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,1)).map(([k,v])=>pct(v)+' '+(k==='dps'?'DPS':KEYS[k][0].toLowerCase())).join(' · ')}
+const diff=(a,b)=>Object.fromEntries(Object.keys(b).map(k=>[k,b[k]-(a?.[k]||0)]));
+// Cada cambio con lo que suma él solo: {slots, part, gain}. Los de encantar van delante
+function moves(P){return P.steps.map((t,i)=>({...t,gain:diff(P.steps[i-1]?.total,t.total)}))}
+// va a cambiar pronto esa pieza: mejorar el encantamiento de la que lleva es tirar el oro
+const soon=(P,n)=>free(P).some(t=>t.part==='rápido'&&t.change[n]);
+function planSlot(s,n,P,lists){const x=s.slots[n],L=free(P).filter(t=>n in t.change),last=L[L.length-1],e=P.enchants.find(e=>e.slot===n);
+  const miss=bare(s,n,lists),up=last&&last.change[n],empty=!x&&!(n==='Off Hand'&&!up),okay=miss&&FORGIVEN.includes(n),st=miss&&!okay||empty?'bad':up||e?'mid':x?'ok':'nd';
+  const dot=el('i','d-'+st);dot.title={ok:'Bien como está',mid:'Hay algo mejor a tu alcance',bad:miss?'Sin encantar':'Hueco vacío',nd:''}[st];
+  const si=el('div','si',el('div','sl',n),x?link(WHB+'item='+x.id,x.name):el('span','muted','—'));
+  if(x?.enchant)si.append(ench(x,'en'));
+  if(miss)si.append(okay?el('div','tag','Sin encantar (no cuenta para raid)'):el('span','en miss','— sin encantar —'));
+  if(e&&(miss||!soon(P,n)))si.append(el('div','su','Encantar: ',ench(e),' ',el('b','',words(e))));
+  if(up){const g=add(L);
+    si.append(el('div','su',up.own?'Ya la tienes: ':'Mejor: ',link(WHB+'item='+up.id,up.n),' ',el('b','',n==='Off Hand'&&'Main Hand' in last.change?'':words(g))))}
+  return el('div','slot',el('div','ic',...(x?[Comun.whIcon(x.id)]:[]),dot),si)}
+function nota(s,P,lists){const f=add(free(P)),end=P.steps.at(-1)?.total,at=(k,t)=>P.base[k]*(1+(P.enchanted[k]||0)/100)*(1+(t?.[k]||0)/100),h=phase(s,P,lists);
+  const fill=el('i');fill.style.width=h.v+'%';const br=el('div','br',fill);
+  return el('div','nota',el('div','fase f'+h.k,['Preparándose','Puede ir a raid','Listo para raid'][h.k]),
+    ...(h.un.length?[el('p','falta','Antes de ir a raid, encantar: '+h.un.join(', '))]:[]),...(h.gap.length?[el('p','falta','Hueco vacío: '+h.gap.join(', '))]:[]),
+    el('div','','Rinde al'),el('b','',h.v+' %'),h.v>99?'Ya lleva lo mejor que hay sin raid':'de lo mejor que puede llevar sin raid',br,
+    el('div','es',el('span'),el('span','tag','Ahora'),el('span','tag','Sin raid'),el('span','tag','Con raid'),...Object.keys(P.base).flatMap(k=>[el('span','',KEYS[k][0]),el('span','',whole(P.base[k])),el('span','',whole(at(k,f))),el('span','',whole(at(k,end)))])))}
+const box=(title,...body)=>el('section','pbox',el('h3','',title),...body);
+// Lo siguiente: sin raid mientras se prepara; si está listo, primero lo de raid y lo demás «de paso»
+function following(s,P,lists){const row=r=>el('div','pr',el('div','',...r.what),el('b','',words(r.gain)));
+  const step=t=>({what:Object.values(t.change).filter(Boolean).flatMap((x,i)=>[...(i?[el('br')]:[]),link(ITEM+x.id,x.n),el('span','tag',' '+(x.own?'Ya la tiene':x.o||''))]),gain:t.gain});
+  const home=[...P.enchants.filter(e=>bare(s,e.slot,lists)||!soon(P,e.slot)).map(e=>({what:[ench(e),el('span','tag',' '+e.slot)],gain:e,must:bare(s,e.slot,lists)&&!FORGIVEN.includes(e.slot)})).sort((a,b)=>b.must-a.must),...free(P).map(step)].map(row);
+  const raid=moves(P).filter(t=>t.part==='raid').slice(0,4).map(step).map(row),h=phase(s,P,lists);
+  if(h.k<2)return home.length?[box('Lo siguiente',...home.slice(0,4))]:[];
+  return[...(raid.length?[box('Lo siguiente, en raid',...raid)]:[]),...(home.length?[box('De paso, sin raid',...home.slice(0,4))]:[])]}
+// Plegado: las piezas de una lista que no lleva, y si con su equipo mejoran de verdad
+function compare(s,lists,P){if(!lists.length)return[];const goal=new Set(P.steps.flatMap(t=>Object.values(t.change).filter(Boolean).map(x=>x.n)));const l=lists[0],rows=Object.entries(l.slots).filter(([n,x])=>!has(s,n,x)).map(([n,x])=>{const ties=TIES[s.spec]?.[x.name]||[],u=pair(n).flatMap(m=>s.up?.[m]||[]).find(u=>eq(u,x));
+    return el('tr','',el('td','muted',n),el('td','',s.slots[n]?link(ITEM+s.slots[n].id,s.slots[n].name):'—'),el('td','',link(ITEM+x.id,x.name),...(ties.length?[el('div','tag','También vale: ',...ties.flatMap((y,i)=>[i?', ':'',link(ITEM+y.id,y.n)]))]:[])),el('td','',ties.some(y=>y.n===s.slots[n]?.name)?el('span','tag','Lo que lleva vale casi igual'):goal.has(x.name)?el('b','st-ok','En su plan'):u?el('b','st-ok','Mejora'):el('span','tag','No mejora su equipo')))});
+  const d=el('details','cmpl',el('summary','','Comparar con una lista'),el('p','tag','Solo como referencia: una pieza que no está en la lista puede ser igual de buena o mejor. ',lists.length<2?l.name:pick(s,lists)),
+    rows.length?el('div','scroll',el('table','t',el('thead','',el('tr','',...['Hueco','Lleva','En la lista','Según WoWSims'].map(x=>el('th','',x)))),el('tbody','',...rows))):el('p','','Lleva todo lo de esta lista.'));
+  d.open=!!PICK[s.id];return[d]}
+function spec(s,sim,prebis,all,P){
   const lists=order(s,prebis),[ok,of]=total(s,lists),L=seen(s).filter(r=>!Object.values(s.slots).some(x=>x.name===r.x.name));
   const up=sim?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[];
   const old=s.role==='healer'?'./#healers-guild/'+s.id:`roles.html?set=${s.id}#${s.role}`;
@@ -70,26 +124,25 @@ function spec(s,sim,prebis,all){
   const score=of?el('div','score','Piezas BIS o parecidas',el('b','',ok+'/'+of),el('span','tag','lista: ',lists.length<2?lists[0].name:pick(s,lists)))
     :el('p','tag',s.role==='healer'?'Su puntuación frente al BIS de healers, de momento, en la ficha de antes':'Aún no hay lista de su spec');
   // Lo que más le mejoraría y las otras piezas van en el hueco del centro de la ficha (Andrés, 2026-12-13)
-  const box=(title,...body)=>el('section','pbox',el('h3','',title),...body);
   const [tal]=Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)}));
   // Los talentos ocupan mucho: se abren con el botón del centro
   tal.hidden=true;
   const tb=el('button','chip',(tal.querySelector('h3')?.textContent||'Talentos').replace(/^Talentos/,'Ver talentos'));tb.type='button';tb.setAttribute('aria-expanded','false');
   tb.onclick=()=>{tal.hidden=!tal.hidden;tb.setAttribute('aria-expanded',!tal.hidden);tb.classList.toggle('on',!tal.hidden);if(!tal.hidden)tal.scrollIntoView({behavior:'smooth',block:'nearest'})};
-  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · ')],n=>slot(s,n,lists,all),
-    score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),link(s.url,'Set original'),
+  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · ')],n=>P?planSlot(s,n,P,lists):slot(s,n,lists,all),
+    P?nota(s,P,lists):score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),link(s.url,'Set original'),
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
     ...(sim?.plan?[(()=>{const a=el('a','chip','Plan de equipo');a.href='plan.html?set='+s.id;return a})()]:[]),
-    ...(up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]),
+    ...(P?following(s,P,lists):up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]),
     ...(L.length?[box('Otras piezas con las que se le ha visto',...L.map((r,i)=>{const d=el('div','pr'+(r.since>=KEEP?' off':''),item(r.x),el('span','tag',r.slot+' · '+day(r.last)));
       d.title=[...r.how].join(', ')+(r.since>=KEEP?' · ya no cuenta: '+r.since+' logs sin ella':'');d.hidden=i>=SHOW;return d}),...more(L.length),
       el('p','tag',s.role==='healer'?'Deja de contar si no sale en '+KEEP+' logs suyos seguidos (en gris).':'Todas cuentan como suyas al calcular su mejor equipo.'))]:[]));
   Comun.addSets(card,s);
-  return [card,tal];
+  return [card,...(P?compare(s,lists,P):[]),tal];
 }
 
-Promise.all([...['players.json','sims.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims])=>{
+Promise.all([...['players.json','sims.json','planes.json','empates.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims,plans,ties])=>{TIES=ties;
   const pj=new URLSearchParams(location.search).get('pj')||'',all=d.sets||[],sets=all.filter(s=>s.character.toLowerCase()===pj.toLowerCase()&&CL[s.class]);
   join(all,sims); // su mejor equipo pasa a s.slots, y fuera las simulaciones de otro enlace u otras piezas
   const panel=document.getElementById('panel'),lead=document.getElementById('lead');
@@ -99,7 +152,7 @@ Promise.all([...['players.json','sims.json'].map(f=>fetch(f,{cache:'no-cache'}).
   lead.textContent='Elige la spec: cada una va por separado.';
   const body=el('div',''),tabs=sets.map(s=>{const b=el('button','chip',Comun.label(s,sets)+' · '+ROLE[s.role]);b.type='button';b.style.setProperty('--c',c?.[1]||'');b.style.setProperty('--f','#000');b.onclick=()=>show(s);return b});
   const show=s=>{redraw=()=>show(s);tabs.forEach((b,i)=>{b.classList.toggle('on',sets[i]===s);b.setAttribute('aria-pressed',sets[i]===s)});
-    history.replaceState(null,'','#'+s.id);body.replaceChildren(...spec(s,sims[s.id],d.prebis||[],all));window.$WowheadPower?.refreshLinks()};
+    history.replaceState(null,'','#'+s.id);body.replaceChildren(...spec(s,sims[s.id],d.prebis||[],all,sims[s.id]&&plans[s.id]));window.$WowheadPower?.refreshLinks()};
   panel.replaceChildren(el('div','roster',...tabs),body);
   show(sets.find(s=>'#'+s.id===location.hash)||sets[0]);
 });
