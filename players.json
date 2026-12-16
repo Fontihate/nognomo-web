@@ -15868,7 +15868,7 @@
    "spec": "Priest Holy",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/dBWiUXdBv4LFCNz2rjvW1M",
-   "updated": "2026-12-16T10:53:53+00:00",
+   "updated": "2026-12-16T11:25:52+00:00",
    "class": "priest",
    "slots": {
     "Head": {
@@ -15964,8 +15964,8 @@
     "Off Hand": {
      "id": 19312,
      "name": "Lei of the Lifegiver",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 278305,
@@ -15999,7 +15999,7 @@
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-16T10:53:53+00:00",
+    "at": "2026-12-16T11:25:52+00:00",
     "slots": {
      "Head": {
       "id": 226947,
@@ -16094,8 +16094,8 @@
      "Off Hand": {
       "id": 19312,
       "name": "Lei of the Lifegiver",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1219579",
+      "enchant": "Enchant Off-Hand - Wisdom"
      },
      "Ranged": {
       "id": 278305,
@@ -16671,7 +16671,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIwIjR6U0g66wxk5AAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqAH47uQBI4vJo8A8MUBJ4vJl1jaAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVAR0dQAS47sB"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIwIjR6U0g66wxk5AAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqAH47uQBI4vJo8A8MUBJ4vJl1jaAK4vJmAL1MeAMzqaAN46QXAO0QFAP46P9BQzAQ8AonVBR0dQ8AhfbAS47sB"
   },
   {
    "id": 62,
