@@ -29994,15 +29994,15 @@
    "id": 200,
    "character": "Islero Miura",
    "spec": "Druid Feral Tank",
-   "tag": "inicial",
+   "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB0yDAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANy4OAOydSAP47FZAQ48fUAS44DT",
-   "updated": "2026-12-15T19:33:31+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB48HsAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANzJuAO48HhAP47FZAQ48HbAS44DT",
+   "updated": "2026-12-16T23:07:23+00:00",
    "class": "druid",
    "slots": {
     "Head": {
-     "id": 20643,
-     "name": "Undercity Reservist's Cap",
+     "id": 280076,
+     "name": "Horns of Varrox",
      "enchant_id": null,
      "enchant": null
     },
@@ -30067,14 +30067,14 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 12846,
-     "name": "Argent Dawn Commission",
+     "id": 13966,
+     "name": "Mark of Tyranny",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 11122,
-     "name": "Carrot on a Stick",
+     "id": 280065,
+     "name": "Behemoth Bones",
      "enchant_id": null,
      "enchant": null
     },
@@ -30085,8 +30085,8 @@
      "enchant": null
     },
     "Main Hand": {
-     "id": 281588,
-     "name": "Nature's Cull",
+     "id": 280059,
+     "name": "Tuskblade Halberd",
      "enchant_id": null,
      "enchant": null
     },
@@ -30098,7 +30098,7 @@
     }
    },
    "tree": {
-    "time": 1797363191,
+    "time": 1797462302,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -30125,11 +30125,11 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-15T19:33:31+00:00",
+    "at": "2026-12-16T23:07:23+00:00",
     "slots": {
      "Head": {
-      "id": 20643,
-      "name": "Undercity Reservist's Cap",
+      "id": 280076,
+      "name": "Horns of Varrox",
       "enchant_id": null,
       "enchant": null
      },
@@ -30194,14 +30194,14 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 12846,
-      "name": "Argent Dawn Commission",
+      "id": 13966,
+      "name": "Mark of Tyranny",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 11122,
-      "name": "Carrot on a Stick",
+      "id": 280065,
+      "name": "Behemoth Bones",
       "enchant_id": null,
       "enchant": null
      },
@@ -30212,8 +30212,8 @@
       "enchant": null
      },
      "Main Hand": {
-      "id": 281588,
-      "name": "Nature's Cull",
+      "id": 280059,
+      "name": "Tuskblade Halberd",
       "enchant_id": null,
       "enchant": null
      },
@@ -30227,7 +30227,7 @@
    },
    "seen": [],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQAB0yDAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANy4OAOydSAP47FZAQ48fUAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQAB48HsAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANzJuAO48HhAP47FZAQ48HbAS44DT"
   },
   {
    "id": 23,
