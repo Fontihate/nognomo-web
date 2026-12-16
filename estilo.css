@@ -82,6 +82,7 @@ td:not(.who)>.wn{display:none}
 @media(max-width:700px){.top{gap:8px}nav.main{flex-wrap:nowrap;overflow-x:auto;flex-basis:100%;order:3}.brand{font-size:20px}.search{flex-basis:150px}header{position:static}
 nav.main{gap:0;justify-content:space-between}nav.main a{padding:10px 6px;font-size:14px}
 nav.main a:first-child{display:none} /* Inicio: en el móvil no cabe y el nombre de la guild ya lleva ahí */
+@media(max-width:374px){nav.main a{padding:10px 3px;font-size:13px}}
 .solopc,.lead:has(.solopc){display:none}.solomo{display:inline}.chips{display:flex;gap:8px;overflow-x:auto;flex:1 1 100%;padding:8px 3px 3px}.chips .chip{flex:none}
 .people .chip{display:none}.who1{display:block;width:100%;min-height:44px;border-left:4px solid var(--gold)}}
 [hidden]{display:none!important}
