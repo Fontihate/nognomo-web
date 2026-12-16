@@ -67340,6 +67340,7 @@
    "k": "raid10",
    "note": "Lidera Thila",
    "asis": {
+    "Kay": "Confirmados",
     "Bily": "Confirmados",
     "Axx": "Confirmados",
     "Sacotico": "Confirmados",
@@ -67354,6 +67355,7 @@
    "closes": 1797507420,
    "roster": false,
    "sets": {
+    "Kay": 23,
     "Bily": 191,
     "Axx": 141,
     "Sacotico": 174,
