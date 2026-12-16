@@ -63486,6 +63486,9 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Corle": "Confirmados",
+    "Antha": "Confirmados",
+    "Kilya": "Confirmados",
     "Terrak": "Confirmados",
     "Docma": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
@@ -63526,6 +63529,9 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Corle": 37,
+    "Antha": 199,
+    "Kilya": 11,
     "Terrak": 20,
     "Docma": 38,
     "Arcash/Deadkel": 62,
