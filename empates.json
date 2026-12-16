@@ -96,5 +96,203 @@
     "n": "Hand of Justice"
    }
   ]
+ },
+ "Druid Balance": {
+  "Robes of Dark Summons": [
+   {
+    "id": 278307,
+    "n": "Starshaper Vestments"
+   },
+   {
+    "id": 278236,
+    "n": "Robe of Withered Boughs"
+   },
+   {
+    "id": 226776,
+    "n": "Feralheart Vest"
+   },
+   {
+    "id": 278541,
+    "n": "Vest of Unshackled Beasts"
+   }
+  ],
+  "Ironfeather Leggings": [
+   {
+    "id": 278414,
+    "n": "Miststalker Leggings"
+   }
+  ],
+  "Grovekeeper Grips": [
+   {
+    "id": 278552,
+    "n": "Grips of Influence"
+   },
+   {
+    "id": 279485,
+    "n": "Gloves of Unbound Thought"
+   }
+  ],
+  "Dream's Divide": [
+   {
+    "id": 278209,
+    "n": "Bandalar's Grasp"
+   },
+   {
+    "id": 2243,
+    "n": "Hand of Edward the Odd"
+   }
+  ],
+  "Spellweaver's Turban": [
+   {
+    "id": 278280,
+    "n": "Tempestwing Circlet"
+   },
+   {
+    "id": 226773,
+    "n": "Feralheart Cowl"
+   },
+   {
+    "id": 278615,
+    "n": "Crown of the Hollow Queen"
+   },
+   {
+    "id": 278457,
+    "n": "Starsong Circlet"
+   }
+  ],
+  "Dreamsap Wristguards": [
+   {
+    "id": 278210,
+    "n": "Moonwake Bands"
+   },
+   {
+    "id": 278505,
+    "n": "Shackles of Lost Sisters"
+   },
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
+   }
+  ],
+  "Grovekeeper Stompers": [
+   {
+    "id": 278274,
+    "n": "Summitrider Footpads"
+   },
+   {
+    "id": 278501,
+    "n": "Blackthorne Boots"
+   }
+  ],
+  "Band of the Bound Wyrm": [
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   },
+   {
+    "id": 278921,
+    "n": "Ring of Violet Diamonds"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   }
+  ],
+  "Astral Veil": [
+   {
+    "id": 17078,
+    "n": "Sapphiron Drape"
+   },
+   {
+    "id": 278270,
+    "n": "Decayer's Drape"
+   }
+  ],
+  "Warden's Signet of Brilliance": [
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   }
+  ],
+  "Weakness Analyzer": [
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   }
+  ],
+  "Auroral Epaulets": [
+   {
+    "id": 279482,
+    "n": "Mantle of Malignant Ascension"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   }
+  ],
+  "Rune Band of Wizardry": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   }
+  ],
+  "Orb of the Darkmoon": [
+   {
+    "id": 22403,
+    "n": "Nacreous Shell Necklace"
+   },
+   {
+    "id": 23125,
+    "n": "Chains of the Lich"
+   }
+  ],
+  "Eye of the Beast": [
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
+   }
+  ],
+  "Adventurer's Bracers of Magic": [
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
+   }
+  ],
+  "Headmaster's Charge": [
+   {
+    "id": 280023,
+    "n": "Nanaya's Control Spire"
+   }
+  ]
  }
 }
