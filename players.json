@@ -67202,6 +67202,7 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "sneats": "Confirmados",
     "Apokka": "Confirmados",
     "Varannis": "Confirmados",
     "Gyoon": "Confirmados",
@@ -67259,6 +67260,7 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "sneats": 39,
     "Apokka": 189,
     "Varannis": 167,
     "Gyoon": 156,
@@ -67306,6 +67308,28 @@
     "Axx": 141,
     "Critikarrier": 34,
     "Kolmor": 173
+   }
+  },
+  {
+   "id": "rh-1582723324671299605",
+   "d": "2026-12-17",
+   "t": "12:37",
+   "n": "10 · Barrows Deep, pero bien",
+   "k": "raid10",
+   "note": "Lidera Thila",
+   "asis": {
+    "Thila": "Confirmados",
+    "Ömeguita": "Confirmados",
+    "Emar": "Confirmados",
+    "Terrak": "Confirmados"
+   },
+   "closes": 1797507420,
+   "roster": false,
+   "sets": {
+    "Thila": 18,
+    "Ömeguita": 162,
+    "Emar": 47,
+    "Terrak": 20
    }
   },
   {
