@@ -55284,8 +55284,8 @@
    "character": "Yy Kk",
    "spec": "Druid Restoration",
    "tag": "Release",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQCgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLAK46QwAL1MjAMzqaAN46QXAO0c4AP0QuBQ0FU8AonVAR0dQAS46QN",
-   "updated": "2026-12-15T20:00:50+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41Zx1UcBC0EL8AosCAD46TiBF46TS0oaAG46fsBH41Ym1UcBI46fq8A8MUBJ46fp0oLBK46fr8AqFPAL1MeAMzqaAN46QXAO0c4BP0Qu0oOBQzAQ8AonVAR0dQAS46QN",
+   "updated": "2026-12-16T10:32:57+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -55307,10 +55307,10 @@
      "enchant": null
     },
     "Chest": {
-     "id": 940,
-     "name": "Robes of Insight",
-     "enchant_id": "spell:13941",
-     "enchant": "Enchant Chest - Stats"
+     "id": 272626,
+     "name": "Premier Kodohide Chestpiece",
+     "enchant_id": "spell:20026",
+     "enchant": "Enchant Chest - Major Stamina"
     },
     "Waist": {
      "id": 273420,
@@ -55325,8 +55325,8 @@
      "enchant": "Arcanum of Focus"
     },
     "Feet": {
-     "id": 226774,
-     "name": "Feralheart Galoshes",
+     "id": 273418,
+     "name": "Premier Centurion's Kodohide Boots",
      "enchant_id": "spell:1328948",
      "enchant": "Enchant Boots - Speed"
     },
@@ -55337,14 +55337,14 @@
      "enchant": "Enchant Bracer - Superior Stamina"
     },
     "Hands": {
-     "id": 272464,
-     "name": "Premier Kodohide Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "id": 273419,
+     "name": "Premier Champion's Kodohide Gloves",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
     },
     "Ring 1": {
-     "id": 22339,
-     "name": "Rune Band of Wizardry",
+     "id": 22334,
+     "name": "Band of Mending",
      "enchant_id": null,
      "enchant": null
     },
@@ -55373,8 +55373,8 @@
      "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
-     "id": 17780,
-     "name": "Blade of Eternal Darkness",
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
      "enchant_id": "spell:1248757",
      "enchant": "Enchant Weapon - Insight"
     },
@@ -55392,32 +55392,33 @@
     }
    },
    "tree": {
-    "time": 1797364850,
-    "source": "log",
+    "time": 1797417124,
+    "source": "addon",
     "points": {
-     "e129580": 3,
-     "e129570": 1,
-     "e129571": 3,
-     "e129572": 1,
-     "e129573": 5,
-     "e129574": 3,
-     "e129576": 5,
-     "e129577": 2,
-     "e129578": 1,
-     "e129581": 1,
-     "e129582": 5,
-     "e129584": 5,
-     "e129585": 1,
-     "e129587": 2,
-     "e129588": 1,
-     "e129589": 2,
-     "e129617": 5,
-     "e129618": 5
+     "s16814": 5,
+     "s1223081": 5,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 2,
+     "s5570": 1,
+     "s16821": 2,
+     "s16909": 5,
+     "s16880": 1,
+     "s408248": 3,
+     "s24858": 1,
+     "s18562": 1,
+     "s17111": 2,
+     "s1328621": 1,
+     "s16833": 3,
+     "s17106": 3,
+     "s17069": 5,
+     "s17063": 5
     }
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-07T11:02:28+00:00",
+    "at": "2026-12-16T10:32:57+00:00",
     "slots": {
      "Head": {
       "id": 252561,
@@ -55438,10 +55439,10 @@
       "enchant": null
      },
      "Chest": {
-      "id": 940,
-      "name": "Robes of Insight",
-      "enchant_id": "spell:13941",
-      "enchant": "Enchant Chest - Stats"
+      "id": 272626,
+      "name": "Premier Kodohide Chestpiece",
+      "enchant_id": "spell:20026",
+      "enchant": "Enchant Chest - Major Stamina"
      },
      "Waist": {
       "id": 273420,
@@ -55456,8 +55457,8 @@
       "enchant": "Arcanum of Focus"
      },
      "Feet": {
-      "id": 226774,
-      "name": "Feralheart Galoshes",
+      "id": 273418,
+      "name": "Premier Centurion's Kodohide Boots",
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
      },
@@ -55468,14 +55469,14 @@
       "enchant": "Enchant Bracer - Superior Stamina"
      },
      "Hands": {
-      "id": 272464,
-      "name": "Premier Kodohide Gauntlets",
-      "enchant_id": null,
-      "enchant": null
+      "id": 273419,
+      "name": "Premier Champion's Kodohide Gloves",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
      },
      "Ring 1": {
-      "id": 22339,
-      "name": "Rune Band of Wizardry",
+      "id": 22334,
+      "name": "Band of Mending",
       "enchant_id": null,
       "enchant": null
      },
@@ -55500,12 +55501,12 @@
      "Back": {
       "id": 18510,
       "name": "Hide of the Wild",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20014",
+      "enchant": "Enchant Cloak - Greater Resistance"
      },
      "Main Hand": {
-      "id": 17780,
-      "name": "Blade of Eternal Darkness",
+      "id": 13360,
+      "name": "Gift of the Elven Magi",
       "enchant_id": "spell:1248757",
       "enchant": "Enchant Weapon - Insight"
      },
@@ -55523,50 +55524,6 @@
      }
     }
    },
-   "key": "6dc49a1dc3ae",
-   "alts": {
-    "Chest": [
-     {
-      "id": 272626,
-      "name": "Premier Kodohide Chestpiece",
-      "enchant_id": "spell:20026",
-      "enchant": "Enchant Chest - Major Stamina"
-     }
-    ],
-    "Hands": [
-     {
-      "id": 273419,
-      "name": "Premier Champion's Kodohide Gloves",
-      "enchant_id": "spell:1254767",
-      "enchant": "Mystic Thick Armor Kit"
-     }
-    ],
-    "Feet": [
-     {
-      "id": 273418,
-      "name": "Premier Centurion's Kodohide Boots",
-      "enchant_id": "spell:1328948",
-      "enchant": "Enchant Boots - Speed"
-     }
-    ],
-    "Ring 2": [
-     {
-      "id": 22334,
-      "name": "Band of Mending",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Main Hand": [
-     {
-      "id": 13360,
-      "name": "Gift of the Elven Magi",
-      "enchant_id": "spell:1248757",
-      "enchant": "Enchant Weapon - Insight"
-     }
-    ]
-   },
-   "log": "3thAPrvcgVb49wLF",
    "seen": [
     [
      1797364850,
@@ -55679,7 +55636,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI4gxwBAQ8BlH14644gJAARBB41Zx1UcBC0EL8AosCAD46TiBFuMzJVAG46fsBH41Ym1UcBI4vG28A8MUBJ46fp0oLAK46QwAL1MjAMzqaAN46QXAO0c4BP0Qu0oOBQ0FU8AonVAR0dQAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5EvrBAL8A9KgnxAARBB41Zx1UcBC0EL8AosCAD46TiBF46TS0oaAG46fsBH41Ym1UcBI46fq8A8MUBJ46fp0oLBK46fr8AqFPAL1MeAMzqaAN46QXAO0c4BP0Qu0oOBQzAQ8AonVAR0dQAS46QN"
   },
   {
    "id": 186,
@@ -63326,31 +63283,6 @@
   }
  ],
  "items": {
-  "940": {
-   "n": "Robes of Insight",
-   "q": 4,
-   "sl": "Chest",
-   "sub": "",
-   "v": [
-    33,
-    24,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 47,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_chest_cloth_26"
-  },
   "1443": {
    "n": "Jeweled Amulet of Cainwyn",
    "q": 4,
@@ -64151,31 +64083,6 @@
    "ic": -1,
    "icon": "inv_boots_05"
   },
-  "17780": {
-   "n": "Blade of Eternal Darkness",
-   "q": 4,
-   "sl": "Main Hand",
-   "sub": "",
-   "v": [
-    62,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 54,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_sword_09"
-  },
   "18327": {
    "n": "Whipvine Cord",
    "q": 3,
@@ -64801,31 +64708,6 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_05"
   },
-  "22339": {
-   "n": "Rune Band of Wizardry",
-   "q": 3,
-   "sl": "Finger",
-   "sub": "",
-   "v": [
-    13,
-    0,
-    0,
-    0,
-    0,
-    7
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 63,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_jewelry_ring_35"
-  },
   "22407": {
    "n": "Helm of the New Moon",
    "q": 3,
@@ -64925,31 +64807,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_relics_totemoflife"
-  },
-  "226774": {
-   "n": "Feralheart Galoshes",
-   "q": 4,
-   "sl": "Feet",
-   "sub": "",
-   "v": [
-    22,
-    16,
-    10,
-    0,
-    0,
-    11
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 60,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_boots_08"
   },
   "226780": {
    "n": "Feralheart Cord",
@@ -65975,31 +65832,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_enggizmos_36"
-  },
-  "272464": {
-   "n": "Premier Kodohide Gauntlets",
-   "q": 3,
-   "sl": "Hands",
-   "sub": "",
-   "v": [
-    11,
-    10,
-    7,
-    0,
-    0,
-    19
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 60,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_gauntlets_25"
   },
   "272626": {
    "n": "Premier Kodohide Chestpiece",
