@@ -54066,6 +54066,348 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcN57CI3vjAS4jXg54_7qJAAQAB4vJXBC1Nj8AosBAD4vJYBF4vJU8AqFSAG46PpBH4vJV8AqFSBI4vJT8AqFSAJ4vJRBK4vJS8AqFSALzABAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS"
   },
   {
+   "id": 216,
+   "character": "Talon Furiaestelar",
+   "spec": "Druid Balance",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB1NnBCy5h8AosBADzJpBFzUC8AqFPAG4vG0BHyY68AqFPBIzAv8AqFPBJ4vG38AhvwBK4vG58AqFPALy6pAMzABAN1LcAO46QWAP0aRAQ1MfAS44DT",
+   "updated": "2026-12-16T19:58:28+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 22407,
+     "name": "Helm of the New Moon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12929,
+     "name": "Emberfury Talisman",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 13961,
+     "name": "Halycon's Muzzle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14626,
+     "name": "Necropile Robe",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Waist": {
+     "id": 226772,
+     "name": "Feralheart Sash",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 10842,
+     "name": "Windscale Sarong",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Feet": {
+     "id": 13391,
+     "name": "The Postmaster's Treads",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Wrist": {
+     "id": 226775,
+     "name": "Feralheart Wraps",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226777,
+     "name": "Feralheart Hands",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Ring 1": {
+     "id": 13001,
+     "name": "Maiden's Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13345,
+     "name": "Seal of Rivendare",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 19121,
+     "name": "Deep Woodlands Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 22335,
+     "name": "Lord Valthalak's Staff of Command",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 263411,
+     "name": "Idol of Shifting Tides",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797451108,
+    "source": "log",
+    "points": {
+     "e129577": 2,
+     "e129588": 1,
+     "e129582": 5,
+     "e129583": 5,
+     "e129584": 5,
+     "e129585": 3,
+     "e129587": 2,
+     "e129589": 2,
+     "e129590": 1,
+     "e129591": 2,
+     "e129592": 5,
+     "e129594": 1,
+     "e129595": 3,
+     "e129596": 5,
+     "e129597": 1,
+     "e129618": 5,
+     "e129580": 3
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-16T21:14:16+00:00",
+    "slots": {
+     "Head": {
+      "id": 22407,
+      "name": "Helm of the New Moon",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 12929,
+      "name": "Emberfury Talisman",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     },
+     "Shoulders": {
+      "id": 13961,
+      "name": "Halycon's Muzzle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 14626,
+      "name": "Necropile Robe",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Waist": {
+      "id": 226772,
+      "name": "Feralheart Sash",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 10842,
+      "name": "Windscale Sarong",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Feet": {
+      "id": 13391,
+      "name": "The Postmaster's Treads",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Wrist": {
+      "id": 226775,
+      "name": "Feralheart Wraps",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     },
+     "Hands": {
+      "id": 226777,
+      "name": "Feralheart Hands",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Ring 1": {
+      "id": 13001,
+      "name": "Maiden's Circle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 13345,
+      "name": "Seal of Rivendare",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 22268,
+      "name": "Draconic Infused Emblem",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 19121,
+      "name": "Deep Woodlands Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 22335,
+      "name": "Lord Valthalak's Staff of Command",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "2Rax64ZNvAykKgnY",
+   "seen": [
+    [
+     1797451108,
+     1,
+     {
+      "Head": {
+       "id": 22407,
+       "name": "Helm of the New Moon",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 12929,
+       "name": "Emberfury Talisman",
+       "enchant_id": "spell:1249057",
+       "enchant": "Enchant Necklace - Spell Power"
+      },
+      "Shoulders": {
+       "id": 13961,
+       "name": "Halycon's Muzzle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 19121,
+       "name": "Deep Woodlands Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 14626,
+       "name": "Necropile Robe",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Wrist": {
+       "id": 226775,
+       "name": "Feralheart Wraps",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226777,
+       "name": "Feralheart Hands",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Waist": {
+       "id": 226772,
+       "name": "Feralheart Sash",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 10842,
+       "name": "Windscale Sarong",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Feet": {
+       "id": 13391,
+       "name": "The Postmaster's Treads",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Ring 1": {
+       "id": 13001,
+       "name": "Maiden's Circle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 13345,
+       "name": "Seal of Rivendare",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 22268,
+       "name": "Draconic Infused Emblem",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272438,
+       "name": "Weakness Analyzer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 22335,
+       "name": "Lord Valthalak's Staff of Command",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 263411,
+       "name": "Idol of Shifting Tides",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5EvrgJAG1aiAAQAB1NnBCy5h8AosBADzJpBFzUC8AqFPAG4vG0BHyY68AqFPBIzAv8AqFPBJ4vG38AhvwBK4vG58AqFPALy6pAMzABAN1LcAO46QWAP0aRAQ1MfAS44DT"
+  },
+  {
    "id": 50,
    "character": "Tehachece Hunt",
    "spec": "Hunter Marksmanship",
@@ -64981,6 +65323,364 @@
    ],
    "race": "orc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcQ4fy57K5rgJN4k_43viAAARAB1LbACy5hAD1K6AF0OlAG4vKiAH0OqBI0KW0ZRAJ4vKhAK46TJAL465DAM0KXANyoYAO46vsAP0aRAQ48P_AR1MgAS46QR"
+  },
+  {
+   "id": 217,
+   "character": "Ömeguita Nøtgødx",
+   "spec": "Shaman Restoration",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB4vKlACy5hAD4vKjBF4vKo8AqFPAG4vKiBH4vKk8AqFPBI4vKn8AqFPAJ4vKhBK4vKm8AqFPAL1MeAM46P3ANyoLAOyoYAP46P9AQ0QbAR1MgAS46QR",
+   "updated": "2026-12-16T19:58:28+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 227013,
+     "name": "Crown of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12929,
+     "name": "Emberfury Talisman",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 227011,
+     "name": "Mantle of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 227016,
+     "name": "Tunic of The Five Thunders",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Waist": {
+     "id": 227010,
+     "name": "Sash of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 227012,
+     "name": "Leggings of The Five Thunders",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Feet": {
+     "id": 227015,
+     "name": "Greaves of The Five Thunders",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Wrist": {
+     "id": 227009,
+     "name": "Bracers of The Five Thunders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 227014,
+     "name": "Grasp of The Five Thunders",
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
+    },
+    "Ring 1": {
+     "id": 22334,
+     "name": "Band of Mending",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11819,
+     "name": "Second Wind",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11832,
+     "name": "Burst of Knowledge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272413,
+     "name": "Drape of Recovery",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 18491,
+     "name": "Lorespinner",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 22336,
+     "name": "Draconian Aegis of the Legion",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 272433,
+     "name": "Burning Totem",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797451108,
+    "source": "log",
+    "points": {
+     "e129416": 5,
+     "e129393": 3,
+     "e129384": 1,
+     "e129385": 5,
+     "e129386": 1,
+     "e129387": 3,
+     "e129388": 1,
+     "e129389": 5,
+     "e129390": 5,
+     "e129391": 3,
+     "e129392": 1,
+     "e129394": 3,
+     "e129395": 5,
+     "e129398": 5,
+     "e129399": 5
+    }
+   },
+   "role": "healer",
+   "subido": {
+    "at": "2026-12-16T21:14:16+00:00",
+    "slots": {
+     "Head": {
+      "id": 227013,
+      "name": "Crown of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 12929,
+      "name": "Emberfury Talisman",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 227011,
+      "name": "Mantle of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 227016,
+      "name": "Tunic of The Five Thunders",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Waist": {
+      "id": 227010,
+      "name": "Sash of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 227012,
+      "name": "Leggings of The Five Thunders",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Feet": {
+      "id": 227015,
+      "name": "Greaves of The Five Thunders",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Wrist": {
+      "id": 227009,
+      "name": "Bracers of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 227014,
+      "name": "Grasp of The Five Thunders",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     "Ring 1": {
+      "id": 22334,
+      "name": "Band of Mending",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 272407,
+      "name": "Blessed Band of Light",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 11819,
+      "name": "Second Wind",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 11832,
+      "name": "Burst of Knowledge",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272413,
+      "name": "Drape of Recovery",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 18491,
+      "name": "Lorespinner",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Off Hand": {
+      "id": 22336,
+      "name": "Draconian Aegis of the Legion",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 272433,
+      "name": "Burning Totem",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "2Rax64ZNvAykKgnY",
+   "seen": [
+    [
+     1797451108,
+     1,
+     {
+      "Head": {
+       "id": 227013,
+       "name": "Crown of The Five Thunders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 12929,
+       "name": "Emberfury Talisman",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 227011,
+       "name": "Mantle of The Five Thunders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272413,
+       "name": "Drape of Recovery",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 227016,
+       "name": "Tunic of The Five Thunders",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Wrist": {
+       "id": 227009,
+       "name": "Bracers of The Five Thunders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 227014,
+       "name": "Grasp of The Five Thunders",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Waist": {
+       "id": 227010,
+       "name": "Sash of The Five Thunders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 227012,
+       "name": "Leggings of The Five Thunders",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Feet": {
+       "id": 227015,
+       "name": "Greaves of The Five Thunders",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Ring 1": {
+       "id": 22334,
+       "name": "Band of Mending",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 11819,
+       "name": "Second Wind",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 11832,
+       "name": "Burst of Knowledge",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 18491,
+       "name": "Lorespinner",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Off Hand": {
+       "id": 22336,
+       "name": "Draconian Aegis of the Legion",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 272433,
+       "name": "Burning Totem",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADFQ8Bi0j7FY5gJAARAB4vKlACy5hAD4vKjBF4vKo8AqFPAG4vKiBH4vKk8AqFPBI4vKn8AqFPAJ4vKhBK4vKm8AqFPAL1MeAM46P3ANyoLAOyoYAP46P9AQ0QbAR1MgAS46QR"
   }
  ],
  "prebis": [
@@ -70918,6 +71618,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_24"
   },
+  "12929": {
+   "n": "Emberfury Talisman",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    6,
+    0,
+    0,
+    0,
+    1.0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_05"
+  },
   "12930": {
    "n": "Briarwood Reed",
    "q": 3,
@@ -71743,6 +72468,31 @@
    "ic": -1,
    "icon": "inv_jewelry_talisman_10"
   },
+  "18491": {
+   "n": "Lorespinner",
+   "q": 3,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    124,
+    6,
+    5,
+    3,
+    0,
+    5
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 57,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_weapon_shortblade_21"
+  },
   "18510": {
    "n": "Hide of the Wild",
    "q": 4,
@@ -72117,6 +72867,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_05"
+  },
+  "22336": {
+   "n": "Draconian Aegis of the Legion",
+   "q": 3,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    18,
+    0,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shield_02"
   },
   "22398": {
    "n": "Idol of Rejuvenation",
@@ -72743,6 +73518,31 @@
    "ic": -1,
    "icon": "inv_boots_plate_03"
   },
+  "227009": {
+   "n": "Bracers of The Five Thunders",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    18,
+    9,
+    11,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_02"
+  },
   "227010": {
    "n": "Sash of The Five Thunders",
    "q": 3,
@@ -73217,6 +74017,31 @@
    "set": "",
    "ic": -1,
    "icon": "ability_shaman_manatidetotem"
+  },
+  "272433": {
+   "n": "Burning Totem",
+   "q": 3,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "spell_fire_totemofwrath"
   },
   "272436": {
    "n": "Libram of Economy",
