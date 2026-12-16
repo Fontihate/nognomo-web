@@ -426,7 +426,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   {
     const u = await open('roles.html#dps'), w = (id, name) => ({id, name});
     const st = await u.evaluate(([a, b, c, d]) => {
-      const set = {slots: {'Main Hand': a, 'Off Hand': b}, sim: {'Main Hand': 'bad', 'Off Hand': 'bad'}, up: {'Off Hand': [d]}};
+      const set = {slots: {'Main Hand': a, 'Off Hand': b}, sim: {'Main Hand': 'bad', 'Off Hand': 'bad'}, up: {'Main Hand': [c], 'Off Hand': [d]}};
       const L = [{slots: {'Main Hand': c}}, {slots: {'Main Hand': {id: 5, name: 'Espada'}, 'Off Hand': d}}];
       return [check(set, 'Main Hand', L).want?.name, check(set, 'Off Hand', L)];
     }, [w(1, 'Maza'), w(2, 'Escudo'), w(3, 'Bastón'), w(4, 'Libro mejor')]);

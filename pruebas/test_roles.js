@@ -17,14 +17,17 @@ assert.equal(check({slots: {'Off Hand': {id: 9}}}, 'Off Hand', [list]).want.id, 
 assert.equal(check(set, 'Wrist', [gear({Wrist: 8})]).want.id, 8); // otro hueco vacío sigue contando
 assert.deepEqual(total(set, both), [3, 4]);
 // Fuera de las listas decide WoWSims: igual o casi igual de buena cuenta como BIS. Lo que está en una lista no cambia de color
-const simmed = st => ({...set, sim: {'Ring 2': st, 'Ring 1': 'bad'}});
+const simmed = st => ({...set, sim: {'Ring 2': st, 'Ring 1': 'bad'}, up: st === 'mid' ? {'Ring 2': [{id: 10, g: .5}]} : {}});
 assert.deepEqual([check(simmed('ok'), 'Ring 2', both), check(simmed('mid'), 'Ring 2', both)], [{st: 'ok'}, {st: 'mid', want: {id: 10}}]);
 assert.deepEqual([total(simmed('ok'), both), total(simmed('mid'), both), check(simmed('ok'), 'Ring 1', both).st], [[4, 4], [4, 4], 'ok']);
 assert.equal(check({slots: {}, sim: {Wrist: 'ok'}}, 'Wrist', [gear({Wrist: 8})]).st, 'bad'); // un hueco vacío no vale como BIS
-// La pieza sugerida es la de la lista elegida, aunque WoWSims no la vea mejor. Si la lista no tiene nada que sugerir,
+// La pieza sugerida es la de la lista elegida, y solo si con ella mejora: que haya una de raid mejor no pone en rojo lo que lleva. Si la lista no tiene nada que sugerir,
 // la mejor de las probadas, sin repetir la del otro hueco
 const up = (slot, ids, o = {}, L = list) => check({...set, ...o, sim: {'Ring 1': 'bad', 'Ring 2': 'bad', Head: 'bad'}, up: {'Ring 1': [{id: 50}, {id: 51}], [slot]: ids.map(id => ({id}))}}, slot, [L]).want?.id;
-assert.deepEqual([up('Head', [7, 1]), up('Head', [7, 8]), up('Ring 2', [11, 60])], [1, 1, 10]);
+assert.deepEqual([up('Head', [7, 1]), up('Head', [7, 8]), up('Ring 2', [11, 60]), up('Ring 2', [60, 10])], [1, undefined, undefined, 10]);
+const boots = {...gear({Feet: 3}), sim: {Feet: 'bad'}, up: {Feet: [{id: 50, g: 4}]}}; // las botas de Thila: las de la lista son peores
+assert.deepEqual(check(boots, 'Feet', [gear({Feet: 8})]), {st: 'ok'});
+assert.deepEqual(check({...boots, up: {Feet: [{id: 50, g: 4}, {id: 8, g: 1.2}]}}, 'Feet', [gear({Feet: 8})]), {st: 'bad', want: {id: 8}});
 const oneRing = gear({'Ring 1': 10});
 assert.equal(up('Ring 2', [10, 50, 51], gear({'Ring 1': 10, 'Ring 2': 99}), oneRing), 50); // la lista no tiene otro anillo que sugerir: el mejor probado que no lleva
 assert.deepEqual(total(set, [list]), [2, 4]);

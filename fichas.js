@@ -29,8 +29,13 @@ function check(set,slot,lists){
   const todo=pair(slot).map(n=>src.slots[n]).filter(w=>w&&!has(set,slot,w));
   let want=todo[pair(slot).filter(n=>!any(n)).indexOf(slot)];
   if(!x&&!want)return{st:''};
-  // Fuera de las listas: decide WoWSims si se ha simulado este set (set.sim). Si cambiarla no da nada, vale como BIS
-  const st=x&&set.sim?.[slot]||'bad';if(st==='ok')return{st};
+  // Fuera de las listas: decide WoWSims si se ha simulado este set (set.sim). Solo se sugiere una pieza de la lista si con ella mejora; si no, lo que
+  // lleva vale como BIS (Andrés, 2026-12-16: pedía cambiar unas botas por otras peores porque había unas de raid mejores). Las de raid, en el plan
+  const sim=x&&set.sim?.[slot];
+  if(sim&&todo.length){const gain=w=>{const u=(set.up?.[slot]||[]).find(u=>eq(u,w));return u?u.g??GAIN:0},first=pair(slot)[0],other=first!==slot&&check(set,first,lists).want;
+    const [w]=todo.filter(w=>gain(w)>0&&!(other&&eq(other,w))).sort((a,b)=>gain(b)-gain(a));
+    return w?{st:gain(w)>=GAIN?'bad':'mid',want:w}:{st:'ok'}}
+  const st=sim||'bad';if(st==='ok')return{st};
   // La sugerencia es la de la lista elegida (Andrés, 2026-12-09). Si esa lista no tiene nada que sugerir, la mejor de las
   // probadas por WoWSims que no tenga ya ni se sugiera en el otro hueco
   // Si la lista lleva un arma a dos manos (mano derecha sin izquierda), en la izquierda no se sugiere nada (Andrés, 2026-12-12)

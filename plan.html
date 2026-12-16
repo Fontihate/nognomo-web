@@ -102,7 +102,9 @@ Promise.all(['planes.json', 'players.json', 'precios.json'].map(f => fetch(f, {c
   });
 
   // 0. Lo que ya tiene: piezas sin poner y encantamientos
-  const worn = new Set(Object.values(s.slots || {}).map(x => x.name));
+  // Lo que lleva: el enlace que subió y su último log, que puede ser posterior (Andrés, 2026-12-16: pedía ponerse un abalorio que ya llevaba)
+  const log = (s.seen || []).reduce((a, b) => b[0] > (a?.[0] ?? 0) ? b : a, null);
+  const worn = new Set([s.slots, log?.[2], ...Object.values(log?.[3] || {})].flatMap(g => Object.values(g || {})).map(x => x.name));
   const put = Object.entries(d.gear || {}).filter(([, x]) => !worn.has(x.n));
   const short = t => t.replace(/^Enchant /, '');
   const zero = put.length + d.enchants.length ? [el('ol', '',
