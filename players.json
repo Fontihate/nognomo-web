@@ -67202,6 +67202,7 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Apokka": "Confirmados",
     "Varannis": "Confirmados",
     "Gyoon": "Confirmados",
     "Emar": "Confirmados",
@@ -67258,6 +67259,7 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Apokka": 189,
     "Varannis": 167,
     "Gyoon": 156,
     "Emar": 47,
