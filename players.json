@@ -67269,6 +67269,8 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Nardur": "Confirmados",
+    "Lenaoxton": "Confirmados",
     "Corle": "Confirmados",
     "Antha": "Confirmados",
     "Kilya": "Confirmados",
@@ -67312,6 +67314,8 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Nardur": 138,
+    "Lenaoxton": 63,
     "Corle": 37,
     "Antha": 199,
     "Kilya": 11,
