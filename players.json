@@ -67269,6 +67269,8 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Ömeguita": "Confirmados",
+    "Yykk": "Confirmados",
     "Brencor": "Confirmados",
     "bladorz": "Confirmados",
     "Grem": "Confirmados",
@@ -67317,6 +67319,8 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Ömeguita": 162,
+    "Yykk": 44,
     "Brencor": 49,
     "bladorz": 5,
     "Grem": 31,
@@ -67365,6 +67369,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
    "asis": {
+    "Ömeguita": "Confirmados",
     "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Anuth": "Confirmados",
@@ -67378,6 +67383,7 @@
    "closes": 1797624000,
    "roster": false,
    "sets": {
+    "Ömeguita": 162,
     "kak0mena (Islero)": 200,
     "Anuth": 142,
     "Alejandro Sombritas": 35,
