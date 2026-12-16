@@ -28417,7 +28417,7 @@
    "spec": "Warrior Fury",
    "tag": "Prebis",
    "url": "https://sixtyupgrades.com/forever/set/ko9TrxyMNtCr2rcKHEHhQa",
-   "updated": "2026-12-16T09:17:28+00:00",
+   "updated": "2026-12-16T09:49:53+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -28487,8 +28487,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 19325,
-     "name": "Don Julio's Band",
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
      "enchant_id": null,
      "enchant": null
     },
@@ -28511,8 +28511,8 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 278224,
-     "name": "Yjn'raathma, Sword of the Still Wind",
+     "id": 278220,
+     "name": "Stormwraith's Talon",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
@@ -28550,7 +28550,7 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-16T09:17:28+00:00",
+    "at": "2026-12-16T09:49:53+00:00",
     "slots": {
      "Head": {
       "id": 12640,
@@ -28619,8 +28619,8 @@
       "enchant": null
      },
      "Ring 2": {
-      "id": 19325,
-      "name": "Don Julio's Band",
+      "id": 278433,
+      "name": "Loop of Lingering Echoes",
       "enchant_id": null,
       "enchant": null
      },
@@ -28643,8 +28643,8 @@
       "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 278224,
-      "name": "Yjn'raathma, Sword of the Still Wind",
+      "id": 278220,
+      "name": "Stormwraith's Talon",
       "enchant_id": "spell:20034",
       "enchant": "Enchant Weapon - Crusader"
      },
@@ -29600,7 +29600,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBBy1AzgFBC47-q8AorbBD48Un1QhBF47uU0oZAG47r_BH47u2zgFBI48Uk8A8MUBJ47sS0oKBK47vp0oNAL47sHAM0ddAN1MRAOzJtBP47ts8AhfjBQz6M0oiBR47qw0oiAS47xq"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBBy1AzgFBC47-q8AorbBD48Un1QhBF47uU0oZAG47r_BH47u2zgFBI48Uk8A8MUBJ47sS0oKBK47vp0oNAL47sHAM47uBAN1MRAOzJtBP47ts8AhfjBQz6M0oiBR47qs0oiAS47xq"
   },
   {
    "id": 195,
@@ -67377,7 +67377,7 @@
     "Apokka": "Confirmados"
    },
    "closes": 1797624000,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Ömeguita": 162,
     "kak0mena (Islero)": 200,
