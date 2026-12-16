@@ -103,30 +103,30 @@ const Comun = (() => {
       return {...main, rest: rest.map(r => r.s)};
     }), rated = rows.filter(r => r.p !== null);
     const kpi = (n, text) => el('div', 'kpi', el('b', '', n), el('span', '', text));
-    const row = ({s, p, n, unit, bad, bare, rest}) => {
-      const left = [bad && bad + ' por cambiar', bare && bare + ' sin encantar'].filter(Boolean).join(' · ');
+    const row = ({s, p, k, n, unit, bad, bare, gap, rest}) => {
+      const left = [bad && bad + ' por cambiar', bare && bare + ' sin encantar', gap && 'hueco vacío'].filter(Boolean).join(' · ');
       const fill = el('i', '');
       fill.style.width = Math.min(100, p * 100) + '%';
       const b = el('button', 'pl', el('span', '', el('b', '', s.character), ' ', el('small', '', label(s, sets) + (rest.length ? ' · también ' + rest.map(x => label(x, sets)).join(', ') : ''))),
-        el('span', 'n', n, ' ', el('small', '', unit)), el('span', 'pb', fill),
+        el('span', k === undefined ? 'n' : 'n f' + k, n, ' ', el('small', '', unit)), ...(k === undefined ? [el('span', 'pb', fill)] : []),
         ...(left ? [el('span', 'miss', left)] : []));
       b.onclick = () => profile(s);
       return b;
     };
     const block = c => {
-      const L = rows.filter(r => r.s.class === c).sort((a, b) => a.s.spec.localeCompare(b.s.spec) || b.p - a.p);
+      const L = rows.filter(r => r.s.class === c).sort((a, b) => a.s.spec.localeCompare(b.s.spec) || (b.k ?? 0) - (a.k ?? 0) || b.p - a.p);
       const d = el('section', 'cls', el('h2', '', CL[c][0], el('small', '', count(people(L.map(r => r.s))))), ...L.map(row));
       d.style.setProperty('--c', CL[c][1]);
       return d;
     };
     return [el('div', 'kpis', kpi(people(sets), 'jugadores'),
-      kpi(rated.length ? Math.round(rated.reduce((a, r) => a + r.p, 0) / rated.length * 100) + '%' : '—', o.average),
+      kpi(o.kpi ? o.kpi(rows) : rated.length ? Math.round(rated.reduce((a, r) => a + r.p, 0) / rated.length * 100) + '%' : '—', o.average),
       kpi(rows.reduce((a, r) => a + r.bare, 0), 'piezas sin encantar')),
     el('div', 'dash', ...o.classes.filter(c => rows.some(r => r.s.class === c)).map(block))];
   }
 
   // Pestaña Roster entera. o: {sets, classes, cls ('' = todas), id, box: {lead, classes, roster, panel, legend}, pick(clase, set),
-  // average, rate(set) → {p: 0 a 1 o null, n, unit, bad: piezas por cambiar, bare: sin encantar, of: texto bajo la barra, si hace falta}, slot(set, hueco), mid(set), tools(set), after(set),
+  // average, kpi(filas): si no es la media, rate(set) → {p: 0 a 1 o null, k: la fase (DPS y tanks: sale en vez de la barra), gap: huecos vacíos, n, unit, bad: piezas por cambiar, bare: sin encantar, of: texto bajo la barra, si hace falta}, slot(set, hueco), mid(set), tools(set), after(set),
   // best(set): los mejores cambios, si la página los sabe}
   // Pulsar un jugador abre su perfil (2026-12-12). La ficha de antes sigue en su dirección (roles.html?set=… o #healers-guild/…) hasta el 2026-12-27
   const profileHref = s => 'perfil.html?pj=' + encodeURIComponent(s.character || s.name) + '#' + s.id;

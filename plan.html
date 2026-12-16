@@ -77,7 +77,7 @@ Promise.all(['planes.json', 'players.json', 'precios.json', 'empates.json'].map(
   const id = new URLSearchParams(location.search).get('set'), d = M?.[id], s = (P?.sets || []).find(x => String(x.id) === id);
   const lead = document.getElementById('lead'), panel = document.getElementById('panel'), h = document.getElementById('title');
   if (!s) { lead.textContent = 'Este set no existe o se ha borrado.'; return; }
-  const ties = T?.[s.spec] || {};  // piezas que rinden casi igual (empates.json, a mano; de momento, Fury)
+  const ties = T?.[s.spec] || {};  // piezas que rinden casi igual (empates.json)
   h.textContent = s.character + ' · ' + s.spec.replace(/^\w+ /, ''); h.style.color = CL[s.class]?.[1] || ''; document.title = 'NO GNOMO · Plan de ' + s.character;
   const back = el('a', '', 'Volver al perfil'); back.href = Comun.profileHref(s);  // link() es solo para otras webs
   if (!d) { lead.replaceChildren(s.role === 'healer' ? 'El plan de los healers aún no está hecho. ' : 'Su plan aún no está calculado: el servidor los va haciendo uno a uno. ', back); return; }

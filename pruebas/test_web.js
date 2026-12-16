@@ -40,7 +40,13 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     const p = await open(url), title = panel + ' .mid h2';
     await p.waitForSelector(panel + ' .pl');
     assert.equal(await p.locator(panel + ' .pl').count(), new Set(sets.filter(s => s.role === role).map(s => s.character)).size, role + ': una fila por jugador');
-    assert.match(await text(p, panel + ' .dash'), /\d por cambiar( · \d+ sin encantar)?/, role);
+    const all = await text(p, panel + ' .dash');
+    if (role === 'healer') assert.match(all, /\d por cambiar( · \d+ sin encantar)?/, role);
+    else { // la fase, sin recuento de piezas ni cifras (Andrés, 2026-12-16)
+      assert.match(all, /Preparándose|Puede ir a raid|Listo para raid/, role);
+      assert.deepEqual((await p.locator(panel + ' .pl .n').allTextContents()).filter(x => /\d/.test(x)), [], role + ': sin 15/16 ni porcentajes');
+      assert.equal(+await text(p, panel + ' .kpi >> nth=1 >> b'), await p.locator(panel + ' .pl .f2').count(), role + ': cuántos listos');
+    }
     const row = p.locator(panel + ' .pl').last(), name = await row.locator('b').first().textContent();
     await row.click(); // abre su perfil; la ficha de antes sigue en su dirección
     await p.waitForURL(/perfil\.html\?pj=.*#\d+$/);
@@ -565,6 +571,8 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.route('**/players.json', r => r.fulfill({json: bare}));
       await p.reload();
       assert.equal(await text(p, '.fase'), 'Preparándose');
+      // la capa: si sus listas no la encantan, se recomienda con resistencias y no cuenta como sin encantar
+      assert.deepEqual(await p.evaluate(() => [[], [{slots: {Back: {enchant: 'x'}}}]].map(L => cape({slots: {Back: {id: 1}}}, 'Back', L).map(e => e.textContent))), [['Recomendado: Greater Resistance'], []]);
       assert.match(await text(p, '.falta >> nth=0'), /encantar: .*Chest/);
       assert.ok(!/Head/.test(await text(p, '.falta >> nth=0')), 'la cabeza se perdona');
       await p.unroute('**/players.json');

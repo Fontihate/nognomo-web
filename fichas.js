@@ -72,6 +72,26 @@ function upgrades(sim,owned=new Set()){const up=r=>'dps' in r?r.dps:Math.max(r.t
 const L=sim.best.filter(r=>up(r)>=GAIN&&!Object.values(r.change).every(x=>!x||owned.has(x.name))).sort((a,b)=>sum(b)-sum(a)),t=L.filter(r=>down(r)>LOSS);
 return[L.filter(r=>down(r)<=LOSS),t.filter(r=>r.tps>0),t.filter(r=>r.tps<=0)]}
 
+// --- ¿Listo para raid? DPS y tanks con plan (planes.json): cuánto rinde frente a lo mejor que puede llevar sin raid. Lo usan perfil.html y roles.html (Andrés, 2026-12-16)
+const sum=t=>'dps' in t?t.dps:t.tps-t.dtps;
+const diff=(a,b)=>Object.fromEntries(Object.keys(b).map(k=>[k,b[k]-(a?.[k]||0)]));
+// Cada cambio con lo que suma él solo: {slots, part, gain}. Los de encantar van delante
+function moves(P){return P.steps.map((t,i)=>({...t,gain:diff(P.steps[i-1]?.total,t.total)}))}
+const isRaid=t=>t.part==='raid'||t.part==='junto';
+// Lo que puede llevar sin raid: también los pasos sin raid que el plan pone detrás de uno de raid, si ese hueco no lo ocupa ya la raid
+function free(P){const raid=new Set();return moves(P).filter(t=>{const L=Object.keys(t.change);if(isRaid(t)){L.forEach(n=>raid.add(n));return false}return!L.some(n=>raid.has(n))})}
+const add=L=>L.reduce((a,t)=>Object.fromEntries(Object.keys(t.gain).map(k=>[k,(a[k]||0)+t.gain[k]])),{});
+// Listo para raid (Andrés, 2026-12-16): sin los encantamientos, nadie; solo se perdonan cabeza, pantalones y hombros
+const FORGIVEN=['Head','Legs','Shoulders'],READY=95,GO=90;
+const score=P=>{const f=add(free(P));return Math.min(100,Math.floor(100/((1+sum(P.enchanted)/100)*(1+('dps' in f||'tps' in f?sum(f):0)/100))+.5))};
+function phase(s,P,lists){const L=Object.keys(s.slots),un=L.filter(n=>!FORGIVEN.includes(n)&&bare(s,n,lists)),v=score(P);
+  const gap=SLOTS.filter(n=>!s.slots[n]&&(n!=='Off Hand'||free(P).some(t=>t.change[n])));
+  const go=!un.length&&!gap.length;
+  return{v,un,gap,k:!go||v<GO?0:v<READY?1:2}}
+const PHASE=['Preparándose','Puede ir a raid','Listo para raid'];
+// Capa sin encantar en una spec que no la encanta en sus listas (casters): no cuenta para raid, pero se recomienda (Andrés, 2026-12-16)
+function cape(s,n,lists){const {el,link}=Comun;return n==='Back'&&s.slots.Back&&!s.slots.Back.enchant&&!bare(s,n,lists)?[el('div','tag','Recomendado: ',link(WHB+'spell=20014','Greater Resistance'))]:[]}
+
 // Un hueco de la ficha con la disposición del juego (Comun.sheet): pieza, encantamiento, estado frente a las listas y qué poner
 const WHB='https://www.wowhead.com/forever/';
 const DOT={ok:'BIS o equivalente',mid:'Mejorable',bad:'Cambiar',nd:'Sin lista para comparar'};
@@ -85,6 +105,7 @@ const dot=el('i','d-'+state);dot.title=DOT[state];
 const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
 if(x?.enchant)si.append(ench(x,'en'));
 if(bare(gear,n,lists))si.append(el('span','en miss','— sin encantar —'),el('div','sv','Encantar con: ',ench(we)));
+si.append(...cape(gear,n,lists));
 if(c.want)si.append(el('div','sv',c.st==='mid'?'Opción mejor: ':x?'Cambiar por: ':'Poner: ',link(BASE+'item='+c.want.id,c.want.name),...(gear.character&&ownedBy(gear,all).has(c.want.name)?[' (ya la tiene)']:[])));
 const worn=wornIn(gear),alts=(gear.alts?.[n]||[]).filter((y,i,L)=>worn.has(y.name)&&L.findIndex(z=>z.name===y.name)===i);if(alts.length)si.append(Comun.options(alts.map(y=>[link(BASE+'item='+y.id,y.name),'dps' in y?pc(y.dps)+' DPS':'tps' in y?`${pc(y.tps)} amenaza · ${pc(y.dtps)} daño recibido`:''])));
 return el('div','slot',el('div','ic',...(x?[Comun.whIcon(x.id)]:[]),dot),si)}

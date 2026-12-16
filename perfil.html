@@ -65,25 +65,11 @@ function pick(s,lists){
   return sel;
 }
 // --- DPS y tanks con plan: cuánto rinde frente a lo mejor que puede llevar sin raid, en vez de cuántas piezas coinciden con una lista (Andrés, 2026-12-16)
-let TIES={}; // empates.json, {spec: {pieza: [otras que rinden un 0,5 % menos o mejor en su lugar]}}: a mano, de momento solo Fury
-const KEYS={dps:['DPS',1],tps:['Amenaza',1],dtps:['Daño recibido',-1]},sum=t=>'dps' in t?t.dps:t.tps-t.dtps,whole=v=>Math.round(v).toLocaleString('es-ES');
-const isRaid=t=>t.part==='raid'||t.part==='junto';
-// Lo que puede llevar sin raid: también los pasos sin raid que el plan pone detrás de uno de raid, si ese hueco no lo ocupa ya la raid
-function free(P){const raid=new Set();return moves(P).filter(t=>{const L=Object.keys(t.change);if(isRaid(t)){L.forEach(n=>raid.add(n));return false}return!L.some(n=>raid.has(n))})}
-const add=L=>L.reduce((a,t)=>Object.fromEntries(Object.keys(t.gain).map(k=>[k,(a[k]||0)+t.gain[k]])),{});
-// Listo para raid (Andrés, 2026-12-16): sin los encantamientos, nadie; solo se perdonan cabeza, pantalones y hombros
-const FORGIVEN=['Head','Legs','Shoulders'],READY=95,GO=90;
-const score=P=>{const f=add(free(P));return Math.min(100,Math.floor(100/((1+sum(P.enchanted)/100)*(1+('dps' in f||'tps' in f?sum(f):0)/100))+.5))};
-function phase(s,P,lists){const L=Object.keys(s.slots),un=L.filter(n=>!FORGIVEN.includes(n)&&bare(s,n,lists)),v=score(P);
-  const gap=SLOTS.filter(n=>!s.slots[n]&&(n!=='Off Hand'||free(P).some(t=>t.change[n])));
-  const go=!un.length&&!gap.length;
-  return{v,un,gap,k:!go||v<GO?0:v<READY?1:2}}
+let TIES={}; // empates.json, {spec: {pieza: [otras que rinden un 0,5 % menos o mejor en su lugar]}}: lo hace empates.py en el bot
+const KEYS={dps:['DPS',1],tps:['Amenaza',1],dtps:['Daño recibido',-1]},whole=v=>Math.round(v).toLocaleString('es-ES');
 // lo que da un paso por encima del anterior, en palabras; lo que no llega a un 0,3 % no se dice, si hay otra cosa que decir
 function words(d){const L=Object.keys(KEYS).filter(k=>k in d).map(k=>[k,d[k]]),big=L.filter(([,v])=>Math.abs(v)>=.3);
   return(big.length?big:L.slice().sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,1)).map(([k,v])=>pct(v)+' '+(k==='dps'?'DPS':KEYS[k][0].toLowerCase())).join(' · ')}
-const diff=(a,b)=>Object.fromEntries(Object.keys(b).map(k=>[k,b[k]-(a?.[k]||0)]));
-// Cada cambio con lo que suma él solo: {slots, part, gain}. Los de encantar van delante
-function moves(P){return P.steps.map((t,i)=>({...t,gain:diff(P.steps[i-1]?.total,t.total)}))}
 // va a cambiar pronto esa pieza: mejorar el encantamiento de la que lleva es tirar el oro
 const soon=(P,n)=>free(P).some(t=>t.part==='rápido'&&t.change[n]);
 function planSlot(s,n,P,lists){const x=s.slots[n],L=free(P).filter(t=>n in t.change),last=L[L.length-1],e=P.enchants.find(e=>e.slot===n);
@@ -92,13 +78,14 @@ function planSlot(s,n,P,lists){const x=s.slots[n],L=free(P).filter(t=>n in t.cha
   const si=el('div','si',el('div','sl',n),x?link(WHB+'item='+x.id,x.name):el('span','muted','—'));
   if(x?.enchant)si.append(ench(x,'en'));
   if(miss)si.append(okay?el('div','tag','Sin encantar (no cuenta para raid)'):el('span','en miss','— sin encantar —'));
+  si.append(...cape(s,n,lists));
   if(e&&(miss||!soon(P,n)))si.append(el('div','su','Encantar: ',ench(e),' ',el('b','',words(e))));
   if(up){const g=add(L);
     si.append(el('div','su',up.own?'Ya la tienes: ':'Mejor: ',link(WHB+'item='+up.id,up.n),' ',el('b','',n==='Off Hand'&&'Main Hand' in last.change?'':words(g))))}
   return el('div','slot',el('div','ic',...(x?[Comun.whIcon(x.id)]:[]),dot),si)}
 function nota(s,P,lists){const f=add(free(P)),end=P.steps.at(-1)?.total,at=(k,t)=>P.base[k]*(1+(P.enchanted[k]||0)/100)*(1+(t?.[k]||0)/100),h=phase(s,P,lists);
   const fill=el('i');fill.style.width=h.v+'%';const br=el('div','br',fill);
-  return el('div','nota',el('div','fase f'+h.k,['Preparándose','Puede ir a raid','Listo para raid'][h.k]),
+  return el('div','nota',el('div','fase f'+h.k,PHASE[h.k]),
     ...(h.un.length?[el('p','falta','Antes de ir a raid, encantar: '+h.un.join(', '))]:[]),...(h.gap.length?[el('p','falta','Hueco vacío: '+h.gap.join(', '))]:[]),
     el('div','','Rinde al'),el('b','',h.v+' %'),h.v>99?'Ya lleva lo mejor que hay sin raid':'de lo mejor que puede llevar sin raid',br,
     el('div','es',el('span'),el('span','tag','Ahora'),el('span','tag','Sin raid'),el('span','tag','Con raid'),...Object.keys(P.base).flatMap(k=>[el('span','',KEYS[k][0]),el('span','',whole(P.base[k])),el('span','',whole(at(k,f))),el('span','',whole(at(k,end)))])))}
@@ -121,7 +108,7 @@ function spec(s,sim,prebis,all,P){
   const up=sim?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[];
   const old=s.role==='healer'?'./#healers-guild/'+s.id:`roles.html?set=${s.id}#${s.role}`;
   const src=sim?.gear?'Su mejor equipo de todo lo que tiene, calculado el '+Comun.simAt(sim):sim?'Lo que lleva puesto: no hay otras piezas suyas que probar. Calculado el '+Comun.simAt(sim):s.role==='healer'?'Lo que lleva puesto':'Lo que lleva puesto (aún no está simulado)';
-  const score=of?el('div','score','Piezas BIS o parecidas',el('b','',ok+'/'+of),el('span','tag','lista: ',lists.length<2?lists[0].name:pick(s,lists)))
+  const score=s.role!=='healer'?el('p','tag','Su plan se está calculando: en cuanto acabe saldrá si está listo para raid'):of?el('div','score','Piezas BIS o parecidas',el('b','',ok+'/'+of),el('span','tag','lista: ',lists.length<2?lists[0].name:pick(s,lists)))
     :el('p','tag',s.role==='healer'?'Su puntuación frente al BIS de healers, de momento, en la ficha de antes':'Aún no hay lista de su spec');
   // Lo que más le mejoraría y las otras piezas van en el hueco del centro de la ficha (Andrés, 2026-12-13)
   const [tal]=Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)}));

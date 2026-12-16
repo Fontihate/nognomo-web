@@ -22,7 +22,7 @@ const chip=(text,small,on,cls,pick)=>Comun.chip(text,small,on,cls,()=>{pick();go
 const icon=Comun.whIcon;
 function box(title,rows){return el('div','stbox',el('h4','',title),...rows.map(([a,b])=>el('div','',el('span','',a),el('b','',b))))}
 // El desglose por lista sale al pasar el ratón, con el teclado o al tocar
-function score([n,of],rows){const d=el('div','score tipped','Piezas BIS o parecidas',el('b','',`${n}/${of}`),box('Recuento por lista',rows));d.tabIndex=0;return d}
+
 const panel=(gear,title,sub,lists,...mid)=>{$('panel').replaceChildren(sheet(gear.class,title,[sub],n=>slot(gear,n,lists,D.sets),...mid));Comun.addSets($('panel').firstChild,gear)};
 // Pestaña Items, como la de Healers: una fila por ítem, por slot o por la columna que se pulse
 const flt={slot:'',q:'',guild:false,k:'',d:-1};
@@ -111,10 +111,10 @@ if(!bis){
 const order=s=>{const all=of(s),own=all.filter(l=>same(l,s)),list=all.find(l=>l.id===st.list)||closest(s,own.length?own:all);return list?[list,...all.filter(l=>l!==list)]:[]};
 Comun.roster({sets:D.sets.filter(x=>x.role===role&&CL[x.class]),classes:CAN[role],cls:st.cls,id:st.id,
 box:{lead:$('lead'),classes:$('classes'),roster:$('roster'),panel:$('panel'),legend:$('legend')},
-pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},average:'piezas BIS de media',
-rate:s=>{const L=of(s),[n,m]=total(s,L);return{p:m?n/m:null,n:m?`${n}/${m}`:'',unit:m?'BIS':'sin lista',bad:m-n,bare:SLOTS.filter(k=>bare(s,k,L)).length}},
+pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},average:'listos para raid',kpi:L=>L.filter(r=>r.k===2).length,
+rate:s=>{const L=of(s),P=D.sims[s.id]&&D.plans[s.id];if(!P)return{p:null,k:-1,n:'Calculando',unit:'',bad:0,bare:0};const h=phase(s,P,L);return{p:h.v/100,k:h.k,n:PHASE[h.k],unit:'',bad:0,bare:h.un.length,gap:h.gap.length}},
 slot:(s,n)=>slot(s,n,order(s),D.sets),after:s=>[...Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)})),...simView(s)],best,
-mid:s=>[of(s).length?score(total(s,of(s)),of(s).map(l=>[named(l),`${inList(s,l)}/${size(l)}`])):el('p','muted',`Aún no hay lista de ${s.spec} para comparar.`)],
+mid:s=>{const P=D.sims[s.id]&&D.plans[s.id];return[P?el('div','score',PHASE[phase(s,P,of(s)).k]):el('p','muted','Su plan se está calculando.')]},
 tools:s=>{if(!s||of(s).length<2)return[];const sel=el('select','',...of(s).map(l=>{const o=el('option','',named(l));o.value=l.id;o.selected=l===order(s)[0];return o}));
 sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};return[el('label','ft pick','Sugerir piezas de',sel)]}});
 }else{
@@ -135,8 +135,9 @@ let last=location.hash;addEventListener('popstate',e=>{const h=location.hash,tab
 Object.assign(st,e.state||{cls:tab?st.cls:'',id:null,list:null});if(!e.state)history.replaceState({...st},'',here());draw()});Object.assign(st,history.state);
 const url=new URLSearchParams(location.search),wanted=+url.get('set');if(CL[url.get('class')])st.cls=url.get('class');
 const cons=fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lists:[]}).catch(()=>({lists:[]})); // sin él, la página sigue igual
+const plans=fetch('planes.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const sims=fetch('sims.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const tal=Comun.loadTalents(),setsLoaded=Comun.loadSets(),pricesLoaded=Comun.loadPrices();
-fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims};await tal;await setsLoaded;await pricesLoaded;join(D.sets,D.sims);const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
+fetch('players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(async d=>{D={sets:d.sets,prebis:d.prebis||[],cons:await cons,sims:await sims,plans:await plans};await tal;await setsLoaded;await pricesLoaded;join(D.sets,D.sims);const w=wanted&&D.sets.find(s=>s.id===wanted);if(w){st.cls=w.class;st.id=w.id}
 history.replaceState({...st},'',here());draw()}).catch(e=>{console.error(e);$('panel').textContent='No se han podido cargar los sets.'});
 </script></body></html>
