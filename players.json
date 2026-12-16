@@ -67269,6 +67269,9 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Brencor": "Confirmados",
+    "bladorz": "Confirmados",
+    "Grem": "Confirmados",
     "Nardur": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Corle": "Confirmados",
@@ -67314,6 +67317,9 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Brencor": 49,
+    "bladorz": 5,
+    "Grem": 31,
     "Nardur": 138,
     "Lenaoxton": 63,
     "Corle": 37,
