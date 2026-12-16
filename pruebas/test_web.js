@@ -565,7 +565,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.route('**/sims.json', r => r.fulfill({json: psims}));
       await p.goto(N + 'perfil.html?pj=' + encodeURIComponent(x.character) + '#' + x.id);
       // cuánto rinde frente a lo mejor sin raid (cuenta el «Cinto», que va detrás de la raid), y sin encantar el pecho nadie está listo (Andrés, 2026-12-16)
-      assert.match(await text(p, '.nota'), /Rinde al96 %/);
+      assert.match(await text(p, '.nota'), role === 'dps' ? /Rinde al96 %/ : /Rinde al98 %/);  // en tanks, la media de amenaza y aguante: (2+1)/2 de encantar por lo de las piezas
       const bare = JSON.parse(JSON.stringify(d)), y = bare.sets.find(z => z.id === x.id);
       for (const n of ['Head', 'Chest']) y.slots[n] = {id: 1, name: 'Pieza ' + n};
       await p.route('**/players.json', r => r.fulfill({json: bare}));
