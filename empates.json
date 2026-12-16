@@ -3085,5 +3085,365 @@
     "n": "Orb of the Darkmoon"
    }
   ]
+ },
+ "Warlock Demonology": {
+  "Rune Band of Wizardry": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 272406,
+    "n": "Channeler's Ring"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   }
+  ],
+  "Spellweaver's Turban": [
+   {
+    "id": 278615,
+    "n": "Crown of the Hollow Queen"
+   },
+   {
+    "id": 280887,
+    "n": "Demonheart Skullcap"
+   },
+   {
+    "id": 278280,
+    "n": "Tempestwing Circlet"
+   }
+  ],
+  "Demonheart Leggings": [
+   {
+    "id": 278389,
+    "n": "Wildweave Pants"
+   },
+   {
+    "id": 278934,
+    "n": "Dreadspun Legwraps"
+   },
+   {
+    "id": 278520,
+    "n": "Moonscribe Trousers"
+   }
+  ],
+  "Sageblade": [
+   {
+    "id": 278221,
+    "n": "Eventide Blade"
+   },
+   {
+    "id": 279513,
+    "n": "Dream's Divide"
+   }
+  ],
+  "Demonheart Robes": [
+   {
+    "id": 278236,
+    "n": "Robe of Withered Boughs"
+   }
+  ],
+  "Weakness Analyzer": [
+   {
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 22268,
+    "n": "Draconic Infused Emblem"
+   }
+  ],
+  "Demonheart Boots": [
+   {
+    "id": 278463,
+    "n": "Shriekstep Slippers"
+   },
+   {
+    "id": 278501,
+    "n": "Blackthorne Boots"
+   }
+  ],
+  "Band of the Bound Wyrm": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 272406,
+    "n": "Channeler's Ring"
+   }
+  ],
+  "Demonheart Spaulders": [
+   {
+    "id": 278441,
+    "n": "Dreamless Sky Epaulets"
+   }
+  ],
+  "Burial Shawl": [
+   {
+    "id": 19050,
+    "n": "Mantle of the Timbermaw"
+   }
+  ],
+  "Omnicast Boots": [
+   {
+    "id": 18102,
+    "n": "Dragonrider Boots"
+   },
+   {
+    "id": 275606,
+    "n": "Venomspew Footpads"
+   }
+  ],
+  "Skyshroud Leggings": [
+   {
+    "id": 226910,
+    "n": "Deathmist Leggings"
+   }
+  ],
+  "Royal Seal of Eldre'Thalas": [
+   {
+    "id": 272438,
+    "n": "Weakness Analyzer"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
+   },
+   {
+    "id": 22268,
+    "n": "Draconic Infused Emblem"
+   }
+  ],
+  "Deathmist Wraps": [
+   {
+    "id": 14146,
+    "n": "Gloves of Spell Mastery"
+   },
+   {
+    "id": 18408,
+    "n": "Inferno Gloves"
+   }
+  ],
+  "Nacreous Shell Necklace": [
+   {
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   }
+  ],
+  "Eye of the Beast": [
+   {
+    "id": 272438,
+    "n": "Weakness Analyzer"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   }
+  ],
+  "Headmaster's Charge": [
+   {
+    "id": 22335,
+    "n": "Lord Valthalak's Staff of Command"
+   }
+  ],
+  "Therazane's Touch": [
+   {
+    "id": 13353,
+    "n": "Book of the Dead"
+   }
+  ],
+  "Deathmist Leggings": [
+   {
+    "id": 13170,
+    "n": "Skyshroud Leggings"
+   }
+  ]
+ },
+ "Warlock Destruction": {
+  "Sageblade": [
+   {
+    "id": 278221,
+    "n": "Eventide Blade"
+   },
+   {
+    "id": 278454,
+    "n": "Astralthorn Dagger"
+   },
+   {
+    "id": 279513,
+    "n": "Dream's Divide"
+   }
+  ],
+  "Prism of Duality": [
+   {
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 13968,
+    "n": "Eye of the Beast"
+   }
+  ],
+  "Astral Veil": [
+   {
+    "id": 278270,
+    "n": "Decayer's Drape"
+   },
+   {
+    "id": 17078,
+    "n": "Sapphiron Drape"
+   }
+  ],
+  "Songstone of Ironforge": [
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 278921,
+    "n": "Ring of Violet Diamonds"
+   }
+  ],
+  "Weakness Analyzer": [
+   {
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
+   }
+  ],
+  "Warden's Signet of Brilliance": [
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 278921,
+    "n": "Ring of Violet Diamonds"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   }
+  ],
+  "King's Covenant": [
+   {
+    "id": 278546,
+    "n": "Shockseed Amulet"
+   }
+  ],
+  "Demonheart Robes": [
+   {
+    "id": 278236,
+    "n": "Robe of Withered Boughs"
+   }
+  ],
+  "Burial Shawl": [
+   {
+    "id": 19050,
+    "n": "Mantle of the Timbermaw"
+   },
+   {
+    "id": 18720,
+    "n": "Shroud of the Nathrezim"
+   }
+  ],
+  "Rune Band of Wizardry": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   }
+  ],
+  "Omnicast Boots": [
+   {
+    "id": 275606,
+    "n": "Venomspew Footpads"
+   }
+  ],
+  "Nacreous Shell Necklace": [
+   {
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
+   },
+   {
+    "id": 23125,
+    "n": "Chains of the Lich"
+   }
+  ],
+  "Eye of the Beast": [
+   {
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
+   }
+  ]
  }
 }
