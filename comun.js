@@ -109,7 +109,7 @@ const Comun = (() => {
       const left = [bad && bad + ' por cambiar', bare && bare + ' sin encantar', gap && 'hueco vacío', also].filter(Boolean).join(' · ');
       const fill = el('i', '');
       fill.style.width = Math.min(100, p * 100) + '%';
-      const b = el('button', 'pl', el('span', '', el('b', '', s.character), ' ', el('small', '', (set ? s.spec + ' · ' + set : label(s, sets)) + (plain.length ? ' · también ' + plain.join(', ') : ''))),
+      const b = el('button', 'pl', el('span', '', el('b', '', s.character), ' ', el('small', '', (set ? short(s) + ' · ' + set : label(s, sets)) + (plain.length ? ' · también ' + plain.join(', ') : ''))),
         el('span', k === undefined ? 'n' : 'n f' + k, n, ' ', el('small', '', unit)), ...(k === undefined ? [el('span', 'pb', fill)] : []),
         ...(left ? [el('span', 'miss', left)] : []),
         ...other.flatMap(r => [el('small', 'also', r.set), el('small', 'n f' + r.k, r.n)]));
