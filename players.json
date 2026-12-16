@@ -75517,6 +75517,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · MINICUNGUEO FUERA, COMISIONES FUERA, OKUPAS FUERA",
    "asis": {
+    "Gangalee": "Confirmados",
     "Faletelol": "Confirmados",
     "Stenald": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
@@ -75526,6 +75527,7 @@
    "closes": 1797706800,
    "roster": false,
    "sets": {
+    "Gangalee": 210,
     "Faletelol": 59,
     "Stenald": 215,
     "Arcash/Deadkel": 62,
