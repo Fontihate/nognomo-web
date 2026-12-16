@@ -63486,6 +63486,8 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Radipwnz": "Confirmados",
+    "Kay": "Confirmados",
     "Czecras": "Confirmados",
     "Caramba": "Confirmados",
     "Stenald": "Confirmados",
@@ -63521,6 +63523,8 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Radipwnz": 165,
+    "Kay": 23,
     "Czecras": 171,
     "Caramba": 13,
     "Stenald": 36,
