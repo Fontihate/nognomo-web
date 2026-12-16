@@ -45,7 +45,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     else { // la fase, sin recuento de piezas ni cifras (Andrés, 2026-12-16)
       assert.match(all, /Preparándose|Puede ir a raid|Listo para raid/, role);
       assert.deepEqual((await p.locator(panel + ' .pl .n').allTextContents()).filter(x => /\d/.test(x)), [], role + ': sin 15/16 ni porcentajes');
-      assert.equal(+await text(p, panel + ' .kpi >> nth=1 >> b'), await p.locator(panel + ' .pl .f2').count(), role + ': cuántos listos');
+      assert.equal(+await text(p, panel + ' .kpi >> nth=1 >> b'), await p.locator(panel + ' .pl span.f2').count(), role + ': cuántos listos'); // span: el segundo set de un paladín va en <small> y no es otro jugador
     }
     const row = p.locator(panel + ' .pl').last(), name = await row.locator('b').first().textContent();
     await row.click(); // abre su perfil; la ficha de antes sigue en su dirección
