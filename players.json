@@ -67214,6 +67214,7 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Cazalleta": "Confirmados",
     "HEREJE": "Confirmados",
     "robuyo": "Confirmados",
     "TeHacheCe": "Confirmados",
@@ -67276,6 +67277,7 @@
    "sets": {
     "cicladosano": 19,
     "Dormamu": 152,
+    "Cazalleta": 208,
     "HEREJE": 27,
     "robuyo": 8,
     "TeHacheCe": 50,
