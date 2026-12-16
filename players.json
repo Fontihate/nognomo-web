@@ -3107,14 +3107,14 @@
      "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
-     "id": 14622,
-     "name": "Deathbone Gauntlets",
+     "id": 226990,
+     "name": "Soulforge Handguards",
      "enchant_id": "spell:19057",
      "enchant": "Rugged Armor Kit"
     },
     "Waist": {
-     "id": 14620,
-     "name": "Deathbone Girdle",
+     "id": 226986,
+     "name": "Soulforge Waistguard",
      "enchant_id": null,
      "enchant": null
     },
@@ -3125,10 +3125,10 @@
      "enchant": "Rugged Armor Kit"
     },
     "Feet": {
-     "id": 14621,
-     "name": "Deathbone Sabatons",
-     "enchant_id": "spell:20020",
-     "enchant": "Enchant Boots - Greater Stamina"
+     "id": 280939,
+     "name": "Justice Sabatons",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 272409,
@@ -3306,7 +3306,7 @@
      }
     }
    },
-   "key": "d412152ceedc",
+   "key": "16e172461925",
    "alts": {
     "Shoulders": [
      {
@@ -3316,29 +3316,7 @@
       "enchant": null
      }
     ],
-    "Hands": [
-     {
-      "id": 226990,
-      "name": "Soulforge Handguards",
-      "enchant_id": "spell:19057",
-      "enchant": "Rugged Armor Kit"
-     }
-    ],
-    "Waist": [
-     {
-      "id": 226986,
-      "name": "Soulforge Waistguard",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Feet": [
-     {
-      "id": 280939,
-      "name": "Justice Sabatons",
-      "enchant_id": "spell:19057",
-      "enchant": "Rugged Armor Kit"
-     },
      {
       "id": 226991,
       "name": "Soulforge Sabatons",
@@ -3372,6 +3350,20 @@
       "name": "Jewel of the Guard Captain",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 10455,
+      "name": "Chained Essence of Eranikus",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 22336,
+      "name": "Draconian Aegis of the Legion",
+      "enchant_id": "spell:20017",
+      "enchant": "Enchant Shield - Greater Stamina"
      }
     ]
    },
@@ -3594,10 +3586,119 @@
       }
      },
      {}
+    ],
+    [
+     1796835719,
+     1,
+     {
+      "Head": {
+       "id": 226989,
+       "name": "Soulforge Faceguard",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 275736,
+       "name": "Horn of Ve'han",
+       "enchant_id": "spell:1249060",
+       "enchant": "Enchant Necklace - Deflection"
+      },
+      "Shoulders": {
+       "id": 14552,
+       "name": "Stockade Pauldrons",
+       "enchant_id": "spell:22593",
+       "enchant": "Flame Mantle of the Dawn"
+      },
+      "Back": {
+       "id": 18495,
+       "name": "Redoubt Cloak",
+       "enchant_id": "spell:1219587",
+       "enchant": "Enchant Cloak - Agility"
+      },
+      "Chest": {
+       "id": 226992,
+       "name": "Soulforge Chestguards",
+       "enchant_id": "spell:20026",
+       "enchant": "Enchant Chest - Major Stamina"
+      },
+      "Wrist": {
+       "id": 226985,
+       "name": "Soulforge Wristguards",
+       "enchant_id": "spell:1248665",
+       "enchant": "Enchant Bracer - Superior Deflection"
+      },
+      "Hands": {
+       "id": 226990,
+       "name": "Soulforge Handguards",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226986,
+       "name": "Soulforge Waistguard",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226988,
+       "name": "Soulforge Legguards",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 226991,
+       "name": "Soulforge Sabatons",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Ring 1": {
+       "id": 17045,
+       "name": "Blood of the Martyr",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272409,
+       "name": "Ring of Awareness",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 270225,
+       "name": "Jewel of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 10455,
+       "name": "Chained Essence of Eranikus",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 18048,
+       "name": "Mastersmith's Hammer",
+       "enchant_id": "spell:1248760",
+       "enchant": "Enchant Weapon - Recovery"
+      },
+      "Off Hand": {
+       "id": 22336,
+       "name": "Draconian Aegis of the Legion",
+       "enchant_id": "spell:20017",
+       "enchant": "Enchant Shield - Greater Stamina"
+      },
+      "Ranged": {
+       "id": 272435,
+       "name": "Libram of Law",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L8A6KghhAARBB4vKN1UcBC47D48AosEBDzS41QhBF4vKQ0oaAGzT8BH4vKM0ZRBIzT90oUBJ4vKJ8Aol5BKzT-0ZRAL46P5AM1MbAN46QYAOzJwBP0Qf8AhfjBQ0Jg8AonYBRy0a0oRAS46QT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6RMhk5L8A6KghhAARBB4vKN1UcBC47D48AosEBDzS41QhBF4vKQ0oaAG4vKKBH4vKM0ZRBI48VL0ZRBJ4vKJ8Aol5BK4vKO0ZRAL46P5AM1MbAN46QYAOzJwBP0Qf8AhfjBQ0Jg8AonYBRy0a0oRAS46QT"
   },
   {
    "id": 170,
