@@ -571,6 +571,18 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.route('**/players.json', r => r.fulfill({json: bare}));
       await p.reload();
       assert.equal(await text(p, '.fase'), 'Preparándose');
+      // paladines tank: dos sets, y quien solo tiene el de amenaza no llega a «Listo» (Andrés, 2026-12-16)
+      if (role === 'tank') {
+        assert.deepEqual(await p.evaluate(() => { const P = {base: {tps: 1, dtps: 1}, enchanted: {tps: 0, dtps: 0}, steps: []}, s = {slots: Object.fromEntries(SLOTS.map(n => [n, {id: 1, name: 'x', enchant: 'y'}]))};
+          return [P, {...P, lone: 1}].map(x => phase(s, x, []).k); }), [2, 1]);
+        const rows = await p.evaluate(() => { const mk = (id, tag, kind) => ({id, tag, character: 'Dos Sets', class: 'paladin', spec: 'Paladin Protection', role: 'tank', kind});
+          const box = document.createElement('div'); Comun.roster({sets: [mk(1, 'a', 'amenaza'), mk(2, 'd', 'defensa')], classes: ['paladin'], cls: '', id: null, average: '', pick() {},
+            box: {lead: box, classes: document.createElement('div'), roster: document.createElement('div'), panel: box, legend: document.createElement('div')},
+            rate: s => ({p: s.kind === 'defensa' ? .5 : 1, k: s.kind === 'defensa' ? 0 : 2, n: s.kind === 'defensa' ? 'Preparándose' : 'Listo para raid', unit: '', bad: 0, bare: 0, set: KIND[s.kind], first: s.kind === 'defensa'})});
+          return [...box.querySelectorAll('.pl')].map(x => [...x.children].map(y => y.textContent)); });
+        assert.equal(rows.length, 1);
+        assert.match(rows[0].join('|'), /Defensa \(bosses\)\|Preparándose.*\|Amenaza \(pulls y adds\)\|Listo para raid/);
+      }
       // la capa: si sus listas no la encantan, se recomienda con resistencias y no cuenta como sin encantar
       assert.deepEqual(await p.evaluate(() => [[], [{slots: {Back: {enchant: 'x'}}}]].map(L => cape({slots: {Back: {id: 1}}}, 'Back', L).map(e => e.textContent))), [['Recomendado: Greater Resistance'], []]);
       assert.match(await text(p, '.falta >> nth=0'), /encantar: .*Chest/);

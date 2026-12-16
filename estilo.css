@@ -85,7 +85,7 @@ nav.main a:first-child{display:none} /* Inicio: en el móvil no cabe y el nombre
 .solopc,.lead:has(.solopc){display:none}.solomo{display:inline}.chips{display:flex;gap:8px;overflow-x:auto;flex:1 1 100%;padding:8px 3px 3px}.chips .chip{flex:none}
 .people .chip{display:none}.who1{display:block;width:100%;min-height:44px;border-left:4px solid var(--gold)}}
 [hidden]{display:none!important}
-.pl .n{white-space:nowrap}.pl:has(.f0,.f1,.f2){grid-template-columns:minmax(0,1fr) auto}.pl .f2{color:var(--ok)}.pl .f1{color:var(--mid)}.pl .f0,.pl .f-1{color:var(--dim)}
+.pl .n{white-space:nowrap}.pl:has(.f0,.f1,.f2){grid-template-columns:minmax(0,1fr) auto}.pl .f2{color:var(--ok)}.pl .f1{color:var(--mid)}.pl .f0,.pl .f-1{color:var(--dim)}.pl .also{color:var(--dim)}
 .alt{margin:12px 0}.alt summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
 /* Árboles de talentos y su tooltip */
 .empty{color:var(--dim);font-size:14px}

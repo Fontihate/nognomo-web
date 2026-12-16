@@ -89,8 +89,11 @@ const score=P=>Math.min(100,Math.floor(100/((1+mean(P.enchanted)/100)*(1+mean(ad
 function phase(s,P,lists){const L=Object.keys(s.slots),un=L.filter(n=>!FORGIVEN.includes(n)&&bare(s,n,lists)),v=score(P);
   const gap=SLOTS.filter(n=>!s.slots[n]&&(n!=='Off Hand'||free(P).some(t=>t.change[n])));
   const go=!un.length&&!gap.length;
-  return{v,un,gap,k:!go||v<GO?0:v<READY?1:2}}
+  return{v,un,gap,k:!go||v<GO?0:v<READY||P.lone?1:2}}
 const PHASE=['Preparándose','Puede ir a raid','Listo para raid'];
+// Los paladines tank llevan dos sets (Andrés, 2026-12-16): P.kind, según llegue o no a la defensa de bosses; lo decide simular.py. P.lone: solo tiene el de amenaza
+const KIND={defensa:'Defensa (bosses)',amenaza:'Amenaza (pulls y adds)'},DEF=440,LONE='falta el set de defensa';
+const kindLine=P=>P.kind?`Set de ${P.kind==='defensa'?'defensa, para bosses':'amenaza, para pulls y adds'} · ${P.defense} de defensa`:'';
 // Capa sin encantar en una spec que no la encanta en sus listas (casters): no cuenta para raid, pero se recomienda (Andrés, 2026-12-16)
 function cape(s,n,lists){const {el,link}=Comun;return n==='Back'&&s.slots.Back&&!s.slots.Back.enchant&&!bare(s,n,lists)?[el('div','tag','Recomendado: ',link(WHB+'spell=20014','Greater Resistance'))]:[]}
 

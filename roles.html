@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · DPS y Tanks</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261215b"></script><script src="fichas.js?v=20261215b"></script><script src="guild.js"></script></head><body>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261216c"></script><script src="fichas.js?v=20261216c"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a></nav></div>
 <nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tCons">Consumibles</a></nav></div></header>
@@ -112,7 +112,7 @@ const order=s=>{const all=of(s),own=all.filter(l=>same(l,s)),list=all.find(l=>l.
 Comun.roster({sets:D.sets.filter(x=>x.role===role&&CL[x.class]),classes:CAN[role],cls:st.cls,id:st.id,
 box:{lead:$('lead'),classes:$('classes'),roster:$('roster'),panel:$('panel'),legend:$('legend')},
 pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},average:'listos para raid',kpi:L=>L.filter(r=>r.k===2).length,
-rate:s=>{const L=of(s),P=D.sims[s.id]&&D.plans[s.id];if(!P)return{p:null,k:-1,n:'Calculando',unit:'',bad:0,bare:0};const h=phase(s,P,L);return{p:h.v/100,k:h.k,n:PHASE[h.k],unit:'',bad:0,bare:h.un.length,gap:h.gap.length}},
+rate:s=>{const L=of(s),P=D.sims[s.id]&&D.plans[s.id];if(!P)return{p:null,k:-1,n:'Calculando',unit:'',bad:0,bare:0};const h=phase(s,P,L);return{p:h.v/100,k:h.k,n:PHASE[h.k],unit:'',bad:0,bare:h.un.length,gap:h.gap.length,set:KIND[P.kind],first:P.kind==='defensa',also:P.lone&&LONE}},
 slot:(s,n)=>slot(s,n,order(s),D.sets),after:s=>[...Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)})),...simView(s)],best,
 mid:s=>{const P=D.sims[s.id]&&D.plans[s.id];return[P?el('div','score',PHASE[phase(s,P,of(s)).k]):el('p','muted','Su plan se está calculando.')]},
 tools:s=>{if(!s||of(s).length<2)return[];const sel=el('select','',...of(s).map(l=>{const o=el('option','',named(l));o.value=l.id;o.selected=l===order(s)[0];return o}));
