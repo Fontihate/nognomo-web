@@ -62765,6 +62765,118 @@
    }
   },
   {
+   "id": 208,
+   "class": "warrior",
+   "spec": "Warrior Fury",
+   "role": "dps",
+   "name": "alt · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBC47-q8AorbAD48UnBF47uU0oZAG47r_BH47u2zgFBI48Uk8A8MUBJ47v10oKBK47vp0oNAL47sHAM0ddAN1MRAOzJtBP47ts8AhfjBQz6M0oiBR47qs0oiAS47xq",
+   "slots": {
+    "Head": {
+     "id": 12640,
+     "name": "Lionheart Helm",
+     "enchant_id": "spell:15397",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 280903,
+     "name": "Shoulders of Glory",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278412,
+     "name": "Cloak of the Unerring",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Chest": {
+     "id": 278452,
+     "name": "Warplate of Burden",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Wrist": {
+     "id": 278549,
+     "name": "Bracers of Royal Authority",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 278537,
+     "name": "Great-Horn Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Waist": {
+     "id": 278303,
+     "name": "Shattering Star Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278486,
+     "name": "Mortal King Legguards",
+     "enchant_id": "spell:15397",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280900,
+     "name": "Greaves of Glory",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Ring 1": {
+     "id": 278311,
+     "name": "Ring of Last Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 17068,
+     "name": "Deathbringer",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 278220,
+     "name": "Stormwraith's Talon",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 278666,
+     "name": "Crystalstring Hornbow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 207,
    "class": "warrior",
    "spec": "Warrior Fury",
@@ -67369,6 +67481,8 @@
    "k": "raid40",
    "note": "Lidera Kolmor",
    "asis": {
+    "Varannis": "Confirmados",
+    "Gyoon": "Confirmados",
     "Emar": "Confirmados",
     "Stenald": "Confirmados",
     "Anuth": "Confirmados",
@@ -67423,6 +67537,8 @@
    "sets": {
     "Paris": 140,
     "Dormamu": 152,
+    "Varannis": 167,
+    "Gyoon": 156,
     "Emar": 47,
     "Stenald": 36,
     "Anuth": 142,
