@@ -3407,6 +3407,20 @@
     "n": "Moonscribe Trousers"
    }
   ],
+  "Weakness Analyzer": [
+   {
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 20534,
+    "n": "Abyss Shard"
+   }
+  ],
   "Sageblade": [
    {
     "id": 278221,
@@ -3423,38 +3437,24 @@
     "n": "Robe of Withered Boughs"
    }
   ],
-  "Weakness Analyzer": [
-   {
-    "id": 18467,
-    "n": "Royal Seal of Eldre'Thalas"
-   },
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
-   },
-   {
-    "id": 22268,
-    "n": "Draconic Infused Emblem"
-   }
-  ],
   "Demonheart Boots": [
-   {
-    "id": 278463,
-    "n": "Shriekstep Slippers"
-   },
    {
     "id": 278501,
     "n": "Blackthorne Boots"
+   },
+   {
+    "id": 278463,
+    "n": "Shriekstep Slippers"
    }
   ],
   "Band of the Bound Wyrm": [
    {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
-   },
-   {
     "id": 272406,
     "n": "Channeler's Ring"
+   },
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
    }
   ],
   "Demonheart Spaulders": [
@@ -3469,20 +3469,24 @@
     "n": "Mantle of the Timbermaw"
    }
   ],
-  "Omnicast Boots": [
+  "Channeler's Ring": [
    {
-    "id": 18102,
-    "n": "Dragonrider Boots"
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
    },
    {
-    "id": 275606,
-    "n": "Venomspew Footpads"
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
    }
   ],
-  "Skyshroud Leggings": [
+  "Deathmist Wraps": [
    {
-    "id": 226910,
-    "n": "Deathmist Leggings"
+    "id": 18408,
+    "n": "Inferno Gloves"
+   },
+   {
+    "id": 14146,
+    "n": "Gloves of Spell Mastery"
    }
   ],
   "Royal Seal of Eldre'Thalas": [
@@ -3503,30 +3507,30 @@
     "n": "Draconic Infused Emblem"
    }
   ],
-  "Deathmist Wraps": [
-   {
-    "id": 14146,
-    "n": "Gloves of Spell Mastery"
-   },
-   {
-    "id": 18408,
-    "n": "Inferno Gloves"
-   }
-  ],
   "Nacreous Shell Necklace": [
    {
     "id": 19426,
     "n": "Orb of the Darkmoon"
-   }
-  ],
-  "Channeler's Ring": [
-   {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
    },
    {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
+    "id": 23125,
+    "n": "Chains of the Lich"
+   }
+  ],
+  "Skyshroud Leggings": [
+   {
+    "id": 226910,
+    "n": "Deathmist Leggings"
+   }
+  ],
+  "Omnicast Boots": [
+   {
+    "id": 275606,
+    "n": "Venomspew Footpads"
+   },
+   {
+    "id": 18102,
+    "n": "Dragonrider Boots"
    }
   ],
   "Eye of the Beast": [
@@ -3541,8 +3545,8 @@
   ],
   "Headmaster's Charge": [
    {
-    "id": 22335,
-    "n": "Lord Valthalak's Staff of Command"
+    "id": 280082,
+    "n": "Staff of Sorrow"
    }
   ],
   "Therazane's Touch": [
@@ -3551,10 +3555,22 @@
     "n": "Book of the Dead"
    }
   ],
+  "Bonecreeper Stylus": [
+   {
+    "id": 18761,
+    "n": "Oblivion's Touch"
+   }
+  ],
   "Deathmist Leggings": [
    {
     "id": 13170,
     "n": "Skyshroud Leggings"
+   }
+  ],
+  "Gloves of Spell Mastery": [
+   {
+    "id": 226911,
+    "n": "Deathmist Wraps"
    }
   ]
  },
@@ -3579,12 +3595,12 @@
     "n": "Royal Seal of Eldre'Thalas"
    },
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
-   },
-   {
     "id": 12930,
     "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    },
    {
     "id": 13968,
@@ -3611,6 +3627,12 @@
     "n": "Ring of Violet Diamonds"
    }
   ],
+  "Black Court Bindings": [
+   {
+    "id": 280208,
+    "n": "Bracers of the Unmade King"
+   }
+  ],
   "Weakness Analyzer": [
    {
     "id": 18467,
@@ -3623,6 +3645,12 @@
    {
     "id": 270225,
     "n": "Jewel of the Guard Captain"
+   }
+  ],
+  "King's Covenant": [
+   {
+    "id": 278546,
+    "n": "Shockseed Amulet"
    }
   ],
   "Warden's Signet of Brilliance": [
@@ -3643,16 +3671,24 @@
     "n": "Don Mauricio's Band of Domination"
    }
   ],
-  "King's Covenant": [
+  "Blackthorne Boots": [
    {
-    "id": 278546,
-    "n": "Shockseed Amulet"
+    "id": 278455,
+    "n": "Footwraps of Serenity"
+   },
+   {
+    "id": 278254,
+    "n": "Footwraps of the Fallen Watch"
    }
   ],
   "Demonheart Robes": [
    {
     "id": 278236,
     "n": "Robe of Withered Boughs"
+   },
+   {
+    "id": 278541,
+    "n": "Vest of Unshackled Beasts"
    }
   ],
   "Burial Shawl": [
@@ -3665,7 +3701,7 @@
     "n": "Shroud of the Nathrezim"
    }
   ],
-  "Rune Band of Wizardry": [
+  "Channeler's Ring": [
    {
     "id": 275982,
     "n": "Warden's Signet of Brilliance"
@@ -3677,13 +3713,9 @@
    {
     "id": 12545,
     "n": "Eye of Orgrimmar"
-   },
-   {
-    "id": 22433,
-    "n": "Don Mauricio's Band of Domination"
    }
   ],
-  "Channeler's Ring": [
+  "Rune Band of Wizardry": [
    {
     "id": 275982,
     "n": "Warden's Signet of Brilliance"
@@ -3717,16 +3749,14 @@
    {
     "id": 18467,
     "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
    }
   ]
  },
  "Warrior Arms": {
-  "Cloak of the Unerring": [
-   {
-    "id": 18204,
-    "n": "Eskhandar's Pelt"
-   }
-  ],
   "Heart of Wyrmthalak": [
    {
     "id": 13965,
@@ -3743,14 +3773,20 @@
     "n": "Thundercrest Pauldrons"
    }
   ],
-  "Hand of Justice": [
+  "Cloak of the Unerring": [
    {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
-   },
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
+   }
+  ],
+  "Hand of Justice": [
    {
     "id": 19289,
     "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
    }
   ],
   "Grips of Fading Life": [
@@ -3761,8 +3797,8 @@
   ],
   "Greaves of Glory": [
    {
-    "id": 278930,
-    "n": "Stillwater Striders"
+    "id": 278459,
+    "n": "Direclaw Greaves"
    }
   ],
   "Cutthroat's Signet": [
@@ -3781,16 +3817,22 @@
     "n": "Darkmoon Card: Maelstrom"
    }
   ],
+  "Valiant's Waistguard": [
+   {
+    "id": 19044,
+    "n": "Might of the Timbermaw"
+   }
+  ],
   "Bloodseeker": [
    {
     "id": 2100,
     "n": "Precisely Calibrated Boomstick"
    }
   ],
-  "Valiant's Waistguard": [
+  "Don Julio's Band": [
    {
-    "id": 19044,
-    "n": "Might of the Timbermaw"
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
    }
   ]
  },
