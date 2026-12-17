@@ -75199,6 +75199,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kolmor": "Confirmados",
+    "Emar": "Confirmados",
     "Txojanba": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
@@ -75222,6 +75224,8 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Kolmor": 173,
+    "Emar": 47,
     "Txojanba": 54,
     "Beren 🥔": 139,
     "Axx (Ardi Beltza)": 141,
@@ -75286,6 +75290,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kolmor": "Confirmados",
+    "Emar": "Confirmados",
     "Beren 🥔": "Confirmados",
     "xhe": "Confirmados",
     "skiizik": "Confirmados",
@@ -75308,6 +75314,8 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Kolmor": 173,
+    "Emar": 47,
     "Beren 🥔": 139,
     "skiizik": 150,
     "Dormamu": 184,
