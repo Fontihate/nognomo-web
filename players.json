@@ -8833,10 +8833,10 @@
    "id": 49,
    "character": "Brencor Grewerd",
    "spec": "Paladin Holy",
-   "tag": "Pre-Bis",
-   "source": "60upgrades",
-   "url": "https://sixtyupgrades.com/forever/set/ckmcUTqbbqNnSdEfsknA3C",
-   "updated": "2026-12-16T19:55:53+00:00",
+   "tag": "Raid",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL1MWAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFARy91AS46QU",
+   "updated": "2026-12-17T10:13:07+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -8857,33 +8857,15 @@
      "enchant_id": null,
      "enchant": null
     },
-    "Back": {
-     "id": 18510,
-     "name": "Hide of the Wild",
-     "enchant_id": "spell:13794",
-     "enchant": "Enchant Cloak - Resistance"
-    },
     "Chest": {
      "id": 280027,
      "name": "Crownroar Chestplate",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
-    "Wrist": {
-     "id": 13969,
-     "name": "Loomguard Armbraces",
-     "enchant_id": "spell:23802",
-     "enchant": "Enchant Bracer - Healing Power"
-    },
-    "Hands": {
-     "id": 226982,
-     "name": "Soulforge Fists",
-     "enchant_id": "spell:13948",
-     "enchant": "Enchant Gloves - Minor Haste"
-    },
     "Waist": {
-     "id": 226978,
-     "name": "Soulforge Cord",
+     "id": 279514,
+     "name": "Springtide Sash",
      "enchant_id": null,
      "enchant": null
     },
@@ -8899,29 +8881,47 @@
      "enchant_id": "spell:20024",
      "enchant": "Enchant Boots - Spirit"
     },
-    "Ring 1": {
-     "id": 16058,
-     "name": "Fordring's Seal",
-     "enchant_id": null,
-     "enchant": null
+    "Wrist": {
+     "id": 13969,
+     "name": "Loomguard Armbraces",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
     },
-    "Ring 2": {
+    "Hands": {
+     "id": 226982,
+     "name": "Soulforge Fists",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
      "id": 22326,
      "name": "Amalgam's Band",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 1": {
-     "id": 270225,
-     "name": "Jewel of the Guard Captain",
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
+    "Trinket 1": {
      "id": 272439,
      "name": "Serenity Field",
      "enchant_id": null,
      "enchant": null
+    },
+    "Trinket 2": {
+     "id": 18472,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": "spell:13794",
+     "enchant": "Enchant Cloak - Resistance"
     },
     "Main Hand": {
      "id": 22315,
@@ -8943,33 +8943,32 @@
     }
    },
    "tree": {
-    "time": 1797450953,
-    "source": "log",
+    "time": 1797502306,
+    "source": "addon",
     "points": {
-     "e130024": 1,
-     "e130014": 1,
-     "e130015": 5,
-     "e130017": 1,
-     "e130018": 2,
-     "e130019": 1,
-     "e130021": 2,
-     "e130023": 5,
-     "e130026": 5,
-     "e130027": 3,
-     "e130029": 5,
-     "e130361": 2,
-     "e130428": 2,
-     "e130430": 2,
-     "e130432": 3,
-     "e130435": 5,
-     "e137869": 2,
-     "e137871": 2,
-     "e141293": 2
+     "s20224": 5,
+     "s1310899": 2,
+     "s20262": 5,
+     "s20257": 5,
+     "s20189": 3,
+     "s1310735": 1,
+     "s20049": 3,
+     "s20066": 1,
+     "s20375": 1,
+     "s20111": 3,
+     "s26022": 2,
+     "s1311087": 1,
+     "s1311074": 3,
+     "s20117": 3,
+     "s25956": 2,
+     "s20101": 1,
+     "s20060": 5,
+     "s1311084": 5
     }
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-07T22:03:00+00:00",
+    "at": "2026-12-17T10:13:07+00:00",
     "slots": {
      "Head": {
       "id": 260212,
@@ -8989,33 +8988,15 @@
       "enchant_id": null,
       "enchant": null
      },
-     "Back": {
-      "id": 18510,
-      "name": "Hide of the Wild",
-      "enchant_id": "spell:20014",
-      "enchant": "Enchant Cloak - Greater Resistance"
-     },
      "Chest": {
       "id": 280027,
       "name": "Crownroar Chestplate",
       "enchant_id": "spell:20025",
       "enchant": "Enchant Chest - Greater Stats"
      },
-     "Wrist": {
-      "id": 13969,
-      "name": "Loomguard Armbraces",
-      "enchant_id": "spell:23802",
-      "enchant": "Enchant Bracer - Healing Power"
-     },
-     "Hands": {
-      "id": 226982,
-      "name": "Soulforge Fists",
-      "enchant_id": "spell:13948",
-      "enchant": "Enchant Gloves - Minor Haste"
-     },
      "Waist": {
-      "id": 226978,
-      "name": "Soulforge Cord",
+      "id": 279514,
+      "name": "Springtide Sash",
       "enchant_id": null,
       "enchant": null
      },
@@ -9031,29 +9012,47 @@
       "enchant_id": "spell:20024",
       "enchant": "Enchant Boots - Spirit"
      },
-     "Ring 1": {
-      "id": 16058,
-      "name": "Fordring's Seal",
-      "enchant_id": null,
-      "enchant": null
+     "Wrist": {
+      "id": 13969,
+      "name": "Loomguard Armbraces",
+      "enchant_id": "spell:23802",
+      "enchant": "Enchant Bracer - Healing Power"
      },
-     "Ring 2": {
+     "Hands": {
+      "id": 226982,
+      "name": "Soulforge Fists",
+      "enchant_id": "spell:13948",
+      "enchant": "Enchant Gloves - Minor Haste"
+     },
+     "Ring 1": {
       "id": 22326,
       "name": "Amalgam's Band",
       "enchant_id": null,
       "enchant": null
      },
-     "Trinket 1": {
-      "id": 270225,
-      "name": "Jewel of the Guard Captain",
+     "Ring 2": {
+      "id": 16058,
+      "name": "Fordring's Seal",
       "enchant_id": null,
       "enchant": null
      },
-     "Trinket 2": {
+     "Trinket 1": {
       "id": 272439,
       "name": "Serenity Field",
       "enchant_id": null,
       "enchant": null
+     },
+     "Trinket 2": {
+      "id": 18472,
+      "name": "Royal Seal of Eldre'Thalas",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 18510,
+      "name": "Hide of the Wild",
+      "enchant_id": "spell:13794",
+      "enchant": "Enchant Cloak - Resistance"
      },
      "Main Hand": {
       "id": 22315,
@@ -9075,32 +9074,6 @@
      }
     }
    },
-   "key": "1f4500b30114",
-   "alts": {
-    "Waist": [
-     {
-      "id": 279514,
-      "name": "Springtide Sash",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Trinket 2": [
-     {
-      "id": 11819,
-      "name": "Second Wind",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "TY6XvdMHJyhL14Fx",
    "seen": [
     [
      1797450953,
@@ -9440,7 +9413,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A6AhiJEwXiJ4gJgCAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG4vKCBH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcALzqaAM1MWAN45txAO46QXBP0QuzHCBQ1ML8AooFARy91AS46QU"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcFwX1DkjR8BCKg5H6hjJAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL1MWAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFARy91AS46QU"
   },
   {
    "id": 183,
@@ -72662,6 +72635,31 @@
    "ic": -1,
    "icon": "inv_jewelry_talisman_10"
   },
+  "18472": {
+   "n": "Royal Seal of Eldre'Thalas",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    22,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_10"
+  },
   "18491": {
    "n": "Lorespinner",
    "q": 3,
@@ -72836,31 +72834,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_flower_04"
-  },
-  "19812": {
-   "n": "Rune of the Dawn",
-   "q": 3,
-   "sl": "Trinket",
-   "sub": "",
-   "v": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 61,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_misc_rune_06"
   },
   "20717": {
    "n": "Desert Bloom Gloves",
@@ -73611,31 +73584,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_05"
-  },
-  "226978": {
-   "n": "Soulforge Cord",
-   "q": 3,
-   "sl": "Waist",
-   "sub": "",
-   "v": [
-    18,
-    13,
-    12,
-    0,
-    0.5,
-    12
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 65,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_belt_11"
   },
   "226979": {
    "n": "Soulforge Epaulets",
