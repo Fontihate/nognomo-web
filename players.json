@@ -75041,6 +75041,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · MINICUNGUEO FUERA, COMISIONES FUERA, OKUPAS FUERA",
    "asis": {
+    "HEREJE": "Confirmados",
     "Rega": "Confirmados",
     "Minicunga": "Confirmados",
     "Gangalee": "Confirmados",
@@ -75053,6 +75054,7 @@
    "closes": 1797706800,
    "roster": false,
    "sets": {
+    "HEREJE": 27,
     "Rega": 214,
     "Gangalee": 210,
     "Faletelol": 59,
@@ -75190,6 +75192,46 @@
    }
   },
   {
+   "id": "rh-1583246649839325396",
+   "d": "2026-12-20",
+   "t": "21:00",
+   "n": "20 · RAID 2 BUENA",
+   "k": "raid20",
+   "note": "Lidera chechu · MOUNT HYJAL",
+   "asis": {
+    "Muitox": "Confirmados",
+    "Critikarrier": "Confirmados",
+    "Cille": "Confirmados",
+    "robuyo": "Confirmados",
+    "Corle": "Confirmados",
+    "Mommy Issu - Titat": "Confirmados",
+    "bladorz": "Confirmados",
+    "Arcash/Deadkel": "Confirmados",
+    "Nardur": "Confirmados",
+    "Docma": "Confirmados",
+    "HEREJE": "Confirmados",
+    "Fuwar": "Confirmados",
+    "Gangalee": "Confirmados"
+   },
+   "closes": 1797796800,
+   "roster": false,
+   "sets": {
+    "Muitox": 153,
+    "Critikarrier": 34,
+    "Cille": 22,
+    "robuyo": 8,
+    "Corle": 37,
+    "Mommy Issu - Titat": 33,
+    "bladorz": 5,
+    "Arcash/Deadkel": 62,
+    "Nardur": 138,
+    "Docma": 38,
+    "HEREJE": 27,
+    "Fuwar": 51,
+    "Gangalee": 210
+   }
+  },
+  {
    "id": "rh-1582205813181911132",
    "d": "2026-12-21",
    "t": "17:00",
@@ -75222,6 +75264,40 @@
     "Axx": 141,
     "Gyoon": 156,
     "Paris": 140
+   }
+  },
+  {
+   "id": "rh-1583246958779175115",
+   "d": "2026-12-21",
+   "t": "21:00",
+   "n": "20 · RAID 1 DEL AVERNO",
+   "k": "raid20",
+   "note": "Lidera chechu · MOUNT HYJAL",
+   "asis": {
+    "Critikarrier": "Confirmados",
+    "Cille": "Confirmados",
+    "Lenaoxton": "Confirmados",
+    "robuyo": "Confirmados",
+    "Corle": "Confirmados",
+    "Mommy Issu - Titat": "Confirmados",
+    "bladorz": "Confirmados",
+    "Nardur": "Confirmados",
+    "Docma": "Confirmados",
+    "chechu": "Confirmados"
+   },
+   "closes": 1797883200,
+   "roster": false,
+   "sets": {
+    "Critikarrier": 34,
+    "Cille": 22,
+    "Lenaoxton": 63,
+    "robuyo": 8,
+    "Corle": 37,
+    "Mommy Issu - Titat": 33,
+    "bladorz": 5,
+    "Nardur": 138,
+    "Docma": 38,
+    "chechu": 166
    }
   }
  ]
