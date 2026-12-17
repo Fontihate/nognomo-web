@@ -76682,6 +76682,118 @@
    }
   },
   {
+   "id": 214,
+   "class": "rogue",
+   "spec": "Rogue Assassination",
+   "role": "dps",
+   "name": "Mutilate · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC47-q8AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL48J0AM472BAN1MRAO0aQBP0L88AhfjBQ47ud0oiBRy0O1jYAS47rU",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280876,
+     "name": "Grimstitch Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280879,
+     "name": "Grimstitch Chestpiece",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280872,
+     "name": "Grimstitch Pants",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280878,
+     "name": "Grimstitch Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280875,
+     "name": "Grimstitch Gloves",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278461,
+     "name": "Secare'alas, Edge of Shattering Skies",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 12590,
+     "name": "Felstriker",
+     "enchant_id": "spell:23800",
+     "enchant": "Enchant Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 278260,
+     "name": "Wraithfang Knives",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 181,
    "class": "rogue",
    "spec": "Rogue Assassination",
@@ -76788,6 +76900,118 @@
     "Ranged": {
      "id": 18323,
      "name": "Satyr's Bow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 213,
+   "class": "rogue",
+   "spec": "Rogue Combat",
+   "role": "dps",
+   "name": "Backstab · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC47-q8AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL48J0AM472BAN1MRAO0aQBP0L88AhfjBQ46S00oiBR47qq0oiAS47rU",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280876,
+     "name": "Grimstitch Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280879,
+     "name": "Grimstitch Chestpiece",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280872,
+     "name": "Grimstitch Pants",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280878,
+     "name": "Grimstitch Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280875,
+     "name": "Grimstitch Gloves",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 272596,
+     "name": "Premier High Warlord's Razor",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 278218,
+     "name": "Rumination",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 278260,
+     "name": "Wraithfang Knives",
      "enchant_id": null,
      "enchant": null
     }
@@ -76906,11 +77130,235 @@
    }
   },
   {
-   "id": 182,
+   "id": 217,
    "class": "rogue",
    "spec": "Rogue Combat",
    "role": "dps",
-   "name": "Slow Main Hand · Pre-BiS",
+   "name": "Sinister Strike Deep · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC47-q8AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL472BAM48J0AN1MRAO0c5BP0L88AhfjBQz6M0oiBR47qq0oiAS47rU",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280876,
+     "name": "Grimstitch Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280879,
+     "name": "Grimstitch Chestpiece",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280872,
+     "name": "Grimstitch Pants",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280878,
+     "name": "Grimstitch Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280875,
+     "name": "Grimstitch Gloves",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 17068,
+     "name": "Deathbringer",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 278218,
+     "name": "Rumination",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 278260,
+     "name": "Wraithfang Knives",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 216,
+   "class": "rogue",
+   "spec": "Rogue Combat",
+   "role": "dps",
+   "name": "Sinister Strike Venom · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC0L98AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL48J0AM472BAN1MRAO0aQBP0L88AhfjBQ47qq0oiBR0L61jYAS47rU",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 18205,
+     "name": "Eskhandar's Collar",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280876,
+     "name": "Grimstitch Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280879,
+     "name": "Grimstitch Chestpiece",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280872,
+     "name": "Grimstitch Pants",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280878,
+     "name": "Grimstitch Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280875,
+     "name": "Grimstitch Gloves",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278218,
+     "name": "Rumination",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 18202,
+     "name": "Eskhandar's Left Claw",
+     "enchant_id": "spell:23800",
+     "enchant": "Enchant Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 278260,
+     "name": "Wraithfang Knives",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 215,
+   "class": "rogue",
+   "spec": "Rogue Combat",
+   "role": "dps",
+   "name": "Sinister Strike · Pre-BiS",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
    "slots": {
     "Head": {
@@ -77018,11 +77466,123 @@
    }
   },
   {
-   "id": 183,
+   "id": 219,
    "class": "rogue",
    "spec": "Rogue Subtlety",
    "role": "dps",
-   "name": "Pre-BiS",
+   "name": "Hemorrhage · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC0L98AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL48J0AM472BAN1MRAO0aQBP0L88AhfjBQz6M0oiBR0L61jYAS47rU",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 18205,
+     "name": "Eskhandar's Collar",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280876,
+     "name": "Grimstitch Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280879,
+     "name": "Grimstitch Chestpiece",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280872,
+     "name": "Grimstitch Pants",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280878,
+     "name": "Grimstitch Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280875,
+     "name": "Grimstitch Gloves",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 17068,
+     "name": "Deathbringer",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 18202,
+     "name": "Eskhandar's Left Claw",
+     "enchant_id": "spell:23800",
+     "enchant": "Enchant Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 278260,
+     "name": "Wraithfang Knives",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 218,
+   "class": "rogue",
+   "spec": "Rogue Subtlety",
+   "role": "dps",
+   "name": "Hemorrhage · Pre-BiS",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
    "slots": {
     "Head": {
