@@ -192,14 +192,8 @@
     "n": "Feralheart Vest"
    },
    {
-    "id": 278541,
-    "n": "Vest of Unshackled Beasts"
-   }
-  ],
-  "Ironfeather Leggings": [
-   {
-    "id": 278414,
-    "n": "Miststalker Leggings"
+    "id": 278964,
+    "n": "Darlissa's Embrace"
    }
   ],
   "Grovekeeper Grips": [
@@ -212,10 +206,20 @@
     "n": "Gloves of Unbound Thought"
    }
   ],
+  "Ironfeather Leggings": [
+   {
+    "id": 278414,
+    "n": "Miststalker Leggings"
+   }
+  ],
   "Dream's Divide": [
    {
     "id": 278209,
     "n": "Bandalar's Grasp"
+   },
+   {
+    "id": 278454,
+    "n": "Astralthorn Dagger"
    },
    {
     "id": 2243,
@@ -224,12 +228,12 @@
   ],
   "Spellweaver's Turban": [
    {
-    "id": 278280,
-    "n": "Tempestwing Circlet"
-   },
-   {
     "id": 226773,
     "n": "Feralheart Cowl"
+   },
+   {
+    "id": 278280,
+    "n": "Tempestwing Circlet"
    },
    {
     "id": 278615,
@@ -242,36 +246,26 @@
   ],
   "Dreamsap Wristguards": [
    {
-    "id": 278210,
-    "n": "Moonwake Bands"
+    "id": 280208,
+    "n": "Bracers of the Unmade King"
    },
    {
-    "id": 278505,
-    "n": "Shackles of Lost Sisters"
+    "id": 278210,
+    "n": "Moonwake Bands"
    },
    {
     "id": 18497,
     "n": "Sublime Wristguards"
    }
   ],
-  "Grovekeeper Stompers": [
-   {
-    "id": 278274,
-    "n": "Summitrider Footpads"
-   },
-   {
-    "id": 278501,
-    "n": "Blackthorne Boots"
-   }
-  ],
   "Band of the Bound Wyrm": [
-   {
-    "id": 22433,
-    "n": "Don Mauricio's Band of Domination"
-   },
    {
     "id": 278921,
     "n": "Ring of Violet Diamonds"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
    },
    {
     "id": 12545,
@@ -284,6 +278,10 @@
     "n": "Sapphiron Drape"
    },
    {
+    "id": 280205,
+    "n": "Cloak of Wild Majesty"
+   },
+   {
     "id": 278270,
     "n": "Decayer's Drape"
    }
@@ -294,10 +292,22 @@
     "n": "Watcher's Signet of Brilliance"
    }
   ],
+  "Swarming Idol": [
+   {
+    "id": 278460,
+    "n": "Idol of the Wild Court"
+   }
+  ],
   "Weakness Analyzer": [
    {
     "id": 12930,
     "n": "Briarwood Reed"
+   }
+  ],
+  "Grovekeeper Stompers": [
+   {
+    "id": 278501,
+    "n": "Blackthorne Boots"
    }
   ],
   "Auroral Epaulets": [
@@ -344,22 +354,12 @@
   ],
   "Orb of the Darkmoon": [
    {
-    "id": 22403,
-    "n": "Nacreous Shell Necklace"
-   },
-   {
     "id": 23125,
     "n": "Chains of the Lich"
-   }
-  ],
-  "Eye of the Beast": [
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
    },
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
+    "id": 22403,
+    "n": "Nacreous Shell Necklace"
    }
   ],
   "Adventurer's Bracers of Magic": [
@@ -368,10 +368,10 @@
     "n": "Sublime Wristguards"
    }
   ],
-  "Headmaster's Charge": [
+  "Eye of the Beast": [
    {
-    "id": 280023,
-    "n": "Nanaya's Control Spire"
+    "id": 12930,
+    "n": "Briarwood Reed"
    }
   ]
  },
@@ -380,20 +380,6 @@
    {
     "id": 278308,
     "n": "Moonsplitter Cord"
-   }
-  ],
-  "Timbermaw Tunic": [
-   {
-    "id": 278509,
-    "n": "Vest of the Lightless Sky"
-   },
-   {
-    "id": 278935,
-    "n": "Scarletfang Vest"
-   },
-   {
-    "id": 12757,
-    "n": "Breastplate of Bloodthirst"
    }
   ],
   "Warbear Woolies": [
@@ -406,12 +392,22 @@
     "n": "Leggings of the White Summit"
    },
    {
-    "id": 18736,
-    "n": "Plaguehound Leggings"
+    "id": 278958,
+    "n": "Greatbear Legguards"
    },
    {
-    "id": 279488,
-    "n": "Nightsaber Leggings"
+    "id": 18736,
+    "n": "Plaguehound Leggings"
+   }
+  ],
+  "Timbermaw Tunic": [
+   {
+    "id": 278509,
+    "n": "Vest of the Lightless Sky"
+   },
+   {
+    "id": 278935,
+    "n": "Scarletfang Vest"
    }
   ],
   "Gloomrunner's Ring": [
@@ -420,22 +416,12 @@
     "n": "Ring of Last Light"
    },
    {
-    "id": 284716,
-    "n": "Band of the Better Half"
-   },
-   {
     "id": 19325,
     "n": "Don Julio's Band"
    },
    {
-    "id": 272408,
-    "n": "Cutthroat's Signet"
-   }
-  ],
-  "Bands of the Abyss": [
-   {
-    "id": 278502,
-    "n": "Stillwind's Bindings"
+    "id": 284716,
+    "n": "Band of the Better Half"
    }
   ],
   "Loop of Lingering Echoes": [
@@ -450,46 +436,12 @@
    {
     "id": 19325,
     "n": "Don Julio's Band"
-   },
-   {
-    "id": 272408,
-    "n": "Cutthroat's Signet"
    }
   ],
-  "Amulet of the Darkmoon": [
+  "Bands of the Abyss": [
    {
-    "id": 278475,
-    "n": "Gorget of Remorse"
-   },
-   {
-    "id": 18404,
-    "n": "Onyxia Tooth Pendant"
-   },
-   {
-    "id": 278298,
-    "n": "Skywarden Pendant"
-   },
-   {
-    "id": 278933,
-    "n": "Riptide Pendant"
-   }
-  ],
-  "Behemoth Bones": [
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
-   },
-   {
-    "id": 280032,
-    "n": "Bolt's Charged Eyeball"
-   },
-   {
-    "id": 19120,
-    "n": "Rune of the Guard Captain"
-   },
-   {
-    "id": 278304,
-    "n": "Prism of Duality"
+    "id": 278502,
+    "n": "Stillwind's Bindings"
    }
   ],
   "Stillwater Striders": [
@@ -506,6 +458,24 @@
     "n": "Boots of Hidden Tracks"
    }
   ],
+  "Amulet of the Darkmoon": [
+   {
+    "id": 278475,
+    "n": "Gorget of Remorse"
+   },
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
+   },
+   {
+    "id": 18404,
+    "n": "Onyxia Tooth Pendant"
+   },
+   {
+    "id": 278933,
+    "n": "Riptide Pendant"
+   }
+  ],
   "Cloak of the Unerring": [
    {
     "id": 278962,
@@ -516,6 +486,24 @@
     "n": "Phantom Commander Cloak"
    }
   ],
+  "Behemoth Bones": [
+   {
+    "id": 19120,
+    "n": "Rune of the Guard Captain"
+   },
+   {
+    "id": 18537,
+    "n": "Counterattack Lodestone"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 280032,
+    "n": "Bolt's Charged Eyeball"
+   }
+  ],
   "Howling Idol": [
    {
     "id": 22397,
@@ -524,16 +512,12 @@
   ],
   "Blackhand's Breadth": [
    {
-    "id": 11815,
-    "n": "Hand of Justice"
+    "id": 19120,
+    "n": "Rune of the Guard Captain"
    },
    {
-    "id": 280032,
-    "n": "Bolt's Charged Eyeball"
-   },
-   {
-    "id": 278939,
-    "n": "The Hanging Thread"
+    "id": 278304,
+    "n": "Prism of Duality"
    }
   ],
   "Slaghide Gauntlets of the Bear": [
@@ -542,34 +526,16 @@
     "n": "Timbermaw Brawlers"
    },
    {
-    "id": 226793,
-    "n": "Feralheart Fists"
-   },
-   {
     "id": 260211,
     "n": "Panic Hands"
    },
    {
+    "id": 226793,
+    "n": "Feralheart Fists"
+   },
+   {
     "id": 16712,
     "n": "Shadowcraft Gloves"
-   }
-  ],
-  "Glimmering Mithril Insignia": [
-   {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
-   },
-   {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   },
-   {
-    "id": 280032,
-    "n": "Bolt's Charged Eyeball"
-   },
-   {
-    "id": 22321,
-    "n": "Heart of Wyrmthalak"
    }
   ],
   "Feralheart Faceguard": [
@@ -582,6 +548,24 @@
     "n": "Outlaw's Collar"
    }
   ],
+  "Glimmering Mithril Insignia": [
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 280032,
+    "n": "Bolt's Charged Eyeball"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 22321,
+    "n": "Heart of Wyrmthalak"
+   }
+  ],
   "Ouroboros Ring": [
    {
     "id": 272408,
@@ -592,12 +576,26 @@
     "n": "Myrmidon's Signet"
    },
    {
-    "id": 9533,
-    "n": "Masons Fraternity Ring"
+    "id": 18302,
+    "n": "Band of Vigor"
    },
    {
     "id": 13098,
     "n": "Painweaver Band"
+   }
+  ],
+  "Feralheart Armor": [
+   {
+    "id": 252484,
+    "n": "Timbermaw Tunic"
+   },
+   {
+    "id": 226795,
+    "n": "Feralheart Tunic"
+   },
+   {
+    "id": 12757,
+    "n": "Breastplate of Bloodthirst"
    }
   ],
   "Stalwart Cloak": [
@@ -618,42 +616,32 @@
     "n": "Fel Cape"
    }
   ],
-  "Feralheart Armor": [
-   {
-    "id": 252484,
-    "n": "Timbermaw Tunic"
-   },
-   {
-    "id": 226795,
-    "n": "Feralheart Tunic"
-   },
-   {
-    "id": 12757,
-    "n": "Breastplate of Bloodthirst"
-   }
-  ],
   "Adaptive Combat Assistant": [
    {
     "id": 13965,
     "n": "Blackhand's Breadth"
    },
    {
-    "id": 280032,
-    "n": "Bolt's Charged Eyeball"
-   },
-   {
     "id": 280065,
     "n": "Behemoth Bones"
    },
    {
-    "id": 19120,
-    "n": "Rune of the Guard Captain"
+    "id": 280032,
+    "n": "Bolt's Charged Eyeball"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
    }
   ],
   "Feralheart Pauldrons": [
    {
     "id": 226790,
     "n": "Feralheart Epaulets"
+   },
+   {
+    "id": 22241,
+    "n": "Dark Warder's Pauldrons"
    }
   ],
   "Feralheart Wristguards": [
@@ -682,6 +670,14 @@
    {
     "id": 272427,
     "n": "Howling Idol"
+   },
+   {
+    "id": 263411,
+    "n": "Idol of Shifting Tides"
+   },
+   {
+    "id": 23198,
+    "n": "Idol of Brutality"
    }
   ],
   "Don Julio's Band": [
