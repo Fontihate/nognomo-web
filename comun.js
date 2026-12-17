@@ -155,7 +155,7 @@ const Comun = (() => {
     o.box.roster.replaceChildren(...(s ? [who, ...sets.map(x => chip(x.character, label(x, sets), x === s, x.class, () => profile(x)))] : []));
     const ficha = () => {
       const [score, ...more] = o.mid(s);
-      const p = sheet(s.class, s.character, [`${s.spec} · ${s.tag}`, el('br'), 'Actualizado: ' + fecha(s.updated)], n => o.slot(s, n), score, ...more,
+      const p = sheet(s.class, s.character, [[s.spec, s.tag].filter(Boolean).join(' · '), el('br'), 'Actualizado: ' + fecha(s.updated)], n => o.slot(s, n), score, ...more,
         ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), el('span', 'muted', from(s)),
         ...(s.log ? [link('https://forever.warcraftlogs.com/reports/' + s.log, 'Último log (Warcraft Logs) →')] : []));
       score.after(todo(p, o.rate(s), o.best?.(s) || []), ...(tools.length ? [el('div', 'tools', ...tools)] : []));

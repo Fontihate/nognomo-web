@@ -88,7 +88,7 @@
       const name = el('span', 'evn', s.character);
       name.style.color = CL[s.class]?.[1] || '';
       return go(Comun.profileHref(s), 'ev', el('span', 'ed', day(s.updated.slice(0, 10))),
-        el('span', '', name, ' ', el('span', 'lead', `${s.spec} · ${s.tag}`)));
+        el('span', '', name, ' ', el('span', 'lead', [s.spec, s.tag].filter(Boolean).join(' · '))));
     });
     view.replaceChildren(el('div', 'hero', left, kpis),
       el('div', 'cards', card('Healers', 'Equipo, listas BIS, stats, hechizos y consumibles', '#healers-guild'),
@@ -158,7 +158,7 @@
       b.style.color = CL[cls]?.[1] || '';
       out.push(go(href, '', b, el('small', '', text)));
     };
-    for (const s of bot.sets) if (hit(s.character)) person(gearHref(s), s.character, s.class, `${s.spec} · ${s.tag}`);
+    for (const s of bot.sets) if (hit(s.character)) person(gearHref(s), s.character, s.class, [s.spec, s.tag].filter(Boolean).join(' · '));
     const items = new Map(Object.entries(site.items).map(([id, x]) => [+id, x]));
     for (const s of bot.sets) for (const [slot, x] of Object.entries(s.slots)) {
       if (!items.has(x.id)) items.set(x.id, {n: x.name, q: 1, ic: -1, sl: slot.replace(/ [12]$/, '')});
