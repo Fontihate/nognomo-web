@@ -74937,6 +74937,7 @@
    "k": "raid10",
    "note": "Lidera chechu",
    "asis": {
+    "chechu": "Confirmados",
     "Dayn": "Confirmados",
     "vak3ro": "Confirmados",
     "sneats": "Confirmados",
@@ -74947,8 +74948,9 @@
     "Torvik": "Confirmados"
    },
    "closes": 1797530400,
-   "roster": false,
+   "roster": true,
    "sets": {
+    "chechu": 166,
     "Dayn": 10,
     "vak3ro": 24,
     "sneats": 39,
@@ -75209,7 +75211,7 @@
     "kak0mena (Islero)": "Banquillo"
    },
    "closes": 1797868800,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Ömeguita": 217,
     "kak0mena (Islero)": 200,
