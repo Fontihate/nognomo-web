@@ -56524,8 +56524,8 @@
    "spec": "Druid Balance",
    "tag": "Equipado / release",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB4vG11UcBC1Nj8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO0lEAP46P7BQzJs8AooFAR1LNAS46QO",
-   "updated": "2026-12-16T19:55:53+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB4vG11UcBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwAP46P7BQzJs8AooFAR1LNAS46QO",
+   "updated": "2026-12-17T08:54:37+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -56573,14 +56573,14 @@
     "Wrist": {
      "id": 226775,
      "name": "Feralheart Wraps",
-     "enchant_id": "spell:13822",
-     "enchant": "Enchant Bracer - Intellect"
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
      "id": 226777,
      "name": "Feralheart Hands",
-     "enchant_id": "spell:1254767",
-     "enchant": "Mystic Thick Armor Kit"
+     "enchant_id": "spell:1213626",
+     "enchant": "Enchant Gloves - Arcane Power"
     },
     "Ring 1": {
      "id": 272406,
@@ -56601,8 +56601,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 19812,
-     "name": "Rune of the Dawn",
+     "id": 13968,
+     "name": "Eye of the Beast",
      "enchant_id": null,
      "enchant": null
     },
@@ -56632,31 +56632,31 @@
     }
    },
    "tree": {
-    "time": 1797450953,
-    "source": "log",
+    "time": 1797497592,
+    "source": "addon",
     "points": {
-     "e129585": 3,
-     "e129580": 3,
-     "e129582": 5,
-     "e129583": 5,
-     "e129584": 5,
-     "e129587": 2,
-     "e129588": 1,
-     "e129589": 2,
-     "e129590": 1,
-     "e129591": 2,
-     "e129592": 5,
-     "e129594": 1,
-     "e129595": 3,
-     "e129596": 5,
-     "e129597": 1,
-     "e129617": 5,
-     "e129618": 2
+     "s16814": 5,
+     "s1223081": 5,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 2,
+     "s5570": 1,
+     "s16821": 2,
+     "s16909": 5,
+     "s16880": 1,
+     "s408248": 3,
+     "s408258": 5,
+     "s24858": 1,
+     "s17106": 3,
+     "s17069": 5,
+     "s17063": 5,
+     "s17003": 2
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-11T15:32:50+00:00",
+    "at": "2026-12-17T08:54:37+00:00",
     "slots": {
      "Head": {
       "id": 226773,
@@ -56673,8 +56673,8 @@
      "Shoulders": {
       "id": 226778,
       "name": "Feralheart Spaulders",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:22597",
+      "enchant": "Nature Mantle of the Dawn"
      },
      "Chest": {
       "id": 226776,
@@ -56703,14 +56703,14 @@
      "Wrist": {
       "id": 226775,
       "name": "Feralheart Wraps",
-      "enchant_id": "spell:13822",
-      "enchant": "Enchant Bracer - Intellect"
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
      },
      "Hands": {
       "id": 226777,
       "name": "Feralheart Hands",
-      "enchant_id": "spell:1254767",
-      "enchant": "Mystic Thick Armor Kit"
+      "enchant_id": "spell:1213626",
+      "enchant": "Enchant Gloves - Arcane Power"
      },
      "Ring 1": {
       "id": 272406,
@@ -56731,8 +56731,8 @@
       "enchant": null
      },
      "Trinket 2": {
-      "id": 19812,
-      "name": "Rune of the Dawn",
+      "id": 13968,
+      "name": "Eye of the Beast",
       "enchant_id": null,
       "enchant": null
      },
@@ -56762,24 +56762,6 @@
      }
     }
    },
-   "key": "c2a229f546c5",
-   "alts": {
-    "Trinket 2": [
-     {
-      "id": 13968,
-      "name": "Eye of the Beast",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 270225,
-      "name": "Jewel of the Guard Captain",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "TY6XvdMHJyhL14Fx",
    "seen": [
     [
      1797450953,
@@ -57337,7 +57319,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARBB4vG11UcBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG3zHeBK4vG58AqFPAL46P2AM1OBAN1LcAO0lEAP46P7BQzJs8AooFAR1LNAS46QO"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARBB4vG11UcBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwAP46P7BQzJs8AooFAR1LNAS46QO"
   },
   {
    "id": 18,
