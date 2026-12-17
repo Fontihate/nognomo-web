@@ -93,7 +93,7 @@ const Comun = (() => {
       ...(bare ? [el('p', '', el('b', '', 'Sin encantar: '), bare + (bare === 1 ? ' pieza' : ' piezas'))] : []), ...(any ? [b] : []));
   }
 
-  // Resumen de «Todos»: un bloque por clase, por spec y de mejor a peor. Una fila por jugador, con la spec que más juega según sus
+  // Resumen de «Todos»: un bloque por clase, de «Listo para raid» a «Preparándose» (Andrés, 2026-12-17), y dentro por spec y de mejor a peor. Una fila por jugador, con la spec que más juega según sus
   // logs (si empatan, la mejor equipada); las demás, en las pestañas de su perfil (Andrés, 2026-12-15)
   function dash(sets, o) {
     const by = new Map(), logs = r => r.s.seen?.length || 0;
@@ -117,7 +117,7 @@ const Comun = (() => {
       return b;
     };
     const block = c => {
-      const L = rows.filter(r => r.s.class === c).sort((a, b) => a.s.spec.localeCompare(b.s.spec) || (b.k ?? 0) - (a.k ?? 0) || b.p - a.p);
+      const L = rows.filter(r => r.s.class === c).sort((a, b) => (b.k ?? 0) - (a.k ?? 0) || a.s.spec.localeCompare(b.s.spec) || b.p - a.p);
       const d = el('section', 'cls', el('h2', '', CL[c][0], el('small', '', count(people(L.map(r => r.s))))), ...L.map(row));
       d.style.setProperty('--c', CL[c][1]);
       return d;
