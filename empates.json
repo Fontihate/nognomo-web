@@ -6,16 +6,12 @@
     "n": "Moonsplitter Cord"
    },
    {
-    "id": 278616,
-    "n": "Winterhide Cinch"
-   },
-   {
     "id": 272403,
     "n": "Valiant's Waistguard"
    },
    {
-    "id": 13959,
-    "n": "Omokk's Girth Restrainer"
+    "id": 278616,
+    "n": "Winterhide Cinch"
    }
   ],
   "Cloak of the Unerring": [
@@ -34,26 +30,16 @@
     "n": "Rumination"
    },
    {
-    "id": 278224,
-    "n": "Yjn'raathma, Sword of the Still Wind"
-   },
-   {
-    "id": 871,
-    "n": "Flurry Axe"
-   },
-   {
     "id": 278447,
     "n": "Sacred Glade Talwar"
-   }
-  ],
-  "Blackhand's Breadth": [
-   {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
    },
    {
-    "id": 11815,
-    "n": "Hand of Justice"
+    "id": 280207,
+    "n": "Amalgamation Splitter"
+   },
+   {
+    "id": 278224,
+    "n": "Yjn'raathma, Sword of the Still Wind"
    }
   ],
   "Heart of Wyrmthalak": [
@@ -66,122 +52,26 @@
     "n": "Darkmoon Card: Maelstrom"
    }
   ],
-  "Great-Horn Gauntlets": [
+  "Bearclaw Bracers": [
    {
-    "id": 278239,
-    "n": "Grips of Fading Life"
+    "id": 278977,
+    "n": "Nightwarden Bindings"
+   }
+  ],
+  "Blackhand's Breadth": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
    }
   ],
   "Deathbringer": [
    {
     "id": 278218,
     "n": "Rumination"
-   }
-  ],
-  "Shoulders of Glory": [
-   {
-    "id": 278297,
-    "n": "Thundercrest Pauldrons"
-   }
-  ],
-  "Ring of Last Light": [
-   {
-    "id": 278433,
-    "n": "Loop of Lingering Echoes"
-   }
-  ],
-  "Cutthroat's Signet": [
-   {
-    "id": 275981,
-    "n": "Warden's Signet of Ferocity"
-   },
-   {
-    "id": 260219,
-    "n": "Engraved Band"
-   },
-   {
-    "id": 13098,
-    "n": "Painweaver Band"
-   }
-  ],
-  "Howler's Furs": [
-   {
-    "id": 13340,
-    "n": "Cape of the Black Baron"
-   }
-  ],
-  "Furbolg Berserker's Boots": [
-   {
-    "id": 226857,
-    "n": "Battleboots of Heroism"
-   }
-  ],
-  "Bloodseeker": [
-   {
-    "id": 2100,
-    "n": "Precisely Calibrated Boomstick"
-   }
-  ],
-  "Mark of Fordring": [
-   {
-    "id": 19491,
-    "n": "Amulet of the Darkmoon"
-   }
-  ],
-  "Dark Warder's Pauldrons": [
-   {
-    "id": 12927,
-    "n": "Truestrike Shoulders"
-   },
-   {
-    "id": 20517,
-    "n": "Razorsteel Shoulders"
-   }
-  ],
-  "Battleborn Armbraces": [
-   {
-    "id": 13400,
-    "n": "Vambraces of the Sadist"
-   }
-  ],
-  "Valiant's Waistguard": [
-   {
-    "id": 13959,
-    "n": "Omokk's Girth Restrainer"
-   }
-  ],
-  "Flurry Axe": [
-   {
-    "id": 279261,
-    "n": "Greenhammer"
-   },
-   {
-    "id": 279259,
-    "n": "Ironwood Blade"
-   },
-   {
-    "id": 12590,
-    "n": "Felstriker"
-   }
-  ],
-  "Don Julio's Band": [
-   {
-    "id": 260219,
-    "n": "Engraved Band"
-   },
-   {
-    "id": 13098,
-    "n": "Painweaver Band"
-   },
-   {
-    "id": 275981,
-    "n": "Warden's Signet of Ferocity"
-   }
-  ],
-  "Persuader": [
-   {
-    "id": 1728,
-    "n": "Teebu's Blazing Longsword"
    }
   ],
   "Hand of Justice": [
@@ -192,6 +82,98 @@
    {
     "id": 19289,
     "n": "Darkmoon Card: Maelstrom"
+   }
+  ],
+  "Grips of Fading Life": [
+   {
+    "id": 280209,
+    "n": "Gloves of Stolen Divinity"
+   }
+  ],
+  "Eskhandar's Pelt": [
+   {
+    "id": 278412,
+    "n": "Cloak of the Unerring"
+   }
+  ],
+  "Shoulders of Glory": [
+   {
+    "id": 278297,
+    "n": "Thundercrest Pauldrons"
+   }
+  ],
+  "Cutthroat's Signet": [
+   {
+    "id": 260219,
+    "n": "Engraved Band"
+   },
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 13098,
+    "n": "Painweaver Band"
+   }
+  ],
+  "Furbolg Berserker's Boots": [
+   {
+    "id": 226857,
+    "n": "Battleboots of Heroism"
+   }
+  ],
+  "Howler's Furs": [
+   {
+    "id": 13340,
+    "n": "Cape of the Black Baron"
+   }
+  ],
+  "Bloodseeker": [
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
+   }
+  ],
+  "Battleborn Armbraces": [
+   {
+    "id": 13400,
+    "n": "Vambraces of the Sadist"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 260219,
+    "n": "Engraved Band"
+   }
+  ],
+  "Flurry Axe": [
+   {
+    "id": 279259,
+    "n": "Ironwood Blade"
+   },
+   {
+    "id": 279261,
+    "n": "Greenhammer"
+   },
+   {
+    "id": 12590,
+    "n": "Felstriker"
+   }
+  ],
+  "Valiant's Waistguard": [
+   {
+    "id": 13959,
+    "n": "Omokk's Girth Restrainer"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
    }
   ]
  },
