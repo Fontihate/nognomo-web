@@ -77595,6 +77595,7 @@
    "closes": 1797105600,
    "roster": false,
    "sets": {
+    "xhe": 219,
     "Reckless": 151,
     "Cazalleta": 208,
     "DeliciouSeed": 61,
@@ -77677,6 +77678,7 @@
    "closes": 1797181200,
    "roster": false,
    "sets": {
+    "xhe": 219,
     "Cazalleta": 208,
     "DeliciouSeed": 61,
     "Corle": 37,
@@ -77809,9 +77811,10 @@
    "sets": {
     "Ömeguita": 217,
     "Grem": 31,
-    "Emar": 47,
+    "Emar": 218,
     "Bily": 191,
     "DeliciouSeed": 61,
+    "xhe": 219,
     "Brencor": 49,
     "Txojanba": 54,
     "Stenald": 215,
@@ -77882,6 +77885,7 @@
    "closes": 1797537600,
    "roster": false,
    "sets": {
+    "xhe": 219,
     "Txojanba": 54,
     "Kay": 23,
     "Axx": 141,
@@ -78095,6 +78099,11 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Torvik": "Confirmados",
+    "Dormamu": "Confirmados",
+    "calentito chill": "Confirmados",
+    "Thila": "Confirmados",
+    "Faletelol": "Confirmados",
     "Kolmor": "Confirmados",
     "Emar": "Confirmados",
     "Txojanba": "Confirmados",
@@ -78120,6 +78129,11 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Torvik": 155,
+    "Dormamu": 184,
+    "calentito chill": 28,
+    "Thila": 32,
+    "Faletelol": 59,
     "Kolmor": 173,
     "Emar": 47,
     "Txojanba": 54,
@@ -78186,6 +78200,9 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Torvik": "Confirmados",
+    "Thila": "Confirmados",
+    "Faletelol": "Confirmados",
     "Kolmor": "Confirmados",
     "Emar": "Confirmados",
     "Beren 🥔": "Confirmados",
@@ -78210,9 +78227,13 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Torvik": 155,
+    "Thila": 32,
+    "Faletelol": 59,
     "Kolmor": 173,
     "Emar": 47,
     "Beren 🥔": 139,
+    "xhe": 219,
     "skiizik": 150,
     "Dormamu": 184,
     "Kilya": 11,
