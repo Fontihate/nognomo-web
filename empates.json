@@ -6,25 +6,47 @@
     "n": "Moonsplitter Cord"
    },
    {
-    "id": 272403,
-    "n": "Valiant's Waistguard"
+    "id": 279517,
+    "n": "Frost Giant Belt"
+   },
+   {
+    "id": 279497,
+    "n": "Warbelt of the Wildlord"
    },
    {
     "id": 278616,
     "n": "Winterhide Cinch"
    }
   ],
-  "Cloak of the Unerring": [
+  "Blackhand's Breadth": [
    {
-    "id": 18204,
-    "n": "Eskhandar's Pelt"
+    "id": 11815,
+    "n": "Hand of Justice"
    },
    {
-    "id": 278962,
-    "n": "Omenfur Pelt"
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   }
+  ],
+  "Bearclaw Bracers": [
+   {
+    "id": 278549,
+    "n": "Bracers of Royal Authority"
+   },
+   {
+    "id": 278977,
+    "n": "Nightwarden Bindings"
    }
   ],
   "Stormwraith's Talon": [
+   {
+    "id": 278224,
+    "n": "Yjn'raathma, Sword of the Still Wind"
+   },
    {
     "id": 278218,
     "n": "Rumination"
@@ -34,12 +56,14 @@
     "n": "Sacred Glade Talwar"
    },
    {
-    "id": 280207,
-    "n": "Amalgamation Splitter"
-   },
+    "id": 18202,
+    "n": "Eskhandar's Left Claw"
+   }
+  ],
+  "Cloak of the Unerring": [
    {
-    "id": 278224,
-    "n": "Yjn'raathma, Sword of the Still Wind"
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
    }
   ],
   "Heart of Wyrmthalak": [
@@ -52,26 +76,22 @@
     "n": "Darkmoon Card: Maelstrom"
    }
   ],
-  "Bearclaw Bracers": [
+  "Ring of Last Light": [
    {
-    "id": 278977,
-    "n": "Nightwarden Bindings"
+    "id": 19325,
+    "n": "Don Julio's Band"
    }
   ],
-  "Blackhand's Breadth": [
+  "Shoulders of Glory": [
    {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
+    "id": 278297,
+    "n": "Thundercrest Pauldrons"
    }
   ],
-  "Deathbringer": [
+  "Greaves of Glory": [
    {
-    "id": 278218,
-    "n": "Rumination"
+    "id": 278459,
+    "n": "Direclaw Greaves"
    }
   ],
   "Hand of Justice": [
@@ -96,58 +116,60 @@
     "n": "Cloak of the Unerring"
    }
   ],
-  "Shoulders of Glory": [
+  "Rumination": [
    {
-    "id": 278297,
-    "n": "Thundercrest Pauldrons"
+    "id": 18202,
+    "n": "Eskhandar's Left Claw"
+   },
+   {
+    "id": 278220,
+    "n": "Stormwraith's Talon"
+   },
+   {
+    "id": 278224,
+    "n": "Yjn'raathma, Sword of the Still Wind"
+   },
+   {
+    "id": 278447,
+    "n": "Sacred Glade Talwar"
    }
   ],
   "Cutthroat's Signet": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
    {
     "id": 260219,
     "n": "Engraved Band"
    },
    {
-    "id": 275981,
-    "n": "Warden's Signet of Ferocity"
+    "id": 17713,
+    "n": "Blackstone Ring"
    },
    {
     "id": 13098,
     "n": "Painweaver Band"
    }
   ],
-  "Furbolg Berserker's Boots": [
+  "Dark Warder's Pauldrons": [
    {
-    "id": 226857,
-    "n": "Battleboots of Heroism"
-   }
-  ],
-  "Howler's Furs": [
+    "id": 12927,
+    "n": "Truestrike Shoulders"
+   },
    {
-    "id": 13340,
-    "n": "Cape of the Black Baron"
+    "id": 20517,
+    "n": "Razorsteel Shoulders"
    }
   ],
   "Bloodseeker": [
    {
-    "id": 2100,
-    "n": "Precisely Calibrated Boomstick"
-   }
-  ],
-  "Battleborn Armbraces": [
-   {
-    "id": 13400,
-    "n": "Vambraces of the Sadist"
-   }
-  ],
-  "Don Julio's Band": [
-   {
-    "id": 275981,
-    "n": "Warden's Signet of Ferocity"
+    "id": 18323,
+    "n": "Satyr's Bow"
    },
    {
-    "id": 260219,
-    "n": "Engraved Band"
+    "id": 280020,
+    "n": "Deep Jungle Rifle"
    }
   ],
   "Flurry Axe": [
@@ -162,6 +184,28 @@
    {
     "id": 12590,
     "n": "Felstriker"
+   },
+   {
+    "id": 19103,
+    "n": "Frostbite"
+   }
+  ],
+  "Furbolg Berserker's Boots": [
+   {
+    "id": 226857,
+    "n": "Battleboots of Heroism"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
    }
   ],
   "Valiant's Waistguard": [
@@ -170,10 +214,10 @@
     "n": "Omokk's Girth Restrainer"
    }
   ],
-  "Mark of Fordring": [
+  "Persuader": [
    {
-    "id": 19491,
-    "n": "Amulet of the Darkmoon"
+    "id": 1728,
+    "n": "Teebu's Blazing Longsword"
    }
   ]
  },
@@ -3855,40 +3899,68 @@
     "n": "Evergreen Shield"
    }
   ],
-  "Shattering Star Girdle": [
-   {
-    "id": 278497,
-    "n": "Cord of Ancient Burden"
-   },
-   {
-    "id": 272403,
-    "n": "Valiant's Waistguard"
-   },
-   {
-    "id": 13502,
-    "n": "Handcrafted Mastersmith Girdle"
-   },
-   {
-    "id": 226866,
-    "n": "Waistguard of Heroism"
-   }
-  ],
   "Ironfoe": [
    {
     "id": 278220,
     "n": "Stormwraith's Talon"
    },
    {
+    "id": 18203,
+    "n": "Eskhandar's Right Claw"
+   },
+   {
     "id": 280207,
     "n": "Amalgamation Splitter"
    },
    {
-    "id": 12590,
-    "n": "Felstriker"
+    "id": 228162,
+    "n": "Deceit"
+   }
+  ],
+  "Shattering Star Girdle": [
+   {
+    "id": 272403,
+    "n": "Valiant's Waistguard"
    },
    {
-    "id": 278447,
-    "n": "Sacred Glade Talwar"
+    "id": 278497,
+    "n": "Cord of Ancient Burden"
+   },
+   {
+    "id": 278513,
+    "n": "Belt of Fallen Kingdoms"
+   },
+   {
+    "id": 13502,
+    "n": "Handcrafted Mastersmith Girdle"
+   }
+  ],
+  "Legplates of Glory": [
+   {
+    "id": 278486,
+    "n": "Mortal King Legguards"
+   },
+   {
+    "id": 278920,
+    "n": "Talusguard Legplates"
+   }
+  ],
+  "Cloak of the Unerring": [
+   {
+    "id": 278446,
+    "n": "Cloak of the Verdant Conclave"
+   },
+   {
+    "id": 278259,
+    "n": "Phantom Commander Cloak"
+   },
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
+   },
+   {
+    "id": 278514,
+    "n": "Shroud of Bygone Thrones"
    }
   ],
   "Don Julio's Band": [
@@ -3903,16 +3975,6 @@
    {
     "id": 278921,
     "n": "Ring of Violet Diamonds"
-   },
-   {
-    "id": 278433,
-    "n": "Loop of Lingering Echoes"
-   }
-  ],
-  "Legplates of Glory": [
-   {
-    "id": 278486,
-    "n": "Mortal King Legguards"
    }
   ],
   "Crystalstring Hornbow": [
@@ -3927,16 +3989,10 @@
    {
     "id": 12651,
     "n": "Blackcrow"
-   }
-  ],
-  "Cloak of the Unerring": [
-   {
-    "id": 278259,
-    "n": "Phantom Commander Cloak"
    },
    {
-    "id": 278962,
-    "n": "Omenfur Pelt"
+    "id": 18738,
+    "n": "Carapace Spine Crossbow"
    }
   ],
   "Gloomrunner's Ring": [
@@ -3953,6 +4009,12 @@
     "n": "Ring of Violet Diamonds"
    }
   ],
+  "Gorget of Remorse": [
+   {
+    "id": 278323,
+    "n": "Great Bear's Mark"
+   }
+  ],
   "Bearclaw Bracers": [
    {
     "id": 278549,
@@ -3963,20 +4025,16 @@
     "n": "Astral Bindings"
    }
   ],
-  "Gorget of Remorse": [
-   {
-    "id": 19491,
-    "n": "Amulet of the Darkmoon"
-   },
-   {
-    "id": 278323,
-    "n": "Great Bear's Mark"
-   }
-  ],
   "Pauldrons of Glory": [
    {
     "id": 278297,
     "n": "Thundercrest Pauldrons"
+   }
+  ],
+  "Handguards of Glory": [
+   {
+    "id": 280899,
+    "n": "Gauntlets of Glory"
    }
   ],
   "Girdle of Extracted Answers": [
@@ -3989,12 +4047,12 @@
     "n": "Handcrafted Mastersmith Girdle"
    },
    {
-    "id": 272512,
-    "n": "Premier Legionnaire's Mortarplate Girdle"
-   },
-   {
     "id": 226866,
     "n": "Waistguard of Heroism"
+   },
+   {
+    "id": 272512,
+    "n": "Premier Legionnaire's Mortarplate Girdle"
    }
   ],
   "Gauntlets of Heroism": [
@@ -4019,6 +4077,10 @@
    {
     "id": 19491,
     "n": "Amulet of the Darkmoon"
+   },
+   {
+    "id": 277202,
+    "n": "Artifact Seeker's Pendant"
    }
   ],
   "Heart of Wyrmthalak": [
@@ -4035,11 +4097,15 @@
     "n": "Blackhand's Breadth"
    },
    {
-    "id": 17774,
-    "n": "Mark of the Chosen"
+    "id": 19287,
+    "n": "Darkmoon Card: Heroism"
    }
   ],
   "Satyr's Bow": [
+   {
+    "id": 19107,
+    "n": "Bloodseeker"
+   },
    {
     "id": 12651,
     "n": "Blackcrow"
@@ -4047,16 +4113,22 @@
    {
     "id": 280020,
     "n": "Deep Jungle Rifle"
-   },
-   {
-    "id": 19107,
-    "n": "Bloodseeker"
    }
   ],
   "Battleborn Armbraces": [
    {
     "id": 280010,
     "n": "Gargantuan Wristguards"
+   }
+  ],
+  "Horn of Ve'han": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   },
+   {
+    "id": 22150,
+    "n": "Beads of Ogre Might"
    }
   ],
   "Handguards of Heroism": [
@@ -4069,24 +4141,30 @@
     "n": "Premier Champion's Mortarplate Gauntlets"
    }
   ],
-  "Horn of Ve'han": [
-   {
-    "id": 19491,
-    "n": "Amulet of the Darkmoon"
-   }
-  ],
   "Stalwart Cloak": [
-   {
-    "id": 272414,
-    "n": "Howler's Furs"
-   },
    {
     "id": 13397,
     "n": "Stoneskin Gargoyle Cape"
    },
    {
+    "id": 272414,
+    "n": "Howler's Furs"
+   },
+   {
     "id": 287044,
     "n": "Predator's Shroud"
+   }
+  ],
+  "Wristguards of Heroism": [
+   {
+    "id": 272511,
+    "n": "Premier Legionnaire's Mortarplate Armguards"
+   }
+  ],
+  "Cutthroat's Signet": [
+   {
+    "id": 22255,
+    "n": "Magma Forged Band"
    }
   ]
  }
