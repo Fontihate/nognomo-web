@@ -70645,6 +70645,112 @@
    }
   },
   {
+   "id": 211,
+   "class": "warrior",
+   "spec": "Warrior Arms",
+   "role": "dps",
+   "name": "Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD48UnBF47vN0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47q_0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQ46S80oiAS47xq",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 280903,
+     "name": "Shoulders of Glory",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 278509,
+     "name": "Vest of the Lightless Sky",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278486,
+     "name": "Mortal King Legguards",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280900,
+     "name": "Greaves of Glory",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 278239,
+     "name": "Grips of Fading Life",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 278311,
+     "name": "Ring of Last Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11815,
+     "name": "Hand of Justice",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278412,
+     "name": "Cloak of the Unerring",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 272604,
+     "name": "Premier High Warlord's Greatsword",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 278666,
+     "name": "Crystalstring Hornbow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 194,
    "class": "warrior",
    "spec": "Warrior Arms",
@@ -70745,6 +70851,112 @@
     "Ranged": {
      "id": 19107,
      "name": "Bloodseeker",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 210,
+   "class": "warrior",
+   "spec": "Warrior Fury",
+   "role": "dps",
+   "name": "2H · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB47u41UYBC47-q8AosDAD48UnBF47vN0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47q_0oNAL47sHAM48J0AN1MRAOyoHBP0L88AhfjBQ47qp0oiAS47xq",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280903,
+     "name": "Shoulders of Glory",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 278509,
+     "name": "Vest of the Lightless Sky",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278486,
+     "name": "Mortal King Legguards",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280900,
+     "name": "Greaves of Glory",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 278239,
+     "name": "Grips of Fading Life",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 278311,
+     "name": "Ring of Last Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11815,
+     "name": "Hand of Justice",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278217,
+     "name": "Wyr'raendor, the Rotcleaver",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 278666,
+     "name": "Crystalstring Hornbow",
      "enchant_id": null,
      "enchant": null
     }
