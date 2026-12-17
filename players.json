@@ -56524,15 +56524,15 @@
    "spec": "Druid Balance",
    "tag": "Equipado / release",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB4vG11UcBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwAP46P7BQzJs8AooFAR1LNAS46QO",
-   "updated": "2026-12-17T08:54:37+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB1LbBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwAP46P7BQzJs8AooFAR1LNAS46QO",
+   "updated": "2026-12-17T08:57:40+00:00",
    "class": "druid",
    "slots": {
     "Head": {
-     "id": 226773,
-     "name": "Feralheart Cowl",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": null,
+     "enchant": null
     },
     "Neck": {
      "id": 22403,
@@ -56632,7 +56632,7 @@
     }
    },
    "tree": {
-    "time": 1797497592,
+    "time": 1797497787,
     "source": "addon",
     "points": {
      "s16814": 5,
@@ -56656,13 +56656,13 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-17T08:54:37+00:00",
+    "at": "2026-12-17T08:57:40+00:00",
     "slots": {
      "Head": {
-      "id": 226773,
-      "name": "Feralheart Cowl",
-      "enchant_id": "spell:22844",
-      "enchant": "Arcanum of Focus"
+      "id": 22267,
+      "name": "Spellweaver's Turban",
+      "enchant_id": null,
+      "enchant": null
      },
      "Neck": {
       "id": 22403,
@@ -57319,7 +57319,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARBB4vG11UcBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwAP46P7BQzJs8AooFAR1LNAS46QO"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARAB1LbBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwAP46P7BQzJs8AooFAR1LNAS46QO"
   },
   {
    "id": 18,
