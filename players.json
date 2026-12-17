@@ -75453,6 +75453,24 @@
    }
   },
   {
+   "id": "rh-1583094247920377908",
+   "d": "2026-12-17",
+   "t": "19:00",
+   "n": "10 · BARROW DEEPS DE XEXU",
+   "k": "raid10",
+   "note": "Lidera chechu",
+   "asis": {
+    "Yolo": "Confirmados",
+    "Torvik": "Confirmados"
+   },
+   "closes": 1797530400,
+   "roster": false,
+   "sets": {
+    "Yolo": 144,
+    "Torvik": 155
+   }
+  },
+  {
    "id": "rh-1582723324671299605",
    "d": "2026-12-17",
    "t": "21:00",
