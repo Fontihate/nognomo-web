@@ -3545,58 +3545,10 @@
   ]
  },
  "Warrior Arms": {
-  "Blackblade of Shahram": [
+  "Cloak of the Unerring": [
    {
-    "id": 278478,
-    "n": "Temerabor, Greatsword of Reckoning"
-   },
-   {
-    "id": 647,
-    "n": "Destiny"
-   },
-   {
-    "id": 278661,
-    "n": "Hexcalibur"
-   },
-   {
-    "id": 278614,
-    "n": "Strataspike"
-   }
-  ],
-  "Shattering Star Girdle": [
-   {
-    "id": 278308,
-    "n": "Moonsplitter Cord"
-   },
-   {
-    "id": 278616,
-    "n": "Winterhide Cinch"
-   }
-  ],
-  "Timbermaw Tunic": [
-   {
-    "id": 278452,
-    "n": "Warplate of Burden"
-   },
-   {
-    "id": 278509,
-    "n": "Vest of the Lightless Sky"
-   }
-  ],
-  "Darkmoon Card: Maelstrom": [
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
-   },
-   {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
-   }
-  ],
-  "Don Julio's Band": [
-   {
-    "id": 278311,
-    "n": "Ring of Last Light"
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
    }
   ],
   "Heart of Wyrmthalak": [
@@ -3605,36 +3557,24 @@
     "n": "Blackhand's Breadth"
    },
    {
-    "id": 11815,
-    "n": "Hand of Justice"
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
    }
   ],
-  "Cloak of the Unerring": [
+  "Shoulders of Glory": [
    {
-    "id": 18204,
-    "n": "Eskhandar's Pelt"
+    "id": 278297,
+    "n": "Thundercrest Pauldrons"
    }
   ],
-  "Loop of Lingering Echoes": [
+  "Hand of Justice": [
    {
-    "id": 278311,
-    "n": "Ring of Last Light"
+    "id": 13965,
+    "n": "Blackhand's Breadth"
    },
    {
-    "id": 284716,
-    "n": "Band of the Better Half"
-   }
-  ],
-  "Onyxia Tooth Pendant": [
-   {
-    "id": 278298,
-    "n": "Skywarden Pendant"
-   }
-  ],
-  "Legplates of Glory": [
-   {
-    "id": 278319,
-    "n": "Leggings of the White Summit"
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
    }
   ],
   "Grips of Fading Life": [
@@ -3643,20 +3583,32 @@
     "n": "Gloves of Stolen Divinity"
    }
   ],
-  "Blackhand's Breadth": [
+  "Greaves of Glory": [
    {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
+    "id": 278930,
+    "n": "Stillwater Striders"
    }
   ],
   "Cutthroat's Signet": [
    {
     "id": 275981,
     "n": "Warden's Signet of Ferocity"
+   }
+  ],
+  "Blackhand's Breadth": [
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   }
+  ],
+  "Bloodseeker": [
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
    }
   ],
   "Valiant's Waistguard": [
