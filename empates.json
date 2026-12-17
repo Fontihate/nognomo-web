@@ -1417,12 +1417,12 @@
     "n": "Monolith Sabatons"
    },
    {
-    "id": 280939,
-    "n": "Justice Sabatons"
-   },
-   {
     "id": 278459,
     "n": "Direclaw Greaves"
+   },
+   {
+    "id": 280939,
+    "n": "Justice Sabatons"
    },
    {
     "id": 280926,
@@ -1439,22 +1439,12 @@
     "n": "The Lion Horn of Stormwind"
    },
    {
-    "id": 13966,
-    "n": "Mark of Tyranny"
-   },
-   {
     "id": 276743,
     "n": "Fingerbreaker Stamp"
-   }
-  ],
-  "Legplates of Predatory Instinct": [
-   {
-    "id": 280940,
-    "n": "Justice Legguards"
    },
    {
-    "id": 278932,
-    "n": "Undertow Legplates"
+    "id": 13966,
+    "n": "Mark of Tyranny"
    }
   ],
   "Great Bear's Mark": [
@@ -1483,28 +1473,24 @@
     "n": "The Lion Horn of Stormwind"
    }
   ],
+  "Legplates of Predatory Instinct": [
+   {
+    "id": 278932,
+    "n": "Undertow Legplates"
+   }
+  ],
   "Warden's Signet of Vigilance": [
    {
     "id": 275980,
     "n": "Watcher's Signet of Vigilance"
    },
    {
-    "id": 275975,
-    "n": "Tracker's Signet of Vigilance"
-   },
-   {
     "id": 278269,
     "n": "Basaltus' Seal"
    },
    {
-    "id": 278927,
-    "n": "Purified Loop"
-   }
-  ],
-  "Ring of Violet Diamonds": [
-   {
-    "id": 278927,
-    "n": "Purified Loop"
+    "id": 275975,
+    "n": "Tracker's Signet of Vigilance"
    }
   ],
   "Sageblade": [
@@ -1513,22 +1499,14 @@
     "n": "Hand of Edward the Odd"
    }
   ],
-  "Ring of Awareness": [
+  "Ring of Violet Diamonds": [
    {
-    "id": 275980,
-    "n": "Watcher's Signet of Vigilance"
+    "id": 278426,
+    "n": "Gloomrunner's Ring"
    },
    {
-    "id": 275984,
-    "n": "Warden's Signet of Vigilance"
-   },
-   {
-    "id": 275975,
-    "n": "Tracker's Signet of Vigilance"
-   },
-   {
-    "id": 275971,
-    "n": "Initiate's Signet of Vigilance"
+    "id": 278927,
+    "n": "Purified Loop"
    }
   ],
   "Rune Band of Wizardry": [
@@ -1537,16 +1515,34 @@
     "n": "Warden's Signet of Vigilance"
    },
    {
-    "id": 275980,
-    "n": "Watcher's Signet of Vigilance"
-   },
-   {
     "id": 275975,
     "n": "Tracker's Signet of Vigilance"
    },
    {
+    "id": 275980,
+    "n": "Watcher's Signet of Vigilance"
+   },
+   {
     "id": 275971,
     "n": "Initiate's Signet of Vigilance"
+   }
+  ],
+  "Ring of Awareness": [
+   {
+    "id": 275984,
+    "n": "Warden's Signet of Vigilance"
+   },
+   {
+    "id": 275980,
+    "n": "Watcher's Signet of Vigilance"
+   },
+   {
+    "id": 275971,
+    "n": "Initiate's Signet of Vigilance"
+   },
+   {
+    "id": 275975,
+    "n": "Tracker's Signet of Vigilance"
    }
   ],
   "The Immovable Object": [
@@ -1559,28 +1555,10 @@
     "n": "Draconian Deflector"
    }
   ],
-  "Furbolg Berserker's Boots": [
-   {
-    "id": 279263,
-    "n": "Depleted Thorium Sabatons"
-   }
-  ],
   "Orb of the Darkmoon": [
    {
     "id": 275736,
     "n": "Horn of Ve'han"
-   }
-  ],
-  "Soulforge Waistguard": [
-   {
-    "id": 226971,
-    "n": "Soulforge Belt"
-   }
-  ],
-  "Soulforge Wristguards": [
-   {
-    "id": 226970,
-    "n": "Soulforge Bracers"
    }
   ],
   "Blackskull Shield": [
@@ -1591,16 +1569,38 @@
    {
     "id": 22336,
     "n": "Draconian Aegis of the Legion"
+   },
+   {
+    "id": 13375,
+    "n": "Crest of Retribution"
    }
   ],
   "Don Julio's Band": [
+   {
+    "id": 275984,
+    "n": "Warden's Signet of Vigilance"
+   },
+   {
+    "id": 275975,
+    "n": "Tracker's Signet of Vigilance"
+   },
    {
     "id": 275980,
     "n": "Watcher's Signet of Vigilance"
    },
    {
+    "id": 275971,
+    "n": "Initiate's Signet of Vigilance"
+   }
+  ],
+  "Don Mauricio's Band of Domination": [
+   {
     "id": 275984,
     "n": "Warden's Signet of Vigilance"
+   },
+   {
+    "id": 275980,
+    "n": "Watcher's Signet of Vigilance"
    },
    {
     "id": 275975,
@@ -1617,40 +1617,28 @@
     "n": "Soulforge Chestguards"
    }
   ],
-  "Don Mauricio's Band of Domination": [
-   {
-    "id": 275975,
-    "n": "Tracker's Signet of Vigilance"
-   },
-   {
-    "id": 275984,
-    "n": "Warden's Signet of Vigilance"
-   },
-   {
-    "id": 275980,
-    "n": "Watcher's Signet of Vigilance"
-   },
-   {
-    "id": 275971,
-    "n": "Initiate's Signet of Vigilance"
-   }
-  ],
   "Sanctified Orb": [
    {
     "id": 14557,
     "n": "The Lion Horn of Stormwind"
    },
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
-   },
-   {
     "id": 276743,
     "n": "Fingerbreaker Stamp"
    },
    {
-    "id": 12930,
-    "n": "Briarwood Reed"
+    "id": 13966,
+    "n": "Mark of Tyranny"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   }
+  ],
+  "Soulforge Gauntlets": [
+   {
+    "id": 226990,
+    "n": "Soulforge Handguards"
    }
   ],
   "Flurry Axe": [
@@ -1663,16 +1651,20 @@
     "n": "Blade of Necromancy"
    }
   ],
-  "Soulforge Gauntlets": [
-   {
-    "id": 226990,
-    "n": "Soulforge Handguards"
-   }
-  ],
   "Soulforge Belt": [
    {
     "id": 226986,
     "n": "Soulforge Waistguard"
+   }
+  ],
+  "Soulforge Warboots": [
+   {
+    "id": 226991,
+    "n": "Soulforge Sabatons"
+   },
+   {
+    "id": 287033,
+    "n": "Furbolg Berserker's Boots"
    }
   ],
   "Soulforge Bracers": [
@@ -1680,37 +1672,25 @@
     "id": 226985,
     "n": "Soulforge Wristguards"
    }
-  ],
-  "Arcanoweave Cloak": [
-   {
-    "id": 287044,
-    "n": "Predator's Shroud"
-   }
-  ],
-  "Soulforge Warboots": [
-   {
-    "id": 226991,
-    "n": "Soulforge Sabatons"
-   }
   ]
  },
  "Paladin Retribution": {
   "Cleansed Vilebranch Medallion": [
    {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
     "id": 11815,
     "n": "Hand of Justice"
+   },
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
    },
    {
     "id": 13965,
     "n": "Blackhand's Breadth"
    },
    {
-    "id": 13213,
-    "n": "Smolderweb's Eye"
+    "id": 278304,
+    "n": "Prism of Duality"
    }
   ],
   "Bracers of Borrowed Power": [
@@ -1727,6 +1707,10 @@
    {
     "id": 19289,
     "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
    }
   ],
   "Moonsplitter Cord": [
@@ -1745,12 +1729,12 @@
     "n": "Don Mauricio's Band of Domination"
    },
    {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   },
-   {
     "id": 275738,
     "n": "Jereman's Bauble"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
    }
   ],
   "Don Julio's Band": [
@@ -1763,12 +1747,12 @@
     "n": "Don Mauricio's Band of Domination"
    },
    {
-    "id": 275738,
-    "n": "Jereman's Bauble"
-   },
-   {
     "id": 12545,
     "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 275738,
+    "n": "Jereman's Bauble"
    }
   ],
   "Adaptive Combat Assistant": [
@@ -1783,6 +1767,10 @@
    {
     "id": 13965,
     "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    }
   ],
   "Pristine Scorpid Leggings": [
@@ -1791,22 +1779,16 @@
     "n": "Champion's Legplates"
    }
   ],
-  "Soulforge Belt": [
-   {
-    "id": 18405,
-    "n": "Belt of the Archmage"
-   }
-  ],
   "Arcanoweave Cloak": [
    {
     "id": 279269,
     "n": "Fel Cape"
    }
   ],
-  "Libram of Fervor": [
+  "Soulforge Belt": [
    {
-    "id": 272435,
-    "n": "Libram of Law"
+    "id": 18405,
+    "n": "Belt of the Archmage"
    }
   ],
   "Lionheart Helm": [
@@ -1815,10 +1797,22 @@
     "n": "Stalwart Helm"
    }
   ],
+  "Soulforge Breastplate": [
+   {
+    "id": 226992,
+    "n": "Soulforge Chestguards"
+   }
+  ],
   "Soulforge Warboots": [
    {
     "id": 287033,
     "n": "Furbolg Berserker's Boots"
+   }
+  ],
+  "Libram of Fervor": [
+   {
+    "id": 272435,
+    "n": "Libram of Law"
    }
   ]
  },
@@ -1829,12 +1823,40 @@
     "n": "Wyr'raendor, the Rotcleaver"
    },
    {
-    "id": 278614,
-    "n": "Strataspike"
-   },
-   {
     "id": 278661,
     "n": "Hexcalibur"
+   },
+   {
+    "id": 278614,
+    "n": "Strataspike"
+   }
+  ],
+  "Stalwart Helm": [
+   {
+    "id": 12640,
+    "n": "Lionheart Helm"
+   },
+   {
+    "id": 278488,
+    "n": "Thaloruun, Crown of the Wild King"
+   }
+  ],
+  "Girdle of the Drowned": [
+   {
+    "id": 278308,
+    "n": "Moonsplitter Cord"
+   },
+   {
+    "id": 279497,
+    "n": "Warbelt of the Wildlord"
+   },
+   {
+    "id": 278616,
+    "n": "Winterhide Cinch"
+   },
+   {
+    "id": 18405,
+    "n": "Belt of the Archmage"
    }
   ],
   "Don Julio's Band": [
@@ -1851,28 +1873,28 @@
     "n": "Loop of Lingering Echoes"
    },
    {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
+    "id": 278547,
+    "n": "Nighthunt Signet"
    }
   ],
   "King's Covenant": [
    {
     "id": 278475,
     "n": "Gorget of Remorse"
+   },
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
    }
   ],
-  "Girdle of the Drowned": [
+  "Astral Veil": [
    {
-    "id": 279497,
-    "n": "Warbelt of the Wildlord"
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
    },
    {
-    "id": 278616,
-    "n": "Winterhide Cinch"
-   },
-   {
-    "id": 18405,
-    "n": "Belt of the Archmage"
+    "id": 278446,
+    "n": "Cloak of the Verdant Conclave"
    }
   ],
   "Darkmoon Card: Maelstrom": [
@@ -1893,26 +1915,40 @@
     "n": "Undertow Legplates"
    }
   ],
-  "Stalwart Helm": [
-   {
-    "id": 278488,
-    "n": "Thaloruun, Crown of the Wild King"
-   }
-  ],
-  "Ring of Violet Diamonds": [
-   {
-    "id": 284716,
-    "n": "Band of the Better Half"
-   }
-  ],
   "Pristine Scorpid Leggings": [
    {
     "id": 250598,
     "n": "Champion's Legplates"
    }
+  ],
+  "Libram of Fervor": [
+   {
+    "id": 272435,
+    "n": "Libram of Law"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   }
   ]
  },
  "Priest Shadow": {
+  "Moonwake Bands": [
+   {
+    "id": 280208,
+    "n": "Bracers of the Unmade King"
+   },
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
+   },
+   {
+    "id": 272571,
+    "n": "Premier Legionnaire's Satin Bracers"
+   }
+  ],
   "Band of the Bound Wyrm": [
    {
     "id": 21563,
@@ -1939,30 +1975,30 @@
   ],
   "Astral Veil": [
    {
-    "id": 278270,
-    "n": "Decayer's Drape"
-   },
-   {
     "id": 279269,
     "n": "Fel Cape"
    },
    {
     "id": 17078,
     "n": "Sapphiron Drape"
+   },
+   {
+    "id": 278270,
+    "n": "Decayer's Drape"
    }
   ],
   "Prism of Duality": [
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
+    "id": 13968,
+    "n": "Eye of the Beast"
    },
    {
     "id": 12930,
     "n": "Briarwood Reed"
    },
    {
-    "id": 13968,
-    "n": "Eye of the Beast"
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    },
    {
     "id": 276744,
@@ -1973,6 +2009,10 @@
    {
     "id": 278541,
     "n": "Vest of Unshackled Beasts"
+   },
+   {
+    "id": 278964,
+    "n": "Darlissa's Embrace"
    },
    {
     "id": 14136,
@@ -2007,32 +2047,18 @@
     "n": "Spritewing Mantle"
    },
    {
-    "id": 278441,
-    "n": "Dreamless Sky Epaulets"
-   },
-   {
     "id": 18720,
     "n": "Shroud of the Nathrezim"
+   },
+   {
+    "id": 278441,
+    "n": "Dreamless Sky Epaulets"
    }
   ],
   "Wand of Forgotten Wails": [
    {
     "id": 278667,
     "n": "Sorrow's Reflection"
-   }
-  ],
-  "Moonwake Bands": [
-   {
-    "id": 272571,
-    "n": "Premier Legionnaire's Satin Bracers"
-   },
-   {
-    "id": 278505,
-    "n": "Shackles of Lost Sisters"
-   },
-   {
-    "id": 18497,
-    "n": "Sublime Wristguards"
    }
   ],
   "Warden's Signet of Brilliance": [
@@ -2057,30 +2083,22 @@
    {
     "id": 270225,
     "n": "Jewel of the Guard Captain"
-   },
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
-   },
-   {
-    "id": 13968,
-    "n": "Eye of the Beast"
    }
   ],
-  "Songstone of Ironforge": [
+  "Virtuous Epaulets": [
    {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
+    "id": 19050,
+    "n": "Mantle of the Timbermaw"
    }
   ],
   "Nacreous Shell Necklace": [
    {
-    "id": 19426,
-    "n": "Orb of the Darkmoon"
-   },
-   {
     "id": 18691,
     "n": "Dark Advisor's Pendant"
+   },
+   {
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
    },
    {
     "id": 12929,
@@ -2099,18 +2117,10 @@
    {
     "id": 18353,
     "n": "Stoneflower Staff"
-   }
-  ],
-  "Virtuous Epaulets": [
+   },
    {
-    "id": 19050,
-    "n": "Mantle of the Timbermaw"
-   }
-  ],
-  "Spellweaver's Turban": [
-   {
-    "id": 226957,
-    "n": "Virtuous Cowl"
+    "id": 22335,
+    "n": "Lord Valthalak's Staff of Command"
    }
   ],
   "Arcanoweave Cloak": [
@@ -2119,10 +2129,48 @@
     "n": "Fel Cape"
    }
   ],
+  "Spellweaver's Turban": [
+   {
+    "id": 226957,
+    "n": "Virtuous Cowl"
+   }
+  ],
+  "Songstone of Ironforge": [
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   }
+  ],
   "Master's Leggings of Shadow Wrath": [
    {
     "id": 22342,
     "n": "Leggings of Torment"
+   },
+   {
+    "id": 13170,
+    "n": "Skyshroud Leggings"
+   }
+  ],
+  "Master's Boots of Shadow Wrath": [
+   {
+    "id": 226959,
+    "n": "Virtuous Slippers"
+   },
+   {
+    "id": 275606,
+    "n": "Venomspew Footpads"
+   },
+   {
+    "id": 11822,
+    "n": "Omnicast Boots"
+   },
+   {
+    "id": 18102,
+    "n": "Dragonrider Boots"
    }
   ],
   "Don Rodrigo's Band": [
@@ -2135,65 +2183,33 @@
     "n": "Watcher's Signet of Brilliance"
    }
   ],
-  "Master's Boots of Shadow Wrath": [
-   {
-    "id": 226959,
-    "n": "Virtuous Slippers"
-   },
-   {
-    "id": 11822,
-    "n": "Omnicast Boots"
-   },
-   {
-    "id": 18102,
-    "n": "Dragonrider Boots"
-   },
-   {
-    "id": 275606,
-    "n": "Venomspew Footpads"
-   }
-  ],
   "Tearfall Bracers of Shadow Wrath": [
    {
     "id": 272571,
     "n": "Premier Legionnaire's Satin Bracers"
+   },
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
+   }
+  ],
+  "Eye of the Beast": [
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    }
   ]
  },
  "Rogue Assassination": {
-  "Phantom Commander Cloak": [
+  "Rune of the Guard Captain": [
    {
-    "id": 278962,
-    "n": "Omenfur Pelt"
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
    },
-   {
-    "id": 278215,
-    "n": "Drape of the Black Thorn"
-   }
-  ],
-  "Bands of the Abyss": [
-   {
-    "id": 278502,
-    "n": "Stillwind's Bindings"
-   }
-  ],
-  "Seed of Unreason": [
-   {
-    "id": 18404,
-    "n": "Onyxia Tooth Pendant"
-   },
-   {
-    "id": 278298,
-    "n": "Skywarden Pendant"
-   }
-  ],
-  "Don Julio's Band": [
-   {
-    "id": 278311,
-    "n": "Ring of Last Light"
-   }
-  ],
-  "Darkmoon Card: Maelstrom": [
    {
     "id": 13965,
     "n": "Blackhand's Breadth"
@@ -2201,18 +2217,70 @@
    {
     "id": 11815,
     "n": "Hand of Justice"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
    }
   ],
-  "Loop of Lingering Echoes": [
+  "Wraithfang Knives": [
    {
-    "id": 278311,
-    "n": "Ring of Last Light"
+    "id": 278666,
+    "n": "Crystalstring Hornbow"
+   },
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
+   },
+   {
+    "id": 228165,
+    "n": "Dragonslayer's Javelin"
+   },
+   {
+    "id": 19107,
+    "n": "Bloodseeker"
+   }
+  ],
+  "The Uncertain Circle": [
+   {
+    "id": 278433,
+    "n": "Loop of Lingering Echoes"
+   },
+   {
+    "id": 19325,
+    "n": "Don Julio's Band"
+   }
+  ],
+  "Eskhandar's Pelt": [
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
+   },
+   {
+    "id": 278215,
+    "n": "Drape of the Black Thorn"
+   },
+   {
+    "id": 278259,
+    "n": "Phantom Commander Cloak"
    }
   ],
   "Heart of Wyrmthalak": [
    {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   }
+  ],
+  "Band of Fallen Ambition": [
+   {
+    "id": 278433,
+    "n": "Loop of Lingering Echoes"
+   }
+  ],
+  "Nightwarden Bindings": [
+   {
+    "id": 278435,
+    "n": "Bands of the Abyss"
    }
   ],
   "Hand of Justice": [
@@ -2227,10 +2295,6 @@
    {
     "id": 280065,
     "n": "Behemoth Bones"
-   },
-   {
-    "id": 19120,
-    "n": "Rune of the Guard Captain"
    }
   ],
   "Cutthroat's Signet": [
@@ -2261,6 +2325,10 @@
    {
     "id": 19107,
     "n": "Bloodseeker"
+   },
+   {
+    "id": 284587,
+    "n": "Ankle Slicers"
    }
   ],
   "Mark of Fordring": [
@@ -2269,7 +2337,21 @@
     "n": "Amulet of the Darkmoon"
    }
   ],
+  "Don Julio's Band": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 275976,
+    "n": "Watcher's Signet of Ferocity"
+   }
+  ],
   "Distracting Dagger": [
+   {
+    "id": 280021,
+    "n": "Tooth of the Matriarch"
+   },
    {
     "id": 12783,
     "n": "Heartseeker"
@@ -2277,14 +2359,6 @@
    {
     "id": 13368,
     "n": "Bonescraper"
-   },
-   {
-    "id": 19099,
-    "n": "Glacial Blade"
-   },
-   {
-    "id": 280021,
-    "n": "Tooth of the Matriarch"
    }
   ]
  },
