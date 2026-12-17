@@ -83346,6 +83346,7 @@
    "k": "raid10",
    "note": "Lidera chechu",
    "asis": {
+    "vak3ro": "Confirmados",
     "sneats": "Confirmados",
     "Muitox": "Confirmados",
     "Kukucha": "Confirmados",
@@ -83356,6 +83357,7 @@
    "closes": 1797530400,
    "roster": false,
    "sets": {
+    "vak3ro": 24,
     "sneats": 39,
     "Muitox": 153,
     "Kukucha": 16,
@@ -83444,6 +83446,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · MINICUNGUEO FUERA, COMISIONES FUERA, OKUPAS FUERA",
    "asis": {
+    "Rega": "Confirmados",
     "Minicunga": "Confirmados",
     "Gangalee": "Confirmados",
     "Faletelol": "Confirmados",
@@ -83455,6 +83458,7 @@
    "closes": 1797706800,
    "roster": false,
    "sets": {
+    "Rega": 214,
     "Gangalee": 210,
     "Faletelol": 59,
     "Stenald": 215,
