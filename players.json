@@ -44044,6 +44044,368 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcI0_4BG4RvjS1Ci7DAwpJAARAB0nwBC1Jm8AosDAD4vHqAFz0xAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0TtAM46P4ANzJtAO48HhBPy_88AhfjBQy5s0oiBRy5r0oiBS0aDyyL"
   },
   {
+   "id": 218,
+   "character": "Rata Chetuda",
+   "spec": "Priest Holy",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARABz0VAC48D5ADz0XBFzAC8AqFSAG4vJqBHyoh8AqFSBI1K38A8MUBJ4vJp8AhvwBK4vJu8AqFSALyzhAMy9aANyoYAO46QWBP46P70oOBQ0Qb8AonVARzmdAS0QT",
+   "updated": "2026-12-17T20:12:10+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 16693,
+     "name": "Devout Crown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 279833,
+     "name": "Courier's Clasp",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 16695,
+     "name": "Devout Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13346,
+     "name": "Robes of the Exalted",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226954,
+     "name": "Virtuous Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 11841,
+     "name": "Senior Designer's Pantaloons",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 22231,
+     "name": "Kayser's Boots of Precision",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226953,
+     "name": "Virtuous Wraps",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226958,
+     "name": "Virtuous Hands",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13178,
+     "name": "Rosewine Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11832,
+     "name": "Burst of Knowledge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
+    },
+    "Main Hand": {
+     "id": 18491,
+     "name": "Lorespinner",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 18483,
+     "name": "Mana Channeling Wand",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797538330,
+    "source": "log",
+    "points": {
+     "e130580": 1,
+     "e130581": 3,
+     "e130582": 5,
+     "e130583": 1,
+     "e130584": 2,
+     "e130585": 1,
+     "e130587": 3,
+     "e130588": 2,
+     "e130589": 3,
+     "e130591": 1,
+     "e130592": 5,
+     "e130595": 3,
+     "e137847": 5,
+     "e130578": 5,
+     "e130571": 2,
+     "e130574": 2,
+     "e130577": 3,
+     "e130573": 1,
+     "e130572": 3
+    }
+   },
+   "role": "healer",
+   "subido": {
+    "at": "2026-12-17T23:11:16+00:00",
+    "slots": {
+     "Head": {
+      "id": 16693,
+      "name": "Devout Crown",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 279833,
+      "name": "Courier's Clasp",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 16695,
+      "name": "Devout Mantle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 13346,
+      "name": "Robes of the Exalted",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Waist": {
+      "id": 226954,
+      "name": "Virtuous Cord",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 11841,
+      "name": "Senior Designer's Pantaloons",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Feet": {
+      "id": 22231,
+      "name": "Kayser's Boots of Precision",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226953,
+      "name": "Virtuous Wraps",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     },
+     "Hands": {
+      "id": 226958,
+      "name": "Virtuous Hands",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Ring 1": {
+      "id": 12545,
+      "name": "Eye of Orgrimmar",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 13178,
+      "name": "Rosewine Circle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 11832,
+      "name": "Burst of Knowledge",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": "spell:20014",
+      "enchant": "Enchant Cloak - Greater Resistance"
+     },
+     "Main Hand": {
+      "id": 18491,
+      "name": "Lorespinner",
+      "enchant_id": "spell:1248757",
+      "enchant": "Enchant Weapon - Insight"
+     },
+     "Off Hand": {
+      "id": 15805,
+      "name": "Penelope's Rose",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 18483,
+      "name": "Mana Channeling Wand",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "nvF2cmhLTXZ6WqbJ",
+   "seen": [
+    [
+     1797538330,
+     1,
+     {
+      "Head": {
+       "id": 16693,
+       "name": "Devout Crown",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 279833,
+       "name": "Courier's Clasp",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 16695,
+       "name": "Devout Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": "spell:20014",
+       "enchant": "Enchant Cloak - Greater Resistance"
+      },
+      "Chest": {
+       "id": 13346,
+       "name": "Robes of the Exalted",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226953,
+       "name": "Virtuous Wraps",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226958,
+       "name": "Virtuous Hands",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226954,
+       "name": "Virtuous Cord",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 11841,
+       "name": "Senior Designer's Pantaloons",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 22231,
+       "name": "Kayser's Boots of Precision",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 12545,
+       "name": "Eye of Orgrimmar",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 13178,
+       "name": "Rosewine Circle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 11832,
+       "name": "Burst of Knowledge",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272438,
+       "name": "Weakness Analyzer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 18491,
+       "name": "Lorespinner",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 15805,
+       "name": "Penelope's Rose",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 18483,
+       "name": "Mana Channeling Wand",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL1HiwAjR4U0o7Kwxk5AAARABz0VAC48D5ADz0XBFzAC8AqFSAG4vJqBHyoh8AqFSBI1K38A8MUBJ4vJp8AhvwBK4vJu8AqFSALyzhAMy9aANyoYAO46QWBP46P70oOBQ0Qb8AonVARzmdAS0QT"
+  },
+  {
    "id": 47,
    "character": "Rata Chetuda",
    "spec": "Priest Shadow",
@@ -63542,6 +63904,350 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARAB41ZxBC0UD8AosCAD4vKjBF4vKozI9AGzS5BH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKmzJcALzqaAM46P3AN46QXAO0OjAP0QuBQ47OU8AonVARzmdAS1aA"
   },
   {
+   "id": 219,
+   "character": "Xhe Primero",
+   "spec": "Mage Arcane",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJYBFzUCzI9AG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL1OBAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFAS1No",
+   "updated": "2026-12-17T20:12:10+00:00",
+   "class": "mage",
+   "slots": {
+    "Head": {
+     "id": 22267,
+     "name": "Spellweaver's Turban",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226936,
+     "name": "Sorcerer's Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14626,
+     "name": "Necropile Robe",
+     "enchant_id": "spell:13917",
+     "enchant": "Enchant Chest - Superior Intellect"
+    },
+    "Waist": {
+     "id": 226934,
+     "name": "Sorcerer's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226933,
+     "name": "Sorcerer's Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226931,
+     "name": "Sorcerer's Sandals",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226929,
+     "name": "Sorcerer's Bindings",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226930,
+     "name": "Sorcerer's Gauntlets",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 22433,
+     "name": "Don Mauricio's Band of Domination",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13968,
+     "name": "Eye of the Beast",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 22335,
+     "name": "Lord Valthalak's Staff of Command",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Ranged": {
+     "id": 22408,
+     "name": "Ritssyn's Wand of Bad Mojo",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797538330,
+    "source": "log",
+    "points": {
+     "e130541": 2,
+     "e130507": 3,
+     "e130515": 1,
+     "e130519": 1,
+     "e130523": 5,
+     "e130524": 2,
+     "e130525": 5,
+     "e130526": 2,
+     "e130527": 1,
+     "e130528": 3,
+     "e130529": 5,
+     "e130530": 1,
+     "e130532": 3,
+     "e130535": 1,
+     "e130536": 3,
+     "e130538": 2,
+     "e130539": 5,
+     "e130542": 5,
+     "e141289": 1
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-17T23:11:16+00:00",
+    "slots": {
+     "Head": {
+      "id": 22267,
+      "name": "Spellweaver's Turban",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Neck": {
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     },
+     "Shoulders": {
+      "id": 226936,
+      "name": "Sorcerer's Mantle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 14626,
+      "name": "Necropile Robe",
+      "enchant_id": "spell:13917",
+      "enchant": "Enchant Chest - Superior Intellect"
+     },
+     "Waist": {
+      "id": 226934,
+      "name": "Sorcerer's Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226933,
+      "name": "Sorcerer's Leggings",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Feet": {
+      "id": 226931,
+      "name": "Sorcerer's Sandals",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Wrist": {
+      "id": 226929,
+      "name": "Sorcerer's Bindings",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     },
+     "Hands": {
+      "id": 226930,
+      "name": "Sorcerer's Gauntlets",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Ring 1": {
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 22268,
+      "name": "Draconic Infused Emblem",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 22335,
+      "name": "Lord Valthalak's Staff of Command",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     },
+     "Ranged": {
+      "id": 22408,
+      "name": "Ritssyn's Wand of Bad Mojo",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "nvF2cmhLTXZ6WqbJ",
+   "seen": [
+    [
+     1797538330,
+     1,
+     {
+      "Head": {
+       "id": 22267,
+       "name": "Spellweaver's Turban",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 22403,
+       "name": "Nacreous Shell Necklace",
+       "enchant_id": "spell:1249057",
+       "enchant": "Enchant Necklace - Spell Power"
+      },
+      "Shoulders": {
+       "id": 226936,
+       "name": "Sorcerer's Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 14626,
+       "name": "Necropile Robe",
+       "enchant_id": "spell:13917",
+       "enchant": "Enchant Chest - Superior Intellect"
+      },
+      "Wrist": {
+       "id": 226929,
+       "name": "Sorcerer's Bindings",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226930,
+       "name": "Sorcerer's Gauntlets",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226934,
+       "name": "Sorcerer's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226933,
+       "name": "Sorcerer's Leggings",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 226931,
+       "name": "Sorcerer's Sandals",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Ring 1": {
+       "id": 22433,
+       "name": "Don Mauricio's Band of Domination",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272406,
+       "name": "Channeler's Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13968,
+       "name": "Eye of the Beast",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 22268,
+       "name": "Draconic Infused Emblem",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 22335,
+       "name": "Lord Valthalak's Staff of Command",
+       "enchant_id": "spell:1248805",
+       "enchant": "Enchant Weapon - Revelation"
+      },
+      "Ranged": {
+       "id": 22408,
+       "name": "Ritssyn's Wand of Bad Mojo",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcS4gAK4Qv5s5M8BMvgw_hDDAAQBB1Lb1UcBC1Nj8AosBAD4vJYBFzUCzI9AG4vJWBH4vJV8AqFSBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL1OBAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFAS1No"
+  },
+  {
    "id": 145,
    "character": "Yun Sam",
    "spec": "Warlock Affliction",
@@ -73365,6 +74071,31 @@
    "ic": -1,
    "icon": "inv_jewelry_amulet_07"
   },
+  "11841": {
+   "n": "Senior Designer's Pantaloons",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    37,
+    7,
+    18,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_09"
+  },
   "11928": {
    "n": "Thaurissan's Royal Scepter",
    "q": 3,
@@ -73414,6 +74145,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_24"
+  },
+  "12545": {
+   "n": "Eye of Orgrimmar",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    18,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_05"
   },
   "12929": {
    "n": "Emberfury Talisman",
@@ -73940,6 +74696,56 @@
    "ic": -1,
    "icon": "inv_boots_05"
   },
+  "16693": {
+   "n": "Devout Crown",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    20,
+    24,
+    15,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_crown_01"
+  },
+  "16695": {
+   "n": "Devout Mantle",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    11,
+    21,
+    9,
+    0,
+    0,
+    4
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_02"
+  },
   "17078": {
    "n": "Sapphiron Drape",
    "q": 4,
@@ -74240,6 +75046,31 @@
    "ic": -1,
    "icon": "inv_jewelry_talisman_10"
   },
+  "18483": {
+   "n": "Mana Channeling Wand",
+   "q": 3,
+   "sl": "Ranged",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_wand_05"
+  },
   "18491": {
    "n": "Lorespinner",
    "q": 3,
@@ -74414,6 +75245,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_gauntlets_17"
+  },
+  "22231": {
+   "n": "Kayser's Boots of Precision",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    4,
+    18,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_cloth_02"
   },
   "22234": {
    "n": "Mantle of Lost Hope",
@@ -75090,6 +75946,56 @@
    "ic": -1,
    "icon": "inv_boots_05"
   },
+  "226953": {
+   "n": "Virtuous Wraps",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    8,
+    11,
+    10,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_31"
+  },
+  "226954": {
+   "n": "Virtuous Cord",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    11,
+    14,
+    14,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_10"
+  },
   "226958": {
    "n": "Virtuous Hands",
    "q": 4,
@@ -75590,6 +76496,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_60"
   },
+  "272411": {
+   "n": "Arcanoweave Cloak",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    16,
+    8,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_05"
+  },
   "272413": {
    "n": "Drape of Recovery",
    "q": 3,
@@ -75714,6 +76645,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_book_11"
+  },
+  "272438": {
+   "n": "Weakness Analyzer",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_blizzcon09_graphicscard"
   },
   "272439": {
    "n": "Serenity Field",
@@ -76389,6 +77345,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_belt_21"
+  },
+  "279833": {
+   "n": "Courier's Clasp",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    8,
+    10,
+    7,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_15"
   },
   "280013": {
    "n": "Frostfang Mail Vest",
