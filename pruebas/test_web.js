@@ -57,7 +57,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     const id = +new URL(p.url()).hash.slice(1);
     await p.goto(N + (role === 'healer' ? '#healers-guild/' + id : `roles.html?set=${id}#${role}`));
     assert.equal(await text(p, title), name, role);
-    assert.match(await text(p, panel + ' .sub2'), / · .*Actualizado: \d/, role);
+    assert.match(await text(p, panel + ' .sub2'), /^\S.*Actualizado: \d/, role);
     assert(await p.locator(panel + ' .slot').count() >= 16, role);
     // Móvil: la ficha empieza en la primera mitad de la pantalla, y los jugadores van en un desplegable
     assert((await p.locator(panel + ' .gp').boundingBox()).y < 422, role + ': la ficha empieza muy abajo');
