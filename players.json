@@ -8836,7 +8836,7 @@
    "tag": "Raid",
    "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL1MWAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFARy91AS46QU",
-   "updated": "2026-12-17T10:13:07+00:00",
+   "updated": "2026-12-17T10:21:01+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -8943,32 +8943,33 @@
     }
    },
    "tree": {
-    "time": 1797502306,
+    "time": 1797502835,
     "source": "addon",
     "points": {
-     "s20224": 5,
+     "s1310911": 1,
+     "s5923": 5,
+     "s1311606": 1,
+     "s1310904": 2,
+     "s20216": 1,
+     "s429144": 2,
+     "s20210": 5,
+     "s1328548": 1,
+     "s20237": 3,
+     "s20205": 5,
      "s1310899": 2,
-     "s20262": 5,
+     "s426065": 2,
+     "s1328550": 2,
      "s20257": 5,
-     "s20189": 3,
-     "s1310735": 1,
-     "s20049": 3,
-     "s20066": 1,
-     "s20375": 1,
-     "s20111": 3,
+     "s20174": 2,
      "s26022": 2,
-     "s1311087": 1,
-     "s1311074": 3,
+     "s1311074": 2,
      "s20117": 3,
-     "s25956": 2,
-     "s20101": 1,
-     "s20060": 5,
-     "s1311084": 5
+     "s20101": 5
     }
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-17T10:13:07+00:00",
+    "at": "2026-12-17T10:21:01+00:00",
     "slots": {
      "Head": {
       "id": 260212,
@@ -9413,7 +9414,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcFwX1DkjR8BCKg5H6hjJAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL1MWAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFARy91AS46QU"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A6AhiJEwXiJ4gJgCAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL1MWAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFARy91AS46QU"
   },
   {
    "id": 183,
