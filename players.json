@@ -55460,10 +55460,10 @@
    "id": 216,
    "character": "Talon Furiaestelar",
    "spec": "Druid Balance",
-   "tag": "",
-   "source": "log",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB1NnBCy5h8AosBADzJpBFzUC8AqFPAG4vG0BHyY68AqFPBIzAv8AqFPBJ4vG38AhvwBK4vG58AqFPALy6pAMzABAN1LcAO46QWAP0aRAQ1MfAS44DT",
-   "updated": "2026-12-16T19:58:28+00:00",
+   "tag": "alternativo, estoy sacando 0.5",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB1NnBC1Nj8AosBAD0TZBFzUC8AqFPAG4vG0BHyY68AqFPBI0Ny8AqFPBJ4vG38AhvwBK4vG58AqFPALy6pAMzABAN46QWAO1LcAP0aRBQ1Mf8AooFAS46QO",
+   "updated": "2026-12-17T23:34:59+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -55473,14 +55473,14 @@
      "enchant": null
     },
     "Neck": {
-     "id": 12929,
-     "name": "Emberfury Talisman",
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
      "enchant_id": "spell:1249057",
      "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
-     "id": 13961,
-     "name": "Halycon's Muzzle",
+     "id": 18681,
+     "name": "Burial Shawl",
      "enchant_id": null,
      "enchant": null
     },
@@ -55503,8 +55503,8 @@
      "enchant": "Mystic Thick Armor Kit"
     },
     "Feet": {
-     "id": 13391,
-     "name": "The Postmaster's Treads",
+     "id": 18322,
+     "name": "Waterspout Boots",
      "enchant_id": "spell:1254767",
      "enchant": "Mystic Thick Armor Kit"
     },
@@ -55533,14 +55533,14 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 22268,
-     "name": "Draconic Infused Emblem",
+     "id": 272438,
+     "name": "Weakness Analyzer",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 272438,
-     "name": "Weakness Analyzer",
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
      "enchant_id": null,
      "enchant": null
     },
@@ -55553,42 +55553,42 @@
     "Main Hand": {
      "id": 22335,
      "name": "Lord Valthalak's Staff of Command",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
     },
     "Ranged": {
-     "id": 263411,
-     "name": "Idol of Shifting Tides",
+     "id": 272430,
+     "name": "Swarming Idol",
      "enchant_id": null,
      "enchant": null
     }
    },
    "tree": {
-    "time": 1797451108,
-    "source": "log",
+    "time": 1797550297,
+    "source": "addon",
     "points": {
-     "e129577": 2,
-     "e129588": 1,
-     "e129582": 5,
-     "e129583": 5,
-     "e129584": 5,
-     "e129585": 3,
-     "e129587": 2,
-     "e129589": 2,
-     "e129590": 1,
-     "e129591": 2,
-     "e129592": 5,
-     "e129594": 1,
-     "e129595": 3,
-     "e129596": 5,
-     "e129597": 1,
-     "e129618": 5,
-     "e129580": 3
+     "s16814": 5,
+     "s1223081": 5,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 2,
+     "s5570": 1,
+     "s16821": 2,
+     "s16909": 5,
+     "s16880": 1,
+     "s408248": 3,
+     "s408258": 5,
+     "s24858": 1,
+     "s17118": 2,
+     "s17106": 3,
+     "s17069": 5,
+     "s17003": 5
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-16T21:14:16+00:00",
+    "at": "2026-12-17T23:34:59+00:00",
     "slots": {
      "Head": {
       "id": 22407,
@@ -55597,14 +55597,14 @@
       "enchant": null
      },
      "Neck": {
-      "id": 12929,
-      "name": "Emberfury Talisman",
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
       "enchant_id": "spell:1249057",
       "enchant": "Enchant Necklace - Spell Power"
      },
      "Shoulders": {
-      "id": 13961,
-      "name": "Halycon's Muzzle",
+      "id": 18681,
+      "name": "Burial Shawl",
       "enchant_id": null,
       "enchant": null
      },
@@ -55627,8 +55627,8 @@
       "enchant": "Mystic Thick Armor Kit"
      },
      "Feet": {
-      "id": 13391,
-      "name": "The Postmaster's Treads",
+      "id": 18322,
+      "name": "Waterspout Boots",
       "enchant_id": "spell:1254767",
       "enchant": "Mystic Thick Armor Kit"
      },
@@ -55657,14 +55657,14 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 22268,
-      "name": "Draconic Infused Emblem",
+      "id": 272438,
+      "name": "Weakness Analyzer",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 272438,
-      "name": "Weakness Analyzer",
+      "id": 22268,
+      "name": "Draconic Infused Emblem",
       "enchant_id": null,
       "enchant": null
      },
@@ -55677,19 +55677,17 @@
      "Main Hand": {
       "id": 22335,
       "name": "Lord Valthalak's Staff of Command",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
      },
      "Ranged": {
-      "id": 263411,
-      "name": "Idol of Shifting Tides",
+      "id": 272430,
+      "name": "Swarming Idol",
       "enchant_id": null,
       "enchant": null
      }
     }
    },
-   "alts": {},
-   "log": "2Rax64ZNvAykKgnY",
    "seen": [
     [
      1797451108,
@@ -55796,7 +55794,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5EvrgJAG1aiAAQAB1NnBCy5h8AosBADzJpBFzUC8AqFPAG4vG0BHyY68AqFPBIzAv8AqFPBJ4vG38AhvwBK4vG58AqFPALy6pAMzABAN1LcAO46QWAP0aRAQ1MfAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5EvrgJAG1aiAAQAB1NnBC1Nj8AosBAD0TZBFzUC8AqFPAG4vG0BHyY68AqFPBI0Ny8AqFPBJ4vG38AhvwBK4vG58AqFPALy6pAMzABAN46QWAO1LcAP0aRBQ1Mf8AooFAS46QO"
   },
   {
    "id": 50,
@@ -78099,6 +78097,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Talon": "Confirmados",
+    "TeHacheCe": "Confirmados",
     "Torvik": "Confirmados",
     "Dormamu": "Confirmados",
     "calentito chill": "Confirmados",
@@ -78129,6 +78129,8 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Talon": 216,
+    "TeHacheCe": 50,
     "Torvik": 155,
     "Dormamu": 184,
     "calentito chill": 28,
@@ -78200,6 +78202,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Talon": "Confirmados",
+    "TeHacheCe": "Confirmados",
     "Torvik": "Confirmados",
     "Thila": "Confirmados",
     "Faletelol": "Confirmados",
@@ -78227,6 +78231,8 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Talon": 216,
+    "TeHacheCe": 50,
     "Torvik": 155,
     "Thila": 32,
     "Faletelol": 59,
