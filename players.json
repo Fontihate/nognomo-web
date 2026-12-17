@@ -83346,12 +83346,20 @@
    "k": "raid10",
    "note": "Lidera chechu",
    "asis": {
+    "sneats": "Confirmados",
+    "Muitox": "Confirmados",
+    "Kukucha": "Confirmados",
+    "Fuwar": "Confirmados",
     "Yolo": "Confirmados",
     "Torvik": "Confirmados"
    },
    "closes": 1797530400,
    "roster": false,
    "sets": {
+    "sneats": 39,
+    "Muitox": 153,
+    "Kukucha": 16,
+    "Fuwar": 51,
     "Yolo": 144,
     "Torvik": 155
    }
