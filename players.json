@@ -78067,6 +78067,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Meuca": "Confirmados",
     "Kukucha": "Confirmados",
     "Yolo": "Confirmados",
     "Stenald": "Confirmados",
@@ -78114,6 +78115,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Meuca": 57,
     "Kukucha": 16,
     "Yolo": 144,
     "Stenald": 215,
@@ -78204,6 +78206,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Meuca": "Confirmados",
     "Kukucha": "Confirmados",
     "Yolo": "Confirmados",
     "Paris": "Confirmados",
@@ -78248,6 +78251,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Meuca": 57,
     "Kukucha": 16,
     "Yolo": 144,
     "Paris": 140,
