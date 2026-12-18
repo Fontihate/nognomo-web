@@ -78067,6 +78067,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Stenald": "Confirmados",
     "Paris": "Confirmados",
     "Emsis": "Confirmados",
     "Gyoon": "Confirmados",
@@ -78111,6 +78112,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Stenald": 215,
     "Paris": 140,
     "Emsis": 43,
     "Gyoon": 156,
