@@ -77963,6 +77963,24 @@
    }
   },
   {
+   "id": "rh-1583426502085582940",
+   "d": "2026-12-19",
+   "t": "21:00",
+   "n": "20 · Hyjal Pug No gnomica",
+   "k": "raid20",
+   "note": "Lidera Fuwar · Para lo que demos",
+   "asis": {
+    "Billy": "Confirmados",
+    "kak0mena (Islero)": "Confirmados"
+   },
+   "closes": 1797710400,
+   "roster": false,
+   "sets": {
+    "Billy": 191,
+    "kak0mena (Islero)": 200
+   }
+  },
+  {
    "id": "rh-1582081629038452860",
    "d": "2026-12-19",
    "t": "22:00",
