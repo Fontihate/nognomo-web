@@ -78067,6 +78067,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Paris": "Confirmados",
     "Emsis": "Confirmados",
     "Gyoon": "Confirmados",
     "Kay": "Confirmados",
@@ -78110,6 +78111,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Paris": 140,
     "Emsis": 43,
     "Gyoon": 156,
     "Kay": 23,
@@ -78196,6 +78198,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Paris": "Confirmados",
     "Emsis": "Confirmados",
     "Gyoon": "Confirmados",
     "Kay": "Confirmados",
@@ -78237,6 +78240,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Paris": 140,
     "Emsis": 43,
     "Gyoon": 156,
     "Kay": 23,
