@@ -45147,10 +45147,10 @@
    "id": 151,
    "character": "Reckless Strike",
    "spec": "Warlock Affliction",
-   "tag": "NEW PRE BIS",
+   "tag": "prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD4vJABFzMp8AqFSAG0PFBH46n08AqFSBI4vI88AqFSBJ4vI78AhvwBKzMi8AqFSAL46P2AM1OBAN46QWAO0QDAP477FBQ1NP1S9AR0dNASzJS",
-   "updated": "2026-12-17T23:56:11+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD4vJABFzMp8AqFSAG0PFBH46n08AqFSBI4vI88AqFSBJ46SL8AhvwBKzMi8AqFSAL46P2AM1OBAN46QWAO0QDAP477FBQ1NP1S9AR0dNASzJS",
+   "updated": "2026-12-18T17:59:16+00:00",
    "class": "warlock",
    "slots": {
     "Head": {
@@ -45196,8 +45196,8 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Wrist": {
-     "id": 226907,
-     "name": "Deathmist Bracers",
+     "id": 272555,
+     "name": "Premier Legionnaire's Felweave Bracers",
      "enchant_id": "spell:1220624",
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
@@ -45257,7 +45257,7 @@
     }
    },
    "tree": {
-    "time": 1797551730,
+    "time": 1797616722,
     "source": "addon",
     "points": {
      "s1316697": 1,
@@ -45282,7 +45282,7 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-17T23:56:11+00:00",
+    "at": "2026-12-18T17:59:16+00:00",
     "slots": {
      "Head": {
       "id": 22267,
@@ -45327,8 +45327,8 @@
       "enchant": "Mystic Rugged Armor Kit"
      },
      "Wrist": {
-      "id": 226907,
-      "name": "Deathmist Bracers",
+      "id": 272555,
+      "name": "Premier Legionnaire's Felweave Bracers",
       "enchant_id": "spell:1220624",
       "enchant": "Enchant Bracer - Greater Spellpower"
      },
@@ -45721,7 +45721,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6k_i7DZhjJK0xjBAAARBB1Lb1UcBC1Nj8AosBAD4vJABFzMp8AqFSAG0PFBH46n08AqFSBI4vI88AqFSBJ4vI78AhvwBKzMi8AqFSAL46P2AM1OBAN46QWAO0QDAP477FBQ1NP1S9AR0dNASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6k_i7DZhjJK0xjBAAARBB1Lb1UcBC1Nj8AosBAD4vJABFzMp8AqFSAG0PFBH46n08AqFSBI4vI88AqFSBJ46SL8AhvwBKzMi8AqFSAL46P2AM1OBAN46QWAO0QDAP477FBQ1NP1S9AR0dNASzJS"
   },
   {
    "id": 214,
