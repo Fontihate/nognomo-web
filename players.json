@@ -77970,6 +77970,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "Talon": "Confirmados",
     "Minicunga": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Critikarrier": "Duda",
@@ -77980,6 +77981,7 @@
    "sets": {
     "Critikarrier": 34,
     "Billy": 191,
+    "Talon": 216,
     "kak0mena (Islero)": 200
    }
   },
