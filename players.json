@@ -77970,8 +77970,8 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
-    "Billy": "Confirmados",
-    "kak0mena (Islero)": "Confirmados"
+    "kak0mena (Islero)": "Confirmados",
+    "Billy": "Duda"
    },
    "closes": 1797710400,
    "roster": false,
@@ -78143,7 +78143,7 @@
     "Gangalee": "Confirmados"
    },
    "closes": 1797796800,
-   "roster": false,
+   "roster": true,
    "sets": {
     "sneats": 39,
     "Czecras": 171,
@@ -78299,7 +78299,7 @@
     "Txojanba": "Banquillo"
    },
    "closes": 1797883200,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Txojanba": 54,
     "sneats": 39,
