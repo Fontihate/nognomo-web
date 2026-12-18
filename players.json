@@ -77972,6 +77972,8 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "Varannis": "Confirmados",
+    "Critikarrier": "Confirmados",
     "calentito chill": "Confirmados",
     "Reckless": "Confirmados",
     "Stenald": "Confirmados",
@@ -77984,12 +77986,12 @@
     "Alejandro Sombritas": "Confirmados",
     "Talon": "Confirmados",
     "Minicunga": "Confirmados",
-    "kak0mena (Islero)": "Confirmados",
-    "Critikarrier": "Duda"
+    "kak0mena (Islero)": "Confirmados"
    },
    "closes": 1797710400,
    "roster": false,
    "sets": {
+    "Varannis": 167,
     "Critikarrier": 34,
     "calentito chill": 28,
     "Reckless": 151,
