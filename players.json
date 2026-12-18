@@ -78067,6 +78067,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kay": "Confirmados",
     "Caramba": "Confirmados",
     "cicladosano": "Confirmados",
     "Zeon": "Confirmados",
@@ -78107,6 +78108,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Kay": 23,
     "Caramba": 13,
     "cicladosano": 19,
     "Zeon": 15,
@@ -78190,6 +78192,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kay": "Confirmados",
     "Caramba": "Confirmados",
     "cicladosano": "Confirmados",
     "Sacotico": "Confirmados",
@@ -78228,6 +78231,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Kay": 23,
     "Caramba": 13,
     "cicladosano": 19,
     "Sacotico": 17,
