@@ -2811,30 +2811,6 @@
     "n": "Ancient Cornerstone Grimoire"
    }
   ],
-  "Warden's Signet of Brilliance": [
-   {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
-   },
-   {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   },
-   {
-    "id": 278921,
-    "n": "Ring of Violet Diamonds"
-   },
-   {
-    "id": 22433,
-    "n": "Don Mauricio's Band of Domination"
-   }
-  ],
-  "Starcaller Cord": [
-   {
-    "id": 18405,
-    "n": "Belt of the Archmage"
-   }
-  ],
   "Weakness Analyzer": [
    {
     "id": 18471,
@@ -2843,26 +2819,28 @@
    {
     "id": 12930,
     "n": "Briarwood Reed"
-   },
+   }
+  ],
+  "Starcaller Cord": [
+   {
+    "id": 18405,
+    "n": "Belt of the Archmage"
+   }
+  ],
+  "Starshaper Vestments": [
+   {
+    "id": 278931,
+    "n": "Breastplate of the Drowned Moon"
+   }
+  ],
+  "Royal Seal of Eldre'Thalas": [
    {
     "id": 13968,
     "n": "Eye of the Beast"
    },
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
-   }
-  ],
-  "Miststalker Leggings": [
-   {
-    "id": 252486,
-    "n": "Ironfeather Leggings"
-   }
-  ],
-  "Bandalar's Grasp": [
-   {
-    "id": 279513,
-    "n": "Dream's Divide"
+    "id": 12930,
+    "n": "Briarwood Reed"
    }
   ],
   "Channeler's Ring": [
@@ -2883,20 +2861,6 @@
    {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
-   }
-  ],
-  "Royal Seal of Eldre'Thalas": [
-   {
-    "id": 13968,
-    "n": "Eye of the Beast"
-   },
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
-   },
-   {
-    "id": 22268,
-    "n": "Draconic Infused Emblem"
    }
   ]
  },

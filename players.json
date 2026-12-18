@@ -78067,6 +78067,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Antha": "Confirmados",
     "Meuca": "Confirmados",
     "Kukucha": "Confirmados",
     "Yolo": "Confirmados",
@@ -78115,6 +78116,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Antha": 199,
     "Meuca": 57,
     "Kukucha": 16,
     "Yolo": 144,
