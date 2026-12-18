@@ -63398,7 +63398,7 @@
    "tag": "Equipado / release",
    "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARAB1LbBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwAP46P7BQzJs8AooFAR1LNAS46QO",
-   "updated": "2026-12-17T08:57:40+00:00",
+   "updated": "2026-12-18T21:58:33+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -63482,8 +63482,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 13964,
@@ -63494,8 +63494,8 @@
     "Off Hand": {
      "id": 22253,
      "name": "Tome of the Lost",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
     },
     "Ranged": {
      "id": 272430,
@@ -63505,26 +63505,26 @@
     }
    },
    "tree": {
-    "time": 1797497787,
-    "source": "addon",
+    "time": 1797631113,
+    "source": "log",
     "points": {
-     "s16814": 5,
-     "s1223081": 5,
-     "s16845": 3,
-     "s1223082": 2,
-     "s1223083": 1,
-     "s16819": 2,
-     "s5570": 1,
-     "s16821": 2,
-     "s16909": 5,
-     "s16880": 1,
-     "s408248": 3,
-     "s408258": 5,
-     "s24858": 1,
-     "s17106": 3,
-     "s17069": 5,
-     "s17063": 5,
-     "s17003": 2
+     "e129585": 3,
+     "e129580": 3,
+     "e129582": 5,
+     "e129583": 5,
+     "e129584": 5,
+     "e129587": 2,
+     "e129588": 1,
+     "e129589": 2,
+     "e129590": 1,
+     "e129591": 2,
+     "e129592": 5,
+     "e129594": 1,
+     "e129595": 3,
+     "e129596": 5,
+     "e129597": 1,
+     "e129617": 5,
+     "e129618": 2
     }
    },
    "role": "dps",
@@ -63635,7 +63635,136 @@
      }
     }
    },
+   "key": "10a7b8ede442",
+   "alts": {
+    "Head": [
+     {
+      "id": 226773,
+      "name": "Feralheart Cowl",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "JaPZ2AzcT8HY9Mr7",
    "seen": [
+    [
+     1797631113,
+     0,
+     {
+      "Head": {
+       "id": 226773,
+       "name": "Feralheart Cowl",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 22403,
+       "name": "Nacreous Shell Necklace",
+       "enchant_id": "spell:1249057",
+       "enchant": "Enchant Necklace - Spell Power"
+      },
+      "Shoulders": {
+       "id": 226778,
+       "name": "Feralheart Spaulders",
+       "enchant_id": "spell:22597",
+       "enchant": "Nature Mantle of the Dawn"
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": "spell:20014",
+       "enchant": "Enchant Cloak - Greater Resistance"
+      },
+      "Chest": {
+       "id": 226776,
+       "name": "Feralheart Vest",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226775,
+       "name": "Feralheart Wraps",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226777,
+       "name": "Feralheart Hands",
+       "enchant_id": "spell:1213626",
+       "enchant": "Enchant Gloves - Arcane Power"
+      },
+      "Waist": {
+       "id": 226772,
+       "name": "Feralheart Sash",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 252486,
+       "name": "Ironfeather Leggings",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226774,
+       "name": "Feralheart Galoshes",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 22433,
+       "name": "Don Mauricio's Band of Domination",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272406,
+       "name": "Channeler's Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13968,
+       "name": "Eye of the Beast",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19812,
+       "name": "Rune of the Dawn",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13964,
+       "name": "Witchblade",
+       "enchant_id": "spell:1248805",
+       "enchant": "Enchant Weapon - Revelation"
+      },
+      "Off Hand": {
+       "id": 22253,
+       "name": "Tome of the Lost",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 272430,
+       "name": "Swarming Idol",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
     [
      1797190802,
      1,
@@ -63974,7 +64103,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARAB1LbBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwAP46P7BQzJs8AooFAR1LNAS46QO"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARAB1LbBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwBP46P70oOBQzJs8AooFBR1LN8AhfbAS46QO"
   },
   {
    "id": 18,
