@@ -45147,10 +45147,10 @@
    "id": 151,
    "character": "Reckless Strike",
    "spec": "Warlock Affliction",
-   "tag": "newprebis",
+   "tag": "NEW PRE BIS",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD4vJABF48HZ8AqFSAG4vI5BH4vI-8AqFSBI4vI88AqFSBJ4vI78AhvwBK4vI_8AqFSAL1OBAM46P2AN46QWAO45txAP477FBQ1NP1S9AR0dNASzJS",
-   "updated": "2026-12-16T19:58:28+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARBB1Lb1UcBC1Nj8AosBAD4vJABFzMp8AqFSAG0PFBH46n08AqFSBI4vI88AqFSBJ4vI78AhvwBKzMi8AqFSAL46P2AM1OBAN46QWAO0QDAP477FBQ1NP1S9AR0dNASzJS",
+   "updated": "2026-12-17T23:56:11+00:00",
    "class": "warlock",
    "slots": {
     "Head": {
@@ -45172,20 +45172,20 @@
      "enchant": null
     },
     "Chest": {
-     "id": 280057,
-     "name": "Robes of Dark Summons",
+     "id": 14153,
+     "name": "Robe of the Void",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
-     "id": 226905,
-     "name": "Deathmist Belt",
+     "id": 18405,
+     "name": "Belt of the Archmage",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 226910,
-     "name": "Deathmist Leggings",
+     "id": 273940,
+     "name": "Demonheart Leggings",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
@@ -45202,20 +45202,20 @@
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
-     "id": 226911,
-     "name": "Deathmist Wraps",
+     "id": 14146,
+     "name": "Gloves of Spell Mastery",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 22433,
-     "name": "Don Mauricio's Band of Domination",
+     "id": 272406,
+     "name": "Channeler's Ring",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 272406,
-     "name": "Channeler's Ring",
+     "id": 22433,
+     "name": "Don Mauricio's Band of Domination",
      "enchant_id": null,
      "enchant": null
     },
@@ -45226,8 +45226,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 270225,
-     "name": "Jewel of the Guard Captain",
+     "id": 18467,
+     "name": "Royal Seal of Eldre'Thalas",
      "enchant_id": null,
      "enchant": null
     },
@@ -45257,32 +45257,32 @@
     }
    },
    "tree": {
-    "time": 1797451108,
-    "source": "log",
+    "time": 1797551730,
+    "source": "addon",
     "points": {
-     "e130630": 1,
-     "e130632": 2,
-     "e130633": 3,
-     "e130637": 5,
-     "e130639": 1,
-     "e130640": 5,
-     "e130641": 3,
-     "e130642": 1,
-     "e130644": 2,
-     "e130646": 1,
-     "e130647": 3,
-     "e130648": 3,
-     "e130649": 2,
-     "e130651": 2,
-     "e130653": 2,
-     "e130654": 5,
-     "e130655": 5,
-     "e137874": 5
+     "s1316697": 1,
+     "s18271": 5,
+     "s17804": 3,
+     "s18265": 1,
+     "s18094": 2,
+     "s18288": 1,
+     "s427712": 3,
+     "s17783": 3,
+     "s18827": 2,
+     "s18182": 2,
+     "s18218": 2,
+     "s17810": 5,
+     "s18174": 5,
+     "s1310949": 5,
+     "s18788": 1,
+     "s1235316": 2,
+     "s18731": 3,
+     "s18697": 5
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-15T17:23:49+00:00",
+    "at": "2026-12-17T23:56:11+00:00",
     "slots": {
      "Head": {
       "id": 22267,
@@ -45303,20 +45303,20 @@
       "enchant": null
      },
      "Chest": {
-      "id": 280057,
-      "name": "Robes of Dark Summons",
+      "id": 14153,
+      "name": "Robe of the Void",
       "enchant_id": "spell:1254770",
       "enchant": "Mystic Rugged Armor Kit"
      },
      "Waist": {
-      "id": 226905,
-      "name": "Deathmist Belt",
+      "id": 18405,
+      "name": "Belt of the Archmage",
       "enchant_id": null,
       "enchant": null
      },
      "Legs": {
-      "id": 226910,
-      "name": "Deathmist Leggings",
+      "id": 273940,
+      "name": "Demonheart Leggings",
       "enchant_id": "spell:1254770",
       "enchant": "Mystic Rugged Armor Kit"
      },
@@ -45333,20 +45333,20 @@
       "enchant": "Enchant Bracer - Greater Spellpower"
      },
      "Hands": {
-      "id": 226911,
-      "name": "Deathmist Wraps",
+      "id": 14146,
+      "name": "Gloves of Spell Mastery",
       "enchant_id": "spell:1254770",
       "enchant": "Mystic Rugged Armor Kit"
      },
      "Ring 1": {
-      "id": 22433,
-      "name": "Don Mauricio's Band of Domination",
+      "id": 272406,
+      "name": "Channeler's Ring",
       "enchant_id": null,
       "enchant": null
      },
      "Ring 2": {
-      "id": 272406,
-      "name": "Channeler's Ring",
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
       "enchant_id": null,
       "enchant": null
      },
@@ -45357,8 +45357,8 @@
       "enchant": null
      },
      "Trinket 2": {
-      "id": 270225,
-      "name": "Jewel of the Guard Captain",
+      "id": 18467,
+      "name": "Royal Seal of Eldre'Thalas",
       "enchant_id": null,
       "enchant": null
      },
@@ -45388,40 +45388,6 @@
      }
     }
    },
-   "key": "cfd59235e24e",
-   "alts": {
-    "Chest": [
-     {
-      "id": 14136,
-      "name": "Robe of Winter Night",
-      "enchant_id": "spell:1254770",
-      "enchant": "Mystic Rugged Armor Kit"
-     }
-    ],
-    "Waist": [
-     {
-      "id": 18405,
-      "name": "Belt of the Archmage",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Trinket 2": [
-     {
-      "id": 18467,
-      "name": "Royal Seal of Eldre'Thalas",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "2Rax64ZNvAykKgnY",
    "seen": [
     [
      1797451108,
@@ -45755,7 +45721,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6k_i7DZhjJK0xjBAAARBB1Lb1UcBC1Nj8AosBAD4vJABF48HZ8AqFSAG4vI5BH4vI-8AqFSBI4vI88AqFSBJ4vI78AhvwBK4vI_8AqFSAL1OBAM46P2AN46QWAO45txAP477FBQ1NP1S9AR0dNASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6k_i7DZhjJK0xjBAAARBB1Lb1UcBC1Nj8AosBAD4vJABFzMp8AqFSAG0PFBH46n08AqFSBI4vI88AqFSBJ4vI78AhvwBKzMi8AqFSAL46P2AM1OBAN46QWAO0QDAP477FBQ1NP1S9AR0dNASzJS"
   },
   {
    "id": 214,
@@ -78097,6 +78063,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Apokka": "Confirmados",
     "Talon": "Confirmados",
     "TeHacheCe": "Confirmados",
     "Torvik": "Confirmados",
@@ -78129,6 +78096,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Apokka": 189,
     "Talon": 216,
     "TeHacheCe": 50,
     "Torvik": 155,
