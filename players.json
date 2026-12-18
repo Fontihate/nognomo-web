@@ -54004,6 +54004,16 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1793901515,
+    "source": "log",
+    "points": {
+     "e130466": 3,
+     "e130470": 2,
+     "e130437": 3,
+     "e130461": 1
+    }
+   },
    "role": "dps",
    "subido": {
     "at": "2026-12-08T09:39:54+00:00",
@@ -54114,7 +54124,7 @@
    },
    "seen": [],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ERAM46P4AN46vsAO1MRBPy_88AhfjAQ48G1ARzAYAS0Nz"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAH7Hv5AAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Ag6TBKza30oMAL0ERAM46P4AN46vsAO1MRBPy_88AhfjAQ48G1ARzAYAS0Nz"
   },
   {
    "id": 204,
