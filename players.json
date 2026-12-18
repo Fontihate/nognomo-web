@@ -30184,8 +30184,8 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB48HsAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANzJuAO48HhAP47FZAQ48HbAS44DT",
-   "updated": "2026-12-16T23:07:23+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB48HsBC47D48AosEADzSHAF0ZCAG4vHNBH45sD0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALyEdAM0NrANzJuAO48HhAP47FZBQ0RD2idAS44DT",
+   "updated": "2026-12-18T16:38:39+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -30197,8 +30197,8 @@
     "Neck": {
      "id": 275736,
      "name": "Horn of Ve'han",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
     },
     "Shoulders": {
      "id": 14503,
@@ -30219,10 +30219,10 @@
      "enchant": null
     },
     "Legs": {
-     "id": 276339,
-     "name": "Cured Staghide Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "id": 270115,
+     "name": "Leggings of Freedom and Sorrow",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Feet": {
      "id": 15426,
@@ -30233,14 +30233,14 @@
     "Wrist": {
      "id": 226796,
      "name": "Feralheart Wristguards",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
      "id": 226802,
      "name": "Feralheart Grips",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 9533,
@@ -30249,8 +30249,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 275831,
-     "name": "Highfeather Bangle",
+     "id": 18315,
+     "name": "Ring of Demonic Potency",
      "enchant_id": null,
      "enchant": null
     },
@@ -30273,10 +30273,10 @@
      "enchant": null
     },
     "Main Hand": {
-     "id": 280059,
-     "name": "Tuskblade Halberd",
-     "enchant_id": null,
-     "enchant": null
+     "id": 18531,
+     "name": "Unyielding Maul",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
      "id": 263411,
@@ -30286,7 +30286,7 @@
     }
    },
    "tree": {
-    "time": 1797462302,
+    "time": 1797611842,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -30313,7 +30313,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-16T23:07:23+00:00",
+    "at": "2026-12-18T16:38:39+00:00",
     "slots": {
      "Head": {
       "id": 280076,
@@ -30324,8 +30324,8 @@
      "Neck": {
       "id": 275736,
       "name": "Horn of Ve'han",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1249060",
+      "enchant": "Enchant Necklace - Deflection"
      },
      "Shoulders": {
       "id": 14503,
@@ -30346,10 +30346,10 @@
       "enchant": null
      },
      "Legs": {
-      "id": 276339,
-      "name": "Cured Staghide Leggings",
-      "enchant_id": null,
-      "enchant": null
+      "id": 270115,
+      "name": "Leggings of Freedom and Sorrow",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
      },
      "Feet": {
       "id": 15426,
@@ -30360,14 +30360,14 @@
      "Wrist": {
       "id": 226796,
       "name": "Feralheart Wristguards",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1248665",
+      "enchant": "Enchant Bracer - Superior Deflection"
      },
      "Hands": {
       "id": 226802,
       "name": "Feralheart Grips",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
      },
      "Ring 1": {
       "id": 9533,
@@ -30376,8 +30376,8 @@
       "enchant": null
      },
      "Ring 2": {
-      "id": 275831,
-      "name": "Highfeather Bangle",
+      "id": 18315,
+      "name": "Ring of Demonic Potency",
       "enchant_id": null,
       "enchant": null
      },
@@ -30400,10 +30400,10 @@
       "enchant": null
      },
      "Main Hand": {
-      "id": 280059,
-      "name": "Tuskblade Halberd",
-      "enchant_id": null,
-      "enchant": null
+      "id": 18531,
+      "name": "Unyielding Maul",
+      "enchant_id": "spell:27837",
+      "enchant": "Enchant 2H Weapon - Agility"
      },
      "Ranged": {
       "id": 263411,
@@ -30415,7 +30415,7 @@
    },
    "seen": [],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQAB48HsAC47D4ADzSHAF0ZCAG4vHNAH47NThgIzgi19pAJ4vHMAK4vHSALyEdAM47FXANzJuAO48HhAP47FZAQ48HbAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQAB48HsBC47D48AosEADzSHAF0ZCAG4vHNBH45sD0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALyEdAM0NrANzJuAO48HhAP47FZBQ0RD2idAS44DT"
   },
   {
    "id": 23,
