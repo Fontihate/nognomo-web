@@ -78104,6 +78104,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Sacotico": "Confirmados",
     "Vasilisk": "Confirmados",
     "sneats": "Confirmados",
     "Czecras": "Confirmados",
@@ -78165,6 +78166,7 @@
    "closes": 1797796800,
    "roster": true,
    "sets": {
+    "Sacotico": 174,
     "Vasilisk": 154,
     "sneats": 39,
     "Czecras": 171,
