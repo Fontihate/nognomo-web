@@ -30652,8 +30652,8 @@
    "spec": "Druid Restoration",
    "tag": "Equipo actual",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41ZxzgOBC0UD8AosCBD4vHB1QnAF4vG_AG4vG8BH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHAzJcALy9aAM46P3AN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN",
-   "updated": "2026-12-18T20:59:54+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAARBB41ZxzgOBC0UD8AosCBD4vHB1QnBF4vG_0oZAG4vG8BH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHAzJcAL1MeAM46P3AN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN",
+   "updated": "2026-12-18T22:41:59+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -30677,8 +30677,8 @@
     "Chest": {
      "id": 226783,
      "name": "Feralheart Embrace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
      "id": 226780,
@@ -30711,8 +30711,8 @@
      "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
-     "id": 13178,
-     "name": "Rosewine Circle",
+     "id": 22334,
+     "name": "Band of Mending",
      "enchant_id": null,
      "enchant": null
     },
@@ -30760,7 +30760,7 @@
     }
    },
    "tree": {
-    "time": 1797627572,
+    "time": 1797633694,
     "source": "addon",
     "points": {
      "s16814": 3,
@@ -30784,7 +30784,7 @@
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-18T20:59:54+00:00",
+    "at": "2026-12-18T22:41:59+00:00",
     "slots": {
      "Head": {
       "id": 252561,
@@ -30807,8 +30807,8 @@
      "Chest": {
       "id": 226783,
       "name": "Feralheart Embrace",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20025",
+      "enchant": "Enchant Chest - Greater Stats"
      },
      "Waist": {
       "id": 226780,
@@ -30841,8 +30841,8 @@
       "enchant": "Enchant Gloves - Minor Haste"
      },
      "Ring 1": {
-      "id": 13178,
-      "name": "Rosewine Circle",
+      "id": 22334,
+      "name": "Band of Mending",
       "enchant_id": null,
       "enchant": null
      },
@@ -31111,7 +31111,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI7fxgBAQ8BlHl4646gJAARBB41ZxzgOBC0UD8AosCBD4vHB1QnAF4vG_AG4vG8BH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHAzJcALy9aAM46P3AN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI7fxgBAQ8BlHl4646gJAARBB41ZxzgOBC0UD8AosCBD4vHB1QnBF4vG_0oZAG4vG8BH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHAzJcAL1MeAM46P3AN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 197,
