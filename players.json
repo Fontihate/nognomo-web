@@ -53093,6 +53093,21 @@
      "enchant": null
     }
    },
+   "tree": {
+    "time": 1794073900,
+    "source": "log",
+    "points": {
+     "e130655": 4,
+     "e130654": 5,
+     "e130648": 3,
+     "e130651": 2,
+     "e130643": 1,
+     "e130644": 2,
+     "e130646": 1,
+     "e130653": 2,
+     "e130642": 1
+    }
+   },
    "role": "dps",
    "subido": {
     "at": "2026-12-07T14:08:03+00:00",
@@ -53197,7 +53212,7 @@
    },
    "seen": [],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB47VtBCy5h8AosBAD46SFBFzMY8AqFSAGyluAH46TWBI0KW8AqFSAJzUFBK0PH8AqFSALyzhAM46P2ANzJwAO0QDAP0ZtBQ1Mf8AhfcAS0Nd"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcO6c_g6_xpAAAAQAB47VtBCy5h8AosBAD46SFBFzMY8AqFSAGyluAH46TWBI0KW8AqFSAJzUFBK0PH8AqFSALyzhAM46P2ANzJwAO0QDAP0ZtBQ1Mf8AhfcAS0Nd"
   },
   {
    "id": 181,
