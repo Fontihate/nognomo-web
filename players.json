@@ -78067,6 +78067,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Yykk": "Confirmados",
     "Cazalleta": "Confirmados",
     "Vicentarro": "Confirmados",
     "Hectortitas": "Confirmados",
@@ -78103,6 +78104,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Yykk": 44,
     "Cazalleta": 208,
     "Vicentarro": 161,
     "Hectortitas": 159,
@@ -78182,6 +78184,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Yykk": "Confirmados",
     "Cazalleta": "Confirmados",
     "Typhosy": "Confirmados",
     "Vicentarro": "Confirmados",
@@ -78215,6 +78218,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Yykk": 44,
     "Cazalleta": 208,
     "Typhosy": 148,
     "Vicentarro": 161,
