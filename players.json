@@ -77972,6 +77972,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "Gloul": "Confirmados",
     "Varannis": "Confirmados",
     "Critikarrier": "Confirmados",
     "calentito chill": "Confirmados",
@@ -77991,6 +77992,7 @@
    "closes": 1797710400,
    "roster": false,
    "sets": {
+    "Gloul": 169,
     "Varannis": 167,
     "Critikarrier": 34,
     "calentito chill": 28,
@@ -78114,6 +78116,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Radipwnz": "Confirmados",
     "Reckless": "Confirmados",
     "Sacotico": "Confirmados",
     "Vasilisk": "Confirmados",
@@ -78177,6 +78180,7 @@
    "closes": 1797796800,
    "roster": true,
    "sets": {
+    "Radipwnz": 165,
     "Reckless": 151,
     "Sacotico": 174,
     "Vasilisk": 154,
@@ -78282,6 +78286,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Radipwnz": "Confirmados",
     "Reckless": "Confirmados",
     "sneats": "Confirmados",
     "Stenald": "Confirmados",
@@ -78338,6 +78343,7 @@
    "roster": true,
    "sets": {
     "Txojanba": 54,
+    "Radipwnz": 165,
     "Reckless": 151,
     "sneats": 39,
     "Stenald": 215,
