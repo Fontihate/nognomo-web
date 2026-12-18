@@ -78067,6 +78067,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "YunSam": "Confirmados",
     "Pendregon": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Gloul": "Confirmados",
@@ -78124,6 +78125,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "YunSam": 145,
     "Lenaoxton": 63,
     "Gloul": 169,
     "Dayn": 10,
