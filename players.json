@@ -47262,6 +47262,244 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAAQBB4vKA1UYBC1Nj8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_0oNAL0ddAM46P2AN1MRAOzJtBP46P78AhfjBQy_F0oiAS1aD"
   },
   {
+   "id": 220,
+   "character": "Pendregon Sabroson",
+   "spec": "Druid Feral DPS",
+   "tag": "pre-raid",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsAHza5AIyzpAJ45sMAK0ZJAL47HgAMy8KANzJtAO0aQAPy_8BQ48FG0oiAS1Nd",
+   "updated": "2026-12-18T22:47:53+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 13404,
+     "name": "Mask of the Unforgiven",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 13358,
+     "name": "Wyrmtongue Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 252484,
+     "name": "Timbermaw Tunic",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272396,
+     "name": "Shifter's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15065,
+     "name": "Warbear Woolies",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 12553,
+     "name": "Swiftwalker Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 270124,
+     "name": "Warpwood Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 19049,
+     "name": "Timbermaw Brawlers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 275968,
+     "name": "Initiate's Signet of Ferocity",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13098,
+     "name": "Painweaver Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 279910,
+     "name": "Beastslayer's Trident",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 22397,
+     "name": "Idol of Ferocity",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797634019,
+    "source": "addon",
+    "points": {
+     "s1223081": 5,
+     "s1223082": 2,
+     "s16819": 1,
+     "s16934": 5,
+     "s17056": 3,
+     "s17002": 2,
+     "s1238122": 1,
+     "s16966": 3,
+     "s16942": 2,
+     "s16958": 2,
+     "s16998": 2,
+     "s1223242": 2,
+     "s1328613": 1,
+     "s16972": 3,
+     "s1223246": 5,
+     "s17007": 1,
+     "s1322605": 1,
+     "s17069": 5,
+     "s17003": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-18T22:47:53+00:00",
+    "slots": {
+     "Head": {
+      "id": 13404,
+      "name": "Mask of the Unforgiven",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 15411,
+      "name": "Mark of Fordring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 13358,
+      "name": "Wyrmtongue Shoulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 252484,
+      "name": "Timbermaw Tunic",
+      "enchant_id": "spell:20025",
+      "enchant": "Enchant Chest - Greater Stats"
+     },
+     "Waist": {
+      "id": 272396,
+      "name": "Shifter's Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 15065,
+      "name": "Warbear Woolies",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 12553,
+      "name": "Swiftwalker Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 270124,
+      "name": "Warpwood Bracers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 19049,
+      "name": "Timbermaw Brawlers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 275968,
+      "name": "Initiate's Signet of Ferocity",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 13098,
+      "name": "Painweaver Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 13965,
+      "name": "Blackhand's Breadth",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 13340,
+      "name": "Cape of the Black Baron",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 279910,
+      "name": "Beastslayer's Trident",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
+     },
+     "Ranged": {
+      "id": 22397,
+      "name": "Idol of Ferocity",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "seen": [],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vxU8BRvj6CHq4CXhDgNAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsAHza5AIyzpAJ45sMAK0ZJAL47HgAMy8KANzJtAO0aQAPy_8BQ48FG0oiAS1Nd"
+  },
+  {
    "id": 165,
    "character": "Radipwnz Latóxica",
    "spec": "Rogue Combat",
