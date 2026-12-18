@@ -71306,118 +71306,6 @@
    }
   },
   {
-   "id": 217,
-   "class": "rogue",
-   "spec": "Rogue Combat",
-   "role": "dps",
-   "name": "Sinister Strike Deep · Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC47-q8AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL472BAM48J0AN1MRAO0c5BP0L88AhfjBQz6M0oiBR47qq0oiAS47rU",
-   "slots": {
-    "Head": {
-     "id": 278488,
-     "name": "Thaloruun, Crown of the Wild King",
-     "enchant_id": "spell:15402",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 279498,
-     "name": "Locket of Forbidden Love",
-     "enchant_id": "spell:1249059",
-     "enchant": "Enchant Necklace - Agility"
-    },
-    "Shoulders": {
-     "id": 280876,
-     "name": "Grimstitch Spaulders",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 280879,
-     "name": "Grimstitch Chestpiece",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Waist": {
-     "id": 278308,
-     "name": "Moonsplitter Cord",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 280872,
-     "name": "Grimstitch Pants",
-     "enchant_id": "spell:15402",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Feet": {
-     "id": 280878,
-     "name": "Grimstitch Boots",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
-    },
-    "Wrist": {
-     "id": 278977,
-     "name": "Nightwarden Bindings",
-     "enchant_id": "spell:1248599",
-     "enchant": "Enchant Bracer - Superior Agility"
-    },
-    "Hands": {
-     "id": 280875,
-     "name": "Grimstitch Gloves",
-     "enchant_id": "spell:20012",
-     "enchant": "Enchant Gloves - Greater Agility"
-    },
-    "Ring 1": {
-     "id": 278945,
-     "name": "The Uncertain Circle",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 280212,
-     "name": "Band of Fallen Ambition",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 22321,
-     "name": "Heart of Wyrmthalak",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 19289,
-     "name": "Darkmoon Card: Maelstrom",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 18204,
-     "name": "Eskhandar's Pelt",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 17068,
-     "name": "Deathbringer",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Off Hand": {
-     "id": 278218,
-     "name": "Rumination",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Ranged": {
-     "id": 278260,
-     "name": "Wraithfang Knives",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
    "id": 216,
    "class": "rogue",
    "spec": "Rogue Combat",
@@ -71520,6 +71408,118 @@
      "name": "Eskhandar's Left Claw",
      "enchant_id": "spell:23800",
      "enchant": "Enchant Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 278260,
+     "name": "Wraithfang Knives",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 220,
+   "class": "rogue",
+   "spec": "Rogue Combat",
+   "role": "dps",
+   "name": "Sinister Strike · Fase 1",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC47-q8AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL472BAM48J0AN1MRAO0c5BP0L88AhfjBQz6M0oiBR47qq0oiAS47rU",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280876,
+     "name": "Grimstitch Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280879,
+     "name": "Grimstitch Chestpiece",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280872,
+     "name": "Grimstitch Pants",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280878,
+     "name": "Grimstitch Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280875,
+     "name": "Grimstitch Gloves",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 17068,
+     "name": "Deathbringer",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 278218,
+     "name": "Rumination",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 278260,
@@ -71972,12 +71972,12 @@
    }
   },
   {
-   "id": 184,
+   "id": 221,
    "class": "shaman",
    "spec": "Shaman Elemental",
    "role": "dps",
    "name": "Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB47uZ1UcBC47u_8AosBAD472PBF47q88AqFSAG47-hBH47tu1UcBI47r98AqFSBJ47-m8AhvwBK47v48AollAL47HuAM47tbAN46QWAO47sAAP47reBQ47qh8AooFBR47xi8AhvvAS1Z_A",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB47uZ1UcBC47u_8AosBAD472PBF47sD8AqFSAG47-hBH47tu1UcBI47r98AqFSBJ47-m8AhvwBK472s8AollAL472lAM47tbAN46QWAO47sAAP47reBQ47qh8AooFBR47xi8AhvvAS1Z_A",
    "slots": {
     "Head": {
      "id": 278457,
@@ -71998,8 +71998,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 278236,
-     "name": "Robe of Withered Boughs",
+     "id": 278307,
+     "name": "Starshaper Vestments",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
@@ -72028,14 +72028,14 @@
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
-     "id": 278552,
-     "name": "Grips of Influence",
+     "id": 278988,
+     "name": "Legionmaster's Handgrips",
      "enchant_id": "spell:1248645",
      "enchant": "Enchant Gloves - Natural Power"
     },
     "Ring 1": {
-     "id": 275982,
-     "name": "Warden's Signet of Brilliance",
+     "id": 278981,
+     "name": "Signet of Darkhallow",
      "enchant_id": null,
      "enchant": null
     },
@@ -78063,6 +78063,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Vicentarro": "Confirmados",
     "Hectortitas": "Confirmados",
     "Apokka": "Confirmados",
@@ -78098,6 +78099,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "Vicentarro": 161,
     "Hectortitas": 159,
     "Apokka": 189,
@@ -78174,6 +78176,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Typhosy": "Confirmados",
     "Vicentarro": "Confirmados",
     "Hectortitas": "Confirmados",
@@ -78206,6 +78209,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Cazalleta": 208,
     "Typhosy": 148,
     "Vicentarro": 161,
     "Hectortitas": 159,
