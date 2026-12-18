@@ -86,7 +86,9 @@ const FORGIVEN=['Head','Legs','Shoulders'],READY=95,GO=90;
 // En tanks, la media de amenaza y aguante: sumándolas, el mismo corte era el doble de duro que en DPS (Andrés, 2026-12-16)
 const mean=t=>'dps' in t?t.dps:'tps' in t?(t.tps-t.dtps)/2:0;
 const score=P=>Math.min(100,Math.floor(100/((1+mean(P.enchanted)/100)*(1+mean(add(free(P)))/100))+.5));
-function phase(s,P,lists){const L=Object.keys(s.slots),un=L.filter(n=>!FORGIVEN.includes(n)&&bare(s,n,lists)),v=score(P);
+// El escudo del Elemental tampoco cuenta para estar listo (Andrés, 2026-12-18)
+const forgiven=s=>/Elemental/.test(s.spec||'')?[...FORGIVEN,'Off Hand']:FORGIVEN;
+function phase(s,P,lists){const L=Object.keys(s.slots),un=L.filter(n=>!forgiven(s).includes(n)&&bare(s,n,lists)),v=score(P);
   const gap=SLOTS.filter(n=>!s.slots[n]&&(n!=='Off Hand'||free(P).some(t=>t.change[n])));
   const go=!un.length&&!gap.length;
   return{v,un,gap,k:!go||v<GO?0:v<READY||P.lone?1:2}}

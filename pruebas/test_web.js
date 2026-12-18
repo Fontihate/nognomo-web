@@ -573,6 +573,9 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.route('**/players.json', r => r.fulfill({json: bare}));
       await p.reload();
       assert.equal(await text(p, '.fase'), 'Preparándose');
+      assert.deepEqual(await p.evaluate(() => { const P = {base: {dps: 1}, enchanted: {dps: 0}, steps: []}, L = [{slots: {'Off Hand': {enchant: 'z'}}}],
+        s = spec => ({spec, slots: Object.fromEntries(SLOTS.map(n => [n, {id: 1, name: 'x', enchant: n === 'Off Hand' ? '' : 'y'}]))});
+        return ['Shaman Elemental', 'Shaman Enhancement'].map(x => phase(s(x), P, L).k); }), [2, 0], 'escudo sin encantar: el Elemental, listo');
       // paladines tank: dos sets, y quien solo tiene el de amenaza no llega a «Listo» (Andrés, 2026-12-16)
       if (role === 'tank') {
         assert.deepEqual(await p.evaluate(() => { const P = {base: {tps: 1, dtps: 1}, enchanted: {tps: 0, dtps: 0}, steps: []}, s = {slots: Object.fromEntries(SLOTS.map(n => [n, {id: 1, name: 'x', enchant: 'y'}]))};
