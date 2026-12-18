@@ -78227,6 +78227,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Stenald": "Confirmados",
     "Gangalee": "Confirmados",
     "Czecras": "Confirmados",
     "Dayn": "Confirmados",
@@ -78280,6 +78281,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Stenald": 215,
     "Gangalee": 210,
     "Czecras": 171,
     "Dayn": 10,
