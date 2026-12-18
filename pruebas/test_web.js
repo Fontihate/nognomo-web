@@ -528,6 +528,9 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     await f.goto(N + 'perfil.html?pj=' + encodeURIComponent(h.character) + '#' + h.id);
     await f.locator('#panel .gp').waitFor();
     assert.ok(!/Prueba/.test(await text(f, '#panel')), 'el perfil no se compara con ella');
+    // y marca los mismos huecos sin encantar que su BIS de healers (lo que cuenta Preparación)
+    const bis = JSON.parse(fs.readFileSync('/web/site.json')).bis[h.class] || [], want = bis.filter(r => r.ench?.id && h.slots[r.slot] && !h.slots[r.slot].enchant_id).length;
+    assert.equal(await f.locator('#panel .gp .miss').count(), want, 'healer: sin encantar según su BIS');
   }
 
   // Bonus de set: el BIS cambia a piezas de un set si el bonus da más de lo que se pierde (setSwap) y la tabla lo dice
@@ -574,8 +577,11 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.reload();
       assert.equal(await text(p, '.fase'), 'Preparándose');
       assert.deepEqual(await p.evaluate(() => { const P = {base: {dps: 1}, enchanted: {dps: 0}, steps: []}, L = [{slots: {'Off Hand': {enchant: 'z'}}}],
-        s = spec => ({spec, slots: Object.fromEntries(SLOTS.map(n => [n, {id: 1, name: 'x', enchant: n === 'Off Hand' ? '' : 'y'}]))});
+        s = spec => ({spec, role: 'dps', slots: Object.fromEntries(SLOTS.map(n => [n, {id: 1, name: 'x', enchant: n === 'Off Hand' ? '' : 'y'}]))});
         return ['Shaman Elemental', 'Shaman Enhancement'].map(x => phase(s(x), P, L).k); }), [2, 0], 'escudo sin encantar: el Elemental, listo');
+      assert.deepEqual(await p.evaluate(() => { const P = {base: {dps: 1}, enchanted: {dps: 0}, steps: []}, L = [{slots: {Back: {enchant: 'z'}}}],
+        s = role => ({role, spec: 'x', slots: Object.fromEntries(SLOTS.map(n => [n, {id: 1, name: 'x', enchant: n === 'Back' ? '' : 'y'}]))});
+        return ['dps', 'tank'].map(r => phase(s(r), P, L).k); }), [2, 0], 'capa sin encantar: solo cuenta en tanks');
       // paladines tank: dos sets, y quien solo tiene el de amenaza no llega a «Listo» (Andrés, 2026-12-16)
       if (role === 'tank') {
         assert.deepEqual(await p.evaluate(() => { const P = {base: {tps: 1, dtps: 1}, enchanted: {tps: 0, dtps: 0}, steps: []}, s = {slots: Object.fromEntries(SLOTS.map(n => [n, {id: 1, name: 'x', enchant: 'y'}]))};

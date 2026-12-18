@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · Perfil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261216d"></script><script src="fichas.js?v=20261218a"></script>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261216d"></script><script src="fichas.js?v=20261218b"></script>
 <style>
 .pf .card{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}.pf .card h2{margin:0 0 8px;font-size:18px}.pf .gp{margin-top:14px}.pf .mid .tag{margin:0}.pf .mid .lk{line-height:1.8}.pf .score b{display:block;font-size:34px;color:var(--c)}.pf .pbox{width:100%;text-align:left;background:#0e121bcc;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.pf .pbox h3{margin:0 0 6px;font-size:14px;color:var(--gold)}.pf .pbox .tag{margin:6px 0 0}.pf .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--line);font-size:13px}.pf .pr:first-of-type{border-top:0}.pf .pr[hidden]{display:none}.pf .pr b{font-size:12.5px;color:var(--ok);text-align:right;flex:0 1 auto;max-width:45%}.pf .pr>.tag{margin:0;white-space:nowrap}.pf .pr .ic.sm,.pf .pr a[data-wh-iconize-link]{flex:none}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
 .pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .roster{margin-top:8px}.pf .st{font-size:12px;font-weight:700;margin-left:6px}.pf .st-ok{color:var(--ok)}.pf .st-mid{color:var(--mid)}.pf .st-bad{color:var(--bad)}.pf .sub{margin:4px 0 0}
@@ -117,7 +117,7 @@ function spec(s,sim,prebis,all,P){
   tal.hidden=true;
   const tb=el('button','chip',(tal.querySelector('h3')?.textContent||'Talentos').replace(/^Talentos/,'Ver talentos'));tb.type='button';tb.setAttribute('aria-expanded','false');
   tb.onclick=()=>{tal.hidden=!tal.hidden;tb.setAttribute('aria-expanded',!tal.hidden);tb.classList.toggle('on',!tal.hidden);if(!tal.hidden)tal.scrollIntoView({behavior:'smooth',block:'nearest'})};
-  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · ')],n=>P?planSlot(s,n,P,lists):slot(s,n,lists,all),
+  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · ')],n=>P?planSlot(s,n,P,lists):slot(s,n,lists,all,s.role==='healer'?healEnch(s):lists),
     P?nota(s,P,lists):score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),Comun.from(s),
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
@@ -130,7 +130,9 @@ function spec(s,sim,prebis,all,P){
   return [card,...(P?compare(s,lists,P):[]),tal];
 }
 
-Promise.all([...['players.json','sims.json','planes.json','empates.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims,plans,ties])=>{TIES=ties;
+// Healers: los enchants de su BIS (site.json), los mismos que cuentan en su sección y en Preparación (Andrés, 2026-12-18)
+let SITE={};const healEnch=s=>[{slots:Object.fromEntries((SITE.bis?.[s.class]||[]).filter(r=>r.ench?.id).map(r=>[r.slot,{enchant:r.ench.n,enchant_id:r.ench.t==='spell'?'spell:'+r.ench.id:String(r.ench.id)}]))}];
+Promise.all([...['players.json','sims.json','planes.json','empates.json','site.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims,plans,ties,site])=>{TIES=ties;SITE=site;
   const pj=new URLSearchParams(location.search).get('pj')||'',all=d.sets||[],sets=all.filter(s=>s.character.toLowerCase()===pj.toLowerCase()&&CL[s.class]);
   join(all,sims); // su mejor equipo pasa a s.slots, y fuera las simulaciones de otro enlace u otras piezas
   const panel=document.getElementById('panel'),lead=document.getElementById('lead');

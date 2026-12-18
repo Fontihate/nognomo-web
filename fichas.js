@@ -86,8 +86,8 @@ const FORGIVEN=['Head','Legs','Shoulders'],READY=95,GO=90;
 // En tanks, la media de amenaza y aguante: sumándolas, el mismo corte era el doble de duro que en DPS (Andrés, 2026-12-16)
 const mean=t=>'dps' in t?t.dps:'tps' in t?(t.tps-t.dtps)/2:0;
 const score=P=>Math.min(100,Math.floor(100/((1+mean(P.enchanted)/100)*(1+mean(add(free(P)))/100))+.5));
-// El escudo del Elemental tampoco cuenta para estar listo (Andrés, 2026-12-18)
-const forgiven=s=>/Elemental/.test(s.spec||'')?[...FORGIVEN,'Off Hand']:FORGIVEN;
+// Tampoco cuentan para estar listo el escudo del Elemental ni, salvo en tanks, la capa: es un enchant menor (Andrés, 2026-12-18)
+const forgiven=s=>[...FORGIVEN,...(s.role!=='tank'?['Back']:[]),...(/Elemental/.test(s.spec||'')?['Off Hand']:[])];
 function phase(s,P,lists){const L=Object.keys(s.slots),un=L.filter(n=>!forgiven(s).includes(n)&&bare(s,n,lists)),v=score(P);
   const gap=SLOTS.filter(n=>!s.slots[n]&&(n!=='Off Hand'||free(P).some(t=>t.change[n])));
   const go=!un.length&&!gap.length;
@@ -107,12 +107,13 @@ function ench(x,cls){const {el,link}=Comun,BASE=WHB;const m=/^spell:(\d+)$/.exec
 // Lo que se le ha visto en esta spec: el enlace que subió y sus logs. Las piezas de sus otras specs cuentan al calcular su mejor equipo, pero
 // no salen como opción (Andrés, 2026-12-15: en un Balance salía el equipo de Feral)
 const wornIn=s=>new Set([s.subido?.slots,...(s.seen||[]).flatMap(([,,slots,others])=>[slots,...Object.values(others)])].flatMap(g=>Object.values(g||{})).map(x=>x.name));
-function slot(gear,n,lists,all){const {el,link}=Comun,BASE=WHB;const x=gear.slots[n],c=check(gear,n,lists),we=lists.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
+// en: las listas de las que salen los enchants (healers: su BIS de site.json, que no se usa para las piezas)
+function slot(gear,n,lists,all,en=lists){const {el,link}=Comun,BASE=WHB;const x=gear.slots[n],c=check(gear,n,lists),we=en.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
 const dot=el('i','d-'+state);dot.title=DOT[state];
 const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
 if(x?.enchant)si.append(ench(x,'en'));
-if(bare(gear,n,lists))si.append(el('span','en miss','— sin encantar —'),el('div','sv','Encantar con: ',ench(we)));
-si.append(...cape(gear,n,lists));
+if(bare(gear,n,en))si.append(el('span','en miss','— sin encantar —'),el('div','sv','Encantar con: ',ench(we)));
+si.append(...cape(gear,n,en));
 if(c.want)si.append(el('div','sv',c.st==='mid'?'Opción mejor: ':x?'Cambiar por: ':'Poner: ',link(BASE+'item='+c.want.id,c.want.name),...(gear.character&&ownedBy(gear,all).has(c.want.name)?[' (ya la tiene)']:[])));
 const worn=wornIn(gear),alts=(gear.alts?.[n]||[]).filter((y,i,L)=>worn.has(y.name)&&L.findIndex(z=>z.name===y.name)===i);if(alts.length)si.append(Comun.options(alts.map(y=>[link(BASE+'item='+y.id,y.name),'dps' in y?pc(y.dps)+' DPS':'tps' in y?`${pc(y.tps)} amenaza · ${pc(y.dtps)} daño recibido`:''])));
 return el('div','slot',el('div','ic',...(x?[Comun.whIcon(x.id)]:[]),dot),si)}
