@@ -78085,6 +78085,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "sneats": "Confirmados",
     "Czecras": "Confirmados",
     "YunSam": "Confirmados",
     "Pendregon": "Confirmados",
@@ -78144,6 +78145,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "sneats": 39,
     "Czecras": 171,
     "YunSam": 145,
     "Lenaoxton": 63,
@@ -78245,6 +78247,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "sneats": "Confirmados",
     "Stenald": "Confirmados",
     "Gangalee": "Confirmados",
     "Czecras": "Confirmados",
@@ -78299,6 +78302,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "sneats": 39,
     "Stenald": 215,
     "Gangalee": 210,
     "Czecras": 171,
