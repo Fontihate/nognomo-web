@@ -77871,6 +77871,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Raid 10 - Viernes 18 - 21:00",
    "asis": {
+    "Reckless": "Confirmados",
     "Ömeguita": "Confirmados",
     "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
@@ -77885,6 +77886,7 @@
    "closes": 1797624000,
    "roster": true,
    "sets": {
+    "Reckless": 151,
     "Ömeguita": 217,
     "Talon": 216,
     "kak0mena (Islero)": 200,
@@ -77970,6 +77972,8 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "calentito chill": "Confirmados",
+    "Reckless": "Confirmados",
     "Stenald": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Squalol": "Confirmados",
@@ -77987,6 +77991,8 @@
    "roster": false,
    "sets": {
     "Critikarrier": 34,
+    "calentito chill": 28,
+    "Reckless": 151,
     "Stenald": 36,
     "Axx (Ardi Beltza)": 141,
     "Squalol": 53,
@@ -78017,6 +78023,42 @@
    }
   },
   {
+   "id": "rh-1582027903292678165",
+   "d": "2026-12-20",
+   "t": "18:00",
+   "n": "10 · Typhosy Barrows Deep",
+   "k": "raid10",
+   "note": "Lidera Nardur · Bodypulls y caídas voladoras",
+   "asis": {
+    "Reckless": "Confirmados",
+    "Nardur": "Confirmados",
+    "Hectortitas": "Confirmados",
+    "Grem": "Confirmados",
+    "Vasilisk": "Confirmados",
+    "skiizik": "Confirmados",
+    "Dormamu": "Confirmados",
+    "Zeon": "Confirmados",
+    "robuyo": "Confirmados",
+    "Typhosy": "Confirmados",
+    "bladorz": "Confirmados"
+   },
+   "closes": 1797786000,
+   "roster": true,
+   "sets": {
+    "Reckless": 151,
+    "Nardur": 138,
+    "Hectortitas": 159,
+    "Grem": 31,
+    "Vasilisk": 154,
+    "skiizik": 150,
+    "Dormamu": 152,
+    "Zeon": 15,
+    "robuyo": 9,
+    "Typhosy": 148,
+    "bladorz": 58
+   }
+  },
+  {
    "id": "rh-1581955220437471316",
    "d": "2026-12-20",
    "t": "18:00",
@@ -78024,6 +78066,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Reckless": "Confirmados",
     "Kilya": "Confirmados",
     "Beren 🥔": "Confirmados",
     "OMLesh": "Confirmados",
@@ -78044,6 +78087,7 @@
    "roster": true,
    "sets": {
     "Antha": 199,
+    "Reckless": 151,
     "Kilya": 11,
     "Beren 🥔": 139,
     "OMLesh": 164,
@@ -78061,40 +78105,6 @@
    }
   },
   {
-   "id": "rh-1582027903292678165",
-   "d": "2026-12-20",
-   "t": "18:00",
-   "n": "10 · Typhosy Barrows Deep",
-   "k": "raid10",
-   "note": "Lidera Nardur · Bodypulls y caídas voladoras",
-   "asis": {
-    "Nardur": "Confirmados",
-    "Hectortitas": "Confirmados",
-    "Grem": "Confirmados",
-    "Vasilisk": "Confirmados",
-    "skiizik": "Confirmados",
-    "Dormamu": "Confirmados",
-    "Zeon": "Confirmados",
-    "robuyo": "Confirmados",
-    "Typhosy": "Confirmados",
-    "bladorz": "Confirmados"
-   },
-   "closes": 1797786000,
-   "roster": true,
-   "sets": {
-    "Nardur": 138,
-    "Hectortitas": 159,
-    "Grem": 31,
-    "Vasilisk": 154,
-    "skiizik": 150,
-    "Dormamu": 152,
-    "Zeon": 15,
-    "robuyo": 9,
-    "Typhosy": 148,
-    "bladorz": 58
-   }
-  },
-  {
    "id": "rh-1583246649839325396",
    "d": "2026-12-20",
    "t": "21:00",
@@ -78102,6 +78112,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Reckless": "Confirmados",
     "Sacotico": "Confirmados",
     "Vasilisk": "Confirmados",
     "sneats": "Confirmados",
@@ -78164,6 +78175,7 @@
    "closes": 1797796800,
    "roster": true,
    "sets": {
+    "Reckless": 151,
     "Sacotico": 174,
     "Vasilisk": 154,
     "sneats": 39,
@@ -78268,6 +78280,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Reckless": "Confirmados",
     "sneats": "Confirmados",
     "Stenald": "Confirmados",
     "Gangalee": "Confirmados",
@@ -78323,6 +78336,7 @@
    "roster": true,
    "sets": {
     "Txojanba": 54,
+    "Reckless": 151,
     "sneats": 39,
     "Stenald": 215,
     "Gangalee": 210,
