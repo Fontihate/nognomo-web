@@ -78174,6 +78174,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Typhosy": "Confirmados",
     "Vicentarro": "Confirmados",
     "Hectortitas": "Confirmados",
     "Talon": "Confirmados",
@@ -78205,6 +78206,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Typhosy": 148,
     "Vicentarro": 161,
     "Hectortitas": 159,
     "Talon": 216,
