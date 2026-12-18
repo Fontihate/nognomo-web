@@ -77971,11 +77971,13 @@
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
     "kak0mena (Islero)": "Confirmados",
+    "Critikarrier": "Duda",
     "Billy": "Duda"
    },
    "closes": 1797710400,
    "roster": false,
    "sets": {
+    "Critikarrier": 34,
     "Billy": 191,
     "kak0mena (Islero)": 200
    }
@@ -78085,6 +78087,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Vasilisk": "Confirmados",
     "sneats": "Confirmados",
     "Czecras": "Confirmados",
     "YunSam": "Confirmados",
@@ -78145,6 +78148,7 @@
    "closes": 1797796800,
    "roster": true,
    "sets": {
+    "Vasilisk": 154,
     "sneats": 39,
     "Czecras": 171,
     "YunSam": 145,
