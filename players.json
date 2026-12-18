@@ -77905,6 +77905,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · MINICUNGUEO FUERA, COMISIONES FUERA, OKUPAS FUERA",
    "asis": {
+    "Reckless": "Confirmados",
     "HEREJE": "Confirmados",
     "Rega": "Confirmados",
     "Minicunga": "Confirmados",
@@ -77918,6 +77919,7 @@
    "closes": 1797706800,
    "roster": false,
    "sets": {
+    "Reckless": 151,
     "HEREJE": 27,
     "Rega": 214,
     "Gangalee": 210,
@@ -77968,12 +77970,14 @@
    "k": "raid40",
    "note": "Lidera kak0mena (Islero) · DRAGONES DE ONYXIA (ATTUNEMENT)",
    "asis": {
+    "Reckless": "Confirmados",
     "Minicunga": "Confirmados",
     "kak0mena (Islero)": "Confirmados"
    },
    "closes": 1797714000,
    "roster": false,
    "sets": {
+    "Reckless": 151,
     "kak0mena (Islero)": 200
    }
   },
@@ -78141,6 +78145,7 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Reckless": "Confirmados",
     "Feromona": "Confirmados",
     "Squalol": "Confirmados",
     "Varannis": "Confirmados",
@@ -78160,6 +78165,7 @@
    "sets": {
     "Ömeguita": 217,
     "kak0mena (Islero)": 200,
+    "Reckless": 151,
     "Squalol": 53,
     "Varannis": 167,
     "Gloul": 169,
