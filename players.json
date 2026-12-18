@@ -78085,6 +78085,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "Caramba": "Confirmados",
     "Gloul": "Confirmados",
     "Varannis": "Confirmados",
     "Critikarrier": "Confirmados",
@@ -78105,6 +78106,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Caramba": 13,
     "Gloul": 169,
     "Varannis": 167,
     "Critikarrier": 34,
