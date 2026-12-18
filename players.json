@@ -78067,6 +78067,9 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Lenaoxton": "Confirmados",
+    "Gloul": "Confirmados",
+    "Dayn": "Confirmados",
     "YunSam": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
     "Grem": "Confirmados",
@@ -78121,6 +78124,9 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Lenaoxton": 63,
+    "Gloul": 169,
+    "Dayn": 10,
     "YunSam": 145,
     "Alejandro Sombritas": 35,
     "Grem": 31,
@@ -78218,6 +78224,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Dayn": "Confirmados",
     "Apokka": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
     "Grem": "Confirmados",
@@ -78268,6 +78275,7 @@
    "roster": false,
    "sets": {
     "Txojanba": 54,
+    "Dayn": 10,
     "Apokka": 189,
     "Alejandro Sombritas": 35,
     "Grem": 31,
