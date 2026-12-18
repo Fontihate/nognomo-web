@@ -47505,8 +47505,8 @@
    "spec": "Rogue Combat",
    "tag": "pre raid",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAB0nwBC1Jm8AosDAD4vHqAFz0xAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0QkAM46P4AN48HhAOy95BPy_88AhfjBQy5s0oiBRy5r0oiBS0aDyyL",
-   "updated": "2026-12-16T01:07:32+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAB0nwBC1Jm8AosDAD4vHqAFz0xAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN1MRAOzJtBPy_88AhfjBQy5s0oiBRy5r0oiBS0aDyyL",
+   "updated": "2026-12-18T23:01:01+00:00",
    "class": "rogue",
    "slots": {
     "Head": {
@@ -47564,8 +47564,8 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 18500,
-     "name": "Tarnished Elven Ring",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
@@ -47576,14 +47576,14 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 280065,
-     "name": "Behemoth Bones",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 13209,
-     "name": "Seal of the Dawn",
+     "id": 13965,
+     "name": "Blackhand's Breadth",
      "enchant_id": null,
      "enchant": null
     },
@@ -47613,36 +47613,35 @@
     }
    },
    "tree": {
-    "time": 1797351402,
-    "source": "log",
+    "time": 1797634557,
+    "source": "addon",
     "points": {
-     "e130444": 1,
-     "e130437": 3,
-     "e130441": 1,
-     "e130443": 4,
-     "e130445": 2,
-     "e130448": 1,
-     "e130449": 2,
-     "e130450": 3,
-     "e130451": 5,
-     "e130455": 2,
-     "e130456": 1,
-     "e130457": 1,
-     "e130459": 3,
-     "e130461": 2,
-     "e130465": 2,
-     "e130466": 3,
-     "e130468": 3,
-     "e130469": 5,
-     "e130470": 2,
-     "e130488": 2,
-     "e133482": 1,
-     "e141297": 2
+     "s1329256": 1,
+     "s14156": 2,
+     "s14138": 5,
+     "s14165": 3,
+     "s14162": 3,
+     "s13705": 3,
+     "s13732": 2,
+     "s14183": 1,
+     "s14082": 2,
+     "s14185": 1,
+     "s16511": 1,
+     "s1329286": 5,
+     "s14171": 3,
+     "s13981": 2,
+     "s14278": 1,
+     "s13976": 3,
+     "s13975": 3,
+     "s1224782": 2,
+     "s14057": 5,
+     "s1316709": 1,
+     "s1310728": 2
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-16T01:07:32+00:00",
+    "at": "2026-12-18T23:01:01+00:00",
     "slots": {
      "Head": {
       "id": 19984,
@@ -47699,8 +47698,8 @@
       "enchant": "Enchant Gloves - Greater Agility"
      },
      "Ring 1": {
-      "id": 18500,
-      "name": "Tarnished Elven Ring",
+      "id": 19325,
+      "name": "Don Julio's Band",
       "enchant_id": null,
       "enchant": null
      },
@@ -47711,14 +47710,14 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 280065,
-      "name": "Behemoth Bones",
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 13209,
-      "name": "Seal of the Dawn",
+      "id": 13965,
+      "name": "Blackhand's Breadth",
       "enchant_id": null,
       "enchant": null
      },
@@ -47750,7 +47749,7 @@
    },
    "seen": [],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcO1H64L3hS7H3655wzwAtAAARAB0nwBC1Jm8AosDAD4vHqAFz0xAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0QkAM46P4AN48HhAOy95BPy_88AhfjBQy5s0oiBRy5r0oiBS0aDyyL"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcI0_4BG4RvjS1Ci7DAwpJAARAB0nwBC1Jm8AosDAD4vHqAFz0xAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN1MRAOzJtBPy_88AhfjBQy5s0oiBRy5r0oiBS0aDyyL"
   },
   {
    "id": 213,
@@ -83123,6 +83122,7 @@
     "Meuca": 198,
     "Gangalee": 29,
     "HEREJE": 27,
+    "Pendregon": 220,
     "Faletelol": 59,
     "Apocsteel": 178,
     "Squalol": 53,
@@ -83163,6 +83163,7 @@
     "Cazalleta": 208,
     "DeliciouSeed": 61,
     "Muu Soliny": 157,
+    "Pendregon": 220,
     "Gloul": 169,
     "Gyoon": 156,
     "Varannis": 167
@@ -83696,6 +83697,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "Radipwnz": "Confirmados",
     "Caramba": "Confirmados",
     "Gloul": "Confirmados",
     "Varannis": "Confirmados",
@@ -83717,6 +83719,7 @@
    "closes": 1797796800,
    "roster": false,
    "sets": {
+    "Radipwnz": 165,
     "Caramba": 13,
     "Gloul": 169,
     "Varannis": 167,
@@ -83727,6 +83730,7 @@
     "Axx (Ardi Beltza)": 141,
     "Squalol": 53,
     "Paris": 140,
+    "Pendregon": 220,
     "Arcash/Deadkel": 62,
     "Alejandro Sombritas": 35,
     "Talon": 216,
@@ -83812,6 +83816,7 @@
     "sneats": 39,
     "Czecras": 171,
     "YunSam": 145,
+    "Pendregon": 220,
     "Lenaoxton": 63,
     "Gloul": 169,
     "Dayn": 10,
@@ -83919,6 +83924,7 @@
     "Reckless": 151,
     "Squalol": 53,
     "Varannis": 167,
+    "Pendregon": 220,
     "Gloul": 169,
     "Axx": 141,
     "Gyoon": 156,
@@ -83926,7 +83932,7 @@
    },
    "team": {
     "Inspector Debilleteras": null,
-    "Pendregon": null,
+    "Pendregon": 220,
     "Guiko": null,
     "Gyoon": 156,
     "Paris": 140,
