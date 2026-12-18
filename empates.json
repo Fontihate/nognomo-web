@@ -2413,34 +2413,16 @@
     "n": "Darkmoon Card: Maelstrom"
    },
    {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   },
-   {
     "id": 13965,
     "n": "Blackhand's Breadth"
    },
    {
-    "id": 11815,
-    "n": "Hand of Justice"
-   }
-  ],
-  "Wraithfang Knives": [
-   {
-    "id": 278666,
-    "n": "Crystalstring Hornbow"
+    "id": 280065,
+    "n": "Behemoth Bones"
    },
    {
-    "id": 19107,
-    "n": "Bloodseeker"
-   },
-   {
-    "id": 2100,
-    "n": "Precisely Calibrated Boomstick"
-   },
-   {
-    "id": 12653,
-    "n": "Riphook"
+    "id": 278939,
+    "n": "The Hanging Thread"
    }
   ],
   "Eskhandar's Pelt": [
@@ -2449,26 +2431,40 @@
     "n": "Phantom Commander Cloak"
    },
    {
-    "id": 278215,
-    "n": "Drape of the Black Thorn"
-   },
-   {
     "id": 278962,
     "n": "Omenfur Pelt"
    },
    {
     "id": 13340,
     "n": "Cape of the Black Baron"
+   },
+   {
+    "id": 278215,
+    "n": "Drape of the Black Thorn"
+   }
+  ],
+  "Wraithfang Knives": [
+   {
+    "id": 278666,
+    "n": "Crystalstring Hornbow"
+   },
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
+   },
+   {
+    "id": 19107,
+    "n": "Bloodseeker"
+   },
+   {
+    "id": 12653,
+    "n": "Riphook"
    }
   ],
   "The Uncertain Circle": [
    {
     "id": 278433,
     "n": "Loop of Lingering Echoes"
-   },
-   {
-    "id": 19325,
-    "n": "Don Julio's Band"
    },
    {
     "id": 275981,
@@ -2479,10 +2475,6 @@
    {
     "id": 278433,
     "n": "Loop of Lingering Echoes"
-   },
-   {
-    "id": 19325,
-    "n": "Don Julio's Band"
    }
   ],
   "Heart of Wyrmthalak": [
@@ -2507,16 +2499,6 @@
     "n": "Yjn'raathma, Sword of the Still Wind"
    }
   ],
-  "Eskhandar's Collar": [
-   {
-    "id": 279498,
-    "n": "Locket of Forbidden Love"
-   },
-   {
-    "id": 278271,
-    "n": "Seed of Unreason"
-   }
-  ],
   "Eskhandar's Left Claw": [
    {
     "id": 278555,
@@ -2533,6 +2515,22 @@
    {
     "id": 278224,
     "n": "Yjn'raathma, Sword of the Still Wind"
+   }
+  ],
+  "Eskhandar's Collar": [
+   {
+    "id": 279498,
+    "n": "Locket of Forbidden Love"
+   },
+   {
+    "id": 278271,
+    "n": "Seed of Unreason"
+   }
+  ],
+  "Nightwarden Bindings": [
+   {
+    "id": 278435,
+    "n": "Bands of the Abyss"
    }
   ],
   "Distracting Dagger": [
@@ -2581,20 +2579,14 @@
     "n": "Watcher's Signet of Ferocity"
    }
   ],
-  "Howler's Furs": [
-   {
-    "id": 13340,
-    "n": "Cape of the Black Baron"
-   }
-  ],
   "Satyr's Bow": [
-   {
-    "id": 19107,
-    "n": "Bloodseeker"
-   },
    {
     "id": 2100,
     "n": "Precisely Calibrated Boomstick"
+   },
+   {
+    "id": 19107,
+    "n": "Bloodseeker"
    },
    {
     "id": 12653,
@@ -2609,6 +2601,12 @@
    {
     "id": 19491,
     "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Howler's Furs": [
+   {
+    "id": 13340,
+    "n": "Cape of the Black Baron"
    }
   ],
   "Don Julio's Band": [
