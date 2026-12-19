@@ -17906,10 +17906,10 @@
    "id": 245,
    "character": "Bru Tota",
    "spec": "Warrior Fury",
-   "tag": "",
-   "source": "log",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJAC0a3AD0NwBFyOU8AqE-AG406cAH0aNBIypvyIXBJ4vIPzE9AK406XAL0ERAM0NeAN0aQAO47NRAPylKAQ0EJAR48fTAS0Nz",
-   "updated": "2026-12-02T03:50:54+00:00",
+   "tag": "Pre-raid 90%+",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJACzgTADzSHBF41YkzJVAG46PzAHza2BI472R8A8MUBJy5o0oKBKza30oNAL0ERAM0QkAN1MRAOyoHBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz",
+   "updated": "2026-12-19T23:13:36+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -17919,52 +17919,52 @@
      "enchant": null
     },
     "Neck": {
-     "id": 19159,
-     "name": "Woven Ivy Necklace",
+     "id": 15411,
+     "name": "Mark of Fordring",
      "enchant_id": null,
      "enchant": null
     },
     "Shoulders": {
-     "id": 18320,
-     "name": "Demondash Spaulders",
+     "id": 14503,
+     "name": "Death's Clutch",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 10164,
-     "name": "Templar Chestplate",
-     "enchant_id": "spell:1254750",
-     "enchant": "Mystic Heavy Armor Kit"
+     "id": 252484,
+     "name": "Timbermaw Tunic",
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
     },
     "Waist": {
-     "id": 250556,
-     "name": "Officer's Belt",
+     "id": 272403,
+     "name": "Valiant's Waistguard",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 19117,
-     "name": "Laquered Wooden Plate Legplates",
+     "id": 15062,
+     "name": "Devilsaur Leggings",
      "enchant_id": null,
      "enchant": null
     },
     "Feet": {
-     "id": 11919,
-     "name": "Cragplate Greaves",
-     "enchant_id": "spell:9783",
-     "enchant": "Mithril Spurs"
+     "id": 278961,
+     "name": "Earthshaker Sabatons",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 226863,
-     "name": "Bracers of Heroism",
-     "enchant_id": "spell:13661",
-     "enchant": "Enchant Bracer - Strength"
+     "id": 12936,
+     "name": "Battleborn Armbraces",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
     },
     "Hands": {
-     "id": 250551,
-     "name": "Officer's Gloves",
-     "enchant_id": null,
-     "enchant": null
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Ring 1": {
      "id": 17713,
@@ -17973,40 +17973,40 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 18302,
-     "name": "Band of Vigor",
+     "id": 18500,
+     "name": "Tarnished Elven Ring",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 1": {
-     "id": 19120,
-     "name": "Rune of the Guard Captain",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 276337,
-     "name": "Thaelemaches' Talisman",
+     "id": 11815,
+     "name": "Hand of Justice",
      "enchant_id": null,
      "enchant": null
     },
     "Back": {
-     "id": 11626,
-     "name": "Blackveil Cape",
-     "enchant_id": null,
-     "enchant": null
+     "id": 272414,
+     "name": "Howler's Furs",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 17705,
-     "name": "Thrash Blade",
-     "enchant_id": null,
-     "enchant": null
+     "id": 12940,
+     "name": "Dal'Rend's Sacred Charge",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 281587,
-     "name": "Greatflank Flayer",
-     "enchant_id": null,
-     "enchant": null
+     "id": 12939,
+     "name": "Dal'Rend's Tribal Guardian",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 18323,
@@ -18016,31 +18016,33 @@
     }
    },
    "tree": {
-    "time": 1796183454,
-    "source": "log",
+    "time": 1797721896,
+    "source": "addon",
     "points": {
-     "e130686": 3,
-     "e130707": 2,
-     "e130663": 5,
-     "e141192": 5,
-     "e130657": 1,
-     "e130658": 3,
-     "e130661": 5,
-     "e130662": 2,
-     "e130667": 5,
-     "e130669": 5,
-     "e130683": 3,
-     "e130708": 2,
-     "e141298": 1,
-     "e130656": 2,
-     "e130660": 1,
-     "e130687": 1,
-     "e137849": 5
+     "s16493": 2,
+     "s1310222": 1,
+     "s12834": 3,
+     "s12296": 1,
+     "s12290": 2,
+     "s12295": 3,
+     "s12286": 3,
+     "s12282": 3,
+     "s12328": 1,
+     "s12319": 3,
+     "s23881": 1,
+     "s12317": 5,
+     "s23584": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s1323963": 3,
+     "s1310315": 2,
+     "s20500": 2,
+     "s1329555": 1
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-19T10:10:17+00:00",
+    "at": "2026-12-19T23:13:36+00:00",
     "slots": {
      "Head": {
       "id": 20521,
@@ -18049,52 +18051,52 @@
       "enchant": null
      },
      "Neck": {
-      "id": 19159,
-      "name": "Woven Ivy Necklace",
+      "id": 15411,
+      "name": "Mark of Fordring",
       "enchant_id": null,
       "enchant": null
      },
      "Shoulders": {
-      "id": 18320,
-      "name": "Demondash Spaulders",
+      "id": 14503,
+      "name": "Death's Clutch",
       "enchant_id": null,
       "enchant": null
      },
      "Chest": {
-      "id": 10164,
-      "name": "Templar Chestplate",
-      "enchant_id": "spell:1254750",
-      "enchant": "Mystic Heavy Armor Kit"
+      "id": 252484,
+      "name": "Timbermaw Tunic",
+      "enchant_id": "spell:13941",
+      "enchant": "Enchant Chest - Stats"
      },
      "Waist": {
-      "id": 250556,
-      "name": "Officer's Belt",
+      "id": 272403,
+      "name": "Valiant's Waistguard",
       "enchant_id": null,
       "enchant": null
      },
      "Legs": {
-      "id": 19117,
-      "name": "Laquered Wooden Plate Legplates",
+      "id": 15062,
+      "name": "Devilsaur Leggings",
       "enchant_id": null,
       "enchant": null
      },
      "Feet": {
-      "id": 11919,
-      "name": "Cragplate Greaves",
-      "enchant_id": "spell:9783",
-      "enchant": "Mithril Spurs"
+      "id": 278961,
+      "name": "Earthshaker Sabatons",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
      },
      "Wrist": {
-      "id": 226863,
-      "name": "Bracers of Heroism",
-      "enchant_id": "spell:13661",
-      "enchant": "Enchant Bracer - Strength"
+      "id": 12936,
+      "name": "Battleborn Armbraces",
+      "enchant_id": "spell:20010",
+      "enchant": "Enchant Bracer - Superior Strength"
      },
      "Hands": {
-      "id": 250551,
-      "name": "Officer's Gloves",
-      "enchant_id": null,
-      "enchant": null
+      "id": 15063,
+      "name": "Devilsaur Gauntlets",
+      "enchant_id": "spell:20013",
+      "enchant": "Enchant Gloves - Greater Strength"
      },
      "Ring 1": {
       "id": 17713,
@@ -18103,40 +18105,40 @@
       "enchant": null
      },
      "Ring 2": {
-      "id": 18302,
-      "name": "Band of Vigor",
+      "id": 18500,
+      "name": "Tarnished Elven Ring",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 1": {
-      "id": 19120,
-      "name": "Rune of the Guard Captain",
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 276337,
-      "name": "Thaelemaches' Talisman",
+      "id": 11815,
+      "name": "Hand of Justice",
       "enchant_id": null,
       "enchant": null
      },
      "Back": {
-      "id": 11626,
-      "name": "Blackveil Cape",
-      "enchant_id": null,
-      "enchant": null
+      "id": 272414,
+      "name": "Howler's Furs",
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
      },
      "Main Hand": {
-      "id": 17705,
-      "name": "Thrash Blade",
-      "enchant_id": null,
-      "enchant": null
+      "id": 12940,
+      "name": "Dal'Rend's Sacred Charge",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 281587,
-      "name": "Greatflank Flayer",
-      "enchant_id": null,
-      "enchant": null
+      "id": 12939,
+      "name": "Dal'Rend's Tribal Guardian",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Ranged": {
       "id": 18323,
@@ -18146,8 +18148,6 @@
      }
     }
    },
-   "alts": {},
-   "log": "QqzGv8ja2F6RWxcw",
    "seen": [
     [
      1796183454,
@@ -18260,7 +18260,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcDLS4lag8BhBowB5DDAARAB0wJAC0a3AD0NwBFyOU8AqE-AG406cAH0aNBIypvyIXBJ4vIPzE9AK406XAL0ERAM0NeAN0aQAO47NRAPylKAQ0EJAR48fTAS0Nz"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwIiS4gag8Bgxoh5AAARAB0wJACzgTADzSHBF41YkzJVAG46PzAHza2BI472R8A8MUBJy5o0oKBKza30oNAL0ERAM0QkAN1MRAOyoHBP46P-8AhfjBQy5s0oiBRy5r0oiAS0Nz"
   },
   {
    "id": 237,
