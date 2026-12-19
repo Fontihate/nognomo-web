@@ -57209,8 +57209,8 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB48HsBC47D48AosEADzSHAF0ZCAG4vHNBH45sD0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALyEdAM0NrANzJuAO48HhAP47FZBQ0RD2idAS44DT",
-   "updated": "2026-12-18T20:05:08+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB48HsBC47D48AosEADzSHAF0ZCAG4vHNAH472OhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALyEdAM0NrANzJuAO48HhAP47FZBQ0RD2idAS44DT",
+   "updated": "2026-12-19T10:11:04+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -57244,10 +57244,10 @@
      "enchant": null
     },
     "Legs": {
-     "id": 270115,
-     "name": "Leggings of Freedom and Sorrow",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
+     "id": 278958,
+     "name": "Greatbear Legguards",
+     "enchant_id": null,
+     "enchant": null
     },
     "Feet": {
      "id": 15426,
@@ -57311,34 +57311,34 @@
     }
    },
    "tree": {
-    "time": 1797624308,
-    "source": "log",
+    "time": 1797675032,
+    "source": "addon",
     "points": {
-     "e129582": 5,
-     "e129584": 5,
-     "e129587": 1,
-     "e129589": 2,
-     "e129598": 5,
-     "e129600": 3,
-     "e129602": 3,
-     "e129603": 2,
-     "e129604": 1,
-     "e129606": 2,
-     "e129608": 2,
-     "e129609": 1,
-     "e129610": 2,
-     "e129611": 1,
-     "e129612": 3,
-     "e129613": 5,
-     "e129615": 1,
-     "e129616": 1,
-     "e129618": 5,
-     "e141188": 1
+     "s1223081": 5,
+     "s1223082": 1,
+     "s16819": 2,
+     "s16934": 5,
+     "s16947": 3,
+     "s16929": 3,
+     "s17002": 2,
+     "s1238122": 1,
+     "s16942": 2,
+     "s16998": 2,
+     "s1328617": 1,
+     "s1223242": 2,
+     "s1328613": 1,
+     "s16972": 3,
+     "s1223246": 5,
+     "s17007": 1,
+     "s407995": 1,
+     "s1322605": 1,
+     "s17069": 5,
+     "s17003": 5
     }
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-18T16:38:39+00:00",
+    "at": "2026-12-19T10:11:04+00:00",
     "slots": {
      "Head": {
       "id": 280076,
@@ -57371,10 +57371,10 @@
       "enchant": null
      },
      "Legs": {
-      "id": 270115,
-      "name": "Leggings of Freedom and Sorrow",
-      "enchant_id": "spell:19057",
-      "enchant": "Rugged Armor Kit"
+      "id": 278958,
+      "name": "Greatbear Legguards",
+      "enchant_id": null,
+      "enchant": null
      },
      "Feet": {
       "id": 15426,
@@ -57438,8 +57438,6 @@
      }
     }
    },
-   "alts": {},
-   "log": "ZFapKwyJVv3Dj1Wd",
    "seen": [
     [
      1797624308,
@@ -57546,7 +57544,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQAB48HsBC47D48AosEADzSHAF0ZCAG4vHNBH45sD0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALyEdAM0NrANzJuAO48HhAP47FZBQ0RD2idAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQAB48HsBC47D48AosEADzSHAF0ZCAG4vHNAH472OhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALyEdAM0NrANzJuAO48HhAP47FZBQ0RD2idAS44DT"
   },
   {
    "id": 23,
