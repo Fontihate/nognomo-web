@@ -142414,7 +142414,7 @@
     "kak0mena (Islero)": "Confirmados"
    },
    "closes": 1797796800,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Ömeguita": 217,
     "Radipwnz": 165,
@@ -142435,6 +142435,28 @@
     "Talon": 216,
     "Minicunga": 227,
     "kak0mena (Islero)": 200
+   },
+   "team": {
+    "Arcash/Deadkel": 62,
+    "kak0mena (Islero)": 200,
+    "Gloul": 169,
+    "Paris": 140,
+    "Critikarrier": 34,
+    "Caramba": 13,
+    "Pendregon": 220,
+    "Radipwnz": 165,
+    "Alejandro Sombritas": 35,
+    "Stenald": 36,
+    "Talon": 216,
+    "Minicunga": 227,
+    "Varannis": 167,
+    "Reckless": 151,
+    "Axx (Ardi Beltza)": 141,
+    "calentito chill": 28,
+    "Squalol": 53,
+    "Ömeguita": 217,
+    "Tsugi": null,
+    "Guiko": 231
    }
   },
   {
