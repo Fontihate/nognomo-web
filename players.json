@@ -41804,7 +41804,41 @@
      }
     }
    },
-   "alts": {},
+   "key": "5ae990b9815e",
+   "alts": {
+    "Hands": [
+     {
+      "id": 9640,
+      "name": "Vice Grips",
+      "enchant_id": "spell:10344",
+      "enchant": "Thick Armor Kit"
+     }
+    ],
+    "Legs": [
+     {
+      "id": 11910,
+      "name": "Bejeweled Legguards",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 12846,
+      "name": "Ítem 12846",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 287075,
+      "name": "Belgrom's Revenge",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "6ZvQwBzT3FxWqfhR",
    "seen": [
     [
@@ -41910,6 +41944,115 @@
       "Ranged": {
        "id": 18738,
        "name": "Carapace Spine Crossbow",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797541063,
+     0,
+     {
+      "Head": {
+       "id": 20521,
+       "name": "Fury Visor",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 275736,
+       "name": "Horn of Ve'han",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 16733,
+       "name": "Spaulders of Valor",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 11812,
+       "name": "Cape of the Fire Salamander",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 16730,
+       "name": "Breastplate of Valor",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Wrist": {
+       "id": 226865,
+       "name": "Wristguards of Heroism",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 9640,
+       "name": "Vice Grips",
+       "enchant_id": "spell:10344",
+       "enchant": "Thick Armor Kit"
+      },
+      "Waist": {
+       "id": 13142,
+       "name": "Brigam Girdle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 11910,
+       "name": "Bejeweled Legguards",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 11919,
+       "name": "Cragplate Greaves",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 1": {
+       "id": 11669,
+       "name": "Naglering",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 17713,
+       "name": "Blackstone Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 12846,
+       "name": "Ítem 12846",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 17774,
+       "name": "Mark of the Chosen",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 12940,
+       "name": "Dal'Rend's Sacred Charge",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Off Hand": {
+       "id": 279831,
+       "name": "Fatebound Buckler",
+       "enchant_id": "spell:9781",
+       "enchant": "Mithril Shield Spike"
+      },
+      "Ranged": {
+       "id": 287075,
+       "name": "Belgrom's Revenge",
        "enchant_id": null,
        "enchant": null
       }
