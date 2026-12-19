@@ -54653,8 +54653,8 @@
    "spec": "Druid Feral DPS",
    "tag": "Equipo Off Spec",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB4vHIAC1MkAD4vHGAF4vHLAG4vHFAH4vHHAI4vHKAJ4vHEAK4vHJALy8KAM0Q6AN48HhAO48HAAPy_8AQ0QmAS44DT",
-   "updated": "2026-12-19T23:16:14+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB4vHIAC1MkAD4vHGAF4vHLAG4vHFAH4vHHAI4vHKAJ4vHEAK4vHJALy8KAM0Q6AN48HhAOzJtAPy_8AQ0QmAS44DT",
+   "updated": "2026-12-19T23:18:43+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -54730,8 +54730,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 280032,
-     "name": "Bolt's Charged Eyeball",
+     "id": 13965,
+     "name": "Blackhand's Breadth",
      "enchant_id": null,
      "enchant": null
     },
@@ -54755,7 +54755,7 @@
     }
    },
    "tree": {
-    "time": 1797722110,
+    "time": 1797722305,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -54782,7 +54782,7 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-19T23:16:14+00:00",
+    "at": "2026-12-19T23:18:43+00:00",
     "slots": {
      "Head": {
       "id": 226792,
@@ -54857,8 +54857,8 @@
       "enchant": null
      },
      "Trinket 2": {
-      "id": 280032,
-      "name": "Bolt's Charged Eyeball",
+      "id": 13965,
+      "name": "Blackhand's Breadth",
       "enchant_id": null,
       "enchant": null
      },
@@ -54884,7 +54884,7 @@
    },
    "seen": [],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vyU8A6Hg6CIq4CXpDgNAAQAB4vHIAC1MkAD4vHGAF4vHLAG4vHFAH4vHHAI4vHKAJ4vHEAK4vHJALy8KAM0Q6AN48HhAO48HAAPy_8AQ0QmAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vyU8A6Hg6CIq4CXpDgNAAQAB4vHIAC1MkAD4vHGAF4vHLAG4vHFAH4vHHAI4vHKAJ4vHEAK4vHJALy8KAM0Q6AN48HhAOzJtAPy_8AQ0QmAS44DT"
   },
   {
    "id": 156,
@@ -55265,8 +55265,8 @@
     ],
     "Trinket 2": [
      {
-      "id": 280032,
-      "name": "Bolt's Charged Eyeball",
+      "id": 13965,
+      "name": "Blackhand's Breadth",
       "enchant_id": null,
       "enchant": null
      }
@@ -142206,31 +142206,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_plate09"
-  },
-  "280032": {
-   "n": "Bolt's Charged Eyeball",
-   "q": 3,
-   "sl": "Trinket",
-   "sub": "",
-   "v": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 63,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_misc_eye_01"
   },
   "280045": {
    "n": "Regal Direhorn Drape",
