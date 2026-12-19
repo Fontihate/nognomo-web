@@ -111417,12 +111417,12 @@
    }
   },
   {
-   "id": 204,
+   "id": 222,
    "class": "mage",
    "spec": "Mage Arcane",
    "role": "dps",
    "name": "Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47vY1UcBI48Nk8AqFSBJ48Jw8AhvwBK48Nj8AgCaAL46P2AM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47vY1UcBI48Nk8AqFSBJ48Jw8AhvwBK48Nj8AgCaAL472lAM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280455,
@@ -111479,8 +111479,8 @@
      "enchant": "Enchant Gloves - Arcane Power"
     },
     "Ring 1": {
-     "id": 272406,
-     "name": "Channeler's Ring",
+     "id": 278981,
+     "name": "Signet of Darkhallow",
      "enchant_id": null,
      "enchant": null
     },
@@ -111635,12 +111635,12 @@
    }
   },
   {
-   "id": 173,
+   "id": 223,
    "class": "mage",
    "spec": "Mage Fire",
    "role": "dps",
    "name": "Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni8AqFSAG0PFBH47tV1UcBI48Nk8AqFSBJ473n8AhvwBK48Nj8AqFSAL46P2AM47tbAN46QWAO47sAAP47vrBQuQ8AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni8AqFSAG0PFBH47vY1UcBI48Nk8AqFSBJ473n8AhvwBK48Nj8AqFSAL472lAM47HuAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280455,
@@ -111673,8 +111673,8 @@
      "enchant": null
     },
     "Legs": {
-     "id": 278389,
-     "name": "Wildweave Pants",
+     "id": 278520,
+     "name": "Moonscribe Trousers",
      "enchant_id": "spell:22844",
      "enchant": "Arcanum of Focus"
     },
@@ -111697,14 +111697,14 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 272406,
-     "name": "Channeler's Ring",
+     "id": 278981,
+     "name": "Signet of Darkhallow",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 278395,
-     "name": "Band of the Bound Wyrm",
+     "id": 275982,
+     "name": "Warden's Signet of Brilliance",
      "enchant_id": null,
      "enchant": null
     },
@@ -111721,14 +111721,14 @@
      "enchant": null
     },
     "Back": {
-     "id": 278539,
-     "name": "Astral Veil",
+     "id": 278270,
+     "name": "Decayer's Drape",
      "enchant_id": null,
      "enchant": null
     },
     "Main Hand": {
-     "id": 944,
-     "name": "Elemental Mage Staff",
+     "id": 278229,
+     "name": "Soulrip Staff",
      "enchant_id": "spell:1219580",
      "enchant": "Enchant 2H Weapon - Spellblasting"
     },
@@ -111847,12 +111847,12 @@
    }
   },
   {
-   "id": 174,
+   "id": 224,
    "class": "mage",
    "spec": "Mage Frost",
    "role": "dps",
    "name": "Fase 1",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBFzMo8AqFSAG47xjBH48Nl1UcBI48Nk8AqFSBJ0hr8AhvwBK48NjzJcAL46P2AM47tbAN46QWAO47sAAP47vrBQuQ8AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47vy8AosBAD48NmBFzMo8AqFSAG0PFBH48Nl1UcBI48Nk8AqFSBJ48Jw8AhvwBK48NjzJcAL47HuAM472lAN46QWAO47sAAP48JtBQ4vcm8AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280455,
@@ -111861,8 +111861,8 @@
      "enchant": "Arcanum of Focus"
     },
     "Neck": {
-     "id": 278495,
-     "name": "King's Covenant",
+     "id": 278546,
+     "name": "Shockseed Amulet",
      "enchant_id": "spell:1249057",
      "enchant": "Enchant Necklace - Spell Power"
     },
@@ -111879,8 +111879,8 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
-     "id": 278659,
-     "name": "Webwoven Sash",
+     "id": 18405,
+     "name": "Belt of the Archmage",
      "enchant_id": null,
      "enchant": null
     },
@@ -111897,8 +111897,8 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Wrist": {
-     "id": 19595,
-     "name": "Dryad's Wrist Bindings",
+     "id": 280208,
+     "name": "Bracers of the Unmade King",
      "enchant_id": "spell:1220624",
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
@@ -111909,14 +111909,14 @@
      "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
-     "id": 272406,
-     "name": "Channeler's Ring",
+     "id": 275982,
+     "name": "Warden's Signet of Brilliance",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 278395,
-     "name": "Band of the Bound Wyrm",
+     "id": 278981,
+     "name": "Signet of Darkhallow",
      "enchant_id": null,
      "enchant": null
     },
@@ -111933,14 +111933,14 @@
      "enchant": null
     },
     "Back": {
-     "id": 278539,
-     "name": "Astral Veil",
+     "id": 280205,
+     "name": "Cloak of Wild Majesty",
      "enchant_id": null,
      "enchant": null
     },
     "Main Hand": {
-     "id": 944,
-     "name": "Elemental Mage Staff",
+     "id": 228166,
+     "name": "Key to the Kingdom",
      "enchant_id": "spell:1219580",
      "enchant": "Enchant 2H Weapon - Spellblasting"
     },
