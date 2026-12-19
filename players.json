@@ -35003,6 +35003,367 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBB4vIV1UeAC47D4AD4vITBF4vIY0ZRAG4vISBH4vIU0ZRBI4vIX8A8MUBJ4vIR8Aol5BK4vIW0ZRAL1MbAM46P4AN0FOAO46QVAP47ThBQzme0oiBRy0a0oRASz5E"
   },
   {
+   "id": 246,
+   "character": "Dayn Espadote",
+   "spec": "Warrior Protection",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0yAAC0a3AD0FTBFxe9yRIAG46MbAH0aNAIyGFAJz0_AK490EALyFUAM465FANydSAO0FOAPxSKAQ0EJARxojASyCY",
+   "updated": "2026-12-05T11:33:48+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 20640,
+     "name": "Southsea Head Bucket",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 19159,
+     "name": "Woven Ivy Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 17779,
+     "name": "Hulkstone Pauldrons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 7133,
+     "name": "Brutal Hauberk",
+     "enchant_id": "spell:10344",
+     "enchant": "Thick Armor Kit"
+    },
+    "Waist": {
+     "id": 272187,
+     "name": "Thornplated Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 19117,
+     "name": "Laquered Wooden Plate Legplates",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 9637,
+     "name": "Shinkicker Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 16735,
+     "name": "Bracers of Valor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 287012,
+     "name": "Krol'dok Warplate Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 9588,
+     "name": "Nogg's Gold Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275045,
+     "name": "Ogre Horn Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11122,
+     "name": "Carrot on a Stick",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 17774,
+     "name": "Mark of the Chosen",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 6314,
+     "name": "Wolfmaster Cape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 17705,
+     "name": "Thrash Blade",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 7747,
+     "name": "Vile Protector",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 9400,
+     "name": "Baelog's Shortbow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796470428,
+    "source": "log",
+    "points": {
+     "e130692": 5,
+     "e130695": 1,
+     "e130664": 1,
+     "e130699": 3,
+     "e137848": 3,
+     "e130706": 5,
+     "e130694": 1,
+     "e130691": 3,
+     "e130702": 3,
+     "e130700": 1,
+     "e130665": 1,
+     "e130667": 5,
+     "e130693": 2,
+     "e130701": 2,
+     "e130696": 1,
+     "e130661": 5,
+     "e130689": 1,
+     "e130669": 5
+    }
+   },
+   "role": "tank",
+   "subido": {
+    "at": "2026-12-19T10:10:58+00:00",
+    "slots": {
+     "Head": {
+      "id": 20640,
+      "name": "Southsea Head Bucket",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 19159,
+      "name": "Woven Ivy Necklace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 17779,
+      "name": "Hulkstone Pauldrons",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 7133,
+      "name": "Brutal Hauberk",
+      "enchant_id": "spell:10344",
+      "enchant": "Thick Armor Kit"
+     },
+     "Waist": {
+      "id": 272187,
+      "name": "Thornplated Cord",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 19117,
+      "name": "Laquered Wooden Plate Legplates",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 9637,
+      "name": "Shinkicker Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 16735,
+      "name": "Bracers of Valor",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 287012,
+      "name": "Krol'dok Warplate Gauntlets",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 9588,
+      "name": "Nogg's Gold Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 275045,
+      "name": "Ogre Horn Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 11122,
+      "name": "Carrot on a Stick",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 17774,
+      "name": "Mark of the Chosen",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 6314,
+      "name": "Wolfmaster Cape",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 17705,
+      "name": "Thrash Blade",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Off Hand": {
+      "id": 7747,
+      "name": "Vile Protector",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 9400,
+      "name": "Baelog's Shortbow",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "qQnF1KDpHMkXdRg7",
+   "seen": [
+    [
+     1796470428,
+     0,
+     {
+      "Head": {
+       "id": 20640,
+       "name": "Southsea Head Bucket",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 19159,
+       "name": "Woven Ivy Necklace",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 17779,
+       "name": "Hulkstone Pauldrons",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 6314,
+       "name": "Wolfmaster Cape",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 7133,
+       "name": "Brutal Hauberk",
+       "enchant_id": "spell:10344",
+       "enchant": "Thick Armor Kit"
+      },
+      "Wrist": {
+       "id": 16735,
+       "name": "Bracers of Valor",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 287012,
+       "name": "Krol'dok Warplate Gauntlets",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Waist": {
+       "id": 272187,
+       "name": "Thornplated Cord",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 19117,
+       "name": "Laquered Wooden Plate Legplates",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 9637,
+       "name": "Shinkicker Boots",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 1": {
+       "id": 9588,
+       "name": "Nogg's Gold Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275045,
+       "name": "Ogre Horn Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 11122,
+       "name": "Carrot on a Stick",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 17774,
+       "name": "Mark of the Chosen",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 17705,
+       "name": "Thrash Blade",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Off Hand": {
+       "id": 7747,
+       "name": "Vile Protector",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 9400,
+       "name": "Baelog's Shortbow",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAI4gXpFS4fy556wxrJAARAB0yAAC0a3AD0FTBFxe9yRIAG46MbAH0aNAIyGFAJz0_AK490EALyFUAM465FANydSAO0FOAPxSKAQ0EJARxojASyCY"
+  },
+  {
    "id": 10,
    "character": "Dayn Spain",
    "spec": "Priest Holy",
@@ -39881,6 +40242,350 @@
    ],
    "race": "high-order-skyborne",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcG0vxU8BRvj6CHq4CXhDgNAAQBB4vHIzgKBCzgT8AosDAD4vHGBF41YkzJVAG46PsBHza5zgKBI4vHK0oXBJ4vHE8Aok3BK0ZJ0oMAL46P4AM0ddAN48HhAOzJtBPy_88AhfjBQ0db0oeAS46QL"
+  },
+  {
+   "id": 247,
+   "character": "Docma Orange",
+   "spec": "Druid Feral Tank",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAByp1AC0a3ADzSHAF1LiAG48HmAH45sDAI0T8AJ0UGAKzUzALyzgAM46P4ANzJtAO48HhAP47ThAQ48HbAS1Z-",
+   "updated": "2026-11-29T19:15:42+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 11925,
+     "name": "Ghostshroud",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 19159,
+     "name": "Woven Ivy Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 14503,
+     "name": "Death's Clutch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 22274,
+     "name": "Grizzled Pelt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 280070,
+     "name": "Veilpiercer Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 270115,
+     "name": "Leggings of Freedom and Sorrow",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 18716,
+     "name": "Ash Covered Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 18726,
+     "name": "Magistrate's Cuffs",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 14675,
+     "name": "Pridelord Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 12544,
+     "name": "Thrall's Resolve",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 276737,
+     "name": "Cloak of the Tidemistress",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 280059,
+     "name": "Tuskblade Halberd",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 23198,
+     "name": "Idol of Brutality",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1795979742,
+    "source": "log",
+    "points": {
+     "e129615": 1,
+     "e129582": 5,
+     "e129584": 5,
+     "e129587": 2,
+     "e129589": 2,
+     "e129598": 5,
+     "e129600": 3,
+     "e129602": 3,
+     "e129603": 2,
+     "e129604": 1,
+     "e129606": 2,
+     "e129607": 1,
+     "e129608": 2,
+     "e129609": 1,
+     "e129610": 2,
+     "e129612": 3,
+     "e129613": 5,
+     "e129616": 1,
+     "e129618": 5
+    }
+   },
+   "role": "tank",
+   "subido": {
+    "at": "2026-12-19T10:10:58+00:00",
+    "slots": {
+     "Head": {
+      "id": 11925,
+      "name": "Ghostshroud",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 19159,
+      "name": "Woven Ivy Necklace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 14503,
+      "name": "Death's Clutch",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 22274,
+      "name": "Grizzled Pelt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 280070,
+      "name": "Veilpiercer Girdle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 270115,
+      "name": "Leggings of Freedom and Sorrow",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 18716,
+      "name": "Ash Covered Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 18726,
+      "name": "Magistrate's Cuffs",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 14675,
+      "name": "Pridelord Gloves",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 12544,
+      "name": "Thrall's Resolve",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 272408,
+      "name": "Cutthroat's Signet",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 13965,
+      "name": "Blackhand's Breadth",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 280065,
+      "name": "Behemoth Bones",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 276737,
+      "name": "Cloak of the Tidemistress",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 280059,
+      "name": "Tuskblade Halberd",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 23198,
+      "name": "Idol of Brutality",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "cW3QP8BamfVT24DX",
+   "seen": [
+    [
+     1795979742,
+     0,
+     {
+      "Head": {
+       "id": 11925,
+       "name": "Ghostshroud",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 19159,
+       "name": "Woven Ivy Necklace",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 14503,
+       "name": "Death's Clutch",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 276737,
+       "name": "Cloak of the Tidemistress",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 22274,
+       "name": "Grizzled Pelt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Wrist": {
+       "id": 18726,
+       "name": "Magistrate's Cuffs",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 14675,
+       "name": "Pridelord Gloves",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Waist": {
+       "id": 280070,
+       "name": "Veilpiercer Girdle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 270115,
+       "name": "Leggings of Freedom and Sorrow",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 18716,
+       "name": "Ash Covered Boots",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 1": {
+       "id": 12544,
+       "name": "Thrall's Resolve",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272408,
+       "name": "Cutthroat's Signet",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 280065,
+       "name": "Behemoth Bones",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 280059,
+       "name": "Tuskblade Halberd",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 23198,
+       "name": "Idol of Brutality",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vyT8A6H46CIhxEhDgNAAQAByp1AC0a3ADzSHAF1LiAG48HmAH45sDAI0T8AJ0UGAKzUzALyzgAM46P4ANzJtAO48HhAP47ThAQ48HbAS1Z-"
   },
   {
    "id": 184,
@@ -59330,6 +60035,347 @@
    ],
    "race": "orc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcCCT1Zj55BgqJK1XlDAAQBB1Lb1UcBC1Nj8AosBADzSqBF48HZ8AqFSAG46PpBHy9S8AqFSBIyoO8A8MUBJ0Qh8AhvwBK0PH8AqFSAL1MjAM1OBAN45txAO46QWAP46P7BQzJR8AhfcASzJS"
+  },
+  {
+   "id": 248,
+   "character": "Kezrull Madness",
+   "spec": "Hunter Marksmanship",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQAB490DAC0a3AD47TlAF0EuAGz0IAH45sDAI48GxAJz0JAKz0EALyEdAM465EANzJtAO0aQAP1LdAQ464ZAS45r7",
+   "updated": "2026-12-06T15:26:19+00:00",
+   "class": "hunter",
+   "slots": {
+    "Head": {
+     "id": 287011,
+     "name": "Guise of Battle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 19159,
+     "name": "Woven Ivy Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 276741,
+     "name": "Defias Enforcer's Shoulderpads",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 17742,
+     "name": "Fungus Shroud Armor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 16680,
+     "name": "Beaststalker's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 270115,
+     "name": "Leggings of Freedom and Sorrow",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 280017,
+     "name": "Octoclaw Chain Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 16681,
+     "name": "Beaststalker's Bindings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 16676,
+     "name": "Beaststalker's Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 9533,
+     "name": "Masons Fraternity Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275044,
+     "name": "Bloodsport Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 22269,
+     "name": "Shadow Prowler's Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 275001,
+     "name": "Bloodied Gutslicer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 270107,
+     "name": "Bloodstained Longbow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1796570779,
+    "source": "log",
+    "points": {
+     "e129621": 5,
+     "e129660": 5,
+     "e129661": 1,
+     "e129662": 5,
+     "e129663": 2,
+     "e129664": 1,
+     "e129665": 3,
+     "e129666": 5,
+     "e129668": 1,
+     "e129669": 2,
+     "e129671": 1,
+     "e129672": 5,
+     "e129673": 4,
+     "e129675": 5,
+     "e129677": 3,
+     "e137868": 3
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-19T10:10:58+00:00",
+    "slots": {
+     "Head": {
+      "id": 287011,
+      "name": "Guise of Battle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 19159,
+      "name": "Woven Ivy Necklace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 276741,
+      "name": "Defias Enforcer's Shoulderpads",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 17742,
+      "name": "Fungus Shroud Armor",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 16680,
+      "name": "Beaststalker's Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 270115,
+      "name": "Leggings of Freedom and Sorrow",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 280017,
+      "name": "Octoclaw Chain Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 16681,
+      "name": "Beaststalker's Bindings",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 16676,
+      "name": "Beaststalker's Gloves",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 9533,
+      "name": "Masons Fraternity Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 275044,
+      "name": "Bloodsport Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 13965,
+      "name": "Blackhand's Breadth",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 22269,
+      "name": "Shadow Prowler's Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 275001,
+      "name": "Bloodied Gutslicer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 270107,
+      "name": "Bloodstained Longbow",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "3rRMpwQhdgY68fHb",
+   "seen": [
+    [
+     1796570779,
+     0,
+     {
+      "Head": {
+       "id": 287011,
+       "name": "Guise of Battle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 19159,
+       "name": "Woven Ivy Necklace",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 276741,
+       "name": "Defias Enforcer's Shoulderpads",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 22269,
+       "name": "Shadow Prowler's Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 17742,
+       "name": "Fungus Shroud Armor",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Wrist": {
+       "id": 16681,
+       "name": "Beaststalker's Bindings",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 16676,
+       "name": "Beaststalker's Gloves",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Waist": {
+       "id": 16680,
+       "name": "Beaststalker's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 270115,
+       "name": "Leggings of Freedom and Sorrow",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 280017,
+       "name": "Octoclaw Chain Boots",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 1": {
+       "id": 9533,
+       "name": "Masons Fraternity Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275044,
+       "name": "Bloodsport Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 275001,
+       "name": "Bloodied Gutslicer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 270107,
+       "name": "Bloodstained Longbow",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcBFQ69MK4BZ5gJBFAAQAB490DAC0a3AD47TlAF0EuAGz0IAH45sDAI48GxAJz0JAKz0EALyEdAM465EANzJtAO0aQAP1LdAQ464ZAS45r7"
   },
   {
    "id": 11,
