@@ -159,7 +159,7 @@ const Comun = (() => {
         ...(s.wowhead ? [link(s.wowhead, 'Abrir en el gear planner de Wowhead →')] : []), el('span', 'muted', from(s)),
         ...(s.log ? [link('https://forever.warcraftlogs.com/reports/' + s.log, 'Último log (Warcraft Logs) →')] : []));
       score.after(todo(p, o.rate(s), o.best?.(s) || []), ...(tools.length ? [el('div', 'tools', ...tools)] : []));
-      addSets(p, s);
+      addSets(p, s, o.setPts && (x => o.setPts(s, x)));
       return p;
     };
     o.box.panel.replaceChildren(...(all ? dash(sets, o) : !s ? [el('p', 'muted', 'Nadie ha subido todavía un set de este tipo.')] :
@@ -190,16 +190,20 @@ const Comun = (() => {
   };
   // Recuadro «Bonus de set» bajo la columna izquierda de la ficha: una línea por set con sus piezas. Los bonus salen
   // como «+N opciones», al pasar el ratón, con el teclado o al tocar: los activos en verde y los que faltan en gris
-  function addSets(panel, s) {
+  // worth(set): {pts, un} lo que dan sus bonus activos (healers) y cuántos no se pueden valorar; sin worth, solo las piezas
+  function addSets(panel, s, worth) {
     const L = setsOf(s);
     if (!L.length) return;
-    panel.querySelector('.col.l').append(el('div', 'stbox sets', el('h4', '', 'Bonus de set'), ...L.map(x => {
-      const d = el('div', 'tipped', el('span', '', x.n), el('b', '', `${Math.min(x.have, x.s)}/${x.s}`),
+    const val = L.map(x => worth?.(x));
+    const pts = v => v ? [v.pts ? `+${Math.round(v.pts)} pts` : '', v.un ? `${v.un} sin valorar` : ''].filter(Boolean).join(' · ') : '';
+    const total = val.reduce((a, v) => a + (v?.pts || 0), 0);
+    panel.querySelector('.col.l').append(el('div', 'stbox sets', el('h4', '', 'Bonus de set'), ...L.map((x, i) => {
+      const d = el('div', 'tipped', el('span', '', x.n), el('b', '', `${Math.min(x.have, x.s)}/${x.s}`, ...(pts(val[i]) ? [el('small', 'muted', ' · ' + pts(val[i]))] : [])),
         el('div', 'stbox', el('h4', '', x.n), ...x.b.map(([t, text]) => el('p', x.have >= t ? 'on' : 'off', el('b', '', `(${t}) `), text))));
       d.tabIndex = 0;
       d.setAttribute('aria-label', `${x.n}: ${x.have} de ${x.s} piezas. Ver bonus`);
       return d;
-    })));
+    }), ...(total ? [el('div', '', el('span', '', 'Total de los bonus'), el('b', '', `+${Math.round(total)} pts`))] : [])));
   }
 
   // ---- precios de subasta: precios.json, de precios.py en el bot. Son de Umbral Market y sus condiciones piden el crédito
@@ -435,5 +439,5 @@ const Comun = (() => {
       + (s.version ? ' con WoWSims ' + s.version : '');
   };
 
-  return {from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
+  return {from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setsOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
 })();

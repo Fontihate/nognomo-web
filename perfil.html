@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · Perfil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261216d"></script><script src="fichas.js?v=20261218b"></script>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261219a"></script><script src="fichas.js?v=20261218b"></script><script src="healers.js?v=20261219a"></script><script src="guild.js"></script>
 <style>
 .pf .card{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}.pf .card h2{margin:0 0 8px;font-size:18px}.pf .gp{margin-top:14px}.pf .mid .tag{margin:0}.pf .mid .lk{line-height:1.8}.pf .score b{display:block;font-size:34px;color:var(--c)}.pf .pbox{width:100%;text-align:left;background:#0e121bcc;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.pf .pbox h3{margin:0 0 6px;font-size:14px;color:var(--gold)}.pf .pbox .tag{margin:6px 0 0}.pf .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--line);font-size:13px}.pf .pr:first-of-type{border-top:0}.pf .pr[hidden]{display:none}.pf .pr b{font-size:12.5px;color:var(--ok);text-align:right;flex:0 1 auto;max-width:45%}.pf .pr>.tag{margin:0;white-space:nowrap}.pf .pr .ic.sm,.pf .pr a[data-wh-iconize-link]{flex:none}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
 .pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .roster{margin-top:8px}.pf .st{font-size:12px;font-weight:700;margin-left:6px}.pf .st-ok{color:var(--ok)}.pf .st-mid{color:var(--mid)}.pf .st-bad{color:var(--bad)}.pf .sub{margin:4px 0 0}
@@ -19,9 +19,9 @@
 <script>
 // Perfil de un personaje: una pestaña por spec. En cada una, su mejor equipo comparado con las listas pre-BIS (fichas.js),
 // los talentos, lo que más le mejoraría y las otras piezas con las que se le ha visto.
-// En DPS y tanks, todo lo que se le ha visto cuenta siempre (Andrés, 2026-12-15). En healers, aún no: una pieza deja de contar tras KEEP
+// Todo lo que se le ha visto cuenta siempre: DPS y tanks desde el 2026-12-15, healers desde el 2026-12-19 (Andrés)
 // logs suyos seguidos sin ella, como en equipo.py; si vuelve a salir, cuenta otra vez.
-const {CL,el,link}=Comun, KEEP=3, ITEM='https://www.wowhead.com/forever/item='; // no WH: es una global de tooltips.js y no arrancaría
+const {CL,el,link}=Comun, KEEP=Infinity, ITEM='https://www.wowhead.com/forever/item='; // no WH: es una global de tooltips.js y no arrancaría
 const kind=s=>s.replace(/ \d$/,''), day=t=>new Date(t).toLocaleDateString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',year:'numeric'});
 const item=x=>el('div','bi',el('div','',link(ITEM+x.id,x.name),...(x.enchant?[el('span','tag',' · '+x.enchant)]:[])));
 const pct=v=>(v>0?'+':'')+v.toLocaleString('es-ES',{maximumFractionDigits:1})+' %';
@@ -125,14 +125,28 @@ function spec(s,sim,prebis,all,P){
     ...(P?following(s,P,lists):up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]),
     ...(L.length?[box('Otras piezas con las que se le ha visto',...L.map((r,i)=>{const d=el('div','pr'+(r.since>=KEEP?' off':''),item(r.x),el('span','tag',r.slot+' · '+day(r.last)));
       d.title=[...r.how].join(', ')+(r.since>=KEEP?' · ya no cuenta: '+r.since+' logs sin ella':'');d.hidden=i>=SHOW;return d}),...more(L.length),
-      el('p','tag',s.role==='healer'?'Deja de contar si no sale en '+KEEP+' logs suyos seguidos (en gris).':'Todas cuentan como suyas al calcular su mejor equipo.'))]:[]));
-  Comun.addSets(card,s);
+      el('p','tag','Todas cuentan como suyas al calcular su mejor equipo.'))]:[]));
+  Comun.addSets(card,s,HEAL[s.id]&&(x=>Healers.setPts(HEAL[s.id].W.m5,x)));
   return [card,...(P?compare(s,lists,P):[]),tal];
 }
 
 // Healers: los enchants de su BIS (site.json), los mismos que cuentan en su sección y en Preparación (Andrés, 2026-12-18)
 let SITE={};const healEnch=s=>[{slots:Object.fromEntries((SITE.bis?.[s.class]||[]).filter(r=>r.ench?.id).map(r=>[r.slot,{enchant:r.ench.n,enchant_id:r.ench.t==='spell'?'spell:'+r.ench.id:String(r.ench.id)}]))}];
-Promise.all([...['players.json','sims.json','planes.json','empates.json','site.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims,plans,ties,site])=>{TIES=ties;SITE=site;
+// Healers: lleva lo mejor de todo lo que se le ha visto, con el mismo cálculo que la página de Healers (Andrés, 2026-12-19).
+// site.json llega unido a players.json por guild.js: sus healers ya vienen como los usa healers.js
+const HEAL={};  // id del set: su healer de healers.js, para los puntos de sus bonus
+function healBest(all,site,hl){const H=Healers;
+  for(const c in hl?.model||{})H.MODEL[c]=hl.model[c];
+  for(const [id,it] of Object.entries(site.items||{}))H.IT[+id]=it;
+  for(const [id,v] of Object.entries(H.ITEMFX))if(H.IT[id])H.IT[id].fx=v;
+  for(const p of site.players||[]){const s=all.find(x=>x.id===p.id);if(!s)continue;
+    p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=H.calcP(p);p.W=p.C.W;HEAL[s.id]=p;if(!Object.keys(p.alts||{}).length)continue;H.equip(p);
+    const mine=[...Object.values(s.slots),...Object.values(s.alts||{}).flat()],find=g=>g?.item?.t==='item'&&mine.find(x=>x.id===g.item.id);
+    const slots={},alts={};
+    for(const [n,g] of Object.entries(p.gear)){const x=find(g);if(x)slots[n]=x;else if(g?.item?.t==='item'&&s.slots[n])slots[n]=s.slots[n]}
+    for(const [n,L] of Object.entries(p.alts||{})){const xs=L.map(find).filter(Boolean);if(xs.length)alts[n]=xs}
+    s.slots=slots;s.alts=alts}}
+Promise.all([...['players.json','sims.json','planes.json','empates.json','site.json','healers.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims,plans,ties,site,hl])=>{TIES=ties;SITE=site;healBest(d.sets||[],site,hl);
   const pj=new URLSearchParams(location.search).get('pj')||'',all=d.sets||[],sets=all.filter(s=>s.character.toLowerCase()===pj.toLowerCase()&&CL[s.class]);
   join(all,sims); // su mejor equipo pasa a s.slots, y fuera las simulaciones de otro enlace u otras piezas
   const panel=document.getElementById('panel'),lead=document.getElementById('lead');

@@ -464,11 +464,9 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       assert.ok(await tal.isVisible() && await tb.getAttribute('aria-expanded') === 'true', 'el botón abre los talentos');
       assert.ok(!/Set original/.test(await u.locator('#panel').textContent()), 'sin enlace al set original');
       assert.equal(await u.getByText('Ficha de antes', {exact: true}).count(), 1, 'la ficha de antes sigue a mano 15 días');
-      // las otras piezas van en el centro de la ficha; las que ya no cuentan, en gris
+      // las otras piezas van en el centro de la ficha; lo visto cuenta siempre: DPS y tanks (2026-12-15) y healers (2026-12-19)
       const row = u.locator('#panel .mid .pr', {hasText: 'Anillo viejo'});
-      // en healers deja de contar; en DPS y tanks, lo visto cuenta siempre (2026-12-15)
-      assert.equal(/ya no cuenta: 3 logs sin ella/.test(await row.getAttribute('title')), role === 'healer');
-      assert.equal(/\boff\b/.test(await row.getAttribute('class')), role === 'healer');
+      assert.ok(!/ya no cuenta/.test(await row.getAttribute('title')) && !/\boff\b/.test(await row.getAttribute('class')));
       assert.ok(!/off/.test(await u.locator('#panel .mid .pr', {hasText: 'Anillo de prueba'}).getAttribute('class')), 'la que sigue saliendo cuenta');
       // más de 5 otras piezas: el resto, con «Ver N más»
       const other = u.locator('#panel .pbox', {hasText: 'Otras piezas'}), vis = () => other.locator('.pr:visible').count();
