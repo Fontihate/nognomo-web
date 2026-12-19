@@ -959,16 +959,18 @@
  "Hunter Marksmanship": {},
  "Hunter Survival": {},
  "Mage Arcane": {
-  "Soulrip Staff": [
+  "Weakness Analyzer": [
    {
-    "id": 228166,
-    "n": "Key to the Kingdom"
-   }
-  ],
-  "Decayer's Drape": [
+    "id": 18468,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
    {
-    "id": 278539,
-    "n": "Astral Veil"
+    "id": 22268,
+    "n": "Draconic Infused Emblem"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    }
   ],
   "Band of the Bound Wyrm": [
@@ -989,50 +991,40 @@
     "n": "Jereman's Bauble"
    }
   ],
-  "Weakness Analyzer": [
+  "Decayer's Drape": [
    {
-    "id": 18468,
-    "n": "Royal Seal of Eldre'Thalas"
+    "id": 278539,
+    "n": "Astral Veil"
    },
    {
-    "id": 22268,
-    "n": "Draconic Infused Emblem"
+    "id": 280205,
+    "n": "Cloak of Wild Majesty"
    },
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
-   },
+    "id": 17078,
+    "n": "Sapphiron Drape"
+   }
+  ],
+  "Soulrip Staff": [
    {
-    "id": 19288,
-    "n": "Darkmoon Card: Blue Dragon"
+    "id": 228166,
+    "n": "Key to the Kingdom"
    }
   ],
   "Belt of the Archmage": [
    {
-    "id": 278428,
-    "n": "Cincture of Possession"
-   },
-   {
     "id": 272393,
     "n": "Magician's Cord"
+   },
+   {
+    "id": 278428,
+    "n": "Cincture of Possession"
    }
   ],
-  "Channeler's Ring": [
+  "Moonscribe Trousers": [
    {
-    "id": 278921,
-    "n": "Ring of Violet Diamonds"
-   },
-   {
-    "id": 18403,
-    "n": "Dragonslayer's Signet"
-   },
-   {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   },
-   {
-    "id": 275738,
-    "n": "Jereman's Bauble"
+    "id": 280453,
+    "n": "Manaflare Pants"
    }
   ],
   "Therazane's Touch": [
@@ -1073,28 +1065,12 @@
     "n": "Royal Seal of Eldre'Thalas"
    },
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
-   },
-   {
     "id": 276744,
     "n": "Zarla's Snack Pouch"
-   }
-  ],
-  "Robe of the Archmage": [
-   {
-    "id": 13314,
-    "n": "Alanna's Embrace"
-   }
-  ],
-  "Bonecreeper Stylus": [
-   {
-    "id": 18761,
-    "n": "Oblivion's Touch"
    },
    {
-    "id": 18338,
-    "n": "Wand of Arcane Potency"
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    }
   ],
   "Songstone of Ironforge": [
@@ -1107,6 +1083,24 @@
    {
     "id": 14558,
     "n": "Lady Maye's Pendant"
+   }
+  ],
+  "Bonecreeper Stylus": [
+   {
+    "id": 18761,
+    "n": "Oblivion's Touch"
+   }
+  ],
+  "Robe of the Archmage": [
+   {
+    "id": 13314,
+    "n": "Alanna's Embrace"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
    }
   ]
  },
