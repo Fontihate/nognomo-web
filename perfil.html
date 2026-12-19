@@ -132,7 +132,7 @@ function spec(s,sim,prebis,all,P){
   tal.hidden=true;
   const tb=el('button','chip',(tal.querySelector('h3')?.textContent||'Talentos').replace(/^Talentos/,'Ver talentos'));tb.type='button';tb.setAttribute('aria-expanded','false');
   tb.onclick=()=>{tal.hidden=!tal.hidden;tb.setAttribute('aria-expanded',!tal.hidden);tb.classList.toggle('on',!tal.hidden);if(!tal.hidden)tal.scrollIntoView({behavior:'smooth',block:'nearest'})};
-  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · ')],n=>P?planSlot(s,n,P,lists):slot(s,n,lists,all,s.role==='healer'?healEnch(s):lists),
+  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · '),...(s.prof?[el('br'),'Profesiones: '+s.prof.map(p=>p.name+' '+p.skill+(p.skill<p.max?'/'+p.max:'')).join(' · ')]:[])],n=>P?planSlot(s,n,P,lists):slot(s,n,lists,all,s.role==='healer'?healEnch(s):lists),
     P?nota(s,P,lists):score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),Comun.from(s),
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
