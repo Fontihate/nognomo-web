@@ -56,11 +56,11 @@ function everything(s,focus){
   for(const r of seen(s)){const o=get(r.x,r.slot);o.last=Math.max(o.last,r.last)}
   for(const[n,x]of Object.entries(s.slots)){const o=get(x,n);o.on=true;o.val=val(x)}
   for(const[n,L]of Object.entries(s.alts||{}))for(const y of L){const o=rows.get(y.name);if(o)o.val||=val(y)}  // solo lo visto en esta spec
-  const secs=[...new Set(SLOTS.map(kind))].map(k=>{const L=[...rows.values()].filter(r=>r.slot===k).sort((a,b)=>b.on-a.on||b.last-a.last);if(!L.length)return null;
-    const sec=box(k,...L.map(r=>el('div','pr visto',item(r.x),el('span','tag',[r.on?'Puesta':'',r.val,r.last?'vista el '+day(r.last):''].filter(Boolean).join(' · ')))));
+  const secs=[...new Set(SLOTS.map(kind))].map(k=>{const L=[...rows.values()].filter(r=>r.slot===k&&!r.on).sort((a,b)=>b.last-a.last);if(!L.length)return null;  // lo puesto ya está en la ficha (Andrés, 2026-12-19)
+    const sec=box(k,...L.map(r=>el('div','pr visto',item(r.x),el('span','tag',[r.val,r.last?'vista el '+day(r.last):''].filter(Boolean).join(' · ')))));
     sec.id='todo-'+k.replace(/\W+/g,'-');return sec}).filter(Boolean);
   setTimeout(()=>document.getElementById('todo-'+(focus||'').replace(/\W+/g,'-'))?.scrollIntoView({block:'start'}));
-  return [el('p','tag','Todo lo que se le ha visto como '+Comun.label(s,[s])+'. Todo cuenta al calcular su mejor equipo.'),...secs]}
+  return [el('p','tag','Lo que se le ha visto como '+Comun.label(s,[s])+' además de lo que lleva puesto. Todo cuenta al calcular su mejor equipo.'),...(secs.length?secs:[el('p','muted','No se le ha visto nada más.')])]}
 // En healers las listas subidas son de fase 1 y solo se ven en su BIS: el perfil no las usa para decir qué está mal
 function order(s,prebis){if(s.role==='healer')return[];const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=all.find(l=>l.id===PICK[s.id])||closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
 
