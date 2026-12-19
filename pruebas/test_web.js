@@ -454,7 +454,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await u.goto(N + 'perfil.html?pj=' + encodeURIComponent(one.character));
       await u.locator('#panel .gp').waitFor();
       const specs = mine.filter(s => s.subido || s.seen);
-      assert.equal(await u.locator('#panel .roster .chip').count(), specs.length, 'una pestaña por spec');
+      assert.equal(await u.locator('#panel .roster .chip').count(), specs.length + 1, 'una pestaña por spec y «Todo su equipo»');
       assert.equal(await u.locator('#panel .chip.on').count(), 1, 'se ve una spec cada vez');
       assert.ok(!/Con lo que tiene/.test(await u.locator('#panel').textContent()));
       // los talentos de esa spec, plegados: se abren con el botón del centro de la ficha
@@ -464,18 +464,12 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       assert.ok(await tal.isVisible() && await tb.getAttribute('aria-expanded') === 'true', 'el botón abre los talentos');
       assert.ok(!/Set original/.test(await u.locator('#panel').textContent()), 'sin enlace al set original');
       assert.equal(await u.getByText('Ficha de antes', {exact: true}).count(), 1, 'la ficha de antes sigue a mano 15 días');
-      // las otras piezas van en el centro de la ficha; lo visto cuenta siempre: DPS y tanks (2026-12-15) y healers (2026-12-19)
-      const row = u.locator('#panel .mid .pr', {hasText: 'Anillo viejo'});
-      assert.ok(!/ya no cuenta/.test(await row.getAttribute('title')) && !/\boff\b/.test(await row.getAttribute('class')));
-      assert.ok(!/off/.test(await u.locator('#panel .mid .pr', {hasText: 'Anillo de prueba'}).getAttribute('class')), 'la que sigue saliendo cuenta');
-      // más de 5 otras piezas: el resto, con «Ver N más»
-      const other = u.locator('#panel .pbox', {hasText: 'Otras piezas'}), vis = () => other.locator('.pr:visible').count();
-      const n = await other.locator('.pr').count();
-      assert.ok(n > 5 && await vis() === 5, 'solo 5 a la vista');
-      await other.getByRole('button', {name: `Ver ${n - 5} más`}).click();
-      assert.equal(await vis(), n, '«Ver más» las enseña todas');
-      await other.getByRole('button', {name: 'Ver menos'}).click();
-      assert.equal(await vis(), 5);
+      // lo que se le ha visto va en la pestaña «Todo su equipo», no en la ficha; todo cuenta siempre (2026-12-19)
+      assert.equal(await u.locator('#panel .pbox', {hasText: 'Otras piezas'}).count(), 0, 'sin el cuadro de otras piezas en la ficha');
+      await u.getByRole('button', {name: /^Todo su equipo/}).click();
+      for (const name of ['Anillo viejo', 'Anillo de prueba'])
+        assert.equal(await u.locator('#panel .pbox .pr', {hasText: name}).count(), 1, name + ' en «Todo su equipo»');
+      await u.locator('#panel .roster .chip').first().click();
       // con varias listas de su spec, se elige con cuál se compara, como en la ficha de antes
       for (const b of await u.locator('#panel .roster .chip').all()) {
         await b.click();

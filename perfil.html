@@ -3,7 +3,8 @@
 <title>NO GNOMO · Perfil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261219a"></script><script src="fichas.js?v=20261218b"></script><script src="healers.js?v=20261219a"></script><script src="guild.js"></script>
-<style>
+<style>@media(max-width:700px){#panel .pr.visto{display:block;text-align:left}#panel .pr.visto .tag{display:block;white-space:normal;text-align:left}}
+
 .pf .card{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}.pf .card h2{margin:0 0 8px;font-size:18px}.pf .gp{margin-top:14px}.pf .mid .tag{margin:0}.pf .mid .lk{line-height:1.8}.pf .score b{display:block;font-size:34px;color:var(--c)}.pf .pbox{width:100%;text-align:left;background:#0e121bcc;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.pf .pbox h3{margin:0 0 6px;font-size:14px;color:var(--gold)}.pf .pbox .tag{margin:6px 0 0}.pf .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--line);font-size:13px}.pf .pr:first-of-type{border-top:0}.pf .pr[hidden]{display:none}.pf .pr b{font-size:12.5px;color:var(--ok);text-align:right;flex:0 1 auto;max-width:45%}.pf .pr>.tag{margin:0;white-space:nowrap}.pf .pr .ic.sm,.pf .pr a[data-wh-iconize-link]{flex:none}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
 .pf .off{opacity:.45}.pf .tag{font-size:12px;color:var(--dim)}.pf .roster{margin-top:8px}.pf .st{font-size:12px;font-weight:700;margin-left:6px}.pf .st-ok{color:var(--ok)}.pf .st-mid{color:var(--mid)}.pf .st-bad{color:var(--bad)}.pf .sub{margin:4px 0 0}
 .pf .pr>:first-child{min-width:0}.pf .nota{width:100%}.pf .fase{display:inline-block;margin:2px 0 10px;padding:5px 14px;border-radius:99px;font-weight:700;border:1px solid}.pf .f2{color:var(--ok)}.pf .f1{color:var(--mid)}.pf .f0{color:var(--ink)}.pf .falta{margin:0 0 10px;color:#ff8a80;font-size:13px}.pf .nota>b{display:block;font-size:40px;line-height:1.1;color:var(--c)}.pf .nota .br{height:10px;margin:10px 0 8px;border-radius:99px;background:var(--bg3);overflow:hidden}.pf .nota .br i{display:block;height:100%;background:var(--c)}.pf .nota .es{display:grid;grid-template-columns:1fr auto auto auto;gap:3px 14px;font-size:13px;text-align:right}.pf .nota .es>:nth-child(4n+1){text-align:left;color:var(--dim)}.pf .nota .es .tag{margin:0}
@@ -45,7 +46,21 @@ function seen(s){
 
 // Las listas de su spec, con la que más se parece primero: de ella salen las sugerencias, como en la ficha de antes
 // PICK: la que se ha elegido en el desplegable de la ficha, por set
-const PICK={};let redraw=()=>{};
+const PICK={};let redraw=()=>{},GOALL=()=>{};
+
+// Pestaña «Todo su equipo» de una spec: lo que se le ha visto en ella, por hueco, si lo lleva puesto, su valor para esa spec (DPS o
+// amenaza de la simulación, puntos en healers) y cuándo se vio. Cada spec por separado: no se mezcla Holy con Shadow (Andrés, 2026-12-19)
+function everything(s,focus){
+  const rows=new Map(),get=(x,n)=>rows.get(x.name)||rows.set(x.name,{x,slot:kind(n),last:0,on:false,val:''}).get(x.name),H=HEAL[s.id];
+  const val=y=>'dps' in y?pc(y.dps)+' DPS':'tps' in y?pc(y.tps)+' amenaza':H&&Healers.IT[y.id]?Math.round(Healers.valW(Healers.IT[y.id],H.W.m5))+' pts':'';
+  for(const r of seen(s)){const o=get(r.x,r.slot);o.last=Math.max(o.last,r.last)}
+  for(const[n,x]of Object.entries(s.slots)){const o=get(x,n);o.on=true;o.val=val(x)}
+  for(const[n,L]of Object.entries(s.alts||{}))for(const y of L){const o=rows.get(y.name);if(o)o.val||=val(y)}  // solo lo visto en esta spec
+  const secs=[...new Set(SLOTS.map(kind))].map(k=>{const L=[...rows.values()].filter(r=>r.slot===k).sort((a,b)=>b.on-a.on||b.last-a.last);if(!L.length)return null;
+    const sec=box(k,...L.map(r=>el('div','pr visto',item(r.x),el('span','tag',[r.on?'Puesta':'',r.val,r.last?'vista el '+day(r.last):''].filter(Boolean).join(' · ')))));
+    sec.id='todo-'+k.replace(/\W+/g,'-');return sec}).filter(Boolean);
+  setTimeout(()=>document.getElementById('todo-'+(focus||'').replace(/\W+/g,'-'))?.scrollIntoView({block:'start'}));
+  return [el('p','tag','Todo lo que se le ha visto como '+Comun.label(s,[s])+'. Todo cuenta al calcular su mejor equipo.'),...secs]}
 // En healers las listas subidas son de fase 1 y solo se ven en su BIS: el perfil no las usa para decir qué está mal
 function order(s,prebis){if(s.role==='healer')return[];const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=all.find(l=>l.id===PICK[s.id])||closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
 
@@ -122,11 +137,11 @@ function spec(s,sim,prebis,all,P){
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
     ...(sim?.plan?[(()=>{const a=el('a','chip','Plan de equipo');a.href='plan.html?set='+s.id;return a})()]:[]),
-    ...(P?following(s,P,lists):up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]),
-    ...(L.length?[box('Otras piezas con las que se le ha visto',...L.map((r,i)=>{const d=el('div','pr'+(r.since>=KEEP?' off':''),item(r.x),el('span','tag',r.slot+' · '+day(r.last)));
-      d.title=[...r.how].join(', ')+(r.since>=KEEP?' · ya no cuenta: '+r.since+' logs sin ella':'');d.hidden=i>=SHOW;return d}),...more(L.length),
-      el('p','tag','Todas cuentan como suyas al calcular su mejor equipo.'))]:[]));
+    ...(P?following(s,P,lists):up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]));
   Comun.addSets(card,s,HEAL[s.id]&&(x=>Healers.setPts(HEAL[s.id].W.m5,x)));
+  // «+N opciones» del hueco: lleva a la pestaña «Todo su equipo», en vez del tooltip (Andrés, 2026-12-19)
+  for(const d of card.querySelectorAll('.alts.tipped')){const n=d.parentElement.querySelector('.sl')?.textContent||'',b=el('button','alts',d.firstChild.textContent);
+    b.type='button';b.style.cssText='background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted';b.onclick=()=>GOALL(kind(n));d.replaceWith(b)}
   return [card,...(P?compare(s,lists,P):[]),tal];
 }
 
@@ -155,9 +170,15 @@ Promise.all([...['players.json','sims.json','planes.json','empates.json','site.j
   document.title='NO GNOMO · '+sets[0].character;
   lead.textContent='Elige la spec: cada una va por separado.';
   const body=el('div',''),tabs=sets.map(s=>{const b=el('button','chip',Comun.label(s,sets)+' · '+ROLE[s.role]);b.type='button';b.style.setProperty('--c',c?.[1]||'');b.style.setProperty('--f','#000');b.onclick=()=>show(s);return b});
-  const show=s=>{redraw=()=>show(s);tabs.forEach((b,i)=>{b.classList.toggle('on',sets[i]===s);b.setAttribute('aria-pressed',sets[i]===s)});
+  let cur=sets[0];  // la spec de «Todo su equipo»: la última que se ha mirado
+  const allTab=el('button','chip','Todo su equipo');allTab.type='button';allTab.onclick=()=>showAll();
+  const showAll=focus=>{redraw=()=>showAll(focus);[...tabs,allTab].forEach(b=>{b.classList.toggle('on',b===allTab);b.setAttribute('aria-pressed',b===allTab)});
+    history.replaceState(null,'','#todo-'+cur.id);body.replaceChildren(...everything(cur,focus));window.$WowheadPower?.refreshLinks()};
+  GOALL=showAll;
+  const show=s=>{redraw=()=>show(s);cur=s;allTab.textContent='Todo su equipo · '+Comun.label(s,sets);allTab.classList.remove('on');allTab.setAttribute('aria-pressed',false);tabs.forEach((b,i)=>{b.classList.toggle('on',sets[i]===s);b.setAttribute('aria-pressed',sets[i]===s)});
     history.replaceState(null,'','#'+s.id);body.replaceChildren(...spec(s,sims[s.id],d.prebis||[],all,sims[s.id]&&plans[s.id]));window.$WowheadPower?.refreshLinks()};
-  panel.replaceChildren(el('div','roster',...tabs),body);
-  show(sets.find(s=>'#'+s.id===location.hash)||sets[0]);
+  panel.replaceChildren(el('div','roster',...tabs,allTab),body);
+  const todo=sets.find(s=>'#todo-'+s.id===location.hash);
+  show(todo||sets.find(s=>'#'+s.id===location.hash)||sets[0]);if(todo)showAll();
 });
 </script></body></html>
