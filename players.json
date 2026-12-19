@@ -54648,6 +54648,245 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL1IIwAjR4U0g66wxk5AAAQAB43RUBC0UD8AosCAD41xBBFzACzE_AG0N3AHyohBI0QrzHsAJ47-3AK41xvAL46P3AM47D8ANydSAO40phBP0O1zHCBQy-h8AonVAS1No"
   },
   {
+   "id": 262,
+   "character": "Gyoon Sito",
+   "spec": "Druid Feral DPS",
+   "tag": "Equipo Off Spec",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB4vHIAC1MkAD4vHGAF4vHLAG4vHFAH4vHHAI4vHKAJ4vHEAK4vHJALy8KAM0Q6AN48HhAO48HAAPy_8AQ0QmAS44DT",
+   "updated": "2026-12-19T23:16:14+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 226792,
+     "name": "Feralheart Cap",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 22340,
+     "name": "Pendant of Celerity",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226790,
+     "name": "Feralheart Epaulets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226795,
+     "name": "Feralheart Tunic",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 226789,
+     "name": "Feralheart Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226791,
+     "name": "Feralheart Trousers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226794,
+     "name": "Feralheart Walkers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226788,
+     "name": "Feralheart Bands",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226793,
+     "name": "Feralheart Fists",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 13098,
+     "name": "Painweaver Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 18522,
+     "name": "Band of the Ogre King",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280032,
+     "name": "Bolt's Charged Eyeball",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 13340,
+     "name": "Cape of the Black Baron",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 18502,
+     "name": "Monstrous Glaive",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 263411,
+     "name": "Idol of Shifting Tides",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797722110,
+    "source": "addon",
+    "points": {
+     "s1223081": 5,
+     "s1223082": 2,
+     "s16819": 2,
+     "s16934": 5,
+     "s16947": 3,
+     "s17002": 2,
+     "s1238122": 1,
+     "s16942": 2,
+     "s16958": 2,
+     "s16998": 2,
+     "s1328617": 1,
+     "s1223242": 2,
+     "s1328613": 1,
+     "s16972": 3,
+     "s1223246": 5,
+     "s17007": 1,
+     "s407995": 1,
+     "s1322605": 1,
+     "s17069": 5,
+     "s17003": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-19T23:16:14+00:00",
+    "slots": {
+     "Head": {
+      "id": 226792,
+      "name": "Feralheart Cap",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 22340,
+      "name": "Pendant of Celerity",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 226790,
+      "name": "Feralheart Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226795,
+      "name": "Feralheart Tunic",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 226789,
+      "name": "Feralheart Girdle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226791,
+      "name": "Feralheart Trousers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 226794,
+      "name": "Feralheart Walkers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 226788,
+      "name": "Feralheart Bands",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 226793,
+      "name": "Feralheart Fists",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 13098,
+      "name": "Painweaver Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 18522,
+      "name": "Band of the Ogre King",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 280065,
+      "name": "Behemoth Bones",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 280032,
+      "name": "Bolt's Charged Eyeball",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 13340,
+      "name": "Cape of the Black Baron",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 18502,
+      "name": "Monstrous Glaive",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "seen": [],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vyU8A6Hg6CIq4CXpDgNAAQAB4vHIAC1MkAD4vHGAF4vHLAG4vHFAH4vHHAI4vHKAJ4vHEAK4vHJALy8KAM0Q6AN48HhAO48HAAPy_8AQ0QmAS44DT"
+  },
+  {
    "id": 156,
    "character": "Gyoon Sito",
    "spec": "Druid Restoration",
@@ -54892,23 +55131,29 @@
     }
    },
    "alts": {
-    "Chest": [
+    "Head": [
      {
-      "id": 13346,
-      "name": "Robes of the Exalted",
-      "enchant_id": "spell:1254770",
-      "enchant": "Mystic Rugged Armor Kit"
+      "id": 226792,
+      "name": "Feralheart Cap",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
-    "Ring 1": [
+    "Neck": [
      {
-      "id": 13178,
-      "name": "Rosewine Circle",
+      "id": 22340,
+      "name": "Pendant of Celerity",
       "enchant_id": null,
       "enchant": null
      }
     ],
     "Shoulders": [
+     {
+      "id": 226790,
+      "name": "Feralheart Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 16718,
       "name": "Wildheart Spaulders",
@@ -54916,7 +55161,35 @@
       "enchant": "Nature Mantle of the Dawn"
      }
     ],
+    "Chest": [
+     {
+      "id": 226795,
+      "name": "Feralheart Tunic",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13346,
+      "name": "Robes of the Exalted",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     }
+    ],
+    "Waist": [
+     {
+      "id": 226789,
+      "name": "Feralheart Girdle",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Legs": [
+     {
+      "id": 226791,
+      "name": "Feralheart Trousers",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 11841,
       "name": "Senior Designer's Pantaloons",
@@ -54926,16 +55199,98 @@
     ],
     "Feet": [
      {
+      "id": 226794,
+      "name": "Feralheart Walkers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 13282,
       "name": "Ogreseer Tower Boots",
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
      }
     ],
+    "Wrist": [
+     {
+      "id": 226788,
+      "name": "Feralheart Bands",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 226793,
+      "name": "Feralheart Fists",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 13098,
+      "name": "Painweaver Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13178,
+      "name": "Rosewine Circle",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 18522,
+      "name": "Band of the Ogre King",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Trinket 1": [
+     {
+      "id": 280065,
+      "name": "Behemoth Bones",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 11819,
       "name": "Second Wind",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 280032,
+      "name": "Bolt's Charged Eyeball",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 13340,
+      "name": "Cape of the Black Baron",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 18502,
+      "name": "Monstrous Glaive",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
       "enchant_id": null,
       "enchant": null
      }
@@ -134952,6 +135307,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_12"
   },
+  "13098": {
+   "n": "Painweaver Band",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_18"
+  },
   "13141": {
    "n": "Tooth of Gnarr",
    "q": 3,
@@ -135201,6 +135581,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_05"
+  },
+  "13340": {
+   "n": "Cape of the Black Baron",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_20"
   },
   "13345": {
    "n": "Seal of Rivendare",
@@ -136752,6 +137157,31 @@
    "ic": -1,
    "icon": "inv_weapon_shortblade_21"
   },
+  "18502": {
+   "n": "Monstrous Glaive",
+   "q": 3,
+   "sl": "Two-Hand",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    23
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_weapon_halberd_09"
+  },
   "18507": {
    "n": "Boots of the Full Moon",
    "q": 3,
@@ -136801,6 +137231,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_cape_01"
+  },
+  "18522": {
+   "n": "Band of the Ogre King",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_32"
   },
   "18527": {
    "n": "Harmonious Gauntlets",
@@ -137652,6 +138107,31 @@
    "ic": -1,
    "icon": "inv_shield_02"
   },
+  "22340": {
+   "n": "Pendant of Celerity",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_04"
+  },
   "22342": {
    "n": "Leggings of Torment",
    "q": 3,
@@ -138226,6 +138706,206 @@
    "set": "",
    "ic": -1,
    "icon": "inv_pants_08"
+  },
+  "226788": {
+   "n": "Feralheart Bands",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    0,
+    9,
+    0,
+    0,
+    0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_09"
+  },
+  "226789": {
+   "n": "Feralheart Girdle",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    0,
+    11,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_15"
+  },
+  "226790": {
+   "n": "Feralheart Epaulets",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    0,
+    11,
+    0,
+    0,
+    0.5,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_01"
+  },
+  "226791": {
+   "n": "Feralheart Trousers",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    0,
+    12,
+    9,
+    0,
+    0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 66,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_08"
+  },
+  "226792": {
+   "n": "Feralheart Cap",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    0,
+    14,
+    0,
+    0,
+    1.0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_27"
+  },
+  "226793": {
+   "n": "Feralheart Fists",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    0,
+    10,
+    8,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_17"
+  },
+  "226794": {
+   "n": "Feralheart Walkers",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    0,
+    12,
+    10,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_08"
+  },
+  "226795": {
+   "n": "Feralheart Tunic",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    0,
+    12,
+    11,
+    0,
+    1.0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_plate06"
   },
   "226945": {
    "n": "Virtuous Robe",
@@ -141527,6 +142207,31 @@
    "ic": -1,
    "icon": "inv_chest_plate09"
   },
+  "280032": {
+   "n": "Bolt's Charged Eyeball",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_eye_01"
+  },
   "280045": {
    "n": "Regal Direhorn Drape",
    "q": 3,
@@ -141576,6 +142281,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_cloth_25"
+  },
+  "280065": {
+   "n": "Behemoth Bones",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_bone_01"
   },
   "280066": {
    "n": "Trousers of the Ebon Giant",
