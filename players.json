@@ -8519,7 +8519,128 @@
      }
     }
    },
-   "alts": {},
+   "alts": {
+    "Head": [
+     {
+      "id": 252504,
+      "name": "Brawler's Leather Hood",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 274385,
+      "name": "Abomination Chain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 2278,
+      "name": "Forest Tracker Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 9854,
+      "name": "Archer's Jerkin",
+      "enchant_id": "spell:2832",
+      "enchant": "Armor +16, Stamina +2"
+     }
+    ],
+    "Waist": [
+     {
+      "id": 273041,
+      "name": "Slitherwrap Girdle",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 10410,
+      "name": "Leggings of the Fang",
+      "enchant_id": "spell:2832",
+      "enchant": "Armor +16, Stamina +2"
+     }
+    ],
+    "Feet": [
+     {
+      "id": 10411,
+      "name": "Footpads of the Fang",
+      "enchant_id": "spell:2832",
+      "enchant": "Armor +16, Stamina +2"
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 270032,
+      "name": "Cultist's Armguards",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 10760,
+      "name": "Swine Fists",
+      "enchant_id": "spell:2832",
+      "enchant": "Armor +16, Stamina +2"
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 6414,
+      "name": "Seal of Sylvanas",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 11996,
+      "name": "Basalt Ring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 286646,
+      "name": "Gill's Gills",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 274612,
+      "name": "Waterlogged Burial Shroud",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 279885,
+      "name": "Ceremonial Mallet",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "V6BcKPDwZzyX2rxa",
    "seen": [
     [
@@ -12147,7 +12268,48 @@
      }
     }
    },
-   "alts": {},
+   "alts": {
+    "Shoulders": [
+     {
+      "id": 14139,
+      "name": "Mooncloth Shoulders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 272394,
+      "name": "Penitent's Cinch",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 22254,
+      "name": "Wand of Eternal Light",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 280213,
+      "name": "Darkened Apotheosis Signet",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 13544,
+      "name": "Spectral Essence",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "zDphQLTgFmVyMPnt",
    "seen": [
     [
@@ -12617,7 +12779,48 @@
     }
    },
    "key": "9f1f7682862b",
-   "alts": {},
+   "alts": {
+    "Shoulders": [
+     {
+      "id": 14139,
+      "name": "Mooncloth Shoulders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 272394,
+      "name": "Penitent's Cinch",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 272407,
+      "name": "Blessed Band of Light",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 22254,
+      "name": "Wand of Eternal Light",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 13544,
+      "name": "Spectral Essence",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "nMqH241gh7JfktcW",
    "seen": [
     [
@@ -17559,6 +17762,22 @@
       "enchant": null
      }
     }
+   },
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 11819,
+      "name": "Second Wind",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
    },
    "seen": [
     [
@@ -28349,7 +28568,140 @@
      }
     }
    },
-   "alts": {},
+   "alts": {
+    "Head": [
+     {
+      "id": 280076,
+      "name": "Horns of Varrox",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 15411,
+      "name": "Mark of Fordring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 18723,
+      "name": "Animated Chain Necklace",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 275737,
+      "name": "Hermit's Pauldron",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 13944,
+      "name": "Tombstone Breastplate",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 12963,
+      "name": "Blademaster Leggings",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 13967,
+      "name": "Windreaver Greaves",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 227017,
+      "name": "Bands of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 227022,
+      "name": "Fists of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 275044,
+      "name": "Bloodsport Band",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 13217,
+      "name": "Band of the Penitent",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 13965,
+      "name": "Blackhand's Breadth",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 20503,
+      "name": "Enamored Water Spirit",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 20219,
+      "name": "Tattered Hakkari Cape",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 12969,
+      "name": "Seeping Willow",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 18327,
+      "name": "Whipvine Cord",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "gK4kvqZBPn7NxRmG",
    "seen": [
     [
@@ -35335,7 +35687,56 @@
     }
    },
    "key": "1c73280056b7",
-   "alts": {},
+   "alts": {
+    "Hands": [
+     {
+      "id": 226950,
+      "name": "Virtuous Mitts",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 226952,
+      "name": "Virtuous Sandals",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 18469,
+      "name": "Royal Seal of Eldre'Thalas",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 10231,
+      "name": "Engraved Cape",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 226946,
+      "name": "Virtuous Skirt",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 13938,
+      "name": "Bonecreeper Stylus",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "CtFZHALTjzgfpBy9",
    "seen": [
     [
@@ -44591,6 +44992,112 @@
       "name": "Second Wind",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 17718,
+      "name": "Gizlock's Hypertech Buckler",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 276456,
+      "name": "Plague Defiled Buckler",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 227003,
+      "name": "Pauldrons of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 227008,
+      "name": "Cord of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 227005,
+      "name": "Kilt of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 227007,
+      "name": "Slippers of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 227001,
+      "name": "Bindings of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 227006,
+      "name": "Gauntlets of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 275043,
+      "name": "Bloodmaster's Ring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 287034,
+      "name": "Grove Subjugator's Blade",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 263412,
+      "name": "Totem of Charged Flames",
+      "enchant_id": null,
+      "enchant": null
      }
     ]
    },
@@ -46359,7 +46866,16 @@
     }
    },
    "key": "79fac8b3f5a3",
-   "alts": {},
+   "alts": {
+    "Trinket 1": [
+     {
+      "id": 18470,
+      "name": "Royal Seal of Eldre'Thalas",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "8AF6PXJKyLmdc37T",
    "seen": [
     [
@@ -48293,7 +48809,22 @@
     }
    },
    "key": "6de8334807eb",
-   "alts": {},
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 18472,
+      "name": "Royal Seal of Eldre'Thalas",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "CtFZHALTjzgfpBy9",
    "seen": [
     [
@@ -54359,6 +54890,56 @@
       "enchant": null
      }
     }
+   },
+   "alts": {
+    "Chest": [
+     {
+      "id": 13346,
+      "name": "Robes of the Exalted",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 13178,
+      "name": "Rosewine Circle",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 16718,
+      "name": "Wildheart Spaulders",
+      "enchant_id": "spell:22597",
+      "enchant": "Nature Mantle of the Dawn"
+     }
+    ],
+    "Legs": [
+     {
+      "id": 11841,
+      "name": "Senior Designer's Pantaloons",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     }
+    ],
+    "Feet": [
+     {
+      "id": 13282,
+      "name": "Ogreseer Tower Boots",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 11819,
+      "name": "Second Wind",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
    },
    "seen": [
     [
@@ -69008,7 +69589,134 @@
     }
    },
    "key": "8771cdd25b09",
-   "alts": {},
+   "alts": {
+    "Trinket 1": [
+     {
+      "id": 19288,
+      "name": "Darkmoon Card: Blue Dragon",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Head": [
+     {
+      "id": 22267,
+      "name": "Spellweaver's Turban",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     }
+    ],
+    "Neck": [
+     {
+      "id": 22149,
+      "name": "Beads of Ogre Mojo",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 226955,
+      "name": "Virtuous Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 226960,
+      "name": "Virtuous Gown",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     }
+    ],
+    "Waist": [
+     {
+      "id": 226954,
+      "name": "Virtuous Cord",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 22342,
+      "name": "Leggings of Torment",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     }
+    ],
+    "Feet": [
+     {
+      "id": 226959,
+      "name": "Virtuous Slippers",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 226953,
+      "name": "Virtuous Wraps",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 226958,
+      "name": "Virtuous Hands",
+      "enchant_id": "spell:13948",
+      "enchant": "Enchant Gloves - Minor Haste"
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 13345,
+      "name": "Seal of Rivendare",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 275043,
+      "name": "Bloodmaster's Ring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 13349,
+      "name": "Scepter of the Unholy",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 19309,
+      "name": "Tome of Shadow Force",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "gK4kvqZBPn7NxRmG",
    "seen": [
     [
@@ -72932,7 +73640,184 @@
     }
    },
    "key": "f11c19c2fafd",
-   "alts": {},
+   "alts": {
+    "Neck": [
+     {
+      "id": 13141,
+      "name": "Tooth of Gnarr",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 22150,
+      "name": "Beads of Ogre Might",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 16718,
+      "name": "Wildheart Spaulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 227019,
+      "name": "Spaulders of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 9469,
+      "name": "Gahz'rilla Scale Armor",
+      "enchant_id": "spell:10344",
+      "enchant": "Thick Armor Kit"
+     },
+     {
+      "id": 14611,
+      "name": "Bloodmail Hauberk",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 18682,
+      "name": "Ghoul Skin Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 227020,
+      "name": "Legplates of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 227012,
+      "name": "Leggings of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 17748,
+      "name": "Vinerot Sandals",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 227023,
+      "name": "Treads of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 270081,
+      "name": "Purified Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 11923,
+      "name": "The Hammer of Grace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 12969,
+      "name": "Seeping Willow",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Head": [
+     {
+      "id": 280019,
+      "name": "Dinofrill Casque",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 227018,
+      "name": "Girdle of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 227017,
+      "name": "Bands of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 227022,
+      "name": "Fists of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 270119,
+      "name": "Dark Iron Signet",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 280045,
+      "name": "Regal Direhorn Drape",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 22395,
+      "name": "Totem of Rage",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "nvF2cmhLTXZ6WqbJ",
    "seen": [
     [
@@ -77271,6 +78156,28 @@
      {
       "id": 19288,
       "name": "Darkmoon Card: Blue Dragon",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 16058,
+      "name": "Fordring's Seal",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
       "enchant_id": null,
       "enchant": null
      }
@@ -88446,6 +89353,100 @@
       "enchant_id": null,
       "enchant": null
      }
+    ],
+    "Head": [
+     {
+      "id": 18727,
+      "name": "Crimson Felt Hat",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 12929,
+      "name": "Emberfury Talisman",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 22412,
+      "name": "Thuzadin Mantle",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 280057,
+      "name": "Robes of Dark Summons",
+      "enchant_id": "spell:1254750",
+      "enchant": "Mystic Heavy Armor Kit"
+     }
+    ],
+    "Waist": [
+     {
+      "id": 11662,
+      "name": "Ban'thok Sash",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 280066,
+      "name": "Trousers of the Ebon Giant",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 13349,
+      "name": "Scepter of the Unholy",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 279912,
+      "name": "Faintly Glowing Orb",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 22253,
+      "name": "Tome of the Lost",
+      "enchant_id": "spell:1219579",
+      "enchant": "Enchant Off-Hand - Wisdom"
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 13396,
+      "name": "Skul's Ghastly Touch",
+      "enchant_id": null,
+      "enchant": null
+     }
     ]
    },
    "log": "nvF2cmhLTXZ6WqbJ",
@@ -90425,7 +91426,144 @@
      }
     }
    },
-   "alts": {},
+   "alts": {
+    "Head": [
+     {
+      "id": 226989,
+      "name": "Soulforge Faceguard",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 275736,
+      "name": "Horn of Ve'han",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 226987,
+      "name": "Soulforge Pauldrons",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 226992,
+      "name": "Soulforge Chestguards",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 226986,
+      "name": "Soulforge Waistguard",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 226988,
+      "name": "Soulforge Legguards",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 226991,
+      "name": "Soulforge Sabatons",
+      "enchant_id": "spell:13637",
+      "enchant": "Enchant Boots - Lesser Agility"
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 226985,
+      "name": "Soulforge Wristguards",
+      "enchant_id": "spell:13945",
+      "enchant": "Enchant Bracer - Greater Stamina"
+     }
+    ],
+    "Hands": [
+     {
+      "id": 226990,
+      "name": "Soulforge Handguards",
+      "enchant_id": "spell:13815",
+      "enchant": "Enchant Gloves - Agility"
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 272408,
+      "name": "Cutthroat's Signet",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 278927,
+      "name": "Purified Loop",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 17774,
+      "name": "Mark of the Chosen",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 272415,
+      "name": "Stalwart Cloak",
+      "enchant_id": "spell:20015",
+      "enchant": "Enchant Cloak - Superior Defense"
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 18048,
+      "name": "Mastersmith's Hammer",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 12602,
+      "name": "Draconian Deflector",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 23201,
+      "name": "Libram of Divinity",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "DGB629mavXygkh8H",
    "seen": [
     [
@@ -108498,7 +109636,152 @@
      }
     }
    },
-   "alts": {},
+   "alts": {
+    "Head": [
+     {
+      "id": 22407,
+      "name": "Helm of the New Moon",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     },
+     {
+      "id": 12929,
+      "name": "Emberfury Talisman",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 18681,
+      "name": "Burial Shawl",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13961,
+      "name": "Halycon's Muzzle",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 14626,
+      "name": "Necropile Robe",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     }
+    ],
+    "Waist": [
+     {
+      "id": 226772,
+      "name": "Feralheart Sash",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 10842,
+      "name": "Windscale Sarong",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     {
+      "id": 252486,
+      "name": "Ironfeather Leggings",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     }
+    ],
+    "Feet": [
+     {
+      "id": 18322,
+      "name": "Waterspout Boots",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     {
+      "id": 13391,
+      "name": "The Postmaster's Treads",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 226775,
+      "name": "Feralheart Wraps",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     }
+    ],
+    "Hands": [
+     {
+      "id": 226777,
+      "name": "Feralheart Hands",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 13345,
+      "name": "Seal of Rivendare",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 22268,
+      "name": "Draconic Infused Emblem",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 22335,
+      "name": "Lord Valthalak's Staff of Command",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 272430,
+      "name": "Swarming Idol",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "p8hJ9HBRf2ZtTjGr",
    "seen": [
     [
@@ -115036,6 +116319,176 @@
       "name": "Thaurissan's Royal Scepter",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 18316,
+      "name": "Obsidian Bauble",
+      "enchant_id": "spell:1219579",
+      "enchant": "Enchant Off-Hand - Wisdom"
+     }
+    ],
+    "Head": [
+     {
+      "id": 22267,
+      "name": "Spellweaver's Turban",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     }
+    ],
+    "Neck": [
+     {
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 10253,
+      "name": "Master's Mantle",
+      "enchant_id": "spell:22599",
+      "enchant": "Chromatic Mantle of the Dawn"
+     },
+     {
+      "id": 22412,
+      "name": "Thuzadin Mantle",
+      "enchant_id": "spell:22597",
+      "enchant": "Nature Mantle of the Dawn"
+     }
+    ],
+    "Back": [
+     {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": "spell:20014",
+      "enchant": "Enchant Cloak - Greater Resistance"
+     }
+    ],
+    "Chest": [
+     {
+      "id": 14136,
+      "name": "Robe of Winter Night",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     {
+      "id": 280057,
+      "name": "Robes of Dark Summons",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 254067,
+      "name": "Netherpearl Cuffs",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     }
+    ],
+    "Hands": [
+     {
+      "id": 13253,
+      "name": "Hands of Power",
+      "enchant_id": "spell:25073",
+      "enchant": "Enchant Gloves - Shadow Power"
+     }
+    ],
+    "Waist": [
+     {
+      "id": 254087,
+      "name": "Black Waistcord",
+      "enchant_id": "spell:1226211",
+      "enchant": "Tinker: Nitro Boosts"
+     }
+    ],
+    "Legs": [
+     {
+      "id": 13170,
+      "name": "Skyshroud Leggings",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     }
+    ],
+    "Feet": [
+     {
+      "id": 254113,
+      "name": "Black Sandals",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 22268,
+      "name": "Draconic Infused Emblem",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 249469,
+      "name": "Frozen Heart of the Mountain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 13349,
+      "name": "Scepter of the Unholy",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 22408,
+      "name": "Ritssyn's Wand of Bad Mojo",
+      "enchant_id": null,
+      "enchant": null
      }
     ]
    },
@@ -119811,7 +121264,32 @@
     }
    },
    "key": "2322d3775b91",
-   "alts": {},
+   "alts": {
+    "Chest": [
+     {
+      "id": 227024,
+      "name": "Chain of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 13205,
+      "name": "Rhombeard Protector",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 11302,
+      "name": "Uther's Strength",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "8AF6PXJKyLmdc37T",
    "seen": [
     [
@@ -125084,7 +126562,96 @@
      }
     }
    },
-   "alts": {},
+   "alts": {
+    "Head": [
+     {
+      "id": 22267,
+      "name": "Spellweaver's Turban",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 22234,
+      "name": "Mantle of Lost Hope",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 18373,
+      "name": "Chestplate of Tranquility",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 18378,
+      "name": "Silvermoon Leggings",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 18102,
+      "name": "Dragonrider Boots",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
+     }
+    ],
+    "Hands": [
+     {
+      "id": 272617,
+      "name": "Premier Mail Vices",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 275043,
+      "name": "Bloodmaster's Ring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 18103,
+      "name": "Band of Rumination",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 19121,
+      "name": "Deep Woodlands Cloak",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 280607,
+      "name": "Lightning's Grasp",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
    "log": "8AF6PXJKyLmdc37T",
    "seen": [
     [
@@ -132281,6 +133848,56 @@
    "ic": -1,
    "icon": "inv_jewelry_amulet_01"
   },
+  "2278": {
+   "n": "Forest Tracker Epaulets",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 31,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_18"
+  },
+  "6414": {
+   "n": "Seal of Sylvanas",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 29,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_15"
+  },
   "7722": {
    "n": "Triune Amulet",
    "q": 3,
@@ -132356,6 +133973,31 @@
    "ic": -1,
    "icon": "inv_mace_08"
   },
+  "9469": {
+   "n": "Gahz'rilla Scale Armor",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    33,
+    0,
+    16,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 48,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_chain_06"
+  },
   "9534": {
    "n": "Engineer's Guild Headpiece",
    "q": 3,
@@ -132380,6 +134022,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_helmet_33"
+  },
+  "9854": {
+   "n": "Archer's Jerkin",
+   "q": 2,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 38,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_leather_08"
   },
   "10146": {
    "n": "Mighty Boots",
@@ -132406,6 +134073,31 @@
    "ic": -1,
    "icon": "inv_boots_07"
   },
+  "10231": {
+   "n": "Engraved Cape",
+   "q": 2,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_18"
+  },
   "10237": {
    "n": "Engraved Pauldrons",
    "q": 2,
@@ -132430,6 +134122,81 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shoulder_23"
+  },
+  "10253": {
+   "n": "Master's Mantle",
+   "q": 2,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_09"
+  },
+  "10410": {
+   "n": "Leggings of the Fang",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 22,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_11"
+  },
+  "10411": {
+   "n": "Footpads of the Fang",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 22,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_04"
   },
   "10455": {
    "n": "Chained Essence of Eranikus",
@@ -132456,6 +134223,31 @@
    "ic": -1,
    "icon": "inv_stone_03"
   },
+  "10760": {
+   "n": "Swine Fists",
+   "q": 3,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 42,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_23"
+  },
   "10769": {
    "n": "Glowing Eye of Mordresh",
    "q": 3,
@@ -132481,6 +134273,31 @@
    "ic": -1,
    "icon": "inv_misc_orb_03"
   },
+  "10842": {
+   "n": "Windscale Sarong",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    8,
+    0,
+    20,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 54,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_14"
+  },
   "11122": {
    "n": "Carrot on a Stick",
    "q": 2,
@@ -132505,6 +134322,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_food_54"
+  },
+  "11302": {
+   "n": "Uther's Strength",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 52,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_06"
   },
   "11623": {
    "n": "Spritecaster Cape",
@@ -132555,6 +134397,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_plate02"
+  },
+  "11662": {
+   "n": "Ban'thok Sash",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    12,
+    10,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 54,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_29"
   },
   "11819": {
    "n": "Second Wind",
@@ -132681,6 +134548,31 @@
    "ic": -1,
    "icon": "inv_pants_09"
   },
+  "11923": {
+   "n": "The Hammer of Grace",
+   "q": 3,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    124,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 57,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_hammer_07"
+  },
   "11928": {
    "n": "Thaurissan's Royal Scepter",
    "q": 3,
@@ -132731,6 +134623,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_24"
   },
+  "11996": {
+   "n": "Basalt Ring",
+   "q": 2,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 34,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_13"
+  },
   "12038": {
    "n": "Lagrave's Seal",
    "q": 2,
@@ -132780,6 +134697,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_05"
+  },
+  "12602": {
+   "n": "Draconian Deflector",
+   "q": 3,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shield_20"
   },
   "12929": {
    "n": "Emberfury Talisman",
@@ -132881,6 +134823,56 @@
    "ic": -1,
    "icon": "inv_helmet_24"
   },
+  "12963": {
+   "n": "Blademaster Leggings",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_06"
+  },
+  "12969": {
+   "n": "Seeping Willow",
+   "q": 3,
+   "sl": "Two-Hand",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_hammer_17"
+  },
   "13001": {
    "n": "Maiden's Circle",
    "q": 3,
@@ -132930,6 +134922,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_necklace_09"
+  },
+  "13170": {
+   "n": "Skyshroud Leggings",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    30,
+    12,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_13"
   },
   "13178": {
    "n": "Rosewine Circle",
@@ -133031,6 +135048,31 @@
    "ic": -1,
    "icon": "inv_misc_armorkit_18"
   },
+  "13217": {
+   "n": "Band of the Penitent",
+   "q": 2,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_30"
+  },
   "13249": {
    "n": "Argent Crusader",
    "q": 3,
@@ -133055,6 +135097,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_staff_13"
+  },
+  "13253": {
+   "n": "Hands of Power",
+   "q": 3,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    23,
+    9,
+    8,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_14"
+  },
+  "13282": {
+   "n": "Ogreseer Tower Boots",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    26,
+    13,
+    13,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 59,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_05"
   },
   "13345": {
    "n": "Seal of Rivendare",
@@ -133106,6 +135198,31 @@
    "ic": -1,
    "icon": "inv_chest_cloth_08"
   },
+  "13349": {
+   "n": "Scepter of the Unholy",
+   "q": 3,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_mace_07"
+  },
   "13360": {
    "n": "Gift of the Elven Magi",
    "q": 3,
@@ -133131,6 +135248,81 @@
    "ic": -1,
    "icon": "inv_weapon_shortblade_15"
   },
+  "13391": {
+   "n": "The Postmaster's Treads",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    9,
+    15,
+    6,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_02"
+  },
+  "13396": {
+   "n": "Skul's Ghastly Touch",
+   "q": 3,
+   "sl": "Ranged",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_bone_elfskull_01"
+  },
+  "13544": {
+   "n": "Spectral Essence",
+   "q": 2,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_orb_05"
+  },
   "13938": {
    "n": "Bonecreeper Stylus",
    "q": 3,
@@ -133155,6 +135347,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_bone_taurenskull_01"
+  },
+  "13944": {
+   "n": "Tombstone Breastplate",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    2.0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_chain_17"
   },
   "13954": {
    "n": "Verdant Footpads",
@@ -133206,6 +135423,106 @@
    "ic": -1,
    "icon": "inv_misc_orb_03"
   },
+  "13961": {
+   "n": "Halycon's Muzzle",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    15,
+    19,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_24"
+  },
+  "13965": {
+   "n": "Blackhand's Breadth",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_armorkit_09"
+  },
+  "13967": {
+   "n": "Windreaver Greaves",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    0,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_plate_04"
+  },
+  "13968": {
+   "n": "Eye of the Beast",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_08"
+  },
   "13969": {
    "n": "Loomguard Armbraces",
    "q": 3,
@@ -133230,6 +135547,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_bracer_16"
+  },
+  "14136": {
+   "n": "Robe of Winter Night",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    0,
+    12,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 57,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_cloth_49"
+  },
+  "14139": {
+   "n": "Mooncloth Shoulders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    37,
+    0,
+    11,
+    0,
+    0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_02"
   },
   "14528": {
    "n": "Rattlecage Buckler",
@@ -133281,6 +135648,31 @@
    "ic": -1,
    "icon": "inv_belt_09"
   },
+  "14611": {
+   "n": "Bloodmail Hauberk",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    0,
+    15,
+    0,
+    4,
+    0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_leather_05"
+  },
   "14626": {
    "n": "Necropile Robe",
    "q": 3,
@@ -133305,6 +135697,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_cloth_43"
+  },
+  "15411": {
+   "n": "Mark of Fordring",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_07"
   },
   "15631": {
    "n": "Formidable Chestpiece",
@@ -133581,6 +135998,31 @@
    "ic": -1,
    "icon": "inv_gauntlets_17"
   },
+  "16718": {
+   "n": "Wildheart Spaulders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    20,
+    18,
+    8,
+    0,
+    0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_01"
+  },
   "17045": {
    "n": "Blood of the Martyr",
    "q": 3,
@@ -133655,6 +136097,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_stone_01"
+  },
+  "17718": {
+   "n": "Gizlock's Hypertech Buckler",
+   "q": 3,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    13,
+    10,
+    0,
+    4,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 53,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shield_10"
   },
   "17740": {
    "n": "Soothsayer's Headdress",
@@ -133731,6 +136198,156 @@
    "ic": -1,
    "icon": "inv_boots_05"
   },
+  "17774": {
+   "n": "Mark of the Chosen",
+   "q": 2,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 48,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_08"
+  },
+  "18048": {
+   "n": "Mastersmith's Hammer",
+   "q": 3,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    68,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_hammer_06"
+  },
+  "18102": {
+   "n": "Dragonrider Boots",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    18,
+    16,
+    0,
+    0,
+    0,
+    5
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_05"
+  },
+  "18103": {
+   "n": "Band of Rumination",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    5,
+    1.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_16"
+  },
+  "18316": {
+   "n": "Obsidian Bauble",
+   "q": 3,
+   "sl": "Held In Off-hand",
+   "sub": "",
+   "v": [
+    15,
+    9,
+    0,
+    0,
+    0.5,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 58,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_orb_04"
+  },
+  "18322": {
+   "n": "Waterspout Boots",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    22,
+    8,
+    9,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 58,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_08"
+  },
   "18327": {
    "n": "Whipvine Cord",
    "q": 3,
@@ -133780,6 +136397,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_battery_02"
+  },
+  "18373": {
+   "n": "Chestplate of Tranquility",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    23,
+    20,
+    6,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_leather_08"
+  },
+  "18378": {
+   "n": "Silvermoon Leggings",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    18,
+    16,
+    10,
+    0,
+    0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_03"
   },
   "18386": {
    "n": "Padre's Trousers",
@@ -134106,6 +136773,56 @@
    "ic": -1,
    "icon": "inv_gauntlets_10"
   },
+  "18681": {
+   "n": "Burial Shawl",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    20,
+    16,
+    0,
+    0,
+    0,
+    4
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_05"
+  },
+  "18682": {
+   "n": "Ghoul Skin Leggings",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    44,
+    8,
+    9,
+    0,
+    0,
+    20
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_02"
+  },
   "18723": {
    "n": "Animated Chain Necklace",
    "q": 3,
@@ -134130,6 +136847,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_necklace_01"
+  },
+  "18727": {
+   "n": "Crimson Felt Hat",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    30,
+    10,
+    10,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 59,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_51"
   },
   "18745": {
    "n": "Sacred Cloth Leggings",
@@ -134181,6 +136923,31 @@
    "ic": -1,
    "icon": "inv_belt_09"
   },
+  "19120": {
+   "n": "Rune of the Guard Captain",
+   "q": 2,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 51,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_rune_07"
+  },
   "19121": {
    "n": "Deep Woodlands Cloak",
    "q": 3,
@@ -134230,6 +136997,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_ticket_tarot_bluedragon_01"
+  },
+  "19309": {
+   "n": "Tome of Shadow Force",
+   "q": 4,
+   "sl": "Held In Off-hand",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_book_06"
   },
   "19312": {
    "n": "Lei of the Lifegiver",
@@ -134281,6 +137073,31 @@
    "ic": -1,
    "icon": "inv_shoulder_27"
   },
+  "19812": {
+   "n": "Rune of the Dawn",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_rune_06"
+  },
   "19990": {
    "n": "Blessed Prayer Beads",
    "q": 3,
@@ -134305,6 +137122,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_necklace_11"
+  },
+  "20219": {
+   "n": "Tattered Hakkari Cape",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 59,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_14"
   },
   "20503": {
    "n": "Enamored Water Spirit",
@@ -134355,6 +137197,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_gauntlets_17"
+  },
+  "22149": {
+   "n": "Beads of Ogre Mojo",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    13,
+    12,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_amulet_05"
+  },
+  "22150": {
+   "n": "Beads of Ogre Might",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_amulet_05"
   },
   "22231": {
    "n": "Kayser's Boots of Precision",
@@ -134431,6 +137323,31 @@
    "ic": -1,
    "icon": "inv_boots_cloth_03"
   },
+  "22253": {
+   "n": "Tome of the Lost",
+   "q": 3,
+   "sl": "Held In Off-hand",
+   "sub": "",
+   "v": [
+    18,
+    7,
+    0,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_book_06"
+  },
   "22254": {
    "n": "Wand of Eternal Light",
    "q": 3,
@@ -134455,6 +137372,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_wand_02"
+  },
+  "22267": {
+   "n": "Spellweaver's Turban",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    33,
+    0,
+    13,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_62"
+  },
+  "22268": {
+   "n": "Draconic Infused Emblem",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_09"
   },
   "22272": {
    "n": "Forest's Embrace",
@@ -134581,6 +137548,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_05"
   },
+  "22335": {
+   "n": "Lord Valthalak's Staff of Command",
+   "q": 3,
+   "sl": "Two-Hand",
+   "sub": "",
+   "v": [
+    72,
+    21,
+    0,
+    0,
+    0,
+    21
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_staff_07"
+  },
   "22336": {
    "n": "Draconian Aegis of the Legion",
    "q": 3,
@@ -134606,6 +137598,56 @@
    "ic": -1,
    "icon": "inv_shield_02"
   },
+  "22342": {
+   "n": "Leggings of Torment",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    0,
+    16,
+    0,
+    0,
+    0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_09"
+  },
+  "22395": {
+   "n": "Totem of Rage",
+   "q": 3,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 57,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_relics_totemofrage"
+  },
   "22398": {
    "n": "Idol of Rejuvenation",
    "q": 3,
@@ -134630,6 +137672,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_relics_idolofrejuvenation"
+  },
+  "22403": {
+   "n": "Nacreous Shell Necklace",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    9,
+    8,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_10"
   },
   "22405": {
    "n": "Mantle of the Scarlet Crusade",
@@ -134706,6 +137773,56 @@
    "ic": -1,
    "icon": "inv_wand_07"
   },
+  "22412": {
+   "n": "Thuzadin Mantle",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    15,
+    18,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_02"
+  },
+  "22433": {
+   "n": "Don Mauricio's Band of Domination",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    11,
+    0,
+    0,
+    0,
+    1.0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_16"
+  },
   "23199": {
    "n": "Totem of the Storm",
    "q": 3,
@@ -134755,6 +137872,106 @@
    "set": "",
    "ic": -1,
    "icon": "inv_relics_totemoflife"
+  },
+  "23201": {
+   "n": "Libram of Divinity",
+   "q": 3,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_relics_libramofhope"
+  },
+  "226772": {
+   "n": "Feralheart Sash",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    11,
+    14,
+    0,
+    0,
+    1.0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_15"
+  },
+  "226775": {
+   "n": "Feralheart Wraps",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    8,
+    11,
+    10,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_09"
+  },
+  "226777": {
+   "n": "Feralheart Hands",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    19,
+    13,
+    12,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_17"
   },
   "226780": {
    "n": "Feralheart Cord",
@@ -135206,6 +138423,31 @@
    "ic": -1,
    "icon": "inv_belt_10"
   },
+  "226955": {
+   "n": "Virtuous Epaulets",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    19,
+    12,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_02"
+  },
   "226958": {
    "n": "Virtuous Hands",
    "q": 4,
@@ -135255,6 +138497,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_05"
+  },
+  "226960": {
+   "n": "Virtuous Gown",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    26,
+    18,
+    18,
+    0,
+    0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_cloth_11"
   },
   "226979": {
    "n": "Soulforge Epaulets",
@@ -135330,6 +138597,356 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_plate_03"
+  },
+  "226985": {
+   "n": "Soulforge Wristguards",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    6,
+    8,
+    0,
+    0,
+    0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_14"
+  },
+  "226986": {
+   "n": "Soulforge Waistguard",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    12,
+    13,
+    0,
+    0,
+    0,
+    18
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_11"
+  },
+  "226987": {
+   "n": "Soulforge Pauldrons",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    9,
+    12,
+    0,
+    0,
+    0,
+    18
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_10"
+  },
+  "226988": {
+   "n": "Soulforge Legguards",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    16,
+    16,
+    0,
+    0,
+    0,
+    24
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 66,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_04"
+  },
+  "226989": {
+   "n": "Soulforge Faceguard",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    13,
+    18,
+    0,
+    0,
+    0,
+    33
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_08"
+  },
+  "226990": {
+   "n": "Soulforge Handguards",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    12,
+    11,
+    0,
+    0,
+    0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_19"
+  },
+  "226991": {
+   "n": "Soulforge Sabatons",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    8,
+    12,
+    0,
+    0,
+    0,
+    26
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_plate_03"
+  },
+  "226992": {
+   "n": "Soulforge Chestguards",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    14,
+    18,
+    0,
+    0,
+    0,
+    29
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_plate03"
+  },
+  "227001": {
+   "n": "Bindings of The Five Thunders",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    8,
+    11,
+    0,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_02"
+  },
+  "227003": {
+   "n": "Pauldrons of The Five Thunders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    19,
+    12,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_29"
+  },
+  "227005": {
+   "n": "Kilt of The Five Thunders",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    19,
+    16,
+    11,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 66,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_03"
+  },
+  "227006": {
+   "n": "Gauntlets of The Five Thunders",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    12,
+    14,
+    9,
+    0,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_11"
+  },
+  "227007": {
+   "n": "Slippers of The Five Thunders",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    21,
+    16,
+    11,
+    0,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_wolf"
+  },
+  "227008": {
+   "n": "Cord of The Five Thunders",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    11,
+    14,
+    0,
+    0,
+    1.0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_16"
   },
   "227009": {
    "n": "Bracers of The Five Thunders",
@@ -135531,6 +139148,31 @@
    "ic": -1,
    "icon": "inv_chest_chain_11"
   },
+  "227017": {
+   "n": "Bands of The Five Thunders",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    9,
+    9,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_02"
+  },
   "227018": {
    "n": "Girdle of The Five Thunders",
    "q": 3,
@@ -135555,6 +139197,156 @@
    "set": "",
    "ic": -1,
    "icon": "inv_belt_16"
+  },
+  "227019": {
+   "n": "Spaulders of The Five Thunders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    8,
+    11,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_29"
+  },
+  "227020": {
+   "n": "Legplates of The Five Thunders",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    11,
+    19,
+    0,
+    0,
+    0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 66,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_03"
+  },
+  "227022": {
+   "n": "Fists of The Five Thunders",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    9,
+    10,
+    0,
+    0,
+    1.0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_11"
+  },
+  "227023": {
+   "n": "Treads of The Five Thunders",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    13,
+    12,
+    0,
+    4,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_wolf"
+  },
+  "227024": {
+   "n": "Chain of The Five Thunders",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    18,
+    17,
+    0,
+    0,
+    1.0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_chain_11"
+  },
+  "249469": {
+   "n": "Frozen Heart of the Mountain",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_gem_sapphire_01"
   },
   "249473": {
    "n": "Dormant Heart of the Mountain",
@@ -135606,6 +139398,31 @@
    "ic": -1,
    "icon": "inv_pants_leather_26"
   },
+  "252504": {
+   "n": "Brawler's Leather Hood",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 25,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_31"
+  },
   "252561": {
    "n": "Living Crown",
    "q": 4,
@@ -135656,6 +139473,56 @@
    "ic": -1,
    "icon": "inv_shoulder_22"
   },
+  "254067": {
+   "n": "Netherpearl Cuffs",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    0,
+    7,
+    5,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 50,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_13"
+  },
+  "254087": {
+   "n": "Black Waistcord",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    0,
+    9,
+    0,
+    0,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 52,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_04"
+  },
   "254095": {
    "n": "Gilded Gloves",
    "q": 3,
@@ -135680,6 +139547,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_gauntlets_11"
+  },
+  "254113": {
+   "n": "Black Sandals",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    0,
+    9,
+    0,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_05"
   },
   "260212": {
    "n": "Bad Hat",
@@ -135730,6 +139622,106 @@
    "set": "",
    "ic": -1,
    "icon": "inv_relics_idolofrejuvenation"
+  },
+  "263412": {
+   "n": "Totem of Charged Flames",
+   "q": 2,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 10,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_relics_totemofrage"
+  },
+  "270032": {
+   "n": "Cultist's Armguards",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 29,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_12"
+  },
+  "270081": {
+   "n": "Purified Ring",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    5,
+    12,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 44,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_01"
+  },
+  "270119": {
+   "n": "Dark Iron Signet",
+   "q": 2,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    5
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 54,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_04"
   },
   "270225": {
    "n": "Jewel of the Guard Captain",
@@ -135806,6 +139798,31 @@
    "ic": -1,
    "icon": "inv_belt_05"
   },
+  "272406": {
+   "n": "Channeler's Ring",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    9,
+    14,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_24"
+  },
   "272407": {
    "n": "Blessed Band of Light",
    "q": 3,
@@ -135830,6 +139847,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_60"
+  },
+  "272408": {
+   "n": "Cutthroat's Signet",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_01"
   },
   "272411": {
    "n": "Arcanoweave Cloak",
@@ -135881,6 +139923,31 @@
    "ic": -1,
    "icon": "inv_misc_cape_06"
   },
+  "272415": {
+   "n": "Stalwart Cloak",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_16"
+  },
   "272429": {
    "n": "Idol of Synthesis",
    "q": 3,
@@ -135905,6 +139972,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_elemental_primal_life"
+  },
+  "272430": {
+   "n": "Swarming Idol",
+   "q": 3,
+   "sl": "Relic",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "trade_archaeology_insect-in-amber"
   },
   "272431": {
    "n": "Tidal Totem",
@@ -135981,6 +140073,31 @@
    "ic": -1,
    "icon": "inv_misc_book_11"
   },
+  "272437": {
+   "n": "Adaptive Combat Assistant",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_engineering_90_lightningbox"
+  },
   "272438": {
    "n": "Weakness Analyzer",
    "q": 3,
@@ -136056,6 +140173,31 @@
    "ic": -1,
    "icon": "inv_gauntlets_25"
   },
+  "272617": {
+   "n": "Premier Mail Vices",
+   "q": 3,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    12,
+    10,
+    0,
+    0,
+    0,
+    19
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_11"
+  },
   "272626": {
    "n": "Premier Kodohide Chestpiece",
    "q": 3,
@@ -136105,6 +140247,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shoulder_07"
+  },
+  "273041": {
+   "n": "Slitherwrap Girdle",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 33,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_15"
   },
   "273417": {
    "n": "Premier Legionnaire's Kodohide Bracers",
@@ -136306,6 +140473,56 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_25"
   },
+  "274385": {
+   "n": "Abomination Chain",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 42,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_18"
+  },
+  "274444": {
+   "n": "Greater Insignia of the Horde",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 1,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_trinketpvp_02"
+  },
   "274605": {
    "n": "Briny Sash",
    "q": 3,
@@ -136331,6 +140548,31 @@
    "ic": -1,
    "icon": "inv_belt_07"
   },
+  "274612": {
+   "n": "Waterlogged Burial Shroud",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 40,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_15"
+  },
   "274638": {
    "n": "Sandfury Pauldrons",
    "q": 3,
@@ -136355,6 +140597,106 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shoulder_19"
+  },
+  "275043": {
+   "n": "Bloodmaster's Ring",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    9,
+    6,
+    0,
+    0,
+    0,
+    7
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 45,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_25"
+  },
+  "275044": {
+   "n": "Bloodsport Band",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 45,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_04"
+  },
+  "275736": {
+   "n": "Horn of Ve'han",
+   "q": 3,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_horn_03"
+  },
+  "275737": {
+   "n": "Hermit's Pauldron",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    13,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_11"
   },
   "275738": {
    "n": "Jereman's Bauble",
@@ -136430,6 +140772,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_hammer_02"
+  },
+  "276456": {
+   "n": "Plague Defiled Buckler",
+   "q": 3,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    13,
+    0,
+    0,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shield_09"
   },
   "276733": {
    "n": "Grips of Control",
@@ -136781,6 +141148,31 @@
    "ic": -1,
    "icon": "inv_mace_08"
   },
+  "278927": {
+   "n": "Purified Loop",
+   "q": 4,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    8,
+    0,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_29"
+  },
   "279248": {
    "n": "Libram of Infusion",
    "q": 4,
@@ -136956,6 +141348,56 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_03"
   },
+  "279885": {
+   "n": "Ceremonial Mallet",
+   "q": 3,
+   "sl": "Two-Hand",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 42,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_hammer_06"
+  },
+  "279912": {
+   "n": "Faintly Glowing Orb",
+   "q": 3,
+   "sl": "Held In Off-hand",
+   "sub": "",
+   "v": [
+    11,
+    0,
+    8,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_orb_01"
+  },
   "280013": {
    "n": "Frostfang Mail Vest",
    "q": 3,
@@ -136980,6 +141422,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_chain_07"
+  },
+  "280019": {
+   "n": "Dinofrill Casque",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    24
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_56"
   },
   "280027": {
    "n": "Crownroar Chestplate",
@@ -137006,6 +141473,106 @@
    "ic": -1,
    "icon": "inv_chest_plate09"
   },
+  "280045": {
+   "n": "Regal Direhorn Drape",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    12,
+    0,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_18"
+  },
+  "280057": {
+   "n": "Robes of Dark Summons",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    21,
+    0,
+    0,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 59,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_cloth_25"
+  },
+  "280066": {
+   "n": "Trousers of the Ebon Giant",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    21,
+    0,
+    16,
+    0,
+    0,
+    20
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_06"
+  },
+  "280076": {
+   "n": "Horns of Varrox",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    18
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_55"
+  },
   "280213": {
    "n": "Darkened Apotheosis Signet",
    "q": 4,
@@ -137030,6 +141597,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_45"
+  },
+  "280607": {
+   "n": "Lightning's Grasp",
+   "q": 3,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    46,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 40,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_weapon_hand_09"
   },
   "280932": {
    "n": "Justice Treads",
@@ -137080,6 +141672,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_belt_05"
+  },
+  "286646": {
+   "n": "Gill's Gills",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 40,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_food_111_icefinfillet"
+  },
+  "287034": {
+   "n": "Grove Subjugator's Blade",
+   "q": 3,
+   "sl": "One-Hand",
+   "sub": "",
+   "v": [
+    68,
+    0,
+    0,
+    0,
+    1.0,
+    6
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_weapon_shortblade_25"
   }
  },
  "botin": {
