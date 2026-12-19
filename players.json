@@ -52167,6 +52167,350 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBBy1AzgFBCzgT8AorbBD4vIK1QhBF4vIOzJVAG46PzBH4vILzgFBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL0ddAM46P4ANzJtAO1MRBP47ts8AhfjBQz6M0oiBRy0O0oiAS0Nz"
   },
   {
+   "id": 226,
+   "character": "Lewei Nightfall",
+   "spec": "Priest Shadow",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQABz0aACysnAD0TZBFzMYzICAGz0eBH0wayRIBIyoOzIiBJz0f0oIBKz0hzJcALwOcAMyzhANzKmAO46vsBP0aRzGSAQyY8AS0pS",
+   "updated": "2026-12-17T21:52:21+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 16698,
+     "name": "Dreadmist Mask",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12103,
+     "name": "Star of Mystaria",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 18681,
+     "name": "Burial Shawl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14136,
+     "name": "Robe of Winter Night",
+     "enchant_id": "spell:13858",
+     "enchant": "Enchant Chest - Superior Stamina"
+    },
+    "Waist": {
+     "id": 16702,
+     "name": "Dreadmist Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 20538,
+     "name": "Runed Stygian Leggings",
+     "enchant_id": "spell:10344",
+     "enchant": "Thick Armor Kit"
+    },
+    "Feet": {
+     "id": 11822,
+     "name": "Omnicast Boots",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 16703,
+     "name": "Dreadmist Bracers",
+     "enchant_id": "spell:20008",
+     "enchant": "Enchant Bracer - Greater Intellect"
+    },
+    "Hands": {
+     "id": 16705,
+     "name": "Dreadmist Wraps",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 1980,
+     "name": "Underworld Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 14022,
+     "name": "Barov Peasant Caller",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 274444,
+     "name": "Greater Insignia of the Horde",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 19121,
+     "name": "Deep Woodlands Cloak",
+     "enchant_id": "spell:13746",
+     "enchant": "Enchant Cloak - Greater Defense"
+    },
+    "Main Hand": {
+     "id": 10844,
+     "name": "Spire of Hakkar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 20082,
+     "name": "Woestave",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797544341,
+    "source": "log",
+    "points": {
+     "e130546": 1,
+     "e130547": 5,
+     "e130549": 1,
+     "e130550": 3,
+     "e130553": 1,
+     "e130554": 2,
+     "e130555": 1,
+     "e130557": 2,
+     "e130558": 2,
+     "e130559": 2,
+     "e130561": 5,
+     "e130562": 4,
+     "e137843": 5,
+     "e130573": 1,
+     "e130578": 5,
+     "e130571": 3,
+     "e130574": 2,
+     "e130577": 3,
+     "e130572": 3
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-19T02:01:09+00:00",
+    "slots": {
+     "Head": {
+      "id": 16698,
+      "name": "Dreadmist Mask",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 12103,
+      "name": "Star of Mystaria",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 18681,
+      "name": "Burial Shawl",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 14136,
+      "name": "Robe of Winter Night",
+      "enchant_id": "spell:13858",
+      "enchant": "Enchant Chest - Superior Stamina"
+     },
+     "Waist": {
+      "id": 16702,
+      "name": "Dreadmist Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 20538,
+      "name": "Runed Stygian Leggings",
+      "enchant_id": "spell:10344",
+      "enchant": "Thick Armor Kit"
+     },
+     "Feet": {
+      "id": 11822,
+      "name": "Omnicast Boots",
+      "enchant_id": "spell:13890",
+      "enchant": "Enchant Boots - Minor Speed"
+     },
+     "Wrist": {
+      "id": 16703,
+      "name": "Dreadmist Bracers",
+      "enchant_id": "spell:20008",
+      "enchant": "Enchant Bracer - Greater Intellect"
+     },
+     "Hands": {
+      "id": 16705,
+      "name": "Dreadmist Wraps",
+      "enchant_id": "spell:13948",
+      "enchant": "Enchant Gloves - Minor Haste"
+     },
+     "Ring 1": {
+      "id": 1980,
+      "name": "Underworld Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 12545,
+      "name": "Eye of Orgrimmar",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 14022,
+      "name": "Barov Peasant Caller",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 19121,
+      "name": "Deep Woodlands Cloak",
+      "enchant_id": "spell:13746",
+      "enchant": "Enchant Cloak - Greater Defense"
+     },
+     "Main Hand": {
+      "id": 10844,
+      "name": "Spire of Hakkar",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 20082,
+      "name": "Woestave",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "LRzkQfdW1NFq8thM",
+   "seen": [
+    [
+     1797544341,
+     0,
+     {
+      "Head": {
+       "id": 16698,
+       "name": "Dreadmist Mask",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 12103,
+       "name": "Star of Mystaria",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 18681,
+       "name": "Burial Shawl",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 19121,
+       "name": "Deep Woodlands Cloak",
+       "enchant_id": "spell:13746",
+       "enchant": "Enchant Cloak - Greater Defense"
+      },
+      "Chest": {
+       "id": 14136,
+       "name": "Robe of Winter Night",
+       "enchant_id": "spell:13858",
+       "enchant": "Enchant Chest - Superior Stamina"
+      },
+      "Wrist": {
+       "id": 16703,
+       "name": "Dreadmist Bracers",
+       "enchant_id": "spell:20008",
+       "enchant": "Enchant Bracer - Greater Intellect"
+      },
+      "Hands": {
+       "id": 16705,
+       "name": "Dreadmist Wraps",
+       "enchant_id": "spell:13948",
+       "enchant": "Enchant Gloves - Minor Haste"
+      },
+      "Waist": {
+       "id": 16702,
+       "name": "Dreadmist Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 20538,
+       "name": "Runed Stygian Leggings",
+       "enchant_id": "spell:10344",
+       "enchant": "Thick Armor Kit"
+      },
+      "Feet": {
+       "id": 11822,
+       "name": "Omnicast Boots",
+       "enchant_id": "spell:13890",
+       "enchant": "Enchant Boots - Minor Speed"
+      },
+      "Ring 1": {
+       "id": 1980,
+       "name": "Underworld Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 12545,
+       "name": "Eye of Orgrimmar",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 14022,
+       "name": "Barov Peasant Caller",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 274444,
+       "name": "Greater Insignia of the Horde",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 10844,
+       "name": "Spire of Hakkar",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 20082,
+       "name": "Woestave",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL1HiwIjAR8Bjxy5H6ogJAAQABz0aACysnAD0TZBFzMYzICAGz0eBH0wayRIBIyoOzIiBJz0f0oIBKz0hzJcALwOcAMyzhANzKmAO46vsBP0aRzGSAQyY8AS0pS"
+  },
+  {
    "id": 195,
    "character": "Lin Dak",
    "spec": "Shaman Enhancement",
@@ -55329,6 +55673,350 @@
    ],
    "race": "tauren",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0viT8A6H46CIgxFJDgLAAQBB4vHRzgIBC47D48AosEBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI48V-0ZRBJ4vHM8Aol5BK4vHS0ZRALyzgAM47HnAN1MRAO0HVBP46P_0oPBQ47ut0oiAS1Z-"
+  },
+  {
+   "id": 227,
+   "character": "Mamporrera Podemita",
+   "spec": "Warlock Affliction",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB4vI9BC0UI8AosBAD4vJABF4vI68AqFSAG4vI5BH4vI-8AqFSBI4vI88A8MUBJ4vI78AhvwBK4vI_8AqFSALyzhAMzABAN0QDAO46QWAP46P7BQ0RG8Aok_ASzJS",
+   "updated": "2026-12-18T09:21:41+00:00",
+   "class": "warlock",
+   "slots": {
+    "Head": {
+     "id": 226909,
+     "name": "Deathmist Mask",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 18728,
+     "name": "Anastari Heirloom",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226912,
+     "name": "Deathmist Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226906,
+     "name": "Deathmist Robe",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226905,
+     "name": "Deathmist Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226910,
+     "name": "Deathmist Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226908,
+     "name": "Deathmist Sandals",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226907,
+     "name": "Deathmist Bracers",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226911,
+     "name": "Deathmist Wraps",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 13345,
+     "name": "Seal of Rivendare",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18467,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 18534,
+     "name": "Rod of the Ogre Magi",
+     "enchant_id": "spell:1248607",
+     "enchant": "Enchant 2H Weapon - Mighty Spell Power"
+    },
+    "Ranged": {
+     "id": 13938,
+     "name": "Bonecreeper Stylus",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797585701,
+    "source": "log",
+    "points": {
+     "e130637": 5,
+     "e130619": 1,
+     "e130630": 1,
+     "e130632": 2,
+     "e130633": 3,
+     "e130639": 1,
+     "e130640": 5,
+     "e130641": 3,
+     "e130642": 1,
+     "e130643": 1,
+     "e130644": 2,
+     "e130646": 1,
+     "e130647": 3,
+     "e130648": 3,
+     "e130649": 2,
+     "e130653": 2,
+     "e130654": 5,
+     "e130655": 5,
+     "e137874": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-19T02:01:10+00:00",
+    "slots": {
+     "Head": {
+      "id": 226909,
+      "name": "Deathmist Mask",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 18728,
+      "name": "Anastari Heirloom",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     },
+     "Shoulders": {
+      "id": 226912,
+      "name": "Deathmist Mantle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226906,
+      "name": "Deathmist Robe",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Waist": {
+      "id": 226905,
+      "name": "Deathmist Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226910,
+      "name": "Deathmist Leggings",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Feet": {
+      "id": 226908,
+      "name": "Deathmist Sandals",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226907,
+      "name": "Deathmist Bracers",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     },
+     "Hands": {
+      "id": 226911,
+      "name": "Deathmist Wraps",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Ring 1": {
+      "id": 12545,
+      "name": "Eye of Orgrimmar",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 13345,
+      "name": "Seal of Rivendare",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 18467,
+      "name": "Royal Seal of Eldre'Thalas",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 18534,
+      "name": "Rod of the Ogre Magi",
+      "enchant_id": "spell:1248607",
+      "enchant": "Enchant 2H Weapon - Mighty Spell Power"
+     },
+     "Ranged": {
+      "id": 13938,
+      "name": "Bonecreeper Stylus",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "7vCPfmFzK4p1BALQ",
+   "seen": [
+    [
+     1797585701,
+     1,
+     {
+      "Head": {
+       "id": 226909,
+       "name": "Deathmist Mask",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 18728,
+       "name": "Anastari Heirloom",
+       "enchant_id": "spell:1249057",
+       "enchant": "Enchant Necklace - Spell Power"
+      },
+      "Shoulders": {
+       "id": 226912,
+       "name": "Deathmist Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226906,
+       "name": "Deathmist Robe",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226907,
+       "name": "Deathmist Bracers",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226911,
+       "name": "Deathmist Wraps",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226905,
+       "name": "Deathmist Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226910,
+       "name": "Deathmist Leggings",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 226908,
+       "name": "Deathmist Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 12545,
+       "name": "Eye of Orgrimmar",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 13345,
+       "name": "Seal of Rivendare",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18467,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272438,
+       "name": "Weakness Analyzer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 18534,
+       "name": "Rod of the Ogre Magi",
+       "enchant_id": "spell:1248607",
+       "enchant": "Enchant 2H Weapon - Mighty Spell Power"
+      },
+      "Ranged": {
+       "id": 13938,
+       "name": "Bonecreeper Stylus",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR4k_i7DZpjJK0xjBCBAAQAB4vI9BC0UI8AosBAD4vJABF4vI68AqFSAG4vI5BH4vI-8AqFSBI4vI88A8MUBJ4vI78AhvwBK4vI_8AqFSALyzhAMzABAN0QDAO46QWAP46P7BQ0RG8Aok_ASzJS"
   },
   {
    "id": 57,
@@ -66103,6 +66791,352 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vxU8BRvj6CHq4CXhDgNAAQABy0LBC0gD8AosDAD46Q1BF41Yk0oZAG46PsAHza2BI46QuzJPBJ46Rm8Aok3BKza3zHXAL46P4AM0ddAN48HhAOzJtBPy_88AhfjAQ0dbAS1Nd"
   },
   {
+   "id": 228,
+   "character": "Pahoehoe Korhim",
+   "spec": "Druid Feral DPS",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEAD46Q1BF46Q40ZRAG46RpBHyoN0ZRBI0Jb0ZRBJ4vHM8Aol5BK4vHS8AqFQALznPAM43RYAN0aQAO46QVAP47ThBQ0db0oiAS1Nd",
+   "updated": "2026-12-18T10:12:03+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 13404,
+     "name": "Mask of the Unforgiven",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 275736,
+     "name": "Horn of Ve'han",
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
+    },
+    "Shoulders": {
+     "id": 272469,
+     "name": "Premier Dragonhide Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 272472,
+     "name": "Premier Dragonhide Breastplate",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 272521,
+     "name": "Premier Legionnaire's Dragonhide Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 11821,
+     "name": "Warstrife Leggings",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 18043,
+     "name": "Coal Miner Boots",
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226796,
+     "name": "Feralheart Wristguards",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 226802,
+     "name": "Feralheart Grips",
+     "enchant_id": "spell:1254768",
+     "enchant": "Forceful Thick Armor Kit"
+    },
+    "Ring 1": {
+     "id": 15855,
+     "name": "Ring of Protection",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 260216,
+     "name": "Ouroboros Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 276737,
+     "name": "Cloak of the Tidemistress",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 19323,
+     "name": "The Unstoppable Force",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 22397,
+     "name": "Idol of Ferocity",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797588723,
+    "source": "log",
+    "points": {
+     "e129582": 5,
+     "e129584": 5,
+     "e129587": 1,
+     "e129589": 2,
+     "e129598": 5,
+     "e129600": 2,
+     "e129602": 3,
+     "e129603": 2,
+     "e129604": 1,
+     "e129606": 2,
+     "e129607": 1,
+     "e129608": 2,
+     "e129609": 1,
+     "e129610": 2,
+     "e129611": 1,
+     "e129612": 3,
+     "e129613": 5,
+     "e129615": 1,
+     "e129616": 1,
+     "e129618": 5,
+     "e141188": 1
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-19T02:01:10+00:00",
+    "slots": {
+     "Head": {
+      "id": 13404,
+      "name": "Mask of the Unforgiven",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 275736,
+      "name": "Horn of Ve'han",
+      "enchant_id": "spell:1249060",
+      "enchant": "Enchant Necklace - Deflection"
+     },
+     "Shoulders": {
+      "id": 272469,
+      "name": "Premier Dragonhide Spaulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 272472,
+      "name": "Premier Dragonhide Breastplate",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
+     },
+     "Waist": {
+      "id": 272521,
+      "name": "Premier Legionnaire's Dragonhide Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 11821,
+      "name": "Warstrife Leggings",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
+     },
+     "Feet": {
+      "id": 18043,
+      "name": "Coal Miner Boots",
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
+     },
+     "Wrist": {
+      "id": 226796,
+      "name": "Feralheart Wristguards",
+      "enchant_id": "spell:1248665",
+      "enchant": "Enchant Bracer - Superior Deflection"
+     },
+     "Hands": {
+      "id": 226802,
+      "name": "Feralheart Grips",
+      "enchant_id": "spell:1254768",
+      "enchant": "Forceful Thick Armor Kit"
+     },
+     "Ring 1": {
+      "id": 15855,
+      "name": "Ring of Protection",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 260216,
+      "name": "Ouroboros Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 276737,
+      "name": "Cloak of the Tidemistress",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 19323,
+      "name": "The Unstoppable Force",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
+     },
+     "Ranged": {
+      "id": 22397,
+      "name": "Idol of Ferocity",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "zKayfhPkmxQTv1An",
+   "seen": [
+    [
+     1797588723,
+     1,
+     {
+      "Head": {
+       "id": 13404,
+       "name": "Mask of the Unforgiven",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 275736,
+       "name": "Horn of Ve'han",
+       "enchant_id": "spell:1249060",
+       "enchant": "Enchant Necklace - Deflection"
+      },
+      "Shoulders": {
+       "id": 272469,
+       "name": "Premier Dragonhide Spaulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 276737,
+       "name": "Cloak of the Tidemistress",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 272472,
+       "name": "Premier Dragonhide Breastplate",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226796,
+       "name": "Feralheart Wristguards",
+       "enchant_id": "spell:1248665",
+       "enchant": "Enchant Bracer - Superior Deflection"
+      },
+      "Hands": {
+       "id": 226802,
+       "name": "Feralheart Grips",
+       "enchant_id": "spell:1254768",
+       "enchant": "Forceful Thick Armor Kit"
+      },
+      "Waist": {
+       "id": 272521,
+       "name": "Premier Legionnaire's Dragonhide Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 11821,
+       "name": "Warstrife Leggings",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 18043,
+       "name": "Coal Miner Boots",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Ring 1": {
+       "id": 15855,
+       "name": "Ring of Protection",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 260216,
+       "name": "Ouroboros Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272437,
+       "name": "Adaptive Combat Assistant",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 19323,
+       "name": "The Unstoppable Force",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 22397,
+       "name": "Idol of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A5_46CIp4CXpDgNAAQABzA8BC47D48AosEAD46Q1BF46Q40ZRAG46RpBHyoN0ZRBI0Jb0ZRBJ4vHM8Aol5BK4vHS8AqFQALznPAM43RYAN0aQAO46QVAP47ThBQ0db0oiAS1Nd"
+  },
+  {
    "id": 140,
    "character": "Paris Healton",
    "spec": "Paladin Retribution",
@@ -76260,6 +77294,348 @@
    "seen": [],
    "race": "orc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwHiS4gag8AhBoh5AAARBB0wJ1UYACzgTADy5fAFz06AGzJnBHza21UYAIz0-AJy5oAKza3AL0QkAM46P4AN1MRAOzJtAP46P-AQ0Z_AR48G9AS0aD"
+  },
+  {
+   "id": 229,
+   "character": "Sir Runkley",
+   "spec": "Druid Balance",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB45sFACynLAD1LBBF1LizICAG4vG0AHyoNBIz0nzIiAJ4vG3AK4vG5ALyl1AMyzgANzJuAO0aQAPysCBQypxzJRAS44DT",
+   "updated": "2026-12-17T21:52:21+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 270117,
+     "name": "Shapeshifter's Helm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 11755,
+     "name": "Verek's Collar",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 22241,
+     "name": "Dark Warder's Pauldrons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 22274,
+     "name": "Grizzled Pelt",
+     "enchant_id": "spell:13858",
+     "enchant": "Enchant Chest - Superior Stamina"
+    },
+    "Waist": {
+     "id": 226772,
+     "name": "Feralheart Sash",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 11821,
+     "name": "Warstrife Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 16711,
+     "name": "Shadowcraft Boots",
+     "enchant_id": "spell:13890",
+     "enchant": "Enchant Boots - Minor Speed"
+    },
+    "Wrist": {
+     "id": 226775,
+     "name": "Feralheart Wraps",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226777,
+     "name": "Feralheart Hands",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 11669,
+     "name": "Naglering",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 12544,
+     "name": "Thrall's Resolve",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13966,
+     "name": "Mark of Tyranny",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 12066,
+     "name": "Shaleskin Cape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 11921,
+     "name": "Impervious Giant",
+     "enchant_id": "spell:13937",
+     "enchant": "Enchant 2H Weapon - Greater Impact"
+    },
+    "Ranged": {
+     "id": 263411,
+     "name": "Idol of Shifting Tides",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797544341,
+    "source": "log",
+    "points": {
+     "e129580": 3,
+     "e129582": 5,
+     "e129583": 5,
+     "e129584": 5,
+     "e129585": 3,
+     "e129587": 2,
+     "e129588": 1,
+     "e129589": 2,
+     "e129590": 1,
+     "e129591": 2,
+     "e129592": 5,
+     "e129594": 1,
+     "e129595": 3,
+     "e129596": 2,
+     "e129597": 1,
+     "e129617": 5,
+     "e129618": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-19T02:01:10+00:00",
+    "slots": {
+     "Head": {
+      "id": 270117,
+      "name": "Shapeshifter's Helm",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 11755,
+      "name": "Verek's Collar",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 22241,
+      "name": "Dark Warder's Pauldrons",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 22274,
+      "name": "Grizzled Pelt",
+      "enchant_id": "spell:13858",
+      "enchant": "Enchant Chest - Superior Stamina"
+     },
+     "Waist": {
+      "id": 226772,
+      "name": "Feralheart Sash",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 11821,
+      "name": "Warstrife Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 16711,
+      "name": "Shadowcraft Boots",
+      "enchant_id": "spell:13890",
+      "enchant": "Enchant Boots - Minor Speed"
+     },
+     "Wrist": {
+      "id": 226775,
+      "name": "Feralheart Wraps",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 226777,
+      "name": "Feralheart Hands",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 11669,
+      "name": "Naglering",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 12544,
+      "name": "Thrall's Resolve",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 13966,
+      "name": "Mark of Tyranny",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 12066,
+      "name": "Shaleskin Cape",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 11921,
+      "name": "Impervious Giant",
+      "enchant_id": "spell:13937",
+      "enchant": "Enchant 2H Weapon - Greater Impact"
+     },
+     "Ranged": {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "LRzkQfdW1NFq8thM",
+   "seen": [
+    [
+     1797544341,
+     0,
+     {
+      "Head": {
+       "id": 270117,
+       "name": "Shapeshifter's Helm",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 11755,
+       "name": "Verek's Collar",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 22241,
+       "name": "Dark Warder's Pauldrons",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 12066,
+       "name": "Shaleskin Cape",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 22274,
+       "name": "Grizzled Pelt",
+       "enchant_id": "spell:13858",
+       "enchant": "Enchant Chest - Superior Stamina"
+      },
+      "Wrist": {
+       "id": 226775,
+       "name": "Feralheart Wraps",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 226777,
+       "name": "Feralheart Hands",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Waist": {
+       "id": 226772,
+       "name": "Feralheart Sash",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 11821,
+       "name": "Warstrife Leggings",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 16711,
+       "name": "Shadowcraft Boots",
+       "enchant_id": "spell:13890",
+       "enchant": "Enchant Boots - Minor Speed"
+      },
+      "Ring 1": {
+       "id": 11669,
+       "name": "Naglering",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 12544,
+       "name": "Thrall's Resolve",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13966,
+       "name": "Mark of Tyranny",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 11921,
+       "name": "Impervious Giant",
+       "enchant_id": "spell:13937",
+       "enchant": "Enchant 2H Weapon - Greater Impact"
+      },
+      "Ranged": {
+       "id": 263411,
+       "name": "Idol of Shifting Tides",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5EvrRAEwdLAAQAB45sFACynLAD1LBBF1LizICAG4vG0AHyoNBIz0nzIiAJ4vG3AK4vG5ALyl1AMyzgANzJuAO0aQAPysCBQypxzJRAS44DT"
   },
   {
    "id": 150,
