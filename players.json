@@ -112953,6 +112953,33 @@
     ]
    },
    "log": "JaPZ2AzcT8HY9Mr7",
+   "prof": [
+    {
+     "name": "Skinning",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Enchanting",
+     "skill": 48,
+     "max": 75
+    },
+    {
+     "name": "Cooking",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Fishing",
+     "skill": 41,
+     "max": 75
+    },
+    {
+     "name": "First Aid",
+     "skill": 300,
+     "max": 300
+    }
+   ],
    "seen": [
     [
      1797631113,
@@ -113638,6 +113665,33 @@
    },
    "alts": {},
    "log": "nvF2cmhLTXZ6WqbJ",
+   "prof": [
+    {
+     "name": "Skinning",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Enchanting",
+     "skill": 48,
+     "max": 75
+    },
+    {
+     "name": "Cooking",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Fishing",
+     "skill": 41,
+     "max": 75
+    },
+    {
+     "name": "First Aid",
+     "skill": 300,
+     "max": 300
+    }
+   ],
    "seen": [
     [
      1797538330,
