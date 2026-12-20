@@ -163051,6 +163051,8 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Caramba": "Confirmados",
+    "Brencor": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Reckless": "Confirmados",
     "calentito chill": "Confirmados",
@@ -163060,6 +163062,8 @@
    "closes": 1797876000,
    "roster": false,
    "sets": {
+    "Caramba": 13,
+    "Brencor": 49,
     "Mommy Issu - Titat": 33,
     "Reckless": 151,
     "calentito chill": 28,
