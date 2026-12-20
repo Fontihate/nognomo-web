@@ -163051,12 +163051,14 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "calentito chill": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Emsis": "Confirmados"
    },
    "closes": 1797876000,
    "roster": false,
    "sets": {
+    "calentito chill": 28,
     "Beren 🥔": 139,
     "Emsis": 176
    }
@@ -163285,6 +163287,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "cicladosano": "Confirmados",
     "xhe": "Confirmados",
     "Kay": "Confirmados",
     "Terrak": "Confirmados",
@@ -163293,6 +163296,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "cicladosano": 19,
     "xhe": 219,
     "Kay": 23,
     "Terrak": 20,
@@ -163307,6 +163311,8 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · LUZ FUEGO DESTRUCCIÓN, A NUESTROS ENEMIGOS HAY QUE VENCER, LUCHANDO HASTA EL FINAAAAAAAAAAAAAAAAL",
    "asis": {
+    "Tsugi": "Confirmados",
+    "Reckless": "Confirmados",
     "TUAREN": "Confirmados",
     "Critikarrier": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
@@ -163317,6 +163323,8 @@
    "closes": 1798311600,
    "roster": false,
    "sets": {
+    "Tsugi": 295,
+    "Reckless": 151,
     "TUAREN": 296,
     "Critikarrier": 34,
     "Arcash/Deadkel": 62,
@@ -163365,6 +163373,8 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "cicladosano": "Confirmados",
+    "Grem": "Confirmados",
     "Dormamu": "Confirmados",
     "Vasilisk": "Confirmados",
     "Typhosy": "Confirmados",
@@ -163373,6 +163383,8 @@
    "closes": 1798565400,
    "roster": false,
    "sets": {
+    "cicladosano": 19,
+    "Grem": 31,
     "Dormamu": 152,
     "Vasilisk": 154,
     "Typhosy": 148,
