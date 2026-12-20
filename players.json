@@ -162927,7 +162927,7 @@
     "Gangalee": "Confirmados"
    },
    "closes": 1797796800,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Ömeguita": 217,
     "Reckless": 151,
@@ -162987,28 +162987,6 @@
     "HEREJE": 27,
     "Fuwar": 51,
     "Gangalee": 210
-   },
-   "team": {
-    "Terrak": 20,
-    "Hectortitas": 159,
-    "bladorz": 5,
-    "Zeon": 15,
-    "skiizik": 150,
-    "Txojanba": 54,
-    "Docma": 38,
-    "Corle": 37,
-    "Antha": 199,
-    "Cille": 22,
-    "Thila": 32,
-    "Torvik": 155,
-    "Cazalleta": 208,
-    "Mommy Issu - Titat": 33,
-    "Muitox": 153,
-    "Nardur": 138,
-    "Faletelol": 59,
-    "Fuwar": 51,
-    "Emar": 47,
-    "Lenaoxton": 63
    }
   },
   {
@@ -163302,16 +163280,38 @@
    }
   },
   {
+   "id": "rh-1584300483340669039",
+   "d": "2026-12-26",
+   "t": "20:00",
+   "n": "10 · BARROW DEEPS LIBERAR A SONYA VERSION NAVIDAD",
+   "k": "raid10",
+   "note": "Lidera Vicentarro · LUZ FUEGO DESTRUCCIÓN, A NUESTROS ENEMIGOS HAY QUE VENCER, LUCHANDO HASTA EL FINAAAAAAAAAAAAAAAAL",
+   "asis": {
+    "Minicunga": "Confirmados",
+    "Vicentarro": "Confirmados"
+   },
+   "closes": 1798311600,
+   "roster": false,
+   "sets": {
+    "Minicunga": 227,
+    "Vicentarro": 161
+   }
+  },
+  {
    "id": "rh-1584290167609368678",
    "d": "2026-12-27",
    "t": "21:00",
    "n": "20 · RAID 2 BUENA",
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
-   "asis": {},
+   "asis": {
+    "Emsis": "Confirmados"
+   },
    "closes": 1798401600,
    "roster": false,
-   "sets": {}
+   "sets": {
+    "Emsis": 43
+   }
   },
   {
    "id": "rh-1584290216594907170",
@@ -163320,10 +163320,14 @@
    "n": "20 · RAID 1 DEL AVERNO",
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
-   "asis": {},
+   "asis": {
+    "Emsis": "Confirmados"
+   },
    "closes": 1798488000,
    "roster": false,
-   "sets": {}
+   "sets": {
+    "Emsis": 43
+   }
   },
   {
    "id": "rh-1584297785627508747",
@@ -163333,12 +163337,14 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Vasilisk": "Confirmados",
     "Typhosy": "Confirmados",
     "bladorz": "Confirmados"
    },
    "closes": 1798565400,
    "roster": false,
    "sets": {
+    "Vasilisk": 154,
     "Typhosy": 148,
     "bladorz": 58
    }
@@ -163351,11 +163357,13 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Emsis": "Confirmados",
     "Kay": "Confirmados"
    },
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Emsis": 43,
     "Kay": 23
    }
   },
@@ -163367,11 +163375,13 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Emsis": "Confirmados",
     "Kay": "Confirmados"
    },
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Emsis": 43,
     "Kay": 23
    }
   }
