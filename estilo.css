@@ -9,7 +9,7 @@ a{color:var(--lk);text-decoration:none}a:hover{text-decoration:underline}
 header{background:linear-gradient(#1a1f2b,#10131a);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
 .top{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:10px 0}
 .brand{font:700 26px/1 Cinzel,serif;color:var(--gold);letter-spacing:.5px;white-space:nowrap}.brand small{display:block;font:600 11px "Open Sans";color:var(--dim);letter-spacing:0}
-nav.main{display:flex;gap:4px;flex-wrap:wrap}nav.main a{color:var(--ink);padding:10px 14px;border-radius:6px;font-weight:600;min-height:44px;display:flex;align-items:center}
+nav.main{display:flex;gap:4px;flex-wrap:wrap}nav.main a{color:var(--ink);padding:10px 11px;border-radius:6px;font-weight:600;min-height:44px;display:flex;align-items:center}
 nav.main a.on{background:var(--bg3);color:var(--gold)}
 .sub{display:flex;gap:2px;overflow-x:auto;border-top:1px solid var(--line)}.sub a{color:var(--dim);padding:10px 14px;font-weight:600;white-space:nowrap;border-bottom:3px solid transparent;min-height:44px;display:flex;align-items:center}
 .sub a.on{color:var(--ink);border-color:var(--gold)}
@@ -73,7 +73,7 @@ td:not(.who)>.wn{display:none}
 @media(max-width:700px){.t.items td,.t.items th{padding:7px 6px}.t.items .who{display:none}td:not(.who)>.wn{display:block;font-size:12.5px;margin-top:4px}}
 .t .muted{font-size:12.5px}
 /* Buscador de la cabecera (guild.js) */
-.search{margin-left:auto;position:relative;flex:1 1 220px;max-width:380px}.search input{width:100%;background:#0b0d12;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:10px 12px;font:16px "Open Sans"}
+.search{margin-left:auto;position:relative;flex:1 1 170px;max-width:340px}.search input{width:100%;background:#0b0d12;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:10px 12px;font:16px "Open Sans"}
 #sres{position:absolute;top:100%;left:0;right:0;background:var(--bg2);border:1px solid var(--line);border-radius:6px;margin-top:4px;max-height:60vh;overflow:auto}
 #sres>*{display:flex;gap:8px;justify-content:space-between;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}#sres small{color:var(--dim);text-align:right}
 /* Móvil: los menús y las clases en una fila que se desliza, los jugadores en un desplegable. .solopc y .solomo: solo en uno de los dos */
@@ -119,3 +119,8 @@ a.cp{color:var(--lk);font-weight:600}.slot .sv.cp{display:block;font-weight:400}
 .aviso{max-width:80ch;margin:-12px 0 18px;font-size:13px;color:var(--dim)}
 .aviso summary{cursor:pointer;color:#ffb066}
 .aviso p{margin:6px 0 0;line-height:1.5}
+
+/* Bonus de set en el móvil: los puntos bajan de línea en vez de salirse (2026-12-20) */
+@media(max-width:700px){.stbox.sets>.tipped{flex-wrap:wrap;gap:2px 12px}.stbox.sets>.tipped>b{white-space:normal;text-align:right;margin-left:auto}}
+/* «Calculando»: la spec debajo del nombre, como en las demás filas (2026-12-20) */
+.pl:has(>span.f-1)>span:first-child small{display:block}.pl .f-1{color:var(--dim);font-weight:600}

@@ -12,7 +12,7 @@
 @media(max-width:700px){.pf .t td,.pf .t th{padding:6px 5px;font-size:13px}.pf .hide-mo{display:none}}
 </style></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
-<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a><a href="preparacion.html">Preparación</a><a href="ratometro.html">Ratómetro</a></nav></div></div></header>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="ratometro.html">Ratómetro</a></nav></div></div></header>
 <main class="wrap pf"><h1 id="title">Perfil</h1><p class="lead" id="lead">Cargando… (la primera vez tarda unos segundos)</p><div id="panel" role="status"></div></main>
 <div id="tt" role="tooltip"></div><footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 <script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
@@ -136,12 +136,12 @@ function spec(s,sim,prebis,all,P){
     P?nota(s,P,lists):score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),Comun.from(s),
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
-    ...(sim?.plan?[(()=>{const a=el('a','chip','Plan de equipo');a.href='plan.html?set='+s.id;return a})()]:[]),
+    ...(sim?.plan?[(()=>{const got=new Set(JSON.parse(localStorage.getItem('plan:'+s.id)||'[]')),nx=P?.steps.find(t=>Object.values(t.change).some(x=>x&&!got.has(x.n))),x=nx&&Object.values(nx.change).find(x=>x&&!got.has(x.n));const a=el('a','chip','Plan de equipo',...(x?[el('small','','\u00a0· siguiente: '+x.n)]:[]));a.href='plan.html?set='+s.id;return a})()]:[]),
     ...(P?following(s,P,lists):up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]));
   Comun.addSets(card,s,HEAL[s.id]&&(x=>Healers.setPts(HEAL[s.id].W.m5,x)));
   // «+N opciones» del hueco: lleva a la pestaña «Todo su equipo», en vez del tooltip (Andrés, 2026-12-19)
   for(const d of card.querySelectorAll('.alts.tipped')){const n=d.parentElement.querySelector('.sl')?.textContent||'',b=el('button','alts',d.firstChild.textContent);
-    b.type='button';b.style.cssText='background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted';b.onclick=()=>GOALL(kind(n));d.replaceWith(b)}
+    b.type='button';b.style.cssText='background:none;border:0;padding:0 0 0 8px;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted;white-space:nowrap';b.onclick=()=>GOALL(kind(n));d.replaceWith(b)}
   return [card,...(P?compare(s,lists,P):[]),tal];
 }
 
