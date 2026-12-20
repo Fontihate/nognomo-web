@@ -439,5 +439,5 @@ const Comun = (() => {
       + (s.version ? ' con WoWSims ' + s.version : '');
   };
 
-  return {from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, gold, loadSets, setOf, setsOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
+  return {from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, shopTerm, gold, loadSets, setOf, setsOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
 })();
