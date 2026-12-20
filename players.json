@@ -163287,12 +163287,16 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · LUZ FUEGO DESTRUCCIÓN, A NUESTROS ENEMIGOS HAY QUE VENCER, LUCHANDO HASTA EL FINAAAAAAAAAAAAAAAAL",
    "asis": {
+    "Arcash/Deadkel": "Confirmados",
+    "Stenald": "Confirmados",
     "Minicunga": "Confirmados",
     "Vicentarro": "Confirmados"
    },
    "closes": 1798311600,
    "roster": false,
    "sets": {
+    "Arcash/Deadkel": 62,
+    "Stenald": 36,
     "Minicunga": 227,
     "Vicentarro": 161
    }
@@ -163337,6 +163341,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Dormamu": "Confirmados",
     "Vasilisk": "Confirmados",
     "Typhosy": "Confirmados",
     "bladorz": "Confirmados"
@@ -163344,6 +163349,7 @@
    "closes": 1798565400,
    "roster": false,
    "sets": {
+    "Dormamu": 152,
     "Vasilisk": 154,
     "Typhosy": 148,
     "bladorz": 58
