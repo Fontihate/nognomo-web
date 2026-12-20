@@ -261,6 +261,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   // Healers: un ítem que no está en icons.webp sale con el icono de wowhead
   const bot = JSON.parse(fs.readFileSync('/web/players.json')), healer = bot.sets.find(s => s.role === 'healer');
   healer.slots.Head = {...healer.slots.Head, id: 999999, name: 'Nuevo'};
+  healer.alts = {}; healer.seen = [];  // sin más cascos suyos: si no, su mejor equipo podría elegir otro (Agrath, 2026-12-20)
   bot.items[999999] = {...Object.values(bot.items)[0], n: 'Nuevo', ic: -1, icon: 'inv_nuevo'};
   const fake = await open('sets.html');
   await fake.route('**/players.json', r => r.fulfill({json: bot}));
