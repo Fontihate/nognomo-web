@@ -20400,13 +20400,13 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 271,
+     "skill": 296,
      "max": 300
     },
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 295,
+     "skill": 296,
      "max": 300
     },
     {
@@ -20776,13 +20776,13 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 271,
+     "skill": 296,
      "max": 300
     },
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 295,
+     "skill": 296,
      "max": 300
     },
     {
@@ -34515,7 +34515,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 33,
+     "skill": 35,
      "max": 75
     },
     {
@@ -34806,7 +34806,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 33,
+     "skill": 35,
      "max": 75
     },
     {
@@ -44839,13 +44839,13 @@
     {
      "id": 185,
      "name": "Cooking",
-     "skill": 250,
+     "skill": 300,
      "max": 300
     },
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 245,
+     "skill": 264,
      "max": 300
     },
     {
@@ -46592,13 +46592,13 @@
     {
      "id": 185,
      "name": "Cooking",
-     "skill": 250,
+     "skill": 300,
      "max": 300
     },
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 245,
+     "skill": 264,
      "max": 300
     },
     {
@@ -47115,13 +47115,13 @@
     {
      "id": 185,
      "name": "Cooking",
-     "skill": 250,
+     "skill": 300,
      "max": 300
     },
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 245,
+     "skill": 264,
      "max": 300
     },
     {
@@ -69647,7 +69647,7 @@
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 64,
+     "skill": 68,
      "max": 150
     },
     {
@@ -74339,7 +74339,7 @@
     {
      "id": 186,
      "name": "Mining",
-     "skill": 295,
+     "skill": 299,
      "max": 300
     },
     {
@@ -77889,7 +77889,7 @@
     {
      "id": 185,
      "name": "Cooking",
-     "skill": 3,
+     "skill": 4,
      "max": 75
     },
     {
@@ -129124,7 +129124,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 48,
+     "skill": 50,
      "max": 75
     },
     {
@@ -129841,7 +129841,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 48,
+     "skill": 50,
      "max": 75
     },
     {
@@ -133116,7 +133116,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 244,
+     "skill": 249,
      "max": 300
     },
     {
@@ -141329,10 +141329,10 @@
    "log": "9XPkQ2C6hZfydpr8",
    "prof": [
     {
-     "id": 186,
-     "name": "Mining",
-     "skill": 300,
-     "max": 300
+     "id": 164,
+     "name": "Blacksmithing",
+     "skill": 211,
+     "max": 225
     },
     {
      "id": 202,
