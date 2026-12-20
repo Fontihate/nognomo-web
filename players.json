@@ -163327,6 +163327,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · LUZ FUEGO DESTRUCCIÓN, A NUESTROS ENEMIGOS HAY QUE VENCER, LUCHANDO HASTA EL FINAAAAAAAAAAAAAAAAL",
    "asis": {
+    "Faletelol": "Confirmados",
     "Rega": "Confirmados",
     "Tsugi": "Confirmados",
     "Reckless": "Confirmados",
@@ -163340,6 +163341,7 @@
    "closes": 1798311600,
    "roster": false,
    "sets": {
+    "Faletelol": 59,
     "Rega": 214,
     "Tsugi": 295,
     "Reckless": 151,
