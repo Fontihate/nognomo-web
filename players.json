@@ -163280,6 +163280,54 @@
     "Typhosy": 148,
     "Emsis": 43
    }
+  },
+  {
+   "id": "rh-1584290167609368678",
+   "d": "2026-12-27",
+   "t": "21:00",
+   "n": "20 · RAID 2 BUENA",
+   "k": "raid20",
+   "note": "Lidera chechu · MOUNT HYJAL",
+   "asis": {},
+   "closes": 1798401600,
+   "roster": false,
+   "sets": {}
+  },
+  {
+   "id": "rh-1584290216594907170",
+   "d": "2026-12-28",
+   "t": "21:00",
+   "n": "20 · RAID 1 DEL AVERNO",
+   "k": "raid20",
+   "note": "Lidera chechu · MOUNT HYJAL",
+   "asis": {},
+   "closes": 1798488000,
+   "roster": false,
+   "sets": {}
+  },
+  {
+   "id": "rh-1584290227793694883",
+   "d": "2027-01-03",
+   "t": "21:00",
+   "n": "20 · RAID 2 BUENA",
+   "k": "raid20",
+   "note": "Lidera chechu · MOUNT HYJAL",
+   "asis": {},
+   "closes": 1799006400,
+   "roster": false,
+   "sets": {}
+  },
+  {
+   "id": "rh-1584290240086937672",
+   "d": "2027-01-04",
+   "t": "21:00",
+   "n": "20 · RAID 1 DEL AVERNO",
+   "k": "raid20",
+   "note": "Lidera chechu · MOUNT HYJAL",
+   "asis": {},
+   "closes": 1799092800,
+   "roster": false,
+   "sets": {}
   }
  ]
 }
