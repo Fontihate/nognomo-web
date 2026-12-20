@@ -65150,8 +65150,8 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHAF0ZCAG4vHNAH472OhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALyEdAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT",
-   "updated": "2026-12-19T20:29:47+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHAF0ZCAG4vHNAH472OhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT",
+   "updated": "2026-12-20T13:11:34+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -65209,8 +65209,8 @@
      "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 9533,
-     "name": "Masons Fraternity Ring",
+     "id": 15855,
+     "name": "Ring of Protection",
      "enchant_id": null,
      "enchant": null
     },
@@ -65252,7 +65252,7 @@
     }
    },
    "tree": {
-    "time": 1797712146,
+    "time": 1797772258,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -65279,7 +65279,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-19T20:29:47+00:00",
+    "at": "2026-12-20T13:11:34+00:00",
     "slots": {
      "Head": {
       "id": 13404,
@@ -65336,8 +65336,8 @@
       "enchant": "Rugged Armor Kit"
      },
      "Ring 1": {
-      "id": 9533,
-      "name": "Masons Fraternity Ring",
+      "id": 15855,
+      "name": "Ring of Protection",
       "enchant_id": null,
       "enchant": null
      },
@@ -65517,7 +65517,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHAF0ZCAG4vHNAH472OhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALyEdAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHAF0ZCAG4vHNAH472OhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT"
   },
   {
    "id": 267,
