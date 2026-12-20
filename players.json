@@ -163051,6 +163051,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Reckless": "Confirmados",
     "calentito chill": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Emsis": "Confirmados"
@@ -163058,6 +163059,7 @@
    "closes": 1797876000,
    "roster": false,
    "sets": {
+    "Reckless": 151,
     "calentito chill": 28,
     "Beren 🥔": 139,
     "Emsis": 176
@@ -163287,6 +163289,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Reckless": "Confirmados",
     "cicladosano": "Confirmados",
     "xhe": "Confirmados",
     "Kay": "Confirmados",
@@ -163296,6 +163299,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Reckless": 151,
     "cicladosano": 19,
     "xhe": 219,
     "Kay": 23,
@@ -163373,6 +163377,10 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Reckless": "Confirmados",
+    "skiizik": "Confirmados",
+    "Zeon": "Confirmados",
+    "Hectortitas": "Confirmados",
     "cicladosano": "Confirmados",
     "Grem": "Confirmados",
     "Dormamu": "Confirmados",
@@ -163383,6 +163391,10 @@
    "closes": 1798565400,
    "roster": false,
    "sets": {
+    "Reckless": 151,
+    "skiizik": 150,
+    "Zeon": 15,
+    "Hectortitas": 159,
     "cicladosano": 19,
     "Grem": 31,
     "Dormamu": 152,
