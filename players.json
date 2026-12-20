@@ -163044,6 +163044,24 @@
    }
   },
   {
+   "id": "rh-1584308356993253449",
+   "d": "2026-12-21",
+   "t": "19:00",
+   "n": "10 · BARROW DEEPS LAST BOSS",
+   "k": "raid10",
+   "note": "Lidera Emsis",
+   "asis": {
+    "Beren 🥔": "Confirmados",
+    "Emsis": "Confirmados"
+   },
+   "closes": 1797876000,
+   "roster": false,
+   "sets": {
+    "Beren 🥔": 139,
+    "Emsis": 176
+   }
+  },
+  {
    "id": "rh-1583426502085582940",
    "d": "2026-12-21",
    "t": "21:00",
@@ -163267,6 +163285,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "xhe": "Confirmados",
     "Kay": "Confirmados",
     "Terrak": "Confirmados",
     "Thila": "Confirmados"
@@ -163274,6 +163293,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "xhe": 219,
     "Kay": 23,
     "Terrak": 20,
     "Thila": 18
@@ -163287,6 +163307,8 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · LUZ FUEGO DESTRUCCIÓN, A NUESTROS ENEMIGOS HAY QUE VENCER, LUCHANDO HASTA EL FINAAAAAAAAAAAAAAAAL",
    "asis": {
+    "TUAREN": "Confirmados",
+    "Critikarrier": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Stenald": "Confirmados",
     "Minicunga": "Confirmados",
@@ -163295,6 +163317,8 @@
    "closes": 1798311600,
    "roster": false,
    "sets": {
+    "TUAREN": 296,
+    "Critikarrier": 34,
     "Arcash/Deadkel": 62,
     "Stenald": 36,
     "Minicunga": 227,
