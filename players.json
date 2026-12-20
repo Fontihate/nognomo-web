@@ -164964,6 +164964,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "xhe": "Confirmados",
     "Fuwar": "Confirmados",
     "Ömeguita": "Confirmados",
     "Tsugi": "Confirmados",
@@ -164989,6 +164990,7 @@
    "closes": 1797883200,
    "roster": true,
    "sets": {
+    "xhe": 219,
     "Fuwar": 51,
     "Ömeguita": 217,
     "Tsugi": 295,
