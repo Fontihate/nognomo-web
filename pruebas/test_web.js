@@ -555,7 +555,9 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
         steps: [{part: 'rápido', total: v(1, 1), change: {Neck: it(3, 'Cuello <b>', {o: 'Crafteo', e: 'rápido'})}},
           {part: 'raid', total: v(5, -4), change: {Neck: it(4, 'Cuello de raid', {o: 'Hyjal Summit · trash', e: 'raid'})}},
           {part: 'rápido', total: v(6, -4), change: {Waist: it(5, 'Cinto', {own: 1})}},
-          {part: 'junto', total: v(10, -10), change: {Head: it(6, 'Casco', {o: 'Hyjal Summit · trash', e: 'raid'}), Feet: it(7, 'Botas', {o: 'Reputación · X', e: 'lento'}), 'Off Hand': null}}],
+          {part: 'grupo', total: v(7, -5), change: {Shoulders: it(10, 'Hombreras de raid', {o: 'Hyjal Summit · trash', e: 'raid'}), Hands: it(11, 'Guantes', {o: 'Crafteo', e: 'rápido'})}},
+          {part: 'junto', total: v(10, -10), change: {Head: it(6, 'Casco', {o: 'Hyjal Summit · trash', e: 'raid'}), Feet: it(7, 'Botas', {o: 'Reputación · X', e: 'lento', r: {f: 'X', now: 5, v: 10, m: 6000, need: 8}}), 'Off Hand': null}}],
+        rep: [{for: 'Botas', total: v(2, -1), change: {Feet: it(9, 'Botas de amistoso', {o: 'Reputación · X, amistoso', e: 'lento'})}}],
         pvp: [{total: v(3, -1), later: 'Botas', change: {Feet: it(8, 'Botas de Warsong', {o: 'Reputación · Warsong Outriders, exaltado', e: 'lento'})}}],
         slots: [{k: 'Neck', top: [it(4, 'Cuello de raid', {o: 'Hyjal Summit · trash', e: 'raid', ...v(4, -3)})]}], weights: {0: .1, 17: .05, main_hand_dps: .3}};
       psims[x.id] = {url: x.url, key: x.key, version: 'v1', date: '2026-12-15', best: [], tested: 1, slots: {}, plan: 1};
@@ -565,6 +567,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.goto(N + 'perfil.html?pj=' + encodeURIComponent(x.character) + '#' + x.id);
       // cuánto rinde frente a lo mejor sin raid (cuenta el «Cinto», que va detrás de la raid), y sin encantar el pecho nadie está listo (Andrés, 2026-12-16)
       assert.match(await text(p, '.nota'), role === 'dps' ? /Rinde al96 %/ : /Rinde al98 %/);  // en tanks, la media de amenaza y aguante: (2+1)/2 de encantar por lo de las piezas
+      assert.ok(!/Hombreras de raid/.test(await text(p, '#panel')), 'un paso «grupo» con piezas de raid no sale en el perfil sin estar listo');
       const bare = JSON.parse(JSON.stringify(d)), y = bare.sets.find(z => z.id === x.id);
       for (const n of ['Head', 'Chest']) y.slots[n] = {id: 1, name: 'Pieza ' + n};
       await p.route('**/players.json', r => r.fulfill({json: bare}));
@@ -600,9 +603,12 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       assert.match(t, /1000[^]*1122/, 'base y objetivo');
       assert.equal(await p.locator('.plan .st').first().locator('.ga').count(), 0, 'lo que ya tiene y no lleva');
       assert.equal(await p.locator('.plan .st').nth(1).locator('.ga').count(), role === 'dps' ? 1 : 2, role);
-      assert.deepEqual(await p.locator('.plan h2').allTextContents(), ['Tu siguiente paso', '0. Con lo que ya tienes', '1. Lo rápido', '2. Lo que buscas en raid', '3. El cambio grande: estas 2, a la vez', 'En raid']);
+      assert.deepEqual(await p.locator('.plan h2').allTextContents(), ['Tu siguiente paso', '0. Con lo que ya tienes', '1. Lo rápido', '2. Lo que buscas en raid', '3. El cambio grande: estas 2, a la vez', 'Mientras subes la reputación', 'En raid']);
       assert.match(t, /Cuello <b>[^]*Provisional: luego va Cuello de raid[^]*quitas Cuello <b>[^]*Cinto[^]*Ya la tienes/);
       assert.equal(await p.locator('.plan .bo').count(), 1);
+      // la reputación según Blizzard: lo que le falta, y lo de los niveles anteriores mientras sube (2026-12-20)
+      assert.match(t, /Botas[^]*Aún no: vas por Amistoso \(10\/6000\)/);
+      assert.match(t, /Botas de amistoso[^]*Ya puedes[^]*Hasta tener Botas/);
       // la reputación PvP: plegada y aparte, nunca en los pasos (2026-12-20)
       await p.getByText('Si haces PvP: 1 pieza opcional').click();
       assert.match(await text(p, '#panel'), /Botas de Warsong[^]*Provisional: luego va Botas/);

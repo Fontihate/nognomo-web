@@ -77,9 +77,11 @@ const sum=t=>'dps' in t?t.dps:t.tps-t.dtps;
 const diff=(a,b)=>Object.fromEntries(Object.keys(b).map(k=>[k,b[k]-(a?.[k]||0)]));
 // Cada cambio con lo que suma él solo: {slots, part, gain}. Los de encantar van delante
 function moves(P){return P.steps.map((t,i)=>({...t,gain:diff(P.steps[i-1]?.total,t.total)}))}
-const isRaid=t=>t.part==='raid'||t.part==='junto';
+// un paso «grupo» puede llevar piezas de raid: cuenta por sus piezas (2026-12-20)
+const isRaid=t=>t.part==='raid'||t.part==='junto'||Object.values(t.change).some(x=>x&&!x.own&&x.e==='raid');
 // Lo que puede llevar sin raid: también los pasos sin raid que el plan pone detrás de uno de raid, si ese hueco no lo ocupa ya la raid
-function free(P){const raid=new Set();return moves(P).filter(t=>{const L=Object.keys(t.change);if(isRaid(t)){L.forEach(n=>raid.add(n));return false}return!L.some(n=>raid.has(n))})}
+// Lo que aún no puede llevar por su reputación (x.r) va con lo de raid: no se le sugiere todavía (Andrés, 2026-12-20)
+function free(P){const raid=new Set();return moves(P).filter(t=>{const L=Object.keys(t.change);if(isRaid(t)||Object.values(t.change).some(x=>x&&x.r&&!x.own)){L.forEach(n=>raid.add(n));return false}return!L.some(n=>raid.has(n))})}
 const add=L=>L.reduce((a,t)=>Object.fromEntries(Object.keys(t.gain).map(k=>[k,(a[k]||0)+t.gain[k]])),{});
 // Listo para raid (Andrés, 2026-12-16): sin los encantamientos, nadie; solo se perdonan cabeza, pantalones y hombros
 const FORGIVEN=['Head','Legs','Shoulders'],READY=95,GO=90;
