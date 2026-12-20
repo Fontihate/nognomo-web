@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261220a"></script><script src="guild.js"></script>
 <style>
-.plan .cshop{position:static;max-width:560px}
+.plan .buy{margin-left:6px;padding:0 6px;border:1px solid var(--lk);border-radius:4px;background:none;color:var(--lk);font:inherit;font-size:12px;cursor:pointer}
 main.plan{max-width:980px}
 .plan .q1{color:#fff}.plan .q2{color:#1eff00}.plan .q3{color:#4a9eff}.plan .q4{color:#b36cff}.plan .q5{color:#ff8000}
 .plan .ic{width:40px;height:40px}
@@ -66,7 +66,15 @@ const LVL = {1: 'Odiado', 2: 'Hostil', 3: 'Poco amistoso', 4: 'Neutral', 5: 'Ami
 // x.r: lo que le falta de reputación según Blizzard (Andrés, 2026-12-20)
 const lock = r => ` · Aún no: vas por ${LVL[r.now] || 'Neutral'}${r.m ? ` (${r.v}/${r.m})` : ''}`;
 let PRICES = null;  // precios.json; el crédito a Umbral Market va al final de la página
-const cost = x => { const [ah, craft] = (!x.own && PRICES?.p[x.id]) || []; if (!ah && !craft) return []; const a = link(`${UM}/item/${x.id}`, [ah && 'AH ' + gold(ah), craft && 'Craftear ' + gold(craft)].filter(Boolean).join(' · ')); a.className = 'sl'; return [' · ', a]; };
+// Al lado del precio (Andrés, 2026-12-20): copia la lista para Auctionator, los materiales si se craftea y si no la pieza
+const buy = x => {
+  const r = PRICES.r?.[x.id], b = el('button', 'buy', 'Copiar lista de la compra'), name = ('NO GNOMO ' + x.n + (r ? ' · mats' : '')).replace(/[\^"]/g, '');
+  b.type = 'button'; b.title = 'Para Auctionator: Shopping → Import';
+  b.onclick = () => navigator.clipboard?.writeText([name, ...(r ? r[1].map(([g, n]) => Comun.shopTerm(PRICES.n[g][0], Math.ceil(1 / r[0]) * n)) : [Comun.shopTerm(x.n, 1)])].join('^'))
+    .then(() => { b.textContent = 'Copiada: Auctionator → Shopping → Import'; setTimeout(() => b.textContent = 'Copiar lista de la compra', 2500) }, () => {});
+  return b;
+};
+const cost = x => { const [ah, craft] = (!x.own && PRICES?.p[x.id]) || []; if (!ah && !craft) return []; const a = link(`${UM}/item/${x.id}`, [ah && 'AH ' + gold(ah), craft && 'Craftear ' + gold(craft)].filter(Boolean).join(' · ')); a.className = 'sl'; return [' · ', a, ...(x.e === 'raid' ? [] : [buy(x)])]; };
 const origin = x => el('span', 'o ' + (x.own ? 'f' : {'rápido': 'f', lento: 'l'}[x.e] || 'raid'), x.own ? 'Ya la tienes' : x.o || 'Origen por confirmar', ...(x.r && !x.own ? [el('span', 'sl', lock(x.r))] : []), ...cost(x));
 const locked = t => Object.values(t.change).some(x => x && x.r && !x.own);
 // Stats de wowsims (proto Stat) para «lo que vale cada stat»
@@ -195,36 +203,8 @@ Promise.all(['planes.json', 'players.json', 'precios.json', 'empates.json'].map(
     return el('li', 'st', el('span', 'nu', '↗'), piece(x, ' ', el('span', 'sl', es(sl)), el('div', '', origin(x), ...(x.r ? [] : [el('span', 'sl', ' · Ya puedes')]), el('div', 'sl', 'Hasta tener ' + t.for))), gains(keys, ench, at(ench, t.total))); });
   const stale = d.url !== s.url || (d.key || '') !== (s.key || '');
   const fold = (t, ...kids) => el('details', '', el('summary', '', t), ...kids);
-  // Lista de la compra (Andrés, 2026-12-20): lo que falta del plan que se vende o se craftea, sin raid ni lo que su reputación aún no deja
-  const shop = (() => {
-    const want = new Map();
-    for (const c of cards) if (c.part !== 'raid' && !done(c.t) && !locked(c.t)) for (const x of Object.values(c.t.change)) if (x && !x.own && x.e !== 'raid' && !got.has(x.n) && (PRICES?.p[x.id]?.[0] || PRICES?.r?.[x.id])) want.set(x.id, x);
-    if (!want.size) return [];
-    const MK = 'nognomo_compra_modo', mode = el('select', 'cshn', el('option', '', 'Las piezas (AH)'), el('option', '', 'Materiales para craftearlas'));
-    mode.options[0].value = 'cons'; mode.options[1].value = 'mats';
-    try { mode.value = localStorage.getItem(MK) === 'mats' ? 'mats' : 'cons' } catch (e) {}
-    const text = el('textarea', 'csht'), total = el('p', 'muted'), copy = el('button', 'cmore', 'Copiar');
-    text.readOnly = true; text.rows = 4; copy.type = 'button';
-    const render = () => {
-      const mats = mode.value === 'mats', lines = new Map(), add = (nm, n, p) => { const x = lines.get(nm) || [0, p]; x[0] += n; lines.set(nm, x); };
-      let raw = 0;
-      for (const x of want.values()) { const r = mats && PRICES.r?.[x.id];
-        if (r) for (const [g, n] of r[1]) add(PRICES.n[g][0], Math.ceil(1 / r[0]) * n, PRICES.n[g][1]);
-        else { add(x.n, 1, PRICES.p[x.id]?.[0]); if (mats) raw++; } }
-      text.value = [('NO GNOMO ' + s.character + (mats ? ' · mats' : '')).replace(/[\^"]/g, ''), ...[...lines].map(([nm, [n]]) => Comun.shopTerm(nm, n))].join('^');
-      const sum = [...lines.values()].reduce((a, [n, p]) => a + (p || 0) * n, 0);
-      total.textContent = `${lines.size} ${mats ? 'materiales' : (lines.size > 1 ? 'piezas' : 'pieza')}${sum ? ' · unos ' + gold(sum) + ' a precio de AH' : ''}` + (raw ? ` · ${raw} sin receta: se compra${raw > 1 ? 'n' : ''} hecha${raw > 1 ? 's' : ''}` : '');
-      try { localStorage.setItem(MK, mode.value) } catch (e) {}
-    };
-    mode.onchange = render;
-    copy.onclick = () => { text.select(); navigator.clipboard?.writeText(text.value).then(() => { copy.textContent = 'Copiado'; setTimeout(() => copy.textContent = 'Copiar', 1500) }, () => {}) };
-    render();
-    return [el('h2', '', 'Lista de la compra'), ex('Lo que te falta del plan y se compra en la AH o se craftea (' + [...want.values()].map(x => x.n).join(', ') + '). Lo que marcas como conseguido sale de la lista.'),
-      el('div', 'cshop', el('label', 'muted', 'Comprar', mode), text, el('div', 'cshb', copy), total, el('p', 'muted', 'En el juego: Auctionator → Shopping → Import, pega el texto y busca la lista.'))];
-  })();
   panel.replaceChildren(...(stale ? [el('p', 'old', 'Su equipo ha cambiado después de calcularlo. El servidor lo vuelve a calcular solo.')] : []), ...head, ...next, ...tools, ...zeroTitle, ...zero, ...parts,
     ...(d.steps.length ? [] : [el('p', 'ex', 'No hemos encontrado ninguna pieza que le mejore.')]),
-    ...shop,
     ...(rep.length ? [el('h2', '', 'Mientras subes la reputación'), ex('Las piezas de los niveles anteriores de esa reputación. Lo que te subiría cada una hoy, con lo que ya tienes:'), el('ol', '', ...rep)] : []),
     ...(pvp.length ? [fold(`Si haces PvP: ${pvp.length} ${pvp.length > 1 ? 'piezas opcionales' : 'pieza opcional'}`, ex('Reputaciones de Warsong, Arathi y Darkspear. Llevan mucho tiempo para lo que dan, así que no entran en el plan ni en tu objetivo. Lo que te subiría cada una hoy, con lo que ya tienes:'), el('ol', '', ...pvp))] : []),
     ...(where.length ? [el('h2', '', 'En raid'), fold(`Qué te interesa de cada boss (${where.length})`, ex('Lo que te falta del plan, por boss, para mirarlo durante la raid.'), el('div', 'bs', ...where))] : []), ...extras(d, keys, prices),
