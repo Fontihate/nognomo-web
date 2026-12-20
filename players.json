@@ -160160,6 +160160,7 @@
    "closes": 1796932800,
    "roster": false,
    "sets": {
+    "Morge Simpson": 273,
     "Anuth": 142,
     "Axx": 141,
     "Alejandro Sombritas": 35,
@@ -160256,7 +160257,9 @@
     "Guiko": 231,
     "Pendregon": 232,
     "Gloul": 169,
+    "Inspector Debilleteras": 266,
     "Javixo": 245,
+    "_kumai": 269,
     "Gyoon": 156,
     "Varannis": 167
    }
@@ -160642,6 +160645,7 @@
    "closes": 1797706800,
    "roster": false,
    "sets": {
+    "Sponky": 291,
     "Reckless": 151,
     "Rega": 214,
     "Minicunga": 227,
@@ -160812,6 +160816,7 @@
    "roster": true,
    "sets": {
     "Ömeguita": 217,
+    "Tsugi": 295,
     "Caramba": 13,
     "Gloul": 169,
     "Varannis": 167,
@@ -160849,7 +160854,7 @@
     "calentito chill": 28,
     "Squalol": 53,
     "Ömeguita": 217,
-    "Tsugi": null,
+    "Tsugi": 295,
     "Guiko": 231
    }
   },
@@ -161044,12 +161049,13 @@
     "Gloul": 169,
     "Javixo": 245,
     "Axx": 141,
+    "Inspector Debilleteras": 266,
     "Guiko": 231,
     "Gyoon": 156,
     "Paris": 140
    },
    "team": {
-    "Inspector Debilleteras": null,
+    "Inspector Debilleteras": 266,
     "Pendregon": 232,
     "Guiko": 231,
     "Gyoon": 156,
