@@ -566,7 +566,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.route('**/sims.json', r => r.fulfill({json: psims}));
       await p.goto(N + 'perfil.html?pj=' + encodeURIComponent(x.character) + '#' + x.id);
       // cuánto rinde frente a lo mejor sin raid (cuenta el «Cinto», que va detrás de la raid), y sin encantar el pecho nadie está listo (Andrés, 2026-12-16)
-      assert.match(await text(p, '.nota'), role === 'dps' ? /Rinde al96 %/ : /Rinde al98 %/);  // en tanks, la media de amenaza y aguante: (2+1)/2 de encantar por lo de las piezas
+      assert.match(await text(p, '.nota'), role === 'dps' ? /Rinde al97 %/ : /Rinde al99 %/);  // en tanks, la media de amenaza y aguante: (2+1)/2 de encantar por lo de las piezas
       const bare = JSON.parse(JSON.stringify(d)), y = bare.sets.find(z => z.id === x.id);
       for (const n of ['Head', 'Chest']) y.slots[n] = {id: 1, name: 'Pieza ' + n};
       await p.route('**/players.json', r => r.fulfill({json: bare}));
@@ -604,10 +604,10 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.waitForSelector('.plan .st');
       const t = await text(p, '#panel');
       assert.match(t, /1000[^]*1122/, 'base y objetivo');
-      assert.equal(await p.locator('.plan .st').first().locator('.ga').count(), 0, 'lo que ya tiene y no lleva');
-      assert.equal(await p.locator('.plan .st').nth(1).locator('.ga').count(), role === 'dps' ? 1 : 2, role);
+      assert.doesNotMatch(t, /Ya la tienes|Cinto/, 'lo suyo ya no sale');
+      assert.equal(await p.locator('.plan .st').first().locator('.ga').count(), role === 'dps' ? 1 : 2, role);
       assert.deepEqual(await p.locator('.plan h2').allTextContents(), ['Tu siguiente paso', '0. Con lo que ya tienes', '1. Lo rápido', '2. Lo que buscas en raid', '3. El cambio grande: estas 2, a la vez', 'Mientras subes la reputación', 'En raid']);
-      assert.match(t, /Cuello <b>[^]*Provisional: luego va Cuello de raid[^]*quitas Cuello <b>[^]*Cinto[^]*Ya la tienes/);
+      assert.match(t, /Cuello <b>[^]*Provisional: luego va Cuello de raid[^]*quitas Cuello <b>/);
       assert.equal(await p.locator('.plan .bo').count(), 1);
       // la reputación según Blizzard: lo que le falta, y lo de los niveles anteriores mientras sube (2026-12-20)
       assert.match(t, /Botas[^]*Aún no: vas por Amistoso \(10\/6000\)/);

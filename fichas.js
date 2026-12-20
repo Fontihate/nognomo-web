@@ -76,7 +76,8 @@ return[L.filter(r=>down(r)<=LOSS),t.filter(r=>r.tps>0),t.filter(r=>r.tps<=0)]}
 const sum=t=>'dps' in t?t.dps:t.tps-t.dtps;
 const diff=(a,b)=>Object.fromEntries(Object.keys(b).map(k=>[k,b[k]-(a?.[k]||0)]));
 // Cada cambio con lo que suma él solo: {slots, part, gain}. Los de encantar van delante
-function moves(P){return P.steps.map((t,i)=>({...t,gain:diff(P.steps[i-1]?.total,t.total)}))}
+// Sin lo suyo (x.own): ya lo tiene, no es una mejora (Andrés, 2026-12-20); un paso solo con eso, fuera
+function moves(P){return P.steps.map((t,i)=>({...t,change:Object.fromEntries(Object.entries(t.change).filter(([,x])=>!x?.own)),gain:diff(P.steps[i-1]?.total,t.total)})).filter(t=>Object.values(t.change).some(Boolean))}
 // un paso «grupo» puede llevar piezas de raid: cuenta por sus piezas (2026-12-20)
 const isRaid=t=>t.part==='raid'||t.part==='junto'||Object.values(t.change).some(x=>x&&!x.own&&x.e==='raid');
 // Lo que puede llevar sin raid: también los pasos sin raid que el plan pone detrás de uno de raid, si ese hueco no lo ocupa ya la raid
