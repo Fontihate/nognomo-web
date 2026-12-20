@@ -1,6 +1,508 @@
 {
  "sets": [
   {
+   "id": 242,
+   "character": "Agrath Stormheart",
+   "spec": "Shaman Restoration",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB48FaACyrvAD0gTAFxjlAG46ZvAH45qvAI46tWAJxjtAKtYAL46tXAM48EFAN46yXAO48SeAP46yVAQwbgAR0BEAS44DU",
+   "updated": "2026-11-11T06:01:21+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 279930,
+     "name": "Saltseer's Helm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 12047,
+     "name": "Spectral Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 19507,
+     "name": "Inquisitor's Shawl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 7429,
+     "name": "Twilight Armor",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 273039,
+     "name": "Blightleaf Rope",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 270031,
+     "name": "Dark Ritual Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 274294,
+     "name": "Library Walkers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 7437,
+     "name": "Twilight Cuffs",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 888,
+     "name": "Naga Battle Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 274295,
+     "name": "Band of Crimson Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 279845,
+     "name": "Solid Gold Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 274615,
+     "name": "Heart of the Primeval",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280766,
+     "name": "Satchel of Potions",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 274613,
+     "name": "Priestess Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 2816,
+     "name": "Death Speaker Scepter",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 17508,
+     "name": "Forcestone Buckler",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 263412,
+     "name": "Totem of Charged Flames",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1794376881,
+    "source": "log",
+    "points": {
+     "e129397": 1,
+     "e129389": 5,
+     "e129391": 3,
+     "e129392": 1,
+     "e129394": 3,
+     "e129395": 2,
+     "e129390": 4,
+     "e129398": 5,
+     "e129387": 3,
+     "e129386": 1,
+     "e129388": 1
+    }
+   },
+   "role": "healer",
+   "subido": {
+    "at": "2026-12-19T10:10:17+00:00",
+    "slots": {
+     "Head": {
+      "id": 279930,
+      "name": "Saltseer's Helm",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 12047,
+      "name": "Spectral Necklace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 19507,
+      "name": "Inquisitor's Shawl",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 7429,
+      "name": "Twilight Armor",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 273039,
+      "name": "Blightleaf Rope",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 270031,
+      "name": "Dark Ritual Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 274294,
+      "name": "Library Walkers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 7437,
+      "name": "Twilight Cuffs",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 888,
+      "name": "Naga Battle Gloves",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 274295,
+      "name": "Band of Crimson Light",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 279845,
+      "name": "Solid Gold Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 274615,
+      "name": "Heart of the Primeval",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 280766,
+      "name": "Satchel of Potions",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 274613,
+      "name": "Priestess Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 2816,
+      "name": "Death Speaker Scepter",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Off Hand": {
+      "id": 17508,
+      "name": "Forcestone Buckler",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 263412,
+      "name": "Totem of Charged Flames",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {
+    "Head": [
+     {
+      "id": 16667,
+      "name": "Coif of Elements",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 13141,
+      "name": "Tooth of Gnarr",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 227011,
+      "name": "Mantle of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 280057,
+      "name": "Robes of Dark Summons",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 227009,
+      "name": "Bracers of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 227014,
+      "name": "Grasp of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 227010,
+      "name": "Sash of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 227012,
+      "name": "Leggings of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 227015,
+      "name": "Greaves of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 17045,
+      "name": "Blood of the Martyr",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 18103,
+      "name": "Band of Rumination",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 272439,
+      "name": "Serenity Field",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 13360,
+      "name": "Gift of the Elven Magi",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 15805,
+      "name": "Penelope's Rose",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 23200,
+      "name": "Totem of Sustaining",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "DdvXZH9nhaNByGjR",
+   "prof": [
+    {
+     "name": "Alchemy",
+     "skill": 129,
+     "max": 150
+    },
+    {
+     "name": "Herbalism",
+     "skill": 145,
+     "max": 150
+    },
+    {
+     "name": "Cooking",
+     "skill": 150,
+     "max": 150
+    },
+    {
+     "name": "Fishing",
+     "skill": 41,
+     "max": 75
+    },
+    {
+     "name": "First Aid",
+     "skill": 110,
+     "max": 150
+    }
+   ],
+   "seen": [
+    [
+     1794376881,
+     0,
+     {
+      "Head": {
+       "id": 279930,
+       "name": "Saltseer's Helm",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 12047,
+       "name": "Ítem 12047",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 19507,
+       "name": "Inquisitor's Shawl",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 274613,
+       "name": "Priestess Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 7429,
+       "name": "Twilight Armor",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Wrist": {
+       "id": 7437,
+       "name": "Ítem 7437",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 888,
+       "name": "Naga Battle Gloves",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Waist": {
+       "id": 273039,
+       "name": "Blightleaf Rope",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 270031,
+       "name": "Dark Ritual Leggings",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 274294,
+       "name": "Ítem 274294",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 1": {
+       "id": 274295,
+       "name": "Band of Crimson Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 279845,
+       "name": "Ítem 279845",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 274615,
+       "name": "Heart of the Primeval",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 280766,
+       "name": "Ítem 280766",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 2816,
+       "name": "Death Speaker Scepter",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Off Hand": {
+       "id": 17508,
+       "name": "Forcestone Buckler",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 263412,
+       "name": "Totem of Charged Flames",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAO4ixr4FQ5AARAB48FaACyrvAD0gTAFxjlAG46ZvAH45qvAI46tWAJxjtAKtYAL46tXAM48EFAN46yXAO48SeAP46yVAQwbgAR0BEAS44DU"
+  },
+  {
    "id": 277,
    "character": "Albina Traviesilla",
    "spec": "Hunter Beast Mastery",
@@ -7835,6 +8337,355 @@
    ],
    "race": "undead",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcI1H4BG4RvjS0_57DAipJAARABz0jACzgTADz0kAFz0xAGz0pAHza2AI0r_AJz0mBKza30oMALy8KAM47HgANyoHAO0c5AP1LdAQzARARzKoAS0TY"
+  },
+  {
+   "id": 243,
+   "character": "Baldu Forever",
+   "spec": "Druid Feral Tank",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAPAB41Y4AC46uxADwTGBFyJewbwAG46ZxBHySKwbwBIySLwbwAJ45qwBKyXowbwALxTuAMyq8AN49uWAP46yUAQ48EtAS44DT",
+   "updated": "2026-11-11T06:01:21+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 252504,
+     "name": "Brawler's Leather Hood",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 274385,
+     "name": "Abomination Chain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 2278,
+     "name": "Forest Tracker Epaulets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 9854,
+     "name": "Archer's Jerkin",
+     "enchant_id": "spell:2832",
+     "enchant": "Medium Armor Kit"
+    },
+    "Waist": {
+     "id": 273041,
+     "name": "Slitherwrap Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 10410,
+     "name": "Leggings of the Fang",
+     "enchant_id": "spell:2832",
+     "enchant": "Medium Armor Kit"
+    },
+    "Feet": {
+     "id": 10411,
+     "name": "Footpads of the Fang",
+     "enchant_id": "spell:2832",
+     "enchant": "Medium Armor Kit"
+    },
+    "Wrist": {
+     "id": 270032,
+     "name": "Cultist's Armguards",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 10760,
+     "name": "Swine Fists",
+     "enchant_id": "spell:2832",
+     "enchant": "Armor +16, Stamina +2"
+    },
+    "Ring 1": {
+     "id": 6414,
+     "name": "Seal of Sylvanas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 11996,
+     "name": "Basalt Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 286646,
+     "name": "Gill's Gills",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 274612,
+     "name": "Waterlogged Burial Shroud",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 279885,
+     "name": "Ceremonial Mallet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 263411,
+     "name": "Idol of Shifting Tides",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1794376881,
+    "source": "log",
+    "points": {
+     "e129600": 3,
+     "e129603": 2,
+     "e129613": 5,
+     "e129598": 5,
+     "e129616": 1,
+     "e129604": 1,
+     "e129606": 2,
+     "e129609": 1,
+     "e129608": 2,
+     "e129612": 3,
+     "e129607": 2,
+     "e129615": 1,
+     "e129610": 2,
+     "e129602": 1,
+     "e129618": 1
+    }
+   },
+   "role": "tank",
+   "subido": {
+    "at": "2026-12-19T10:10:17+00:00",
+    "slots": {
+     "Head": {
+      "id": 252504,
+      "name": "Brawler's Leather Hood",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 274385,
+      "name": "Abomination Chain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 2278,
+      "name": "Forest Tracker Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 9854,
+      "name": "Archer's Jerkin",
+      "enchant_id": "spell:2832",
+      "enchant": "Armor +16, Stamina +2"
+     },
+     "Waist": {
+      "id": 273041,
+      "name": "Slitherwrap Girdle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 10410,
+      "name": "Leggings of the Fang",
+      "enchant_id": "spell:2832",
+      "enchant": "Armor +16, Stamina +2"
+     },
+     "Feet": {
+      "id": 10411,
+      "name": "Footpads of the Fang",
+      "enchant_id": "spell:2832",
+      "enchant": "Armor +16, Stamina +2"
+     },
+     "Wrist": {
+      "id": 270032,
+      "name": "Cultist's Armguards",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 10760,
+      "name": "Swine Fists",
+      "enchant_id": "spell:2832",
+      "enchant": "Armor +16, Stamina +2"
+     },
+     "Ring 1": {
+      "id": 6414,
+      "name": "Seal of Sylvanas",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 11996,
+      "name": "Basalt Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 286646,
+      "name": "Gill's Gills",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 274612,
+      "name": "Waterlogged Burial Shroud",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 279885,
+      "name": "Ceremonial Mallet",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "DdvXZH9nhaNByGjR",
+   "prof": [
+    {
+     "name": "Mining",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Herbalism",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Cooking",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Fishing",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "First Aid",
+     "skill": 300,
+     "max": 300
+    }
+   ],
+   "seen": [
+    [
+     1794376881,
+     0,
+     {
+      "Head": {
+       "id": 252504,
+       "name": "Brawler's Leather Hood",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 274385,
+       "name": "Abomination Chain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 2278,
+       "name": "Forest Tracker Epaulets",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 274612,
+       "name": "Waterlogged Burial Shroud",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 9854,
+       "name": "Ítem 9854",
+       "enchant_id": "spell:2832",
+       "enchant": "Medium Armor Kit"
+      },
+      "Wrist": {
+       "id": 270032,
+       "name": "Cultist's Armguards",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 10760,
+       "name": "Swine Fists",
+       "enchant_id": "spell:2832",
+       "enchant": "Medium Armor Kit"
+      },
+      "Waist": {
+       "id": 273041,
+       "name": "Slitherwrap Girdle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 10410,
+       "name": "Leggings of the Fang",
+       "enchant_id": "spell:2832",
+       "enchant": "Medium Armor Kit"
+      },
+      "Feet": {
+       "id": 10411,
+       "name": "Footpads of the Fang",
+       "enchant_id": "spell:2832",
+       "enchant": "Medium Armor Kit"
+      },
+      "Ring 1": {
+       "id": 6414,
+       "name": "Seal of Sylvanas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 11996,
+       "name": "Ítem 11996",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 286646,
+       "name": "Gill's Gills",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 279885,
+       "name": "Ceremonial Mallet",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 263411,
+       "name": "Idol of Shifting Tides",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAT8A6Ho6CIixEhCBAAPAB41Y4AC46uxADwTGBFyJewbwAG46ZxBHySKwbwBIySLwbwAJ45qwBKyXowbwALxTuAMyq8AN49uWAP46yUAQ48EtAS44DT"
   },
   {
    "id": 244,
@@ -147315,6 +148166,31 @@
   }
  ],
  "items": {
+  "888": {
+   "n": "Naga Battle Gloves",
+   "q": 3,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    15,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 27,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_13"
+  },
   "1443": {
    "n": "Jeweled Amulet of Cainwyn",
    "q": 4,
@@ -147365,6 +148241,31 @@
    "ic": -1,
    "icon": "inv_shoulder_18"
   },
+  "2816": {
+   "n": "Death Speaker Scepter",
+   "q": 3,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 33,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_mace_07"
+  },
   "6414": {
    "n": "Seal of Sylvanas",
    "q": 3,
@@ -147389,6 +148290,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_15"
+  },
+  "7429": {
+   "n": "Twilight Armor",
+   "q": 2,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 40,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shirt_13"
+  },
+  "7437": {
+   "n": "Twilight Cuffs",
+   "q": 2,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 36,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_09"
   },
   "7722": {
    "n": "Triune Amulet",
@@ -148364,6 +149315,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_03"
+  },
+  "12047": {
+   "n": "Spectral Necklace",
+   "q": 2,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 30,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_04"
   },
   "12465": {
    "n": "Nightfall Drape",
@@ -149815,6 +150791,31 @@
    "ic": -1,
    "icon": "inv_jewelry_talisman_11"
   },
+  "16667": {
+   "n": "Coif of Elements",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    12,
+    23,
+    12,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_04"
+  },
   "16682": {
    "n": "Magister's Boots",
    "q": 3,
@@ -150164,6 +151165,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_cape_16"
+  },
+  "17508": {
+   "n": "Forcestone Buckler",
+   "q": 3,
+   "sl": "Off Hand",
+   "sub": "",
+   "v": [
+    18,
+    0,
+    8,
+    0,
+    0,
+    4
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 40,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shield_02"
   },
   "17707": {
    "n": "Gemshard Heart",
@@ -154365,6 +155391,31 @@
    "ic": -1,
    "icon": "inv_relics_totemofrage"
   },
+  "270031": {
+   "n": "Dark Ritual Leggings",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    14,
+    0,
+    0,
+    0,
+    0,
+    9
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 29,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_02"
+  },
   "270032": {
    "n": "Cultist's Armguards",
    "q": 3,
@@ -154990,6 +156041,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_28"
   },
+  "273039": {
+   "n": "Blightleaf Rope",
+   "q": 3,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    7,
+    10,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 34,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_10"
+  },
   "273041": {
    "n": "Slitherwrap Girdle",
    "q": 3,
@@ -155240,6 +156316,31 @@
    "ic": -1,
    "icon": "inv_boots_plate_03"
   },
+  "274294": {
+   "n": "Library Walkers",
+   "q": 2,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    13,
+    9,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 39,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_05"
+  },
   "274295": {
    "n": "Band of Crimson Light",
    "q": 3,
@@ -155364,6 +156465,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_cape_15"
+  },
+  "274613": {
+   "n": "Priestess Cloak",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    11,
+    9,
+    0,
+    4,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 40,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_15"
+  },
+  "274615": {
+   "n": "Heart of the Primeval",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 40,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_elemental_primal_water"
   },
   "274638": {
    "n": "Sandfury Pauldrons",
@@ -156365,6 +157516,31 @@
    "ic": -1,
    "icon": "inv_misc_orb_01"
   },
+  "279930": {
+   "n": "Saltseer's Helm",
+   "q": 2,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    8,
+    12,
+    5,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 42,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_15"
+  },
   "280013": {
    "n": "Frostfang Mail Vest",
    "q": 3,
@@ -156639,6 +157815,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_weapon_hand_09"
+  },
+  "280766": {
+   "n": "Satchel of Potions",
+   "q": 2,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 33,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_bag_08"
   },
   "280932": {
    "n": "Justice Treads",
