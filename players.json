@@ -164755,6 +164755,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "Fuwar": "Confirmados",
     "Ömeguita": "Confirmados",
     "Tsugi": "Confirmados",
     "Radipwnz": "Confirmados",
@@ -164779,6 +164780,7 @@
    "closes": 1797796800,
    "roster": true,
    "sets": {
+    "Fuwar": 51,
     "Ömeguita": 217,
     "Tsugi": 295,
     "Caramba": 13,
@@ -164807,7 +164809,7 @@
     "Critikarrier": 34,
     "Caramba": 13,
     "Pendregon": 220,
-    "Radipwnz": null,
+    "Fuwar": 51,
     "Alejandro Sombritas": 35,
     "Stenald": 36,
     "Talon": 216,
