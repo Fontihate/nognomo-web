@@ -87,7 +87,8 @@ function words(d){const L=Object.keys(KEYS).filter(k=>k in d).map(k=>[k,d[k]]),b
   return(big.length?big:L.slice().sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,1)).map(([k,v])=>pct(v)+' '+(k==='dps'?'DPS':KEYS[k][0].toLowerCase())).join(' · ')}
 // va a cambiar pronto esa pieza: mejorar el encantamiento de la que lleva es tirar el oro
 const soon=(P,n)=>free(P).some(t=>t.part==='rápido'&&t.change[n]);
-function planSlot(s,n,P,lists){const x=s.slots[n],L=free(P).filter(t=>n in t.change),last=L[L.length-1],e=P.enchants.find(e=>e.slot===n);
+// listo para raid: también lo de raid, como «En raid:» (Andrés, 2026-12-20); si no, solo lo que tiene a su alcance
+function planSlot(s,n,P,lists){const x=s.slots[n],L=(phase(s,P,lists).k>=2?moves(P).filter(t=>!Object.values(t.change).some(x=>x&&x.r&&!x.own)):free(P)).filter(t=>n in t.change),last=L[L.length-1],e=P.enchants.find(e=>e.slot===n);
   const miss=bare(s,n,lists),up=last&&last.change[n],empty=!x&&!(n==='Off Hand'&&!up),okay=miss&&FORGIVEN.includes(n),st=miss&&!okay||empty?'bad':up||e?'mid':x?'ok':'nd';
   const dot=el('i','d-'+st);dot.title={ok:'Bien como está',mid:'Hay algo mejor a tu alcance',bad:miss?'Sin encantar':'Hueco vacío',nd:''}[st];
   const si=el('div','si',el('div','sl',n),x?link(WHB+'item='+x.id,x.name):el('span','muted','—'));
@@ -96,7 +97,7 @@ function planSlot(s,n,P,lists){const x=s.slots[n],L=free(P).filter(t=>n in t.cha
   si.append(...cape(s,n,lists));
   if(e&&(miss||!soon(P,n)))si.append(el('div','su','Encantar: ',ench(e),' ',el('b','',words(e))));
   if(up){const g=add(L);
-    si.append(el('div','su',up.own?'Ya la tienes: ':'Mejor: ',link(WHB+'item='+up.id,up.n),' ',el('b','',n==='Off Hand'&&'Main Hand' in last.change?'':words(g))))}
+    si.append(el('div','su',up.own?'Ya la tienes: ':up.e==='raid'?'En raid: ':'Mejor: ',link(WHB+'item='+up.id,up.n),' ',el('b','',n==='Off Hand'&&'Main Hand' in last.change?'':words(g))))}
   return el('div','slot',el('div','ic',...(x?[Comun.whIcon(x.id)]:[]),dot),si)}
 function nota(s,P,lists){const f=add(free(P)),end=P.steps.at(-1)?.total,at=(k,t)=>P.base[k]*(1+(P.enchanted[k]||0)/100)*(1+(t?.[k]||0)/100),h=phase(s,P,lists);
   const fill=el('i');fill.style.width=h.v+'%';const br=el('div','br',fill);
@@ -110,7 +111,7 @@ const box=(title,...body)=>el('section','pbox',el('h3','',title),...body);
 function following(s,P,lists){const row=r=>el('div','pr',el('div','',...r.what),el('b','',words(r.gain)));
   const step=t=>({what:Object.values(t.change).filter(Boolean).flatMap((x,i)=>[...(i?[el('br')]:[]),link(ITEM+x.id,x.n),el('span','tag',' '+(x.own?'Ya la tiene':x.o||''))]),gain:t.gain});
   const home=[...P.enchants.filter(e=>bare(s,e.slot,lists)||!soon(P,e.slot)).map(e=>({what:[ench(e),el('span','tag',' '+e.slot)],gain:e,must:bare(s,e.slot,lists)&&!FORGIVEN.includes(e.slot)})).sort((a,b)=>b.must-a.must),...free(P).map(step)].map(row);
-  const raid=moves(P).filter(t=>t.part==='raid').slice(0,4).map(step).map(row),h=phase(s,P,lists);
+  const raid=moves(P).filter(isRaid).slice(0,4).map(step).map(row),h=phase(s,P,lists);
   if(h.k<2)return home.length?[box('Lo siguiente',...home.slice(0,4))]:[];
   return[...(raid.length?[box('Lo siguiente, en raid',...raid)]:[]),...(home.length?[box('De paso, sin raid',...home.slice(0,4))]:[])]}
 // Plegado: las piezas de una lista que no lleva, y si con su equipo mejoran de verdad

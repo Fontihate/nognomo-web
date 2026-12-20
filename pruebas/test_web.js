@@ -567,7 +567,6 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       await p.goto(N + 'perfil.html?pj=' + encodeURIComponent(x.character) + '#' + x.id);
       // cuánto rinde frente a lo mejor sin raid (cuenta el «Cinto», que va detrás de la raid), y sin encantar el pecho nadie está listo (Andrés, 2026-12-16)
       assert.match(await text(p, '.nota'), role === 'dps' ? /Rinde al96 %/ : /Rinde al98 %/);  // en tanks, la media de amenaza y aguante: (2+1)/2 de encantar por lo de las piezas
-      assert.ok(!/Hombreras de raid/.test(await text(p, '#panel')), 'un paso «grupo» con piezas de raid no sale en el perfil sin estar listo');
       const bare = JSON.parse(JSON.stringify(d)), y = bare.sets.find(z => z.id === x.id);
       for (const n of ['Head', 'Chest']) y.slots[n] = {id: 1, name: 'Pieza ' + n};
       await p.route('**/players.json', r => r.fulfill({json: bare}));
@@ -597,6 +596,10 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       assert.ok(!/Head/.test(await text(p, '.falta >> nth=0')), 'la cabeza se perdona');
       await p.unroute('**/players.json');
       await p.reload();
+      // listo para raid: el paso «grupo» con raid sale en el hueco como «En raid:» y en «Lo siguiente, en raid» (2026-12-20)
+      assert.deepEqual(await p.evaluate(() => { const st = {part: 'grupo', total: {dps: 1}, change: {Shoulders: {id: 10, n: 'Hombreras de raid', e: 'raid'}}};
+        const s = {spec: 'x', role: 'dps', slots: Object.fromEntries(SLOTS.map(n => [n, {id: 1, name: 'x', enchant: 'y'}]))}, P = {base: {dps: 1}, enchanted: {dps: 0}, enchants: [], steps: [st]};
+        return [phase(s, P, []).k, /En raid: Hombreras de raid/.test(planSlot(s, 'Shoulders', P, []).textContent)]; }), [2, true], 'listo para raid: lo de raid sale en su hueco');
       await p.getByRole('link', {name: 'Plan de equipo'}).click();
       await p.waitForSelector('.plan .st');
       const t = await text(p, '#panel');
