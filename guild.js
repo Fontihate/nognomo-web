@@ -19,7 +19,7 @@
         gear[slot] = {item: {st: '', txt: '—'}, ench: {st: '', txt: ''}};
         continue;
       }
-      const tiers = rows.map(r => r.opts.findIndex(o => o.id === x.id)).filter(i => i >= 0);
+      const tiers = rows.map(r => r.opts.findIndex(o => o.id === x.id || o.n === x.name)).filter(i => i >= 0);  // por nombre también: hay piezas con dos ids
       const best = tiers.length ? Math.min(...tiers) : -1;
       let ench = {st: '', txt: ''};
       const want = own ? enchKey(own.ench) : '';

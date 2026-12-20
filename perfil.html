@@ -133,7 +133,7 @@ function spec(s,sim,prebis,all,P){
   tal.hidden=true;
   const tb=el('button','chip',(tal.querySelector('h3')?.textContent||'Talentos').replace(/^Talentos/,'Ver talentos'));tb.type='button';tb.setAttribute('aria-expanded','false');
   tb.onclick=()=>{tal.hidden=!tal.hidden;tb.setAttribute('aria-expanded',!tal.hidden);tb.classList.toggle('on',!tal.hidden);if(!tal.hidden)tal.scrollIntoView({behavior:'smooth',block:'nearest'})};
-  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · '),...(s.prof?[el('br'),'Profesiones: '+s.prof.map(p=>p.name+' '+p.skill+(p.skill<p.max?'/'+p.max:'')).join(' · ')]:[])],n=>P?planSlot(s,n,P,lists):slot(s,n,lists,all,s.role==='healer'?healEnch(s):lists),
+  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · '),...(s.prof?[el('br'),'Profesiones: '+s.prof.map(p=>p.name+' '+p.skill+(p.skill<p.max?'/'+p.max:'')).join(' · ')]:[])],n=>P?planSlot(s,n,P,lists):s.role==='healer'?healSlot(s,n,lists,all):slot(s,n,lists,all,lists),
     P?nota(s,P,lists):score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),Comun.from(s),
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
@@ -148,6 +148,14 @@ function spec(s,sim,prebis,all,P){
 
 // Healers: los enchants de su BIS (site.json), los mismos que cuentan en su sección y en Preparación (Andrés, 2026-12-18)
 let SITE={};const healEnch=s=>[{slots:Object.fromEntries((SITE.bis?.[s.class]||[]).filter(r=>r.ench?.id).map(r=>[r.slot,{enchant:r.ench.n,enchant_id:r.ench.t==='spell'?'spell:'+r.ench.id:String(r.ench.id)}]))}];
+// Healers: el estado de cada hueco como en la lista de healers (guild.js toGear): BIS si es la primera de su lista, mejorable si es otra
+// de la lista, cambiar si no está; con sus pts (Andrés, 2026-12-20: «pone 2 por cambiar, pero no dice el qué»)
+function healCheck(s,n){const rows=SITE.bis?.[s.class]||[],k=n.replace(/ [12]$/,''),x=s.slots[n];if(!x||!rows.length)return null;
+  const other=/ [12]$/.test(n)?s.slots[k+(n.endsWith('1')?' 2':' 1')]?.name:null,opts=r=>r.opts.filter(o=>o.n!==other);  // lo del otro anillo o abalorio no cuenta
+  const t=rows.filter(r=>r.slot.replace(/ [12]$/,'')===k).map(r=>opts(r).findIndex(o=>o.id===x.id||o.n===x.name)).filter(i=>i>=0),b=t.length?Math.min(...t):-1;
+  const one=/ 2$/.test(n)&&healCheck(s,n.replace(/2$/,'1')),w=rows.find(r=>r.slot===n)?.opts?.find(o=>o.t==='item'&&o.id!==one?.want?.id&&o.id!==s.slots[n.replace(/2$/,'1')]?.id);return{st:b===0?'ok':b>0?'mid':'bad',...(b!==0&&w?{want:{id:w.id,name:w.n}}:{})}}
+function healSlot(s,n,lists,all){const e=slot(s,n,lists,all,healEnch(s),healCheck),x=s.slots[n],H=HEAL[s.id],it=x&&Healers.IT[x.id];
+  if(H&&it)e.querySelector('.si').append(el('div','sv',Math.round(Healers.valW(it,H.W.m5))+' pts'));return e}
 // Healers: lleva lo mejor de todo lo que se le ha visto, con el mismo cálculo que la página de Healers (Andrés, 2026-12-19).
 // site.json llega unido a players.json por guild.js: sus healers ya vienen como los usa healers.js
 const HEAL={};  // id del set: su healer de healers.js, para los puntos de sus bonus

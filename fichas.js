@@ -110,7 +110,8 @@ function ench(x,cls){const {el,link}=Comun,BASE=WHB;const m=/^spell:(\d+)$/.exec
 // no salen como opción (Andrés, 2026-12-15: en un Balance salía el equipo de Feral)
 const wornIn=s=>new Set([s.subido?.slots,...(s.seen||[]).flatMap(([,,slots,others])=>[slots,...Object.values(others)])].flatMap(g=>Object.values(g||{})).map(x=>x.name));
 // en: las listas de las que salen los enchants (healers: su BIS de site.json, que no se usa para las piezas)
-function slot(gear,n,lists,all,en=lists){const {el,link}=Comun,BASE=WHB;const x=gear.slots[n],c=check(gear,n,lists),we=en.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
+// chk(set, hueco): otra forma de decidir el estado del hueco (healers: su lista BIS de site.json)
+function slot(gear,n,lists,all,en=lists,chk){const {el,link}=Comun,BASE=WHB;const x=gear.slots[n],c=chk?.(gear,n)||check(gear,n,lists),we=en.map(l=>l.slots[n]).find(w=>w?.enchant),state=c.st||'nd';
 const dot=el('i','d-'+state);dot.title=DOT[state];
 const si=el('div','si',el('div','sl',n),x?link(BASE+'item='+x.id,x.name):el('span','muted','—'));
 if(x?.enchant)si.append(ench(x,'en'));
