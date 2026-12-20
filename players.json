@@ -163051,6 +163051,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Mommy Issu - Titat": "Confirmados",
     "Reckless": "Confirmados",
     "calentito chill": "Confirmados",
     "Beren 🥔": "Confirmados",
@@ -163059,6 +163060,7 @@
    "closes": 1797876000,
    "roster": false,
    "sets": {
+    "Mommy Issu - Titat": 33,
     "Reckless": 151,
     "calentito chill": 28,
     "Beren 🥔": 139,
@@ -163073,6 +163075,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "YunSam": "Confirmados",
     "xhe": "Confirmados",
     "Fuwar": "Confirmados",
     "Ömeguita": "Confirmados",
@@ -163099,6 +163102,7 @@
    "closes": 1797883200,
    "roster": true,
    "sets": {
+    "YunSam": 145,
     "xhe": 219,
     "Fuwar": 51,
     "Ömeguita": 217,
@@ -163377,11 +163381,11 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Nardur": "Confirmados",
     "Reckless": "Confirmados",
     "skiizik": "Confirmados",
     "Zeon": "Confirmados",
     "Hectortitas": "Confirmados",
-    "cicladosano": "Confirmados",
     "Grem": "Confirmados",
     "Dormamu": "Confirmados",
     "Vasilisk": "Confirmados",
@@ -163391,11 +163395,11 @@
    "closes": 1798565400,
    "roster": false,
    "sets": {
+    "Nardur": 138,
     "Reckless": 151,
     "skiizik": 150,
     "Zeon": 15,
     "Hectortitas": 159,
-    "cicladosano": 19,
     "Grem": 31,
     "Dormamu": 152,
     "Vasilisk": 154,
