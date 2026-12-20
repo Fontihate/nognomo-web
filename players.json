@@ -99014,8 +99014,8 @@
    "spec": "Druid Feral DPS",
    "tag": "pre-raid",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsAHza5AIyzpAJ45sMAK0ZJAL47HgAMy8KANzJtAO0aQAPy_8BQ48FG0oiAS1Nd",
-   "updated": "2026-12-18T22:47:53+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsBHza58AqFUBIyzpzJPBJ45sMzJTBK0ZJ0oMAL47HgAMy8KANzJtAO0aQBPy_88AhfjBQ48FG0oiAS1Nd",
+   "updated": "2026-12-20T19:20:40+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -99051,26 +99051,26 @@
     "Legs": {
      "id": 15065,
      "name": "Warbear Woolies",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254772",
+     "enchant": "Forceful Rugged Armor Kit"
     },
     "Feet": {
      "id": 12553,
      "name": "Swiftwalker Boots",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13935",
+     "enchant": "Enchant Boots - Agility"
     },
     "Wrist": {
      "id": 270124,
      "name": "Warpwood Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13939",
+     "enchant": "Enchant Bracer - Greater Strength"
     },
     "Hands": {
      "id": 19049,
      "name": "Timbermaw Brawlers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
      "id": 275968,
@@ -99099,8 +99099,8 @@
     "Back": {
      "id": 13340,
      "name": "Cape of the Black Baron",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
      "id": 279910,
@@ -99116,7 +99116,7 @@
     }
    },
    "tree": {
-    "time": 1797634019,
+    "time": 1797794401,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -99142,7 +99142,7 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-18T22:47:53+00:00",
+    "at": "2026-12-20T19:20:40+00:00",
     "slots": {
      "Head": {
       "id": 13404,
@@ -99177,26 +99177,26 @@
      "Legs": {
       "id": 15065,
       "name": "Warbear Woolies",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1254772",
+      "enchant": "Forceful Rugged Armor Kit"
      },
      "Feet": {
       "id": 12553,
       "name": "Swiftwalker Boots",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:13935",
+      "enchant": "Enchant Boots - Agility"
      },
      "Wrist": {
       "id": 270124,
       "name": "Warpwood Bracers",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:13939",
+      "enchant": "Enchant Bracer - Greater Strength"
      },
      "Hands": {
       "id": 19049,
       "name": "Timbermaw Brawlers",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20012",
+      "enchant": "Enchant Gloves - Greater Agility"
      },
      "Ring 1": {
       "id": 275968,
@@ -99225,8 +99225,8 @@
      "Back": {
       "id": 13340,
       "name": "Cape of the Black Baron",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
      },
      "Main Hand": {
       "id": 279910,
@@ -99276,7 +99276,7 @@
    ],
    "seen": [],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vxU8BRvj6CHq4CXhDgNAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsAHza5AIyzpAJ45sMAK0ZJAL47HgAMy8KANzJtAO0aQAPy_8BQ48FG0oiAS1Nd"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vxU8BRvj6CHq4CXhDgNAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsBHza58AqFUBIyzpzJPBJ45sMzJTBK0ZJ0oMAL47HgAMy8KANzJtAO0aQBPy_88AhfjBQ48FG0oiAS1Nd"
   },
   {
    "id": 232,
