@@ -163051,6 +163051,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Corle": "Confirmados",
     "Caramba": "Confirmados",
     "Brencor": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
@@ -163062,6 +163063,7 @@
    "closes": 1797876000,
    "roster": false,
    "sets": {
+    "Corle": 37,
     "Caramba": 13,
     "Brencor": 49,
     "Mommy Issu - Titat": 33,
@@ -163323,6 +163325,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · LUZ FUEGO DESTRUCCIÓN, A NUESTROS ENEMIGOS HAY QUE VENCER, LUCHANDO HASTA EL FINAAAAAAAAAAAAAAAAL",
    "asis": {
+    "Rega": "Confirmados",
     "Tsugi": "Confirmados",
     "Reckless": "Confirmados",
     "TUAREN": "Confirmados",
@@ -163335,6 +163338,7 @@
    "closes": 1798311600,
    "roster": false,
    "sets": {
+    "Rega": 214,
     "Tsugi": 295,
     "Reckless": 151,
     "TUAREN": 296,
