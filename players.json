@@ -178819,6 +178819,8 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Sacotico": "Confirmados",
+    "Txojanba": "Confirmados",
     "Emar/Rata": "Confirmados",
     "Docma": "Confirmados",
     "Lenaoxton": "Confirmados",
@@ -178832,6 +178834,8 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Sacotico": 174,
+    "Txojanba": 54,
     "Emar/Rata": 47,
     "Docma": 38,
     "Lenaoxton": 63,
@@ -178921,6 +178925,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Kalak": "Confirmados",
     "robuyo": "Confirmados",
     "Nardur": "Confirmados",
     "Reckless": "Confirmados",
@@ -178936,6 +178941,7 @@
    "closes": 1798565400,
    "roster": true,
    "sets": {
+    "Kalak": 267,
     "robuyo": 9,
     "Nardur": 138,
     "Reckless": 151,
