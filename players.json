@@ -71076,8 +71076,8 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG4vHNBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT",
-   "updated": "2026-12-21T16:39:01+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG4vHNBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS46QM",
+   "updated": "2026-12-21T19:50:09+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -71171,14 +71171,14 @@
      "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
-     "id": 263411,
-     "name": "Idol of Shifting Tides",
+     "id": 272428,
+     "name": "Enraged Idol",
      "enchant_id": null,
      "enchant": null
     }
    },
    "tree": {
-    "time": 1797871111,
+    "time": 1797882587,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -71205,7 +71205,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-21T16:39:01+00:00",
+    "at": "2026-12-21T19:50:09+00:00",
     "slots": {
      "Head": {
       "id": 13404,
@@ -71298,8 +71298,8 @@
       "enchant": "Enchant 2H Weapon - Agility"
      },
      "Ranged": {
-      "id": 263411,
-      "name": "Idol of Shifting Tides",
+      "id": 272428,
+      "name": "Enraged Idol",
       "enchant_id": null,
       "enchant": null
      }
@@ -71443,7 +71443,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG4vHNBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG4vHNBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS46QM"
   },
   {
    "id": 267,
