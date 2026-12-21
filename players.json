@@ -29248,6 +29248,118 @@
      }
     ],
     [
+     1797843014,
+     0,
+     {
+      "Head": {
+       "id": 226976,
+       "name": "Soulforge Greathelm",
+       "enchant_id": "spell:22840",
+       "enchant": "Arcanum of Rapidity"
+      },
+      "Neck": {
+       "id": 22150,
+       "name": "Beads of Ogre Might",
+       "enchant_id": "spell:1249057",
+       "enchant": "Enchant Necklace - Spell Power"
+      },
+      "Shoulders": {
+       "id": 226969,
+       "name": "Soulforge Spaulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": "spell:1219587",
+       "enchant": "Enchant Cloak - Agility"
+      },
+      "Chest": {
+       "id": 226973,
+       "name": "Soulforge Breastplate",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226970,
+       "name": "Soulforge Bracers",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226975,
+       "name": "Soulforge Gauntlets",
+       "enchant_id": "spell:1213622",
+       "enchant": "Enchant Gloves - Holy Power"
+      },
+      "Waist": {
+       "id": 226971,
+       "name": "Soulforge Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 252606,
+       "name": "Pristine Scorpid Leggings",
+       "enchant_id": "spell:22840",
+       "enchant": "Arcanum of Rapidity"
+      },
+      "Feet": {
+       "id": 226974,
+       "name": "Soulforge Warboots",
+       "enchant_id": "spell:20023",
+       "enchant": "Enchant Boots - Greater Agility"
+      },
+      "Ring 1": {
+       "id": 22339,
+       "name": "Rune Band of Wizardry",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272406,
+       "name": "Channeler's Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 10455,
+       "name": "Chained Essence of Eranikus",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13285,
+       "name": "The Blackrock Slicer",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 272435,
+       "name": "Libram of Law",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {
+      "Trinket 2": [
+       {
+        "id": 272437,
+        "name": "Adaptive Combat Assistant",
+        "enchant_id": null,
+        "enchant": null
+       }
+      ]
+     }
+    ],
+    [
      1797531237,
      1,
      {
@@ -67070,15 +67182,15 @@
    "id": 224,
    "character": "Gagskull Thraka",
    "spec": "Warrior Protection",
-   "tag": "",
-   "source": "log",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARAB0wJAC47D4ADz09AFz06AGy82AH0TiAIypvAJ4vIRAKy9KALyl1AM0ERAN0FOAO0qCAPyoEAQy5sBR48D3yIVAS0US",
-   "updated": "2026-12-19T10:30:08+00:00",
+   "tag": "BiS preraid",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARABz07AC47D4ADz09AFz06AGy82AH0TiAIz0-AJ4vIRAKy9KALyl1AM0ERAN46QVAO0QCAPyoEAQy5sBRy0azzPAS0US",
+   "updated": "2026-12-21T23:36:11+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
-     "id": 20521,
-     "name": "Fury Visor",
+     "id": 16731,
+     "name": "Helm of Valor",
      "enchant_id": null,
      "enchant": null
     },
@@ -67113,8 +67225,8 @@
      "enchant": null
     },
     "Feet": {
-     "id": 11919,
-     "name": "Cragplate Greaves",
+     "id": 16734,
+     "name": "Boots of Valor",
      "enchant_id": null,
      "enchant": null
     },
@@ -67143,14 +67255,14 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 17774,
-     "name": "Mark of the Chosen",
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 20130,
-     "name": "Diamond Flask",
+     "id": 18466,
+     "name": "Royal Seal of Eldre'Thalas",
      "enchant_id": null,
      "enchant": null
     },
@@ -67167,10 +67279,10 @@
      "enchant": null
     },
     "Off Hand": {
-     "id": 279831,
-     "name": "Fatebound Buckler",
-     "enchant_id": "spell:9781",
-     "enchant": "Mithril Shield Spike"
+     "id": 12602,
+     "name": "Draconian Deflector",
+     "enchant_id": "spell:16623",
+     "enchant": "Thorium Shield Spike"
     },
     "Ranged": {
      "id": 18738,
@@ -67180,36 +67292,36 @@
     }
    },
    "tree": {
-    "time": 1797676208,
-    "source": "log",
+    "time": 1797896099,
+    "source": "addon",
     "points": {
-     "e130661": 5,
-     "e130667": 5,
-     "e130669": 5,
-     "e130687": 3,
-     "e130689": 1,
-     "e130691": 3,
-     "e130692": 5,
-     "e130694": 2,
-     "e130695": 1,
-     "e130696": 1,
-     "e130699": 3,
-     "e130700": 1,
-     "e130701": 2,
-     "e130702": 3,
-     "e130704": 2,
-     "e130706": 5,
-     "e137848": 3,
-     "e141298": 1
+     "s16462": 3,
+     "s12317": 5,
+     "s12322": 5,
+     "s12320": 5,
+     "s1329555": 1,
+     "s23922": 1,
+     "s29787": 3,
+     "s16538": 5,
+     "s12312": 2,
+     "s12809": 1,
+     "s1310317": 1,
+     "s12797": 3,
+     "s12975": 1,
+     "s1310316": 2,
+     "s12287": 3,
+     "s12301": 2,
+     "s12298": 5,
+     "s12792": 3
     }
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-19T02:00:29+00:00",
+    "at": "2026-12-21T23:36:11+00:00",
     "slots": {
      "Head": {
-      "id": 20521,
-      "name": "Fury Visor",
+      "id": 16731,
+      "name": "Helm of Valor",
       "enchant_id": null,
       "enchant": null
      },
@@ -67244,8 +67356,8 @@
       "enchant": null
      },
      "Feet": {
-      "id": 11919,
-      "name": "Cragplate Greaves",
+      "id": 16734,
+      "name": "Boots of Valor",
       "enchant_id": null,
       "enchant": null
      },
@@ -67274,14 +67386,14 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 17774,
-      "name": "Mark of the Chosen",
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 20130,
-      "name": "Diamond Flask",
+      "id": 18466,
+      "name": "Royal Seal of Eldre'Thalas",
       "enchant_id": null,
       "enchant": null
      },
@@ -67298,10 +67410,10 @@
       "enchant": null
      },
      "Off Hand": {
-      "id": 279831,
-      "name": "Fatebound Buckler",
-      "enchant_id": "spell:9781",
-      "enchant": "Mithril Shield Spike"
+      "id": 12602,
+      "name": "Draconian Deflector",
+      "enchant_id": "spell:16623",
+      "enchant": "Thorium Shield Spike"
      },
      "Ranged": {
       "id": 18738,
@@ -67311,42 +67423,6 @@
      }
     }
    },
-   "key": "5ae990b9815e",
-   "alts": {
-    "Hands": [
-     {
-      "id": 9640,
-      "name": "Vice Grips",
-      "enchant_id": "spell:10344",
-      "enchant": "Thick Armor Kit"
-     }
-    ],
-    "Legs": [
-     {
-      "id": 11910,
-      "name": "Bejeweled Legguards",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Trinket 2": [
-     {
-      "id": 12846,
-      "name": "Ítem 12846",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Ranged": [
-     {
-      "id": 287075,
-      "name": "Belgrom's Revenge",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "nX7aH3Pr1hmCYjF8",
    "prof": [
     {
      "id": 186,
@@ -67812,7 +67888,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcCDK4gXgkhS6fy556wirJAARAB0wJAC47D4ADz09AFz06AGy82AH0TiAIypvAJ4vIRAKy9KALyl1AM0ERAN0FOAO0qCAPyoEAQy5sBR48D3yIVAS0US"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcCDK4gXgkhS6fy556wirJAARABz07AC47D4ADz09AFz06AGy82AH0TiAIz0-AJ4vIRAKy9KALyl1AM0ERAN46QVAO0QCAPyoEAQy5sBRy0azzPAS0US"
   },
   {
    "id": 264,
@@ -92908,7 +92984,7 @@
    "tag": "",
    "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB4vI9BC0UI8AosBAD4vJABF4vI68AqFSAG4vI5BH4vI-8AqFSBI4vI88A8MUBJ4vI78AhvwBK4vI_8AqFSALyzhAMzABAN0QDAO46QWAP46P7BQ0RG8Aok_ASzJS",
-   "updated": "2026-12-19T17:57:19+00:00",
+   "updated": "2026-12-21T10:02:58+00:00",
    "class": "warlock",
    "slots": {
     "Head": {
@@ -92930,14 +93006,14 @@
      "enchant": null
     },
     "Chest": {
-     "id": 226906,
-     "name": "Deathmist Robe",
+     "id": 14136,
+     "name": "Robe of Winter Night",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
-     "id": 226905,
-     "name": "Deathmist Belt",
+     "id": 272557,
+     "name": "Premier Legionnaire's Felweave Belt",
      "enchant_id": null,
      "enchant": null
     },
@@ -93009,15 +93085,15 @@
     }
    },
    "tree": {
-    "time": 1797703039,
+    "time": 1797847378,
     "source": "log",
     "points": {
-     "e130639": 1,
+     "e130637": 5,
      "e130619": 1,
      "e130630": 1,
      "e130632": 2,
      "e130633": 3,
-     "e130637": 5,
+     "e130639": 1,
      "e130640": 5,
      "e130641": 3,
      "e130642": 1,
@@ -93135,34 +93211,9 @@
      }
     }
    },
-   "key": "805aaf30315f",
-   "alts": {
-    "Chest": [
-     {
-      "id": 14136,
-      "name": "Robe of Winter Night",
-      "enchant_id": "spell:1254770",
-      "enchant": "Mystic Rugged Armor Kit"
-     }
-    ],
-    "Waist": [
-     {
-      "id": 272557,
-      "name": "Premier Legionnaire's Felweave Belt",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Ranged": [
-     {
-      "id": 22408,
-      "name": "Ritssyn's Wand of Bad Mojo",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "2yvH1JwXTpGantxY",
+   "key": "139953626274",
+   "alts": {},
+   "log": "X1N4DVYFq6d7Hrw3",
    "prof": [
     {
      "id": 197,
@@ -93190,6 +93241,212 @@
     }
    ],
    "seen": [
+    [
+     1797847378,
+     1,
+     {
+      "Head": {
+       "id": 226909,
+       "name": "Deathmist Mask",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 18728,
+       "name": "Anastari Heirloom",
+       "enchant_id": "spell:1249057",
+       "enchant": "Enchant Necklace - Spell Power"
+      },
+      "Shoulders": {
+       "id": 226912,
+       "name": "Deathmist Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 14136,
+       "name": "Robe of Winter Night",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226907,
+       "name": "Deathmist Bracers",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226911,
+       "name": "Deathmist Wraps",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 272557,
+       "name": "Premier Legionnaire's Felweave Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226910,
+       "name": "Deathmist Leggings",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 226908,
+       "name": "Deathmist Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 12545,
+       "name": "Eye of Orgrimmar",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 13345,
+       "name": "Seal of Rivendare",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18467,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272438,
+       "name": "Weakness Analyzer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 18534,
+       "name": "Rod of the Ogre Magi",
+       "enchant_id": "spell:1248607",
+       "enchant": "Enchant 2H Weapon - Mighty Spell Power"
+      },
+      "Ranged": {
+       "id": 13938,
+       "name": "Bonecreeper Stylus",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797847116,
+     1,
+     {
+      "Head": {
+       "id": 226909,
+       "name": "Deathmist Mask",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 18728,
+       "name": "Anastari Heirloom",
+       "enchant_id": "spell:1249057",
+       "enchant": "Enchant Necklace - Spell Power"
+      },
+      "Shoulders": {
+       "id": 226912,
+       "name": "Deathmist Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 14136,
+       "name": "Robe of Winter Night",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 226907,
+       "name": "Deathmist Bracers",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226911,
+       "name": "Deathmist Wraps",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 272557,
+       "name": "Premier Legionnaire's Felweave Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226910,
+       "name": "Deathmist Leggings",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 226908,
+       "name": "Deathmist Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 12545,
+       "name": "Eye of Orgrimmar",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 13345,
+       "name": "Seal of Rivendare",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18467,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272438,
+       "name": "Weakness Analyzer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 18534,
+       "name": "Rod of the Ogre Magi",
+       "enchant_id": "spell:1248607",
+       "enchant": "Enchant 2H Weapon - Mighty Spell Power"
+      },
+      "Ranged": {
+       "id": 13938,
+       "name": "Bonecreeper Stylus",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
     [
      1797703039,
      0,
@@ -93810,7 +94067,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR4k_i7DZpjJK0xjBCBAAQAB4vI9BC0UI8AosBAD4vJABF4vI68AqFSAG4vI5BH4vI-8AqFSBI4vI88A8MUBJ4vI78AhvwBK4vI_8AqFSALyzhAMzABAN0QDAO46QWAP46P7BQ0RG8Aok_ASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR4k_i7DZpjJK0xjBCBAAQAB4vI9BC0UI8AosBAD4vJABFzMY8AqFSAG46SNBH4vI-8AqFSBI4vI88A8MUBJ4vI78AhvwBK4vI_8AqFSALyzhAMzABAN0QDAO46QWAP46P7BQ0RG8Aok_ASzJS"
   },
   {
    "id": 270,
@@ -159529,6 +159786,1528 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMY8AqFSAG0ZyBH1Mm1UcBI0KW8A8MUBJzUF8AhvwBK0PH8AqFSAL1MjAM1OBAN46QWAOzJwBP46P70oOBQzJR8AhfcAS1No"
   },
   {
+   "id": 329,
+   "character": "Tragic Sith",
+   "spec": "Priest Holy",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJj1UcBC0UD8AosCAD4vJnBF4vJh0oZAG4vJkBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaBK4vJm8AqFSAL46P3AM47D8AN0QFAO46QXAP0QuBQzAQ8AonVBR0dQ8AhfbAS1LO",
+   "updated": "2026-12-21T18:00:07+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 226947,
+     "name": "Virtuous Crown",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 18723,
+     "name": "Animated Chain Necklace",
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
+    },
+    "Shoulders": {
+     "id": 226951,
+     "name": "Virtuous Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226945,
+     "name": "Virtuous Robe",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 226948,
+     "name": "Virtuous Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226946,
+     "name": "Virtuous Skirt",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 226952,
+     "name": "Virtuous Sandals",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226949,
+     "name": "Virtuous Bracers",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 226950,
+     "name": "Virtuous Mitts",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275740,
+     "name": "Ring of Nature's Cycles",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18469,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 19312,
+     "name": "Lei of the Lifegiver",
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
+    },
+    "Ranged": {
+     "id": 22254,
+     "name": "Wand of Eternal Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797876007,
+    "source": "log",
+    "points": {
+     "e130585": 1,
+     "e130587": 3,
+     "e130589": 3,
+     "e130592": 2,
+     "e130595": 3,
+     "e130596": 3,
+     "e137847": 5,
+     "e130566": 5,
+     "e130568": 1,
+     "e130571": 3,
+     "e130572": 3,
+     "e130575": 3,
+     "e130578": 5,
+     "e130580": 1,
+     "e130581": 3,
+     "e130582": 5,
+     "e130583": 1,
+     "e130584": 1
+    }
+   },
+   "role": "healer",
+   "subido": {
+    "at": "2026-12-21T23:34:50+00:00",
+    "slots": {
+     "Head": {
+      "id": 226947,
+      "name": "Virtuous Crown",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Neck": {
+      "id": 18723,
+      "name": "Animated Chain Necklace",
+      "enchant_id": "spell:1249058",
+      "enchant": "Enchant Necklace - Healing Power"
+     },
+     "Shoulders": {
+      "id": 226951,
+      "name": "Virtuous Mantle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226945,
+      "name": "Virtuous Robe",
+      "enchant_id": "spell:20025",
+      "enchant": "Enchant Chest - Greater Stats"
+     },
+     "Waist": {
+      "id": 226948,
+      "name": "Virtuous Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226946,
+      "name": "Virtuous Skirt",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Feet": {
+      "id": 226952,
+      "name": "Virtuous Sandals",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226949,
+      "name": "Virtuous Bracers",
+      "enchant_id": "spell:23802",
+      "enchant": "Enchant Bracer - Healing Power"
+     },
+     "Hands": {
+      "id": 226950,
+      "name": "Virtuous Mitts",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Ring 1": {
+      "id": 272407,
+      "name": "Blessed Band of Light",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 275740,
+      "name": "Ring of Nature's Cycles",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 18469,
+      "name": "Royal Seal of Eldre'Thalas",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 272439,
+      "name": "Serenity Field",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 18510,
+      "name": "Hide of the Wild",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 13360,
+      "name": "Gift of the Elven Magi",
+      "enchant_id": "spell:1248757",
+      "enchant": "Enchant Weapon - Insight"
+     },
+     "Off Hand": {
+      "id": 19312,
+      "name": "Lei of the Lifegiver",
+      "enchant_id": "spell:1219579",
+      "enchant": "Enchant Off-Hand - Wisdom"
+     },
+     "Ranged": {
+      "id": 22254,
+      "name": "Wand of Eternal Light",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {
+    "Neck": [
+     {
+      "id": 19426,
+      "name": "Orb of the Darkmoon",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 1980,
+      "name": "Underworld Band",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 19309,
+      "name": "Tome of Shadow Force",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 22408,
+      "name": "Ritssyn's Wand of Bad Mojo",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "PCHw1Y9AJ6NzRTvB",
+   "seen": [
+    [
+     1797876007,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": "spell:1249058",
+       "enchant": "Enchant Necklace - Healing Power"
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275740,
+       "name": "Ring of Nature's Cycles",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19312,
+       "name": "Lei of the Lifegiver",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 22254,
+       "name": "Wand of Eternal Light",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797785640,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": "spell:1249058",
+       "enchant": "Enchant Necklace - Healing Power"
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275740,
+       "name": "Ring of Nature's Cycles",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19312,
+       "name": "Lei of the Lifegiver",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 22254,
+       "name": "Wand of Eternal Light",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797782511,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": "spell:1249058",
+       "enchant": "Enchant Necklace - Healing Power"
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275740,
+       "name": "Ring of Nature's Cycles",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19312,
+       "name": "Lei of the Lifegiver",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 22254,
+       "name": "Wand of Eternal Light",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797354478,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": "spell:1249058",
+       "enchant": "Enchant Necklace - Healing Power"
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275740,
+       "name": "Ring of Nature's Cycles",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19312,
+       "name": "Lei of the Lifegiver",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 22254,
+       "name": "Wand of Eternal Light",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797284274,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": "spell:1249058",
+       "enchant": "Enchant Necklace - Healing Power"
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275740,
+       "name": "Ring of Nature's Cycles",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19312,
+       "name": "Lei of the Lifegiver",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 22254,
+       "name": "Wand of Eternal Light",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797283994,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": "spell:1249058",
+       "enchant": "Enchant Necklace - Healing Power"
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275740,
+       "name": "Ring of Nature's Cycles",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19312,
+       "name": "Lei of the Lifegiver",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 22254,
+       "name": "Wand of Eternal Light",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797279943,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": "spell:1249058",
+       "enchant": "Enchant Necklace - Healing Power"
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275740,
+       "name": "Ring of Nature's Cycles",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19312,
+       "name": "Lei of the Lifegiver",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 22254,
+       "name": "Wand of Eternal Light",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1797279753,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": "spell:1249058",
+       "enchant": "Enchant Necklace - Healing Power"
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 272407,
+       "name": "Blessed Band of Light",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275740,
+       "name": "Ring of Nature's Cycles",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19312,
+       "name": "Lei of the Lifegiver",
+       "enchant_id": "spell:1219579",
+       "enchant": "Enchant Off-Hand - Wisdom"
+      },
+      "Ranged": {
+       "id": 22254,
+       "name": "Wand of Eternal Light",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcO0wI67HhR7Uxg66wpk5AAARBB4vJj1UcBC0UD8AosCAD4vJnBF4vJh0oZAG4vJkBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaBK4vJm8AqFSAL46P3AM47D8AN0QFAO46QXAP0QuBQzAQ8AonVBR0dQ8AhfbAS1LO"
+  },
+  {
+   "id": 330,
+   "character": "Tragic Sith",
+   "spec": "Priest Shadow",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARBB4vJj1UcAC0fCAD4vJnBF4vJh0oZAG4vJkBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaBK4vJm8AqFSALwOcAMwOcAN0QFAO46QXAP0QuBQzAQ8AonVAR0dNAS1No",
+   "updated": "2026-12-20T16:01:51+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 226947,
+     "name": "Virtuous Crown",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 19426,
+     "name": "Orb of the Darkmoon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226951,
+     "name": "Virtuous Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226945,
+     "name": "Virtuous Robe",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 226948,
+     "name": "Virtuous Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226946,
+     "name": "Virtuous Skirt",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Feet": {
+     "id": 226952,
+     "name": "Virtuous Sandals",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226949,
+     "name": "Virtuous Bracers",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 226950,
+     "name": "Virtuous Mitts",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 1980,
+     "name": "Underworld Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 1980,
+     "name": "Underworld Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18469,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 19309,
+     "name": "Tome of Shadow Force",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 22408,
+     "name": "Ritssyn's Wand of Bad Mojo",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1797782511,
+    "source": "log",
+    "points": {
+     "e130554": 2,
+     "e130546": 1,
+     "e130547": 5,
+     "e130548": 2,
+     "e130549": 1,
+     "e130550": 3,
+     "e130553": 1,
+     "e130555": 1,
+     "e130557": 2,
+     "e130558": 2,
+     "e130559": 2,
+     "e130561": 5,
+     "e130568": 1,
+     "e130571": 2,
+     "e130573": 1,
+     "e130574": 1,
+     "e130575": 3,
+     "e130577": 3,
+     "e130578": 5,
+     "e130596": 3,
+     "e137843": 4,
+     "e137844": 1
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-21T23:36:22+00:00",
+    "slots": {
+     "Head": {
+      "id": 226947,
+      "name": "Virtuous Crown",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Neck": {
+      "id": 19426,
+      "name": "Orb of the Darkmoon",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 226951,
+      "name": "Virtuous Mantle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226945,
+      "name": "Virtuous Robe",
+      "enchant_id": "spell:20025",
+      "enchant": "Enchant Chest - Greater Stats"
+     },
+     "Waist": {
+      "id": 226948,
+      "name": "Virtuous Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226946,
+      "name": "Virtuous Skirt",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Feet": {
+      "id": 226952,
+      "name": "Virtuous Sandals",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226949,
+      "name": "Virtuous Bracers",
+      "enchant_id": "spell:23802",
+      "enchant": "Enchant Bracer - Healing Power"
+     },
+     "Hands": {
+      "id": 226950,
+      "name": "Virtuous Mitts",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Ring 1": {
+      "id": 1980,
+      "name": "Underworld Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 1980,
+      "name": "Underworld Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 18469,
+      "name": "Royal Seal of Eldre'Thalas",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 272439,
+      "name": "Serenity Field",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 18510,
+      "name": "Hide of the Wild",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 13360,
+      "name": "Gift of the Elven Magi",
+      "enchant_id": "spell:1248757",
+      "enchant": "Enchant Weapon - Insight"
+     },
+     "Off Hand": {
+      "id": 19309,
+      "name": "Tome of Shadow Force",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 22408,
+      "name": "Ritssyn's Wand of Bad Mojo",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "alts": {},
+   "log": "rkFmQB24XtDNcnHM",
+   "seen": [
+    [
+     1797782511,
+     1,
+     {
+      "Head": {
+       "id": 226947,
+       "name": "Virtuous Crown",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Neck": {
+       "id": 19426,
+       "name": "Orb of the Darkmoon",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 226951,
+       "name": "Virtuous Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18510,
+       "name": "Hide of the Wild",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226945,
+       "name": "Virtuous Robe",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 226949,
+       "name": "Virtuous Bracers",
+       "enchant_id": "spell:23802",
+       "enchant": "Enchant Bracer - Healing Power"
+      },
+      "Hands": {
+       "id": 226950,
+       "name": "Virtuous Mitts",
+       "enchant_id": "spell:1254770",
+       "enchant": "Mystic Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 226948,
+       "name": "Virtuous Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226946,
+       "name": "Virtuous Skirt",
+       "enchant_id": "spell:22844",
+       "enchant": "Arcanum of Focus"
+      },
+      "Feet": {
+       "id": 226952,
+       "name": "Virtuous Sandals",
+       "enchant_id": "spell:1328948",
+       "enchant": "Enchant Boots - Speed"
+      },
+      "Ring 1": {
+       "id": 1980,
+       "name": "Underworld Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 1980,
+       "name": "Underworld Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 18469,
+       "name": "Royal Seal of Eldre'Thalas",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272439,
+       "name": "Serenity Field",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13360,
+       "name": "Gift of the Elven Magi",
+       "enchant_id": "spell:1248757",
+       "enchant": "Enchant Weapon - Insight"
+      },
+      "Off Hand": {
+       "id": 19309,
+       "name": "Tome of Shadow Force",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 22408,
+       "name": "Ritssyn's Wand of Bad Mojo",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcO1Ih6CvhBDR8Afxy5H6qgJAARBB4vJj1UcAC0fCAD4vJnBF4vJh0oZAG4vJkBH4vJi1UcBI4vJo8A8MUBJ4vJl1jaBK4vJm8AqFSALwOcAMwOcAN0QFAO46QXAP0QuBQzAQ8AonVAR0dNAS1No"
+  },
+  {
    "id": 293,
    "character": "Trakz Zz",
    "spec": "Warrior Fury",
@@ -186337,6 +188116,31 @@
    "ic": -1,
    "icon": "inv_jewelry_amulet_01"
   },
+  "1980": {
+   "n": "Underworld Band",
+   "q": 4,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    0,
+    5,
+    0,
+    0,
+    0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 43,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_15"
+  },
   "2278": {
    "n": "Forest Tracker Epaulets",
    "q": 3,
@@ -191511,6 +193315,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_35"
+  },
+  "19426": {
+   "n": "Orb of the Darkmoon",
+   "q": 4,
+   "sl": "Neck",
+   "sub": "",
+   "v": [
+    22,
+    0,
+    8,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_16"
   },
   "19507": {
    "n": "Inquisitor's Shawl",
