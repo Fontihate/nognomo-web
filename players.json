@@ -180467,7 +180467,7 @@
     "kak0mena (Islero)": "Confirmados"
    },
    "closes": 1797883200,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Morge Simpson": 273,
     "Muu Soliny": 157,
@@ -180493,28 +180493,6 @@
     "Talon": 216,
     "Minicunga": 227,
     "kak0mena (Islero)": 200
-   },
-   "team": {
-    "Arcash/Deadkel": 62,
-    "kak0mena (Islero)": 200,
-    "Gloul": 169,
-    "Paris": 140,
-    "Critikarrier": 34,
-    "Caramba": 13,
-    "Pendregon": 220,
-    "Fuwar": 51,
-    "Alejandro Sombritas": 35,
-    "Stenald": 36,
-    "Talon": 216,
-    "YunSam": 145,
-    "Varannis": 167,
-    "Reckless": 151,
-    "xhe": 219,
-    "Muu Soliny": 157,
-    "Squalol": 53,
-    "Ömeguita": 217,
-    "Tsugi": 295,
-    "Guiko": 231
    }
   },
   {
@@ -180580,7 +180558,7 @@
     "Txojanba": "Banquillo"
    },
    "closes": 1797883200,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Txojanba": 54,
     "Morge Simpson": 273,
@@ -180632,28 +180610,6 @@
     "Nardur": 138,
     "Docma": 38,
     "chechu": 166
-   },
-   "team": {
-    "Kolmor": 173,
-    "Czecras": 171,
-    "chechu": 166,
-    "Beren 🥔": 139,
-    "Yolo": 144,
-    "robuyo": 8,
-    "cicladosano": 19,
-    "Kukucha": 16,
-    "Vicentarro": 161,
-    "Sacotico": 17,
-    "Dormamu": 184,
-    "Kay": 23,
-    "sneats": 39,
-    "Brencor": 49,
-    "Grem": 31,
-    "Gyoon": 156,
-    "Yykk": 44,
-    "Dayn": 10,
-    "Typhosy": 148,
-    "Emsis": 43
    }
   },
   {
@@ -180734,6 +180690,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Nardur": "Confirmados",
     "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados"
@@ -180741,6 +180698,7 @@
    "closes": 1798401600,
    "roster": false,
    "sets": {
+    "Nardur": 138,
     "Thila": 32,
     "bladorz": 5,
     "Emsis": 43
@@ -180754,6 +180712,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Nardur": "Confirmados",
     "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados"
@@ -180761,6 +180720,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Nardur": 138,
     "Thila": 32,
     "bladorz": 5,
     "Emsis": 43
@@ -180824,6 +180784,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Nardur": "Confirmados",
     "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados",
@@ -180832,6 +180793,7 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Nardur": 138,
     "Thila": 32,
     "bladorz": 5,
     "Emsis": 43,
@@ -180846,6 +180808,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Nardur": "Confirmados",
     "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados",
@@ -180854,6 +180817,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Nardur": 138,
     "Thila": 32,
     "bladorz": 5,
     "Emsis": 43,
