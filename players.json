@@ -178139,6 +178139,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Yykk": "Confirmados",
     "Corle": "Confirmados",
     "Caramba": "Confirmados",
     "Brencor": "Confirmados",
@@ -178151,6 +178152,7 @@
    "closes": 1797876000,
    "roster": false,
    "sets": {
+    "Yykk": 44,
     "Corle": 37,
     "Caramba": 13,
     "Brencor": 49,
