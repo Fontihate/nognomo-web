@@ -37798,7 +37798,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 39,
+     "skill": 45,
      "max": 75
     },
     {
@@ -38111,7 +38111,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 39,
+     "skill": 45,
      "max": 75
     },
     {
@@ -87107,7 +87107,7 @@
     {
      "id": 129,
      "name": "First Aid",
-     "skill": 260,
+     "skill": 275,
      "max": 300
     }
    ],
@@ -145028,10 +145028,10 @@
    },
    "prof": [
     {
-     "id": 186,
-     "name": "Mining",
-     "skill": 141,
-     "max": 225
+     "id": 202,
+     "name": "Engineering",
+     "skill": 150,
+     "max": 150
     },
     {
      "id": 182,
@@ -153889,12 +153889,6 @@
     ],
     "Head": [
      {
-      "id": 272641,
-      "name": "Premier Kodohide Headguard",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
       "id": 10588,
       "name": "Goblin Rocket Helmet",
       "enchant_id": "spell:15389",
@@ -153919,8 +153913,8 @@
     ],
     "Feet": [
      {
-      "id": 7189,
-      "name": "Goblin Rocket Boots",
+      "id": 7391,
+      "name": "Swift Boots",
       "enchant_id": null,
       "enchant": null
      },
@@ -153949,8 +153943,8 @@
     ],
     "Trinket 1": [
      {
-      "id": 274641,
-      "name": "Theka's Last Breath",
+      "id": 10418,
+      "name": "Glimmering Mithril Insignia",
       "enchant_id": null,
       "enchant": null
      },
@@ -153962,6 +153956,12 @@
      }
     ],
     "Trinket 2": [
+     {
+      "id": 274641,
+      "name": "Theka's Last Breath",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 274444,
       "name": "Greater Insignia of the Horde",
@@ -166226,31 +166226,6 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_15"
   },
-  "7189": {
-   "n": "Goblin Rocket Boots",
-   "q": 2,
-   "sl": "Feet",
-   "sub": "",
-   "v": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 45,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_gizmo_rocketboot_01"
-  },
   "7349": {
    "n": "Herbalist's Gloves",
    "q": 2,
@@ -166275,6 +166250,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_gauntlets_18"
+  },
+  "7391": {
+   "n": "Swift Boots",
+   "q": 2,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 40,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_08"
   },
   "7429": {
    "n": "Twilight Armor",
@@ -166625,6 +166625,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_04"
+  },
+  "10418": {
+   "n": "Glimmering Mithril Insignia",
+   "q": 2,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 50,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_02"
   },
   "10455": {
    "n": "Chained Essence of Eranikus",
@@ -174975,31 +175000,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_leather_07"
-  },
-  "272641": {
-   "n": "Premier Kodohide Headguard",
-   "q": 3,
-   "sl": "Head",
-   "sub": "",
-   "v": [
-    24,
-    9,
-    6,
-    0,
-    0,
-    26
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 60,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_helmet_09"
   },
   "272642": {
    "n": "Premier Kodohide Shoulders",
