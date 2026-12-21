@@ -61817,33 +61817,33 @@
    "spec": "Rogue Subtlety",
    "tag": "pre-raid",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARAByp1ACyp9ADzayAF41YjAG46PrAHza2AIz0nAJ4vHuAKza3AL45sHAMyEdANzJtAO48HhAPylKAQy5sARwRTAS48G0",
-   "updated": "2026-12-15T19:26:00+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcAAAAARABz0jBCzgT8AosDAD1LBBF41YjzE_AG46PrBHza28AqFUBIz0nzJPBJ4vHuzHeBKz0o0oMAL46P4AM0ddAN1MRAOzJtAPylKBQy5s0oiARwRTAS0aD",
+   "updated": "2026-12-21T10:19:43+00:00",
    "class": "rogue",
    "slots": {
     "Head": {
-     "id": 11925,
-     "name": "Ghostshroud",
+     "id": 16707,
+     "name": "Shadowcraft Cap",
      "enchant_id": null,
      "enchant": null
     },
     "Neck": {
-     "id": 11933,
-     "name": "Imperial Jewel",
-     "enchant_id": null,
-     "enchant": null
+     "id": 15411,
+     "name": "Mark of Fordring",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
     },
     "Shoulders": {
-     "id": 15058,
-     "name": "Stormshroud Shoulders",
+     "id": 22241,
+     "name": "Dark Warder's Pauldrons",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
      "id": 252483,
      "name": "Dawn Armor",
-     "enchant_id": "spell:1254772",
-     "enchant": "Forceful Rugged Armor Kit"
+     "enchant_id": "spell:13663",
+     "enchant": "Enchant Chest - Greater Intellect"
     },
     "Waist": {
      "id": 272395,
@@ -61860,42 +61860,42 @@
     "Feet": {
      "id": 16711,
      "name": "Shadowcraft Boots",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13935",
+     "enchant": "Enchant Boots - Agility"
     },
     "Wrist": {
      "id": 226830,
      "name": "Darkmantle Bracers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13822",
+     "enchant": "Enchant Bracer - Intellect"
     },
     "Hands": {
-     "id": 15063,
-     "name": "Devilsaur Gauntlets",
-     "enchant_id": "spell:1254772",
-     "enchant": "Forceful Rugged Armor Kit"
+     "id": 16712,
+     "name": "Shadowcraft Gloves",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 270119,
-     "name": "Dark Iron Signet",
+     "id": 272408,
+     "name": "Cutthroat's Signet",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 9533,
-     "name": "Masons Fraternity Ring",
+     "id": 19325,
+     "name": "Don Julio's Band",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 1": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 2": {
-     "id": 280065,
-     "name": "Behemoth Bones",
+     "id": 13965,
+     "name": "Blackhand's Breadth",
      "enchant_id": null,
      "enchant": null
     },
@@ -61918,67 +61918,67 @@
      "enchant": null
     },
     "Ranged": {
-     "id": 280020,
-     "name": "Deep Jungle Rifle",
+     "id": 19107,
+     "name": "Bloodseeker",
      "enchant_id": null,
      "enchant": null
     }
    },
    "tree": {
-    "time": 1797362760,
-    "source": "log",
+    "time": 1797848326,
+    "source": "addon",
     "points": {
-     "e130450": 3,
-     "e130437": 3,
-     "e130445": 1,
-     "e130447": 1,
-     "e130451": 5,
-     "e130466": 3,
-     "e130468": 2,
-     "e130470": 2,
-     "e130472": 1,
-     "e130474": 2,
-     "e130475": 1,
-     "e130477": 1,
-     "e130479": 5,
-     "e130480": 3,
-     "e130481": 3,
-     "e130483": 1,
-     "e130484": 3,
-     "e130485": 3,
-     "e130486": 2,
-     "e130489": 3,
-     "e137864": 1,
-     "e137865": 2
+     "s14128": 1,
+     "s1329256": 1,
+     "s14156": 3,
+     "s14138": 5,
+     "s14165": 2,
+     "s14162": 3,
+     "s13705": 3,
+     "s13732": 2,
+     "s14183": 1,
+     "s14082": 2,
+     "s14185": 1,
+     "s16511": 1,
+     "s1329286": 5,
+     "s13983": 3,
+     "s14171": 3,
+     "s14278": 1,
+     "s13976": 3,
+     "s13975": 3,
+     "s1224782": 2,
+     "s14057": 3,
+     "s1316709": 1,
+     "s1310728": 2
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-09T23:46:07+00:00",
+    "at": "2026-12-21T10:19:43+00:00",
     "slots": {
      "Head": {
-      "id": 11925,
-      "name": "Ghostshroud",
+      "id": 16707,
+      "name": "Shadowcraft Cap",
       "enchant_id": null,
       "enchant": null
      },
      "Neck": {
-      "id": 11933,
-      "name": "Imperial Jewel",
-      "enchant_id": null,
-      "enchant": null
+      "id": 15411,
+      "name": "Mark of Fordring",
+      "enchant_id": "spell:1249059",
+      "enchant": "Enchant Necklace - Agility"
      },
      "Shoulders": {
-      "id": 15058,
-      "name": "Stormshroud Shoulders",
+      "id": 22241,
+      "name": "Dark Warder's Pauldrons",
       "enchant_id": null,
       "enchant": null
      },
      "Chest": {
       "id": 252483,
       "name": "Dawn Armor",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:13663",
+      "enchant": "Enchant Chest - Greater Intellect"
      },
      "Waist": {
       "id": 272395,
@@ -61989,48 +61989,48 @@
      "Legs": {
       "id": 15062,
       "name": "Devilsaur Leggings",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1254772",
+      "enchant": "Forceful Rugged Armor Kit"
      },
      "Feet": {
       "id": 16711,
       "name": "Shadowcraft Boots",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:13935",
+      "enchant": "Enchant Boots - Agility"
      },
      "Wrist": {
       "id": 226830,
       "name": "Darkmantle Bracers",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:13822",
+      "enchant": "Enchant Bracer - Intellect"
      },
      "Hands": {
-      "id": 15063,
-      "name": "Devilsaur Gauntlets",
-      "enchant_id": null,
-      "enchant": null
+      "id": 16712,
+      "name": "Shadowcraft Gloves",
+      "enchant_id": "spell:20012",
+      "enchant": "Enchant Gloves - Greater Agility"
      },
      "Ring 1": {
-      "id": 270119,
-      "name": "Dark Iron Signet",
+      "id": 272408,
+      "name": "Cutthroat's Signet",
       "enchant_id": null,
       "enchant": null
      },
      "Ring 2": {
-      "id": 9533,
-      "name": "Masons Fraternity Ring",
+      "id": 19325,
+      "name": "Don Julio's Band",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 1": {
-      "id": 13965,
-      "name": "Blackhand's Breadth",
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
       "enchant_id": null,
       "enchant": null
      },
      "Trinket 2": {
-      "id": 280065,
-      "name": "Behemoth Bones",
+      "id": 13965,
+      "name": "Blackhand's Breadth",
       "enchant_id": null,
       "enchant": null
      },
@@ -62043,8 +62043,8 @@
      "Main Hand": {
       "id": 12940,
       "name": "Dal'Rend's Sacred Charge",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
       "id": 2163,
@@ -62053,47 +62053,13 @@
       "enchant": null
      },
      "Ranged": {
-      "id": 280020,
-      "name": "Deep Jungle Rifle",
-      "enchant_id": null,
-      "enchant": null
-     }
-    }
-   },
-   "key": "4fd792df1773",
-   "alts": {
-    "Neck": [
-     {
-      "id": 15411,
-      "name": "Mark of Fordring",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Ring 2": [
-     {
-      "id": 272408,
-      "name": "Cutthroat's Signet",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 13098,
-      "name": "Painweaver Band",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Ranged": [
-     {
       "id": 19107,
       "name": "Bloodseeker",
       "enchant_id": null,
       "enchant": null
      }
-    ]
+    }
    },
-   "log": "1cZtzqRAaGHjwTNb",
    "prof": [
     {
      "id": 393,
@@ -62347,7 +62313,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcJ1HwJG4RvjS67Ci7CwwpJAARAByp1ACyp9ADzayBF41Yj8AqFUAG46PrBHza28AqFUAIz0nAJ4vHuBKza38AqFUAL45sHAMyEdANzJtAO48HhAPylKBQy5s0oiARwRTAS48G0"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/orc/FQBgcJ1HwJG4RvjS67Ci7CwwpJAARABz0jBCzgT8AosDAD1LBBF41YjzE_AG46PrBHza28AqFUBIz0nzJPBJ4vHuzHeBKz0o0oMAL46P4AM0ddAN1MRAOzJtAPylKBQy5s0oiARwRTAS0aD"
   },
   {
    "id": 31,
