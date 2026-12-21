@@ -34,7 +34,8 @@ const spiP=.05*t('Living Spirit')+(race==='human'?.1:0);  // % de Spirit
 const reg=c==='paladin'?.15*t('Reverence'):t(REGEN_TALENT[c])/3*.5;  // parte de la regeneración por Spirit que sigue mientras lanzas
 const healPerSpi=.05*t('Spiritual Guidance')+(t('Bloom')?.9:0);  // curación que da cada punto de Spirit
 const tcrit=2*t("Nature's Majesty")+t('Tidal Mastery')+t('Holy Specialization');  // % de crítico
-const critHeal=.005*(1+.1*t('Holy Power')+.03*t('Divine Aegis'))+.0014*t('Illumination');  // parte de X que cura un 1 % de crítico
+const critHeal=.005*(1+.1*t('Holy Power')+.03*t('Divine Aegis'))  // parte de X que cura un 1 % de crítico
+const illum=.14*t('Illumination');  // Illumination: 20 % por punto de recuperar el 70 % del coste (WoWSims); va como maná
 // Stats con el equipo
 const Int=(B.int+G[1])*(1+intP),Spi=(B.spi+G[2])*(1+spiP),Sta=B.sta+G[5];
 const Heal=G[0]+.05*t('Spiritual Guidance')*Spi,Mana=B.mana+(Int-B.int)*15,HP=B.hp+(Sta-B.sta)*15*(B.hpm||1),Crit=B.crit+(Int-B.int)/k+G[4]+tcrit;
@@ -42,8 +43,8 @@ const reg5=31.25+.625*Spi,MP5c=G[3]+reg5*reg,X=L.x+Heal;
 const W={};
 for(const [s,min,busy] of FIGHTS){
 const rp=reg+(1-reg)*L.out[s];  // regeneración por Spirit que se cobra: mientras lanzas y fuera de la regla de los 5 s
-const M=Mana+12*min*(G[3]+reg5*rp),xm=X/M*L.u;  // curación por punto de maná
-const crit=X*critHeal*L.crit;
+const M=Mana+12*min*(G[3]+reg5*rp),U=L.us?L.u*L.us[s]:L.u,xm=X/M*U;  // us: maná que se gasta según dure el boss (2026-12-21)  // curación por punto de maná
+const crit=X*critHeal*L.crit+(L.us?illum*.01*U*M*xm:X*.0014*t('Illumination')*L.crit);  // sin us, como antes (pesos de Nardur)
 W[s]=[1,(1+intP)*(15*xm+crit/k),(1+spiP)*(7.5*rp*min*xm+healPerSpi),12*min*xm,crit,2,.01*X*Math.min(1,M/(busy*SPEND[c]))].map(v=>Math.round(v*10)/10)}
 return {race,asum,T,Int,Spi,Sta,Heal,Mana,HP,Crit,MP5c,W,G}}
 // Efectos de objetos pasados a stats con lo medido en 6 logs de Hyjal (2026-12-10). Cuentan al puntuar (valW), no en las stats del personaje.
