@@ -122397,10 +122397,10 @@
    "id": 216,
    "character": "Talon Furiaestelar",
    "spec": "Druid Balance",
-   "tag": "alternativo, estoy sacando 0.5",
+   "tag": "preparacion",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB1NnBC1Nj8AosBAD0TZBFzUC8AqFPAG4vG0BHyY68AqFPBI0Ny8AqFPBJ4vG38AhvwBK4vG58AqFPALy6pAMzABAN46QWAO1LcAP0aRBQ1Mf8AooFAS46QO",
-   "updated": "2026-12-18T20:05:08+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB1NnBC1Nj8AosBAD0TZBFzUC8AqFPAG4vG0BH41Ym8AqFSBI0Ny8AqFPBJ4vG38AhvwBK4vG58AqFPAL46P2AMy6pAN46QWAO1LcAP46P7BQ1Mf8AooFAS46QO",
+   "updated": "2026-12-21T00:37:02+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -122434,10 +122434,10 @@
      "enchant": null
     },
     "Legs": {
-     "id": 10842,
-     "name": "Windscale Sarong",
-     "enchant_id": "spell:1254767",
-     "enchant": "Mystic Thick Armor Kit"
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Feet": {
      "id": 18322,
@@ -122458,14 +122458,14 @@
      "enchant": "Mystic Thick Armor Kit"
     },
     "Ring 1": {
-     "id": 13001,
-     "name": "Maiden's Circle",
+     "id": 272406,
+     "name": "Channeler's Ring",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 13345,
-     "name": "Seal of Rivendare",
+     "id": 13001,
+     "name": "Maiden's Circle",
      "enchant_id": null,
      "enchant": null
     },
@@ -122482,8 +122482,8 @@
      "enchant": null
     },
     "Back": {
-     "id": 19121,
-     "name": "Deep Woodlands Cloak",
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
      "enchant_id": null,
      "enchant": null
     },
@@ -122501,31 +122501,31 @@
     }
    },
    "tree": {
-    "time": 1797624308,
-    "source": "log",
+    "time": 1797813318,
+    "source": "addon",
     "points": {
-     "e129577": 2,
-     "e129588": 1,
-     "e129582": 5,
-     "e129583": 5,
-     "e129584": 5,
-     "e129585": 3,
-     "e129587": 2,
-     "e129589": 2,
-     "e129590": 1,
-     "e129591": 2,
-     "e129592": 5,
-     "e129594": 1,
-     "e129595": 3,
-     "e129596": 5,
-     "e129597": 1,
-     "e129618": 5,
-     "e129580": 3
+     "s16814": 5,
+     "s1223081": 5,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 2,
+     "s5570": 1,
+     "s16821": 2,
+     "s16909": 5,
+     "s16880": 1,
+     "s408248": 3,
+     "s408258": 5,
+     "s24858": 1,
+     "s17118": 2,
+     "s17106": 3,
+     "s17069": 5,
+     "s17003": 5
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-17T23:34:59+00:00",
+    "at": "2026-12-21T00:37:02+00:00",
     "slots": {
      "Head": {
       "id": 22407,
@@ -122558,10 +122558,10 @@
       "enchant": null
      },
      "Legs": {
-      "id": 10842,
-      "name": "Windscale Sarong",
-      "enchant_id": "spell:1254767",
-      "enchant": "Mystic Thick Armor Kit"
+      "id": 252486,
+      "name": "Ironfeather Leggings",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
      },
      "Feet": {
       "id": 18322,
@@ -122582,14 +122582,14 @@
       "enchant": "Mystic Thick Armor Kit"
      },
      "Ring 1": {
-      "id": 13001,
-      "name": "Maiden's Circle",
+      "id": 272406,
+      "name": "Channeler's Ring",
       "enchant_id": null,
       "enchant": null
      },
      "Ring 2": {
-      "id": 13345,
-      "name": "Seal of Rivendare",
+      "id": 13001,
+      "name": "Maiden's Circle",
       "enchant_id": null,
       "enchant": null
      },
@@ -122606,8 +122606,8 @@
       "enchant": null
      },
      "Back": {
-      "id": 19121,
-      "name": "Deep Woodlands Cloak",
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
       "enchant_id": null,
       "enchant": null
      },
@@ -122625,26 +122625,6 @@
      }
     }
    },
-   "key": "7629f7f23bea",
-   "alts": {
-    "Back": [
-     {
-      "id": 272411,
-      "name": "Arcanoweave Cloak",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Legs": [
-     {
-      "id": 252486,
-      "name": "Ironfeather Leggings",
-      "enchant_id": "spell:1254770",
-      "enchant": "Mystic Rugged Armor Kit"
-     }
-    ]
-   },
-   "log": "ZFapKwyJVv3Dj1Wd",
    "prof": [
     {
      "id": 333,
@@ -122886,7 +122866,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5EvrgJAG1aiAAQAB1NnBC1Nj8AosBAD0TZBFzUC8AqFPAG4vG0BHyY68AqFPBI0Ny8AqFPBJ4vG38AhvwBK4vG58AqFPALy6pAMzABAN46QWAO1LcAP0aRBQ1Mf8AooFAS46QO"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5EvrgJAG1aiAAQAB1NnBC1Nj8AosBAD0TZBFzUC8AqFPAG4vG0BH41Ym8AqFSBI0Ny8AqFPBJ4vG38AhvwBK4vG58AqFPAL46P2AMy6pAN46QWAO1LcAP46P7BQ1Mf8AooFAS46QO"
   },
   {
    "id": 255,
@@ -123175,16 +123155,16 @@
     ],
     "Legs": [
      {
-      "id": 10842,
-      "name": "Windscale Sarong",
-      "enchant_id": "spell:1254767",
-      "enchant": "Mystic Thick Armor Kit"
-     },
-     {
       "id": 252486,
       "name": "Ironfeather Leggings",
       "enchant_id": "spell:1254770",
       "enchant": "Mystic Rugged Armor Kit"
+     },
+     {
+      "id": 10842,
+      "name": "Windscale Sarong",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
      }
     ],
     "Feet": [
@@ -123217,10 +123197,16 @@
       "enchant": "Mystic Thick Armor Kit"
      }
     ],
-    "Ring 2": [
+    "Ring 1": [
      {
-      "id": 13345,
-      "name": "Seal of Rivendare",
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 17045,
+      "name": "Blood of the Martyr",
       "enchant_id": null,
       "enchant": null
      }
@@ -123241,6 +123227,14 @@
       "enchant": null
      }
     ],
+    "Back": [
+     {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Main Hand": [
      {
       "id": 22335,
@@ -123257,18 +123251,10 @@
       "enchant": null
      }
     ],
-    "Back": [
+    "Ring 2": [
      {
-      "id": 272411,
-      "name": "Arcanoweave Cloak",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Ring 1": [
-     {
-      "id": 17045,
-      "name": "Blood of the Martyr",
+      "id": 13345,
+      "name": "Seal of Rivendare",
       "enchant_id": null,
       "enchant": null
      }
