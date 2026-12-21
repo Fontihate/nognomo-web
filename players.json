@@ -159048,6 +159048,7 @@
    "spec": "Druid Balance",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47uZ1UcBC47u_8AosBAD472CBF47sD8AqFSAG0PFBH47tu1UcBI47ri8AqFSBJ48Jw8AhvwBK47198AgCaAL47HuAM472lAN47sAAO46QWAP47reBQ47q18AhfcAS46QO",
    "slots": {
     "Head": {
@@ -159154,6 +159155,7 @@
    "spec": "Druid Balance",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vG11UcBC0fC8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28AqFShhJyPw19d8AhvwBK4vG58AgCaAL46P2AM1MjAN46QWAOzJwAP46P7BQzJR8AhfcAS46QO",
    "slots": {
     "Head": {
@@ -159260,6 +159262,7 @@
    "spec": "Druid Feral DPS",
    "role": "dps",
    "name": "Cat · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHIzgKBC0gD8AosDBD4vHG1QnBF41Yk0oZAG46PsBHza5zgKBI4vHK0oXBJ4vHE8Aok3BK0ZJ0oMAL0ddAM46P4ANzJtAO48HhBPy_88AhfjBQ0db0oeAS4tme",
    "slots": {
     "Head": {
@@ -159366,6 +159369,7 @@
    "spec": "Druid Feral DPS",
    "role": "dps",
    "name": "Hybrid · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC0gD8AosDBD4vHO1QnBF4vHU0ZRAG46PsBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GP0ZRAL0ddAM43RYANySSAO46QVBP46P_0oPBQ0db0oeAS1Nd",
    "slots": {
     "Head": {
@@ -159472,6 +159476,7 @@
    "spec": "Druid Feral Tank",
    "role": "tank",
    "name": "Bear · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC47D48AosEBD4vHO1QnBF4vHU0ZRAG4vHNBH4vHP0ZRBI4vHTzIiBJ4vHM8Aol5BK4vHS0ZRAL43RYAMznPANySSAO46QVBP0PN0oPBQ0RD8AonYAS1Z-",
    "slots": {
     "Head": {
@@ -159578,6 +159583,7 @@
    "spec": "Druid Feral Tank",
    "role": "tank",
    "name": "Hybrid · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHRzgIBC0gD8AosDBD4vHO1QnBF4vHU0ZRAG46PsBH4vHP0ZRBI4vHTzIiBJ4vHM0oLhhKy-q2GP0ZRAL0ddAM43RYANySSAO46QVBP46P_0oPBQ0RD8AonYAS1Z-",
    "slots": {
     "Head": {
@@ -159684,6 +159690,7 @@
    "spec": "Hunter Beast Mastery",
    "role": "dps",
    "name": "Turret (Cheap) · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Aok3BKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
    "slots": {
     "Head": {
@@ -159790,6 +159797,7 @@
    "spec": "Hunter Beast Mastery",
    "role": "dps",
    "name": "Turret · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC47rf8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47vD8Aok3BK47qd0oMAL47uBAM0ddANzJtAO1MRBP472S8AhfjBQ47xt2idBS47qr8A22K",
    "slots": {
     "Head": {
@@ -159896,6 +159904,7 @@
    "spec": "Hunter Beast Mastery",
    "role": "dps",
    "name": "Turret · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Aok3BKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
    "slots": {
     "Head": {
@@ -160002,6 +160011,7 @@
    "spec": "Hunter Marksmanship",
    "role": "dps",
    "name": "Turret (Cheap) · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Aok3BKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
    "slots": {
     "Head": {
@@ -160108,6 +160118,7 @@
    "spec": "Hunter Marksmanship",
    "role": "dps",
    "name": "Turret · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC47rf8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47vD8Aok3BK47qd0oMAL47uBAM0ddANzJtAO1MRBP472S8AhfjBQ47xt2idBS47qr8A22K",
    "slots": {
     "Head": {
@@ -160214,6 +160225,7 @@
    "spec": "Hunter Marksmanship",
    "role": "dps",
    "name": "Turret · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Aok3BKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
    "slots": {
     "Head": {
@@ -160320,6 +160332,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee (Cheap) · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB0PV1UYBCzgT8AosDADy5fBF0RC0oZAG46PtBHza21UYBIzJvzIiBJ0On8Aok3BKza3zJcAL46P4AMy8KAN1MRAO43RNBPy_88AhfjBQxW-0oiBR0O41jYBSy1NyyM",
    "slots": {
     "Head": {
@@ -160432,6 +160445,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB47u41UYBC0L98AosDAD48UhBF47130oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK47qdzJcAL47uBAM0ddAN1MRAO0c5BP0L88AhfjBQz6MzIqBR0L61jYBS47xq8A22K",
    "slots": {
     "Head": {
@@ -160544,6 +160558,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41ad1UYBCzgT8AosDAD0TeBF41Yj0oZAG46PtBHza21UYBI4vIhzIiBJ0On8Aok3BKza3zJcAL46P4AM0ddAN1MRAO43RNBPy_88AhfjBQwKg0oiBR0O41jYBS0NzyyM",
    "slots": {
     "Head": {
@@ -160656,6 +160671,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Turret (Cheap) · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCysn8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ45sN8Aok3BKza30oMAL46P4AM46P2ANzJtAO1MRBPy_88AhfjBQ48FG2idBS0aDyyM",
    "slots": {
     "Head": {
@@ -160762,6 +160778,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Turret · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC47rf8AosDAD48UhBF41Yj0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47vD8Aok3BK47qd0oMAL47uBAM0ddANzJtAO1MRBP472S8AhfjBQ47xt2idBS47qr8A22K",
    "slots": {
     "Head": {
@@ -160868,6 +160885,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Turret · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC1Mk8AosDAD0TeBF41Yj0oZAG46PtBHza2zgKBIzJvzIiBJ4vIl8Aok3BKza30oMAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ407b2idBS0aDyyM",
    "slots": {
     "Head": {
@@ -160974,6 +160992,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Weave (Cheap) · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB0PVzgKBCzgT8AosDAD0TeBF0RC0oZAG46PtBHza2zgKBIzJvzIiBJ0On8Aok3BKza30oMAL46P4AM0QkANzJtAO1MRBPy_88AhfjBQy_F2idBS0aDyyM",
    "slots": {
     "Head": {
@@ -161080,6 +161099,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Weave · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBC47rf8AosDAD48UhBF48Ug0oZAG47sEBH47uEzgKBI48Ue8A8MUBJ47vD8Aok3BK47qd0oMAL47uBAM0ddAN1MRAOzJtBP47rT8AhfjBQ47w22idBS47xq8A22K",
    "slots": {
     "Head": {
@@ -161186,6 +161206,7 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Weave · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB41adzgKBCzgT8AosDAD46TgBF41Yj0oZAG46PtBHza2zgKBI46RQzIiBJ0On8Aok3BKza30oMAL46P4AM0ddAN1MRAOzJtBPy_88AhfjBQy3Q2idBS48G0yyM",
    "slots": {
     "Head": {
@@ -161292,6 +161313,7 @@
    "spec": "Mage Arcane",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47vY1UcBI48Nk8AqFSBJ48Jw8AhvwBK48Nj8AgCaAL472lAM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
@@ -161398,6 +161420,7 @@
    "spec": "Mage Arcane",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzfAN1LcAOzJwAP46P7BQ1NP8AooFBR0dT8AhfbASzJS",
    "slots": {
     "Head": {
@@ -161510,6 +161533,7 @@
    "spec": "Mage Fire",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni8AqFSAG0PFBH47vY1UcBI48Nk8AqFSBJ473n8AhvwBK48Nj8AqFSAL472lAM47HuAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
@@ -161616,6 +161640,7 @@
    "spec": "Mage Fire",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSAL46P2AM1MjAN46QWAOzJwAP46P7BQuQ8AhfcASzJS",
    "slots": {
     "Head": {
@@ -161722,6 +161747,7 @@
    "spec": "Mage Frost",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47vy8AosBAD48NmBFzMo8AqFSAG0PFBH48Nl1UcBI48Nk8AqFSBJ48Jw8AhvwBK48NjzJcAL47HuAM472lAN46QWAO47sAAP48JtBQ4vcm8AhfcAS47qy",
    "slots": {
     "Head": {
@@ -161828,6 +161854,7 @@
    "spec": "Mage Frost",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJSzJcAL46P2AM1MjAN46QWAOzJwAP46P7BQuQ8AhfcAS0aE",
    "slots": {
     "Head": {
@@ -161934,6 +161961,7 @@
    "spec": "Paladin Holy",
    "role": "healer",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB47rHzgMBCwGD8AosCAD47rXBF47t2zI9AG47r3BH47tozgMBI48VE8A8MUBJ47sR1jaBK47tnzJcAL47vCAM0PDAN0OjAOyoYAPz6WBQ47v38AooFBR476-8AhvvAS476w",
    "slots": {
     "Head": {
@@ -162046,6 +162074,7 @@
    "spec": "Paladin Protection",
    "role": "tank",
    "name": "Balanced · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB407Hzf9BC0fC8AosBBD4vJ51QnBF4vKQ0oaAG4vKKBH4vKMzf9BI490Z0oUBJ4vKJ8Aol5BK4vKO0oMAL46P5AM1MjANzS9AO46QVBP46P78AhfjBQ1NP1jYBR0dZzFZAS1aD",
    "slots": {
     "Head": {
@@ -162158,6 +162187,7 @@
    "spec": "Paladin Protection",
    "role": "tank",
    "name": "Offensive · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB407H1UcBC0fC8AosBBD4vJ51QnBF4vJ98AqFSAG4vJ7BH1TB1UcBI4vJ-8AqFSBJ4vJ68AhvwBK4vJ_8AgCWAL1OBAM0ddAN46QVAO0wABP46P78AhfjBQtH0oiBRwBxzzPAS1aD",
    "slots": {
     "Head": {
@@ -162270,6 +162300,7 @@
    "spec": "Paladin Retribution",
    "role": "dps",
    "name": "Unsealed Wrath P1 · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47ur8AosBAD48VBBF48VA0oZAG47sEBH48U_1UYBI48U-0oXBJ48Jz8AhvwBK48U98AolgAL47sHAM471pAN1MRAO45ujBP47uO8AhfjBQ47qp0oiAS1aD",
    "slots": {
     "Head": {
@@ -162376,6 +162407,7 @@
    "spec": "Paladin Retribution",
    "role": "dps",
    "name": "Unsealed Wrath · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBCzgT8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_8AgCWAL0ddAM46P2AN1MRAO46QVBP46P78AhfjBQpn0oiAS1aD",
    "slots": {
     "Head": {
@@ -162482,6 +162514,7 @@
    "spec": "Paladin Shockadin",
    "role": "dps",
    "name": "Holy Shock · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB407H1UcBC1Nj8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UcBI4vJ-8AqFSBJ4vJ68AhvwBK4vJ_8AgCWAL46P2AM0ddANy99AO1MRBP46P78AhfjBQpn8AhfcAS1aD",
    "slots": {
     "Head": {
@@ -162588,6 +162621,7 @@
    "spec": "Priest Shadow",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB47w31UcBC47vy8AosBAD472CBF47q88AqFSAG0PFBH47-n1UcBI47uf8AqFSBJ48Jw8AhvwBK472b8AqFSAL47HuAM472lAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
@@ -162694,6 +162728,7 @@
    "spec": "Priest Shadow",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJrBFzMY8AqFSAG0PFhhHyPs1-T1UchhIyPn1-T8AqFShhJzBB2Ht8AhvwBKzMi8AqFSALyzfAM1AbAN46QWAOzJwAP46P7BQzJR8AhfcASzA0",
    "slots": {
     "Head": {
@@ -162800,6 +162835,7 @@
    "spec": "Rogue Assassination",
    "role": "dps",
    "name": "Mutilate · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC47-q8AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL48J0AM472BAN1MRAO0aQBP0L88AhfjBQ47ud0oiBRy0O1jYAS47rU",
    "slots": {
     "Head": {
@@ -162912,6 +162948,7 @@
    "spec": "Rogue Assassination",
    "role": "dps",
    "name": "Mutilate · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDADzayBFzaw0oZAG46PrBH4vHrzgKBI4vHv8A8MUBJ4vHu8Aok3BK07-0oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz",
    "slots": {
     "Head": {
@@ -163024,6 +163061,7 @@
    "spec": "Rogue Combat",
    "role": "dps",
    "name": "Backstab · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC47-q8AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL48J0AM472BAN1MRAO0aQBP0L88AhfjBQ46S00oiBR47qq0oiAS47rU",
    "slots": {
     "Head": {
@@ -163136,6 +163174,7 @@
    "spec": "Rogue Combat",
    "role": "dps",
    "name": "Backstab · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQy0O0oiBR0O40oiAS0Nz",
    "slots": {
     "Head": {
@@ -163248,6 +163287,7 @@
    "spec": "Rogue Combat",
    "role": "dps",
    "name": "Sinister Strike Venom · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC0L98AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL48J0AM472BAN1MRAO0aQBP0L88AhfjBQ47qq0oiBR0L61jYAS47rU",
    "slots": {
     "Head": {
@@ -163360,6 +163400,7 @@
    "spec": "Rogue Combat",
    "role": "dps",
    "name": "Sinister Strike · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC47-q8AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL472BAM48J0AN1MRAO0c5BP0L88AhfjBQz6M0oiBR47qq0oiAS47rU",
    "slots": {
     "Head": {
@@ -163472,6 +163513,7 @@
    "spec": "Rogue Combat",
    "role": "dps",
    "name": "Sinister Strike · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
    "slots": {
     "Head": {
@@ -163584,6 +163626,7 @@
    "spec": "Rogue Subtlety",
    "role": "dps",
    "name": "Hemorrhage · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB47u4zgKBC0L98AosDAD48UMBF48UP0oZAG47sEBH48UIzgKBI48UO8A8MUBJ472h8Aok3BK48UL0oMAL48J0AM472BAN1MRAO0aQBP0L88AhfjBQz6M0oiBR0L61jYAS47rU",
    "slots": {
     "Head": {
@@ -163696,6 +163739,7 @@
    "spec": "Rogue Subtlety",
    "role": "dps",
    "name": "Hemorrhage · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARBB4vHtzgKBCzgT8AosDAD4vHqBF41Yj0oZAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0Nz",
    "slots": {
     "Head": {
@@ -163808,6 +163852,7 @@
    "spec": "Shaman Elemental",
    "role": "dps",
    "name": "Budget · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBADza7BFza68AqFSAGyluBH41Ym1UcBI1LA8AqFShhJyP519d8AhvwBK0qF8AollAL46P2AM1MjAN46QWAO0QHAP46P7BQzJR8AhfcAS1Z_A",
    "slots": {
     "Head": {
@@ -163914,6 +163959,7 @@
    "spec": "Shaman Elemental",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB47uZ1UcBC47u_8AosBAD472PBF47sD8AqFSAG47-hBH47tu1UcBI47r98AqFSBJ47-m8AhvwBK472s8AollAL472lAM47tbAN46QWAO47sAAP47reBQ47qh8AooFBR47xi8AhvvAS1Z_A",
    "slots": {
     "Head": {
@@ -164026,6 +164072,7 @@
    "spec": "Shaman Elemental",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB4vKa1UcBC1Nj8AosBAD4vKbBF48HZ8AqFSAG4vKgBH41Ym1UcBI4vKf8AqFSBJ4vKZ8AhvwBK4vKe8AollAL46P2AM1MjAN46QWAO0QHAP46P7BQzJR8AhfcAS1Z_A",
    "slots": {
     "Head": {
@@ -164132,6 +164179,7 @@
    "spec": "Shaman Enhancement",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB48Vd1UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ47vD8AhvwBK47198AolgAL471pAM47sHAN1MRAO47sABP47vr8AhfjBQ47qp8AhfcAS46QQ",
    "slots": {
     "Head": {
@@ -164238,6 +164286,7 @@
    "spec": "Shaman Enhancement",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB41ad1UYBC1Nj8AorbAD4vKrBF4vKw0oZAG4vKqBH41Ym1UYBI4vKv8A8MUBJ4vKp8AhvwBK4vKe8AolgAL46P2AM0ddAN1MRAOzJtBP46P78AhfjBQ0db8AhfcAS46QQ",
    "slots": {
     "Head": {
@@ -164344,6 +164393,10 @@
    "spec": "Warlock Affliction",
    "role": "dps",
    "name": "Wrack DS · Fase 1",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB47roBC47u_8AosBAD472CAFzMpAG0PFAH47-nAI47ufBJ0hr8AhvwAK472bAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
@@ -164450,6 +164503,10 @@
    "spec": "Warlock Affliction",
    "role": "dps",
    "name": "Wrack DS · Pre-BiS",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0ZKAFzMYAGyPvAH1MmAIyPnBJzBB8AhvwAK0PHAL46P2AM1OBAN0QDAO46QWAP46P7BQ1NP1S9BR0dN8AhfbASzA0",
    "slots": {
     "Head": {
@@ -164562,6 +164619,10 @@
    "spec": "Warlock Demonology",
    "role": "dps",
    "name": "Fire Demo · Fase 1",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF47q8AG0PFAH47tVAI48UZBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
@@ -164668,6 +164729,10 @@
    "spec": "Warlock Demonology",
    "role": "dps",
    "name": "Fire Demo · Pre-BiS",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0ZKAF48HZAGyluAHy9SAIyoOBJ0Qh8AhvwAK0zMAL1MjAM46P2AN0QDAO46QWAP46P7BQ1NP1S9BR0dT8AhfbASzJS",
    "slots": {
     "Head": {
@@ -164780,6 +164845,10 @@
    "spec": "Warlock Demonology",
    "role": "dps",
    "name": "Shadow Demo · Fase 1",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH47-nAI47ufBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
@@ -164886,6 +164955,10 @@
    "spec": "Warlock Demonology",
    "role": "dps",
    "name": "Shadow Demo · Pre-BiS",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0ZKAF48HZAGyluAH1MmAIyoOBJzBB8AhvwBK0zMzJcAL1MjAM46P2AN0QDAO46QWAP46P7BQ1NP8AooFBR0dT8AhfbASzJS",
    "slots": {
     "Head": {
@@ -164998,6 +165071,10 @@
    "spec": "Warlock Destruction",
    "role": "dps",
    "name": "Incinerate DS · Fase 1",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/gnome/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
    "slots": {
     "Head": {
@@ -165104,6 +165181,10 @@
    "spec": "Warlock Destruction",
    "role": "dps",
    "name": "Incinerate DS · Pre-BiS",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/gnome/FQBgcAAAAARAB1LbBC1Nj8AosBAD0ZKAF48HZAGyluAHy9SAIyoOBJ0Qh8AhvwBK0zMzJcAL1MjAM46P2AN0QDAO46QWAP46P7BQ1NP1S9BR0dT8AhfbASzJS",
    "slots": {
     "Head": {
@@ -165216,6 +165297,10 @@
    "spec": "Warlock Destruction",
    "role": "dps",
    "name": "Incinerate Pandemic · Fase 1",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
@@ -165322,6 +165407,10 @@
    "spec": "Warlock Destruction",
    "role": "dps",
    "name": "Incinerate Pandemic · Pre-BiS",
+   "fuente": [
+    "xnwlk",
+    "https://xnwlk.github.io/BIS/"
+   ],
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0ZKAF48HZAGyluAHy9SAIyoOBJ0Qh8AhvwBK0zMzJcAL1MjAM46P2AN0QDAO46QWAP46P7BQ1NP1S9BR0dT8AhfbASzJS",
    "slots": {
     "Head": {
@@ -165434,6 +165523,7 @@
    "spec": "Warrior Arms",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD48UnBF47vN0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47q_0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQ46S80oiAS47xq",
    "slots": {
     "Head": {
@@ -165540,6 +165630,7 @@
    "spec": "Warrior Arms",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBBy1A1UYBCzgT8AorbAD1LBBF41Yk0oZAG46PzBHza21UYBI4vIJ0oXBJzA40oKBKza30oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQpn0oiAS0aD",
    "slots": {
     "Head": {
@@ -165646,6 +165737,7 @@
    "spec": "Warrior Fury",
    "role": "dps",
    "name": "2H · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB47u41UYBC47-q8AosDAD48UnBF47vN0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47q_0oNAL47sHAM48J0AN1MRAOyoHBP0L88AhfjBQ47qp0oiAS47xq",
    "slots": {
     "Head": {
@@ -165752,6 +165844,7 @@
    "spec": "Warrior Fury",
    "role": "dps",
    "name": "2H · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBBy1A1UYBCzgT8AosDAD1LBBF41Yk0oZAG46PzBHza21UYBI4vIJ0oXBJzA40oKBKza30oNAL46P4AM0ddAN1MRAOyoHBP46P-8AhfjBQpn0oiAS0aD",
    "slots": {
     "Head": {
@@ -165858,6 +165951,7 @@
    "spec": "Warrior Fury",
    "role": "dps",
    "name": "alt · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBC47-q8AorbAD48UnBF47uU0oZAG47r_BH47u2zgFBI48Uk8A8MUBJ47v10oKBK47vp0oNAL47sHAM0ddAN1MRAOzJtBP47ts8AhfjBQz6M0oiBR47qs0oiAS47xq",
    "slots": {
     "Head": {
@@ -165970,6 +166064,7 @@
    "spec": "Warrior Fury",
    "role": "dps",
    "name": "Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBC47-q8AorbAD48UnBF47uU0oZAG47r_BH47u2zgFBI48Uk8A8MUBJ47sS0oKBK47vp0oNAL47sHAM48J0AN1MRAOzJtBP47ts8AhfjBQz6M0oiBR47qs0oiAS47xq",
    "slots": {
     "Head": {
@@ -166082,6 +166177,7 @@
    "spec": "Warrior Fury",
    "role": "dps",
    "name": "Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1A1UYBCzgT8AorbAD1LBBF41Yk0oZAG46PzBHza21UYBI490Z0oXBJy5o0oKBKza30oNAL46P4AM0ddAN1MRAOzJtBP46P-8AhfjBQ1NQ0oiBRtH0oiAS0aD",
    "slots": {
     "Head": {
@@ -166194,6 +166290,7 @@
    "spec": "Warrior Fury",
    "role": "dps",
    "name": "WoWSims · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD48UnBF47uU0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47vp0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQz6M0oiBR47qq0oiAS47xq",
    "slots": {
     "Head": {
@@ -166306,6 +166403,7 @@
    "spec": "Warrior Protection",
    "role": "tank",
    "name": "Balanced · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB48Uozf9BC47ur8AorbBD47r51QlBF48Um8A2z7AG47r_BH47u28A2z7BI48Uq8A2z7BJ47v10oLBK48Uj8AolgAL47HtAM47sHAN0QCAO46QVBP47v28AhfjBQ48Jv0oiBR46SvzzPAS47xq",
    "slots": {
     "Head": {
@@ -166418,6 +166516,7 @@
    "spec": "Warrior Protection",
    "role": "tank",
    "name": "Balanced · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1Azf9BC47D48AosDAD4vITBF4vIO0oaAG46PzBHzCazf9BI490Z0oUBJ4vIR0oLBK4vIW0oNAL46P4AM0ddAN46QVAO0QCBP46P_8AhfjBQymE0oiBR0dZ0oRAS0Nz",
    "slots": {
     "Head": {
@@ -166530,6 +166629,7 @@
    "spec": "Warrior Protection",
    "role": "tank",
    "name": "Offensive · Fase 1",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u4zgFBC47ur8AorbBD47r51QnBF48Um0oZAG47r_BH47u2zgFBI472R0oXBJ472E0oKBK48Uj8AolgAL47sHAM48J0AN0QCAO46QVBP47ts8AhfjBQ48Jv0oiBR46SvzzPAS47xq",
    "slots": {
     "Head": {
@@ -166642,6 +166742,7 @@
    "spec": "Warrior Protection",
    "role": "tank",
    "name": "Offensive · Pre-BiS",
+   "fuente": null,
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1AzgFBCzgT8AorbAD490OBF4vIO0oZAG47TmBHzCazgFBI490Z0oXBJy5o0oKBK4vIN0oNAL46P4AM0ddAN46QVAO1MRBP46P-8AhfjBQymE0oiBR0dZzzPAS0Nz",
    "slots": {
     "Head": {
