@@ -71070,8 +71070,8 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHAF0ZCAG4vHNAH472OhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT",
-   "updated": "2026-12-20T13:11:34+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG4vHNBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT",
+   "updated": "2026-12-21T16:39:01+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -71095,8 +71095,8 @@
     "Chest": {
      "id": 19042,
      "name": "Jangdor's Handcrafted Tunic",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Waist": {
      "id": 226797,
@@ -71107,8 +71107,8 @@
     "Legs": {
      "id": 278958,
      "name": "Greatbear Legguards",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Feet": {
      "id": 15426,
@@ -71172,7 +71172,7 @@
     }
    },
    "tree": {
-    "time": 1797772258,
+    "time": 1797871111,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -71199,7 +71199,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-20T13:11:34+00:00",
+    "at": "2026-12-21T16:39:01+00:00",
     "slots": {
      "Head": {
       "id": 13404,
@@ -71222,8 +71222,8 @@
      "Chest": {
       "id": 19042,
       "name": "Jangdor's Handcrafted Tunic",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
      },
      "Waist": {
       "id": 226797,
@@ -71234,8 +71234,8 @@
      "Legs": {
       "id": 278958,
       "name": "Greatbear Legguards",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
      },
      "Feet": {
       "id": 15426,
@@ -71437,7 +71437,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHAF0ZCAG4vHNAH472OhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG4vHNBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNBQ48Hb2idAS44DT"
   },
   {
    "id": 267,
