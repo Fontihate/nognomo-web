@@ -113,7 +113,8 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   // Mejoras de WoWSims: salen en la ficha, y no si el set ha cambiado desde que se simuló
   const sims = JSON.parse(fs.readFileSync('/web/sims.json'));
   for (const role of ['tank', 'dps']) {
-    const done = sets.find(s => s.role === role && sims[s.id]?.url === s.url && sims[s.id].best.some(r => (r.dps ?? r.tps - r.dtps) > 2));
+    // como join() de fichas.js: mismo enlace y misma clave, y no dormido (si no, la web no la enseña)
+    const done = sets.find(s => s.role === role && !s.dormido && sims[s.id]?.url === s.url && (sims[s.id].key || '') === (s.key || '') && sims[s.id].best.some(r => (r.dps ?? r.tps - r.dtps) > 2));
     const u = await open(`roles.html?set=${done.id}#${role}`);
     await u.locator('#panel .sims > summary').click();
     assert.match(await text(u, '#panel .best'), role === 'dps' ? /\+\d+,\d % DPS/ : /amenaza · .*daño recibido/, role);
@@ -390,7 +391,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   // DPS y tanks: equipado lo que elige el simulador, y lo demás al tocar
   for (const role of ['dps', 'tank']) {
     const d = JSON.parse(fs.readFileSync('/web/players.json')), r = JSON.parse(fs.readFileSync('/web/sims.json'));
-    const one = d.sets.find(s => s.role === role && r[s.id]?.url === s.url && !s.key && s.slots.Back);
+    const one = d.sets.find(s => s.role === role && !s.dormido && r[s.id]?.url === s.url && !s.key && s.slots.Back);
     one.key = r[one.id].key = 'k';
     r[one.id].gear = {...one.slots, Back: {id: 1, name: 'Capa elegida', enchant: null, enchant_id: null}};
     r[one.id].alts = {Back: [{id: 2, name: 'Capa de antes', ...(role === 'dps' ? {dps: -1.23} : {tps: -1.23, dtps: 0.4})}]};
@@ -548,7 +549,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     const d = JSON.parse(fs.readFileSync('/web/players.json')), it = (id, n, more) => ({id, n, q: 4, ...more});
     const plans = {}, psims = {};
     for (const role of ['dps', 'tank']) {
-      const x = d.sets.find(y => y.role === role && y.slots.Head), v = (a, b) => role === 'dps' ? {dps: a} : {tps: a, dtps: b};
+      const x = d.sets.find(y => y.role === role && !y.dormido && y.slots.Head), v = (a, b) => role === 'dps' ? {dps: a} : {tps: a, dtps: b};
       const head = x.slots.Head;
       plans[x.id] = {url: x.url, key: x.key, at: 1797340000, version: 'v1', base: v(1000, 500), enchanted: v(2, -1), gear: {Head: it(head.id, head.name), Neck: it(2, 'Cuello guardado')},
         enchants: [{slot: 'Head', item: head.name, had: null, enchant: 'Enchant Head - X', ...v(2, -1)}],
