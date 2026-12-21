@@ -71546,7 +71546,6 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
     "time": 1797724546,
     "source": "log",
@@ -178561,6 +178560,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Kilya": "Confirmados",
     "Czecras": "Confirmados",
     "Yykk": "Confirmados",
     "Corle": "Confirmados",
@@ -178575,6 +178575,7 @@
    "closes": 1797876000,
    "roster": false,
    "sets": {
+    "Kilya": 11,
     "Czecras": 171,
     "Yykk": 44,
     "Corle": 37,
