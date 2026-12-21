@@ -162958,6 +162958,818 @@
    }
   },
   {
+   "id": 245,
+   "class": "priest",
+   "spec": "Priest Holy",
+   "role": "healer",
+   "name": "Attainable · Pre-BiS",
+   "fuente": [
+    "la hoja de priests",
+    "https://docs.google.com/spreadsheets/d/19SaCaDQJzhMFL-nIW4ryzFwI53FmsnDvaxRfLbvM-CE/htmlview#gid=123444589"
+   ],
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB43RUzgOAC0UDAD1NlBFzAC0oZAG46PqBH0OyzgOBIy_C8A8MUBJzJm1jaBKyzq13XAL46P3AMzqaAN0QFAO46QXAP46P9BQzAQ8AonVBRzmd8AhfbAS1LO",
+   "slots": {
+    "Head": {
+     "id": 260212,
+     "name": "Bad Hat",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 18723,
+     "name": "Animated Chain Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 22405,
+     "name": "Mantle of the Scarlet Crusade",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13346,
+     "name": "Robes of the Exalted",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272394,
+     "name": "Penitent's Cinch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 18386,
+     "name": "Padre's Trousers",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13282,
+     "name": "Ogreseer Tower Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 13958,
+     "name": "Wyrmthalak's Shackles",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 12554,
+     "name": "Hands of the Exalted Herald",
+     "enchant_id": "spell:25079",
+     "enchant": "Enchant Gloves - Healing Power"
+    },
+    "Ring 1": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18469,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272413,
+     "name": "Drape of Recovery",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
+    },
+    "Ranged": {
+     "id": 22254,
+     "name": "Wand of Eternal Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 247,
+   "class": "priest",
+   "spec": "Priest Holy",
+   "role": "healer",
+   "name": "Full 0.5 · Pre-BiS",
+   "fuente": [
+    "la hoja de priests",
+    "https://docs.google.com/spreadsheets/d/19SaCaDQJzhMFL-nIW4ryzFwI53FmsnDvaxRfLbvM-CE/htmlview#gid=123444589"
+   ],
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARAB4vJjACwGDAD4vJnBFzMq0oZAG46PqBH4vJizgOBI4vJo8A8MUBJ4vJl1jaBK4vJm13XAL46P3AMzqaAN0QFAO46QXAP0QuBQzAQ8AonVBRzmd8AhfbAS1LO",
+   "slots": {
+    "Head": {
+     "id": 226947,
+     "name": "Virtuous Crown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 1443,
+     "name": "Jeweled Amulet of Cainwyn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226951,
+     "name": "Virtuous Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14154,
+     "name": "Truefaith Vestments",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272394,
+     "name": "Penitent's Cinch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226946,
+     "name": "Virtuous Skirt",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 226952,
+     "name": "Virtuous Sandals",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226949,
+     "name": "Virtuous Bracers",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 226950,
+     "name": "Virtuous Mitts",
+     "enchant_id": "spell:25079",
+     "enchant": "Enchant Gloves - Healing Power"
+    },
+    "Ring 1": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18469,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
+    },
+    "Ranged": {
+     "id": 22254,
+     "name": "Wand of Eternal Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 246,
+   "class": "priest",
+   "spec": "Priest Holy",
+   "role": "healer",
+   "name": "Hide/Truefaith · Pre-BiS",
+   "fuente": [
+    "la hoja de priests",
+    "https://docs.google.com/spreadsheets/d/19SaCaDQJzhMFL-nIW4ryzFwI53FmsnDvaxRfLbvM-CE/htmlview#gid=123444589"
+   ],
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB43RUzgOACwGDADzMbBFzMq0oZAG46PqBH0OyzgOBIy_C8A8MUBJzJm1jaBKyzq13XAL46P3AMzqaAN0QFAO46QXAP0QuBQzAQ8AonVBRzmd8AhfbAS1LO",
+   "slots": {
+    "Head": {
+     "id": 260212,
+     "name": "Bad Hat",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 1443,
+     "name": "Jeweled Amulet of Cainwyn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 14139,
+     "name": "Mooncloth Shoulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14154,
+     "name": "Truefaith Vestments",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272394,
+     "name": "Penitent's Cinch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 18386,
+     "name": "Padre's Trousers",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 13282,
+     "name": "Ogreseer Tower Boots",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 13958,
+     "name": "Wyrmthalak's Shackles",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 12554,
+     "name": "Hands of the Exalted Herald",
+     "enchant_id": "spell:25079",
+     "enchant": "Enchant Gloves - Healing Power"
+    },
+    "Ring 1": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18469,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18510,
+     "name": "Hide of the Wild",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13360,
+     "name": "Gift of the Elven Magi",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": "spell:1219579",
+     "enchant": "Enchant Off-Hand - Wisdom"
+    },
+    "Ranged": {
+     "id": 22254,
+     "name": "Wand of Eternal Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 248,
+   "class": "priest",
+   "spec": "Priest Holy",
+   "role": "healer",
+   "name": "PoM 2 piezas · Fase 1",
+   "fuente": [
+    "la hoja de priests",
+    "https://docs.google.com/spreadsheets/d/19SaCaDQJzhMFL-nIW4ryzFwI53FmsnDvaxRfLbvM-CE/htmlview#gid=123444589"
+   ],
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB47sOzgOACwGDAD48U1BFzMq0oZAG47rgBH47uQzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "slots": {
+    "Head": {
+     "id": 278318,
+     "name": "Headdress of Enduring Faith",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 1443,
+     "name": "Jeweled Amulet of Cainwyn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 280917,
+     "name": "Pauldrons of Conviction",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 14154,
+     "name": "Truefaith Vestments",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278272,
+     "name": "Belt of Restorative Gales",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278448,
+     "name": "Lucid Slumber Leggings",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 278455,
+     "name": "Footwraps of Serenity",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278505,
+     "name": "Shackles of Lost Sisters",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 280913,
+     "name": "Handguards of Conviction",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 278498,
+     "name": "Astraea's Promise",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275983,
+     "name": "Warden's Signet of Resolve",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11832,
+     "name": "Burst of Knowledge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278317,
+     "name": "Shroud of Vitality",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 278223,
+     "name": "Fang of the Forlorn",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": "spell:1219578",
+     "enchant": "Enchant Off-Hand - Excellent Spirit"
+    },
+    "Ranged": {
+     "id": 279246,
+     "name": "Torch of Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 249,
+   "class": "priest",
+   "spec": "Priest Holy",
+   "role": "healer",
+   "name": "PoM 5 piezas · Fase 1",
+   "fuente": [
+    "la hoja de priests",
+    "https://docs.google.com/spreadsheets/d/19SaCaDQJzhMFL-nIW4ryzFwI53FmsnDvaxRfLbvM-CE/htmlview#gid=123444589"
+   ],
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB48U2zgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "slots": {
+    "Head": {
+     "id": 280918,
+     "name": "Halo of Conviction",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 1443,
+     "name": "Jeweled Amulet of Cainwyn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 280917,
+     "name": "Pauldrons of Conviction",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280912,
+     "name": "Robes of Conviction",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278272,
+     "name": "Belt of Restorative Gales",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280915,
+     "name": "Leggings of Conviction",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 278455,
+     "name": "Footwraps of Serenity",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278505,
+     "name": "Shackles of Lost Sisters",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 280913,
+     "name": "Handguards of Conviction",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 278498,
+     "name": "Astraea's Promise",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275983,
+     "name": "Warden's Signet of Resolve",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11832,
+     "name": "Burst of Knowledge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278317,
+     "name": "Shroud of Vitality",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 278223,
+     "name": "Fang of the Forlorn",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": "spell:1219578",
+     "enchant": "Enchant Off-Hand - Excellent Spirit"
+    },
+    "Ranged": {
+     "id": 279246,
+     "name": "Torch of Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 251,
+   "class": "priest",
+   "spec": "Priest Holy",
+   "role": "healer",
+   "name": "PW:S spam · Fase 1",
+   "fuente": [
+    "la hoja de priests",
+    "https://docs.google.com/spreadsheets/d/19SaCaDQJzhMFL-nIW4ryzFwI53FmsnDvaxRfLbvM-CE/htmlview#gid=123444589"
+   ],
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB47sOzgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI48Uy8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47vXAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "slots": {
+    "Head": {
+     "id": 278318,
+     "name": "Headdress of Enduring Faith",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 1443,
+     "name": "Jeweled Amulet of Cainwyn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 280917,
+     "name": "Pauldrons of Conviction",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280912,
+     "name": "Robes of Conviction",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278272,
+     "name": "Belt of Restorative Gales",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280915,
+     "name": "Leggings of Conviction",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280914,
+     "name": "Boots of Conviction",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278505,
+     "name": "Shackles of Lost Sisters",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 280913,
+     "name": "Handguards of Conviction",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 278498,
+     "name": "Astraea's Promise",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278519,
+     "name": "Votive Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11832,
+     "name": "Burst of Knowledge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278317,
+     "name": "Shroud of Vitality",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 278223,
+     "name": "Fang of the Forlorn",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": "spell:1219578",
+     "enchant": "Enchant Off-Hand - Excellent Spirit"
+    },
+    "Ranged": {
+     "id": 279246,
+     "name": "Torch of Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 250,
+   "class": "priest",
+   "spec": "Priest Holy",
+   "role": "healer",
+   "name": "Soul PoM 5 piezas · Fase 1",
+   "fuente": [
+    "la hoja de priests",
+    "https://docs.google.com/spreadsheets/d/19SaCaDQJzhMFL-nIW4ryzFwI53FmsnDvaxRfLbvM-CE/htmlview#gid=123444589"
+   ],
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB48U2zgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "slots": {
+    "Head": {
+     "id": 280918,
+     "name": "Halo of Conviction",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 1443,
+     "name": "Jeweled Amulet of Cainwyn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 280917,
+     "name": "Pauldrons of Conviction",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280912,
+     "name": "Robes of Conviction",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278272,
+     "name": "Belt of Restorative Gales",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280915,
+     "name": "Leggings of Conviction",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 278455,
+     "name": "Footwraps of Serenity",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278505,
+     "name": "Shackles of Lost Sisters",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 280913,
+     "name": "Handguards of Conviction",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 278498,
+     "name": "Astraea's Promise",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275983,
+     "name": "Warden's Signet of Resolve",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11832,
+     "name": "Burst of Knowledge",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278317,
+     "name": "Shroud of Vitality",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 278223,
+     "name": "Fang of the Forlorn",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": "spell:1219578",
+     "enchant": "Enchant Off-Hand - Excellent Spirit"
+    },
+    "Ranged": {
+     "id": 279246,
+     "name": "Torch of Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 226,
    "class": "priest",
    "spec": "Priest Shadow",
@@ -170019,6 +170831,31 @@
    "ic": -1,
    "icon": "inv_boots_08"
   },
+  "13958": {
+   "n": "Wyrmthalak's Shackles",
+   "q": 3,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    20,
+    0,
+    15,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_04"
+  },
   "13960": {
    "n": "Heart of the Fiend",
    "q": 3,
@@ -170268,6 +171105,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shirt_08"
+  },
+  "14154": {
+   "n": "Truefaith Vestments",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    73,
+    0,
+    16,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_cloth_31"
   },
   "14528": {
    "n": "Rattlecage Buckler",
@@ -177894,6 +178756,31 @@
    "ic": -1,
    "icon": "spell_lifegivingseed"
   },
+  "278223": {
+   "n": "Fang of the Forlorn",
+   "q": 4,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    202,
+    0,
+    13,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_weapon_shortblade_54"
+  },
   "278247": {
    "n": "Hood of Twisted Renewal",
    "q": 4,
@@ -178043,6 +178930,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_cape_leather_raiddruidhyjalc60_d_01"
+  },
+  "278318": {
+   "n": "Headdress of Enduring Faith",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    31,
+    22,
+    30,
+    0,
+    0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_23"
   },
   "278321": {
    "n": "Snowdrift Bindings",
@@ -178194,6 +179106,31 @@
    "ic": -1,
    "icon": "inv_pants_cloth_02"
   },
+  "278455": {
+   "n": "Footwraps of Serenity",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    29,
+    11,
+    18,
+    0,
+    1.0,
+    18
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_cloth_05"
+  },
   "278481": {
    "n": "Final Bloom Spaulders",
    "q": 4,
@@ -178268,6 +179205,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_bracer_11"
+  },
+  "278519": {
+   "n": "Votive Ring",
+   "q": 4,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    33,
+    10,
+    11,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_56"
   },
   "278522": {
    "n": "Footpads of the Sisterhood",
@@ -178543,6 +179505,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shield_1h_raidbarrowc60_d_01"
+  },
+  "279246": {
+   "n": "Torch of Light",
+   "q": 4,
+   "sl": "Ranged",
+   "sub": "",
+   "v": [
+    17,
+    0,
+    11,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_torch_lit"
   },
   "279248": {
    "n": "Libram of Infusion",
@@ -179293,6 +180280,156 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_bag_08"
+  },
+  "280912": {
+   "n": "Robes of Conviction",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    39,
+    16,
+    16,
+    0,
+    1.1,
+    22
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 72,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_robe_cloth_raidpriesthyjalc60_d_01"
+  },
+  "280913": {
+   "n": "Handguards of Conviction",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    26,
+    14,
+    13,
+    5,
+    0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_glove_cloth_raidpriesthyjalc60_d_01"
+  },
+  "280914": {
+   "n": "Boots of Conviction",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    29,
+    24,
+    0,
+    0,
+    0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boot_cloth_raidpriesthyjalc60_d_01"
+  },
+  "280915": {
+   "n": "Leggings of Conviction",
+   "q": 4,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    37,
+    18,
+    22,
+    0,
+    0,
+    21
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 72,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pant_cloth_raidpriesthyjalc60_d_01"
+  },
+  "280917": {
+   "n": "Pauldrons of Conviction",
+   "q": 4,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    37,
+    13,
+    15,
+    0,
+    0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_r_cloth_raidpriesthyjalc60_d_01"
+  },
+  "280918": {
+   "n": "Halo of Conviction",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    41,
+    21,
+    15,
+    0,
+    0,
+    22
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helm_cloth_raidpriesthyjalc60_d_01"
   },
   "280932": {
    "n": "Justice Treads",
