@@ -178389,6 +178389,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Docma": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Reckless": "Confirmados",
     "cicladosano": "Confirmados",
@@ -178400,6 +178401,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Docma": 38,
     "Lenaoxton": 63,
     "Reckless": 151,
     "cicladosano": 19,
