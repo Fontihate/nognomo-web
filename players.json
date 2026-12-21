@@ -178139,6 +178139,7 @@
    "k": "raid10",
    "note": "Lidera Emsis",
    "asis": {
+    "Czecras": "Confirmados",
     "Yykk": "Confirmados",
     "Corle": "Confirmados",
     "Caramba": "Confirmados",
@@ -178152,6 +178153,7 @@
    "closes": 1797876000,
    "roster": false,
    "sets": {
+    "Czecras": 171,
     "Yykk": 44,
     "Corle": 37,
     "Caramba": 13,
