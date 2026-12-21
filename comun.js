@@ -439,5 +439,7 @@ const Comun = (() => {
       + (s.version ? ' con WoWSims ' + s.version : '');
   };
 
-  return {from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, shopTerm, gold, loadSets, setOf, setsOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
+  // un set dormido no se simula (activo.py del bot, 2026-12-21): se despierta solo
+  const DORMIDO = 'Sin simular: se activa al apuntarse a una raid, salir en un log de raid o subir su equipo.';
+  return {DORMIDO, from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, shopTerm, gold, loadSets, setOf, setsOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
 })();

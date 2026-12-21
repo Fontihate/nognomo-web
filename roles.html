@@ -56,7 +56,7 @@ const named=l=>PURE.includes(l.class)?short(l)+' · '+l.name:l.name;
 const BUILD={'rogue-combat':'Sinister Strike','rogue-combat-backstab':'Backstab','sm_ruin':'SM/Ruin','aff_wrack':'Wrack','warrior-fury':'dos armas','warrior-fury-2h':'arma a dos manos','sv':'Turret','sv_weave':'Weave','sv_melee':'Melee','mage-frost-incin':'Frost Incin','mage-frost-med':'Frost Med','demo_fire_brand':'Fire Brand','demo_shadow_brand':'Shadow Brand'};
 const tint=(e,v,good)=>{e.style.color=Math.abs(v)<=LOSS?'var(--dim)':good?'var(--ok)':'var(--bad)';return e};
 // Los 3 mejores cambios, para el centro de la ficha. La tabla entera está debajo (simView)
-function best(s){const sim=D.sims[s.id];if(!sim)return[el('ul','best',el('li','','WoWSims'),el('li','','Aún sin simular. Suele tardar unos 10 minutos; después de un log de raid, más.'))];const L=upgrades(sim,ownedBy(s,D.sets))[0].slice(0,3);
+function best(s){const sim=D.sims[s.id];if(!sim)return[el('ul','best',el('li','','WoWSims'),el('li','',s.dormido?Comun.DORMIDO:'Aún sin simular. Suele tardar unos 10 minutos; después de un log de raid, más.'))];const L=upgrades(sim,ownedBy(s,D.sets))[0].slice(0,3);
 return[el('ul','best',el('li','',L.length?'Mejores cambios según WoWSims':'WoWSims'),...(L.length?[]:[el('li','','Ningún cambio de los probados merece la pena.')]),...L.map(r=>el('li','',el('small','',Object.keys(r.change).join(' + ')),
 ...Object.values(r.change).filter(Boolean).flatMap((x,i)=>[i?' + ':'',link(BASE+'item='+x.id,x.name)]),el('span','g',...(s.role==='dps'?[tint(el('span','',pc(r.dps)+' DPS'),r.dps,true)]:[tint(el('span','',pc(r.tps)+' amenaza'),r.tps,r.tps>0),' · ',tint(el('span','',pc(r.dtps)+' daño recibido'),r.dtps,r.dtps<0)])))))]}
 function simView(s){const sim=D.sims[s.id];if(!sim)return[];
