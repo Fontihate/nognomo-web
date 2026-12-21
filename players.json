@@ -178890,12 +178890,14 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados"
    },
    "closes": 1798401600,
    "roster": false,
    "sets": {
+    "Thila": 32,
     "bladorz": 5,
     "Emsis": 43
    }
@@ -178908,12 +178910,14 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados"
    },
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Thila": 32,
     "bladorz": 5,
     "Emsis": 43
    }
@@ -178976,6 +178980,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados",
     "Kay": "Confirmados"
@@ -178983,6 +178988,7 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Thila": 32,
     "bladorz": 5,
     "Emsis": 43,
     "Kay": 23
@@ -178996,6 +179002,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados",
     "Kay": "Confirmados"
@@ -179003,6 +179010,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Thila": 32,
     "bladorz": 5,
     "Emsis": 43,
     "Kay": 23
