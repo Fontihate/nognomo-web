@@ -178846,6 +178846,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "robuyo": "Confirmados",
     "Nardur": "Confirmados",
     "Reckless": "Confirmados",
     "skiizik": "Confirmados",
@@ -178860,6 +178861,7 @@
    "closes": 1798565400,
    "roster": false,
    "sets": {
+    "robuyo": 9,
     "Nardur": 138,
     "Reckless": 151,
     "skiizik": 150,
