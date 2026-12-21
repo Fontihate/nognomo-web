@@ -178470,6 +178470,7 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Morge Simpson": "Confirmados",
     "Reckless": "Confirmados",
     "Feromona": "Confirmados",
     "Squalol": "Confirmados",
@@ -178490,6 +178491,7 @@
    "sets": {
     "Ömeguita": 217,
     "kak0mena (Islero)": 200,
+    "Morge Simpson": 273,
     "Reckless": 151,
     "Feromona": 236,
     "Squalol": 53,
@@ -178558,6 +178560,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Para lo que demos",
    "asis": {
+    "Morge Simpson": "Confirmados",
     "Muu Soliny": "Confirmados",
     "YunSam": "Confirmados",
     "xhe": "Confirmados",
@@ -178586,6 +178589,7 @@
    "closes": 1797883200,
    "roster": true,
    "sets": {
+    "Morge Simpson": 273,
     "Muu Soliny": 157,
     "YunSam": 145,
     "xhe": 219,
@@ -178641,6 +178645,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Morge Simpson": "Confirmados",
     "Ömeguita": "Confirmados",
     "Radipwnz": "Confirmados",
     "Reckless": "Confirmados",
@@ -178698,6 +178703,7 @@
    "roster": true,
    "sets": {
     "Txojanba": 54,
+    "Morge Simpson": 273,
     "Ömeguita": 217,
     "Reckless": 151,
     "sneats": 39,
@@ -178778,6 +178784,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Emar/Rata": "Confirmados",
     "Docma": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Reckless": "Confirmados",
@@ -178790,6 +178797,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Emar/Rata": 47,
     "Docma": 38,
     "Lenaoxton": 63,
     "Reckless": 151,
