@@ -110102,7 +110102,7 @@
    "tag": "",
    "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQABz0aACwvwADzSqAFzPkAGz0NAHy6FAI1K3AJ4vJRAKz0MALy5eAM1MjANy4OAOzJwAPy6IAQy9JAS47Fd",
-   "updated": "2026-12-13T18:19:24+00:00",
+   "updated": "2026-12-20T07:29:22+00:00",
    "class": "mage",
    "slots": {
     "Head": {
@@ -110203,16 +110203,15 @@
     }
    },
    "tree": {
-    "time": 1797185964,
+    "time": 1797751762,
     "source": "log",
     "points": {
      "e130496": 1,
      "e130506": 5,
-     "e130544": 2,
+     "e130498": 1,
      "e130533": 2,
      "e130508": 5,
      "e130503": 3,
-     "e130498": 1,
      "e130507": 2,
      "e130504": 2,
      "e130497": 3,
@@ -110222,6 +110221,7 @@
      "e130492": 5,
      "e130491": 1,
      "e130531": 3,
+     "e130544": 2,
      "e130539": 5,
      "e130538": 2,
      "e130532": 3
@@ -110329,8 +110329,42 @@
      }
     }
    },
-   "alts": {},
-   "log": "fKVt9GcHPAknxw2Z",
+   "key": "926cc2c6db55",
+   "alts": {
+    "Neck": [
+     {
+      "id": 18723,
+      "name": "Animated Chain Necklace",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Hands": [
+     {
+      "id": 226930,
+      "name": "Sorcerer's Gauntlets",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 226934,
+      "name": "Sorcerer's Belt",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 13345,
+      "name": "Seal of Rivendare",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "t47ChYj1bTFn3Myr",
    "prof": [
     {
      "id": 171,
@@ -110358,6 +110392,109 @@
     }
    ],
    "seen": [
+    [
+     1797751762,
+     0,
+     {
+      "Head": {
+       "id": 16698,
+       "name": "Dreadmist Mask",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 18723,
+       "name": "Animated Chain Necklace",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 14538,
+       "name": "Deadwalker Mantle",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 12968,
+       "name": "Frostweaver Cape",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 14340,
+       "name": "Freezing Lich Robes",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Wrist": {
+       "id": 226929,
+       "name": "Sorcerer's Bindings",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Hands": {
+       "id": 226930,
+       "name": "Sorcerer's Gauntlets",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Waist": {
+       "id": 226934,
+       "name": "Sorcerer's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 12965,
+       "name": "Spiritshroud Leggings",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Feet": {
+       "id": 22231,
+       "name": "Kayser's Boots of Precision",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 1": {
+       "id": 13345,
+       "name": "Seal of Rivendare",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 22339,
+       "name": "Rune Band of Wizardry",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 12846,
+       "name": "Ítem 12846",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 13968,
+       "name": "Eye of the Beast",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13161,
+       "name": "Trindlehaven Staff",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ranged": {
+       "id": 275837,
+       "name": "Felflick's Fire Flicker",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
     [
      1797185964,
      1,
