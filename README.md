@@ -20,7 +20,7 @@ La web de la guild NO GNOMO en World of Warcraft (WoW Forever): el equipo de cad
 - **Calculadora de hechizos:** qué rango de cada cura conviene según tus stats y talentos.
 - **Planificador:** prepara un equipo y mira cuánto mejora.
 - **Calendario:** raids y apuntados.
-- **Ratómetro:** informes de raid con contraseña. Las páginas se publican cifradas.
+- **Zona privada** (Preparación): con contraseña; las páginas se publican cifradas. El Ratómetro se retiró el 2026-12-21.
 
 ## 🧭 Cómo funciona
 
