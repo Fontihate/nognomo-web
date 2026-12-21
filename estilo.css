@@ -124,3 +124,9 @@ a.cp{color:var(--lk);font-weight:600}.slot .sv.cp{display:block;font-weight:400}
 @media(max-width:700px){.stbox.sets>.tipped{flex-wrap:wrap;gap:2px 12px}.stbox.sets>.tipped>b{white-space:normal;text-align:right;margin-left:auto}}
 /* «Calculando»: la spec debajo del nombre, como en las demás filas (2026-12-20) */
 .pl:has(>span.f-1)>span:first-child small{display:block}.pl .f-1{color:var(--dim);font-weight:600}
+/* Listas BIS: Pre-BiS y Fase 1, cada spec con sus listas */
+.roster:has(.bphase){display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.bphase{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:10px 14px}.bphase h3{margin:0 0 6px;color:var(--gold);font:700 18px Cinzel,serif}
+.bspec{display:grid;grid-template-columns:170px 1fr;gap:8px;align-items:center;padding:5px 0;border-top:1px solid var(--line)}
+.bsn{color:var(--dim);font-size:13px;font-weight:600}.bls{display:flex;flex-wrap:wrap;gap:6px}.roster .bls .chip{padding:5px 12px;min-height:0}
+@media (max-width:800px){.roster:has(.bphase){grid-template-columns:1fr}.bspec{grid-template-columns:1fr;gap:4px}}

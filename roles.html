@@ -122,7 +122,11 @@ $('legend').hidden=false;
 $('classes').replaceChildren(Comun.chips(chip('Todos','',!st.cls,'',()=>st.cls=''),...CAN[role].map(c=>chip(CL[c][0],'',st.cls===c,c,()=>st.cls=c))));
 const lists=D.prebis.filter(x=>x.role===role&&CL[x.class]&&(!st.cls||x.class===st.cls));
 const l=lists.find(x=>x.id===st.list)||lists[0];
-$('roster').replaceChildren(...lists.map(x=>chip(x.name,x.spec,x===l,x.class,()=>st.list=x.id)));
+// Dos bloques, Pre-BiS y BIS Fase 1, y dentro cada spec con sus listas (Andrés, 2026-12-21)
+const phase=x=>/fase\s*1/i.test(x.name)?1:0,variant=x=>x.name.replace(/\s*·?\s*(Fase 1|Pre-BiS)\s*$/i,'').trim()||'Lista';
+$('roster').replaceChildren(...[[0,'Pre-BiS'],[1,'BIS Fase 1']].map(([f,t])=>{const L=lists.filter(x=>phase(x)===f);
+return el('div','bphase',el('h3','',t),...(L.length?[...new Set(L.map(x=>x.spec))].sort().map(sp=>el('div','bspec',el('span','bsn',sp),
+el('div','bls',...L.filter(x=>x.spec===sp).map(x=>chip(variant(x),'',x===l,x.class,()=>st.list=x.id))))):[el('p','muted','Aún no hay listas.')]))}));
 if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
 const who=D.sets.filter(x=>x.role===role&&of(x).includes(l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
 panel(l,l.name,l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
