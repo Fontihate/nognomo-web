@@ -20976,8 +20976,8 @@
    "spec": "Paladin Holy",
    "tag": "Raid",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL1MWAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFARy91AS46QU",
-   "updated": "2026-12-20T09:14:02+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD47uKBF47t20ocAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL47vXAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFAR476-AS46QU",
+   "updated": "2026-12-21T23:05:19+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -20993,16 +20993,16 @@
      "enchant": "Enchant Necklace - Healing Power"
     },
     "Shoulders": {
-     "id": 226979,
-     "name": "Soulforge Epaulets",
+     "id": 278442,
+     "name": "Sunken Spaulders",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 280027,
-     "name": "Crownroar Chestplate",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
+     "id": 278422,
+     "name": "Gloomhide Chestguard",
+     "enchant_id": "spell:20028",
+     "enchant": "Enchant Chest - Major Intellect"
     },
     "Waist": {
      "id": 279514,
@@ -21035,8 +21035,8 @@
      "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
-     "id": 22326,
-     "name": "Amalgam's Band",
+     "id": 278519,
+     "name": "Votive Ring",
      "enchant_id": null,
      "enchant": null
     },
@@ -21071,8 +21071,8 @@
      "enchant": "Enchant Weapon - Revelation"
     },
     "Off Hand": {
-     "id": 13205,
-     "name": "Rhombeard Protector",
+     "id": 279262,
+     "name": "Evergreen Shield",
      "enchant_id": null,
      "enchant": null
     },
@@ -21084,33 +21084,33 @@
     }
    },
    "tree": {
-    "time": 1797758042,
-    "source": "log",
+    "time": 1797894292,
+    "source": "addon",
     "points": {
-     "e130024": 1,
-     "e130014": 1,
-     "e130015": 5,
-     "e130017": 1,
-     "e130018": 2,
-     "e130019": 1,
-     "e130021": 2,
-     "e130023": 5,
-     "e130026": 5,
-     "e130027": 3,
-     "e130029": 5,
-     "e130361": 2,
-     "e130428": 2,
-     "e130430": 2,
-     "e130432": 3,
-     "e130435": 5,
-     "e137869": 2,
-     "e137871": 2,
-     "e141293": 2
+     "s1310911": 1,
+     "s5923": 5,
+     "s1311606": 1,
+     "s1310904": 2,
+     "s20216": 1,
+     "s429144": 2,
+     "s20210": 5,
+     "s1328548": 1,
+     "s20237": 3,
+     "s20205": 5,
+     "s1310899": 2,
+     "s426065": 2,
+     "s1328550": 2,
+     "s20257": 5,
+     "s20174": 2,
+     "s26022": 2,
+     "s1311074": 2,
+     "s20117": 3,
+     "s20101": 5
     }
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-17T10:21:01+00:00",
+    "at": "2026-12-21T23:05:19+00:00",
     "slots": {
      "Head": {
       "id": 260212,
@@ -21125,16 +21125,16 @@
       "enchant": "Enchant Necklace - Healing Power"
      },
      "Shoulders": {
-      "id": 226979,
-      "name": "Soulforge Epaulets",
+      "id": 278442,
+      "name": "Sunken Spaulders",
       "enchant_id": null,
       "enchant": null
      },
      "Chest": {
-      "id": 280027,
-      "name": "Crownroar Chestplate",
-      "enchant_id": "spell:20025",
-      "enchant": "Enchant Chest - Greater Stats"
+      "id": 278422,
+      "name": "Gloomhide Chestguard",
+      "enchant_id": "spell:20028",
+      "enchant": "Enchant Chest - Major Intellect"
      },
      "Waist": {
       "id": 279514,
@@ -21167,8 +21167,8 @@
       "enchant": "Enchant Gloves - Minor Haste"
      },
      "Ring 1": {
-      "id": 22326,
-      "name": "Amalgam's Band",
+      "id": 278519,
+      "name": "Votive Ring",
       "enchant_id": null,
       "enchant": null
      },
@@ -21203,8 +21203,8 @@
       "enchant": "Enchant Weapon - Revelation"
      },
      "Off Hand": {
-      "id": 13205,
-      "name": "Rhombeard Protector",
+      "id": 279262,
+      "name": "Evergreen Shield",
       "enchant_id": null,
       "enchant": null
      },
@@ -21216,28 +21216,7 @@
      }
     }
    },
-   "key": "153ff4cdcc7a",
    "alts": {
-    "Trinket 2": [
-     {
-      "id": 11819,
-      "name": "Second Wind",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 19120,
-      "name": "Rune of the Guard Captain",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Head": [
      {
       "id": 12587,
@@ -21260,6 +21239,12 @@
       "name": "Soulforge Spaulders",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 226979,
+      "name": "Soulforge Epaulets",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Chest": [
@@ -21268,6 +21253,12 @@
       "name": "Burnished Pridescales",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 280027,
+      "name": "Crownroar Chestplate",
+      "enchant_id": "spell:20025",
+      "enchant": "Enchant Chest - Greater Stats"
      }
     ],
     "Waist": [
@@ -21310,6 +21301,12 @@
     ],
     "Ring 2": [
      {
+      "id": 22326,
+      "name": "Amalgam's Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 270119,
       "name": "Dark Iron Signet",
       "enchant_id": null,
@@ -21330,6 +21327,26 @@
       "enchant": null
      }
     ],
+    "Trinket 2": [
+     {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 11819,
+      "name": "Second Wind",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Main Hand": [
      {
       "id": 19106,
@@ -21345,9 +21362,16 @@
       "enchant_id": null,
       "enchant": null
      }
+    ],
+    "Off Hand": [
+     {
+      "id": 13205,
+      "name": "Rhombeard Protector",
+      "enchant_id": null,
+      "enchant": null
+     }
     ]
    },
-   "log": "FmcTYQ42dADh3JB8",
    "prof": [
     {
      "id": 171,
@@ -21613,7 +21637,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A6AhiJEwXiJ4gJgCAARAB43RUBC0UD8AosCAD4vKDBF48G70oZAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL1MWAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFARy91AS46QU"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A6AhiJEwXiJ4gJgCAARAB43RUBC0UD8AosCAD47uKBF47t20ocAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL47vXAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFAR476-AS46QU"
   },
   {
    "id": 305,
@@ -179080,6 +179104,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_mace_2h_raidhyjalc60_d_01"
+  },
+  "278442": {
+   "n": "Sunken Spaulders",
+   "q": 4,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    24,
+    22,
+    0,
+    0,
+    1.0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_01"
   },
   "278448": {
    "n": "Lucid Slumber Leggings",
