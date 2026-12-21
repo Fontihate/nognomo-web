@@ -65,7 +65,8 @@ const GAIN=1,LOSS=.5; // en %: lo que tiene que mejorar una cosa, y lo que puede
 // owned: lo que lleva en sus otros sets y lo que tiene para este sin equipar. Un cambio hecho solo con eso no es una mejora: ya lo tiene
 const ownedBy=(s,sets)=>new Set([...sets.filter(x=>x.character===s.character&&x.id!==s.id).flatMap(x=>Object.values(x.slots)),...Object.values(s.alts||{}).flat()].map(i=>i.name));
 // Une cada set con su simulación. Solo vale si es del mismo enlace y las mismas piezas de los logs; si ha elegido qué va equipado, manda
-function join(sets,sims){for(const s of sets){const r=sims[s.id];if(!r)continue;if(r.url!==s.url||(r.key||'')!==(s.key||'')){delete sims[s.id];continue}
+// un set dormido (activo.py del bot, 2026-12-21) no se simula: su simulación vieja tampoco cuenta
+function join(sets,sims){for(const s of sets){const r=sims[s.id];if(!r)continue;if(s.dormido||r.url!==s.url||(r.key||'')!==(s.key||'')){delete sims[s.id];continue}
 s.sim=r.slots;s.up=r.up;if(r.gear){s.slots=r.gear;s.alts=r.alts||{}}}}
 // DPS: una sola lista, r.dps. Tanks: [sin pega, ofensivas, defensivas], con r.tps (amenaza) y r.dtps (daño recibido)
 function upgrades(sim,owned=new Set()){const up=r=>'dps' in r?r.dps:Math.max(r.tps,-r.dtps),down=r=>'dps' in r?0:Math.max(-r.tps,r.dtps),sum=r=>'dps' in r?r.dps:r.tps-r.dtps;
