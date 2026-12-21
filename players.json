@@ -178521,7 +178521,7 @@
     "kak0mena (Islero)": "Banquillo"
    },
    "closes": 1797868800,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Ömeguita": 217,
     "kak0mena (Islero)": 200,
@@ -178538,18 +178538,6 @@
     "Guiko": 231,
     "Gyoon": 156,
     "Paris": 140
-   },
-   "team": {
-    "Inspector Debilleteras": 266,
-    "Pendregon": 232,
-    "Guiko": 231,
-    "Gyoon": 156,
-    "Paris": 140,
-    "Javixo": 245,
-    "Gloul": 169,
-    "Varannis": 167,
-    "Squalol": 53,
-    "Feromona": 236
    }
   },
   {
