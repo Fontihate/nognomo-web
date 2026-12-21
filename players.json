@@ -6355,8 +6355,8 @@
    "spec": "Warlock Affliction",
    "tag": "1",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG46PpBH1Mm1UcBI0KW8A8MUBJ41xT8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS",
-   "updated": "2026-12-18T12:32:01+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD48USBFzMp8AqFSAG46PpBH1Mm1UcBI0KW8A8MUBJ0Qh8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS",
+   "updated": "2026-12-21T11:41:20+00:00",
    "class": "warlock",
    "slots": {
     "Head": {
@@ -6372,8 +6372,8 @@
      "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
-     "id": 18681,
-     "name": "Burial Shawl",
+     "id": 280882,
+     "name": "Demonheart Spaulders",
      "enchant_id": null,
      "enchant": null
     },
@@ -6402,8 +6402,8 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 254067,
-     "name": "Netherpearl Cuffs",
+     "id": 18497,
+     "name": "Sublime Wristguards",
      "enchant_id": "spell:1220624",
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
@@ -6457,31 +6457,31 @@
     }
    },
    "tree": {
-    "time": 1797597121,
-    "source": "log",
+    "time": 1797853224,
+    "source": "addon",
     "points": {
-     "e130619": 5,
-     "e130630": 1,
-     "e130632": 2,
-     "e130633": 3,
-     "e130637": 5,
-     "e130639": 1,
-     "e130640": 5,
-     "e130641": 3,
-     "e130642": 1,
-     "e130644": 2,
-     "e130646": 1,
-     "e130647": 3,
-     "e130649": 2,
-     "e130651": 2,
-     "e130654": 5,
-     "e130655": 5,
-     "e137874": 5
+     "s1316697": 1,
+     "s18271": 5,
+     "s17804": 3,
+     "s18265": 1,
+     "s18094": 2,
+     "s18288": 1,
+     "s427712": 3,
+     "s18827": 2,
+     "s18182": 2,
+     "s17810": 5,
+     "s18174": 5,
+     "s1310949": 5,
+     "s18788": 1,
+     "s1235316": 2,
+     "s18731": 3,
+     "s18697": 5,
+     "s17793": 5
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-11T18:11:22+00:00",
+    "at": "2026-12-21T11:41:20+00:00",
     "slots": {
      "Head": {
       "id": 22267,
@@ -6496,8 +6496,8 @@
       "enchant": "Enchant Necklace - Spell Power"
      },
      "Shoulders": {
-      "id": 18681,
-      "name": "Burial Shawl",
+      "id": 280882,
+      "name": "Demonheart Spaulders",
       "enchant_id": null,
       "enchant": null
      },
@@ -6526,8 +6526,8 @@
       "enchant": "Enchant Boots - Speed"
      },
      "Wrist": {
-      "id": 254067,
-      "name": "Netherpearl Cuffs",
+      "id": 18497,
+      "name": "Sublime Wristguards",
       "enchant_id": "spell:1220624",
       "enchant": "Enchant Bracer - Greater Spellpower"
      },
@@ -6581,8 +6581,6 @@
      }
     }
    },
-   "alts": {},
-   "log": "zPnabDZwC237vBRQ",
    "prof": [
     {
      "id": 197,
@@ -7545,7 +7543,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC1Nj8AosBAD0TZBFzMp8AqFSAG46PpBH1Mm1UcBI0KW8A8MUBJ41xT8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC1Nj8AosBAD48USBFzMp8AqFSAG46PpBH1Mm1UcBI0KW8A8MUBJ0Qh8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS"
   },
   {
    "id": 304,
@@ -7808,6 +7806,12 @@
       "name": "Deathbone Chestplate",
       "enchant_id": "spell:1306907",
       "enchant": "Wild Leather Armor Kit"
+     },
+     {
+      "id": 274244,
+      "name": "Premier Lamellar Breastplate",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Waist": [
@@ -7894,7 +7898,27 @@
       "enchant": null
      }
     ],
+    "Head": [
+     {
+      "id": 274231,
+      "name": "Premier Scaled Headguard",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 11746,
+      "name": "Golem Skull Helm",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Ring 1": [
+     {
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 22331,
       "name": "Band of the Steadfast Hero",
@@ -7906,14 +7930,6 @@
      {
       "id": 11810,
       "name": "Force of Will",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Head": [
-     {
-      "id": 11746,
-      "name": "Golem Skull Helm",
       "enchant_id": null,
       "enchant": null
      }
@@ -23231,13 +23247,13 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 269,
+     "skill": 276,
      "max": 300
     },
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 295,
+     "skill": 296,
      "max": 300
     },
     {
@@ -46388,7 +46404,7 @@
     {
      "id": 165,
      "name": "Leatherworking",
-     "skill": 284,
+     "skill": 291,
      "max": 300
     },
     {
@@ -79655,14 +79671,14 @@
    },
    "prof": [
     {
-     "id": 186,
-     "name": "Mining",
+     "id": 164,
+     "name": "Blacksmithing",
      "skill": 300,
      "max": 300
     },
     {
-     "id": 164,
-     "name": "Blacksmithing",
+     "id": 171,
+     "name": "Alchemy",
      "skill": 300,
      "max": 300
     },
@@ -91842,6 +91858,12 @@
      {
       "id": 12969,
       "name": "Seeping Willow",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 278427,
+      "name": "Worldspine Maul",
       "enchant_id": null,
       "enchant": null
      },
@@ -136109,8 +136131,8 @@
     {
      "id": 182,
      "name": "Herbalism",
-     "skill": 185,
-     "max": 225
+     "skill": 291,
+     "max": 300
     },
     {
      "id": 185,
@@ -136745,8 +136767,8 @@
     {
      "id": 182,
      "name": "Herbalism",
-     "skill": 185,
-     "max": 225
+     "skill": 291,
+     "max": 300
     },
     {
      "id": 185,
@@ -153895,6 +153917,12 @@
     ],
     "Head": [
      {
+      "id": 272641,
+      "name": "Premier Kodohide Headguard",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 10588,
       "name": "Goblin Rocket Helmet",
       "enchant_id": "spell:15389",
@@ -153949,8 +153977,8 @@
     ],
     "Trinket 1": [
      {
-      "id": 10720,
-      "name": "Ítem 10720",
+      "id": 274641,
+      "name": "Theka's Last Breath",
       "enchant_id": null,
       "enchant": null
      },
@@ -153963,22 +153991,8 @@
     ],
     "Trinket 2": [
      {
-      "id": 277844,
-      "name": "Mirage Mirror",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
       "id": 274444,
       "name": "Greater Insignia of the Horde",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Off Hand": [
-     {
-      "id": 4984,
-      "name": "Skull of Impending Doom",
       "enchant_id": null,
       "enchant": null
      }
@@ -166215,31 +166229,6 @@
    "ic": -1,
    "icon": "inv_mace_07"
   },
-  "4984": {
-   "n": "Skull of Impending Doom",
-   "q": 2,
-   "sl": "Held In Off-hand",
-   "sub": "",
-   "v": [
-    0,
-    7,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 41,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_misc_bone_elfskull_01"
-  },
   "6414": {
    "n": "Seal of Sylvanas",
    "q": 3,
@@ -166739,31 +166728,6 @@
    "set": "",
    "ic": -1,
    "icon": "inv_sword_41"
-  },
-  "10720": {
-   "n": "Gnomish Net-o-Matic Projector",
-   "q": 1,
-   "sl": "Trinket",
-   "sub": "",
-   "v": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 42,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_misc_net_01"
   },
   "10724": {
    "n": "Gnomish Rocket Boots",
@@ -175040,6 +175004,31 @@
    "ic": -1,
    "icon": "inv_chest_leather_07"
   },
+  "272641": {
+   "n": "Premier Kodohide Headguard",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    24,
+    9,
+    6,
+    0,
+    0,
+    26
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_09"
+  },
   "272642": {
    "n": "Premier Kodohide Shoulders",
    "q": 3,
@@ -175439,6 +175428,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_talisman_06"
+  },
+  "274231": {
+   "n": "Premier Scaled Headguard",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    7,
+    7,
+    0,
+    0,
+    0.5,
+    25
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_05"
+  },
+  "274244": {
+   "n": "Premier Lamellar Breastplate",
+   "q": 3,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    22,
+    7,
+    0,
+    4,
+    0,
+    26
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_plate03"
   },
   "274245": {
    "n": "Premier Lamellar Leggings",
@@ -175865,6 +175904,31 @@
    "ic": -1,
    "icon": "inv_shoulder_19"
   },
+  "274641": {
+   "n": "Theka's Last Breath",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    6,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 47,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_stonetablet_03"
+  },
   "274655": {
    "n": "Peacekeeper Wand",
    "q": 3,
@@ -176265,31 +176329,6 @@
    "ic": -1,
    "icon": "inv_bracer_07"
   },
-  "277844": {
-   "n": "Mirage Mirror",
-   "q": 2,
-   "sl": "Trinket",
-   "sub": "",
-   "v": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 40,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "trade_archaeology_highbornesoulmirror"
-  },
   "278208": {
    "n": "Seed of Eternity",
    "q": 4,
@@ -176539,6 +176578,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_plate07"
+  },
+  "278427": {
+   "n": "Worldspine Maul",
+   "q": 4,
+   "sl": "Two-Hand",
+   "sub": "",
+   "v": [
+    20,
+    0,
+    0,
+    0,
+    1.0,
+    32
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_mace_2h_raidhyjalc60_d_01"
   },
   "278448": {
    "n": "Lucid Slumber Leggings",
