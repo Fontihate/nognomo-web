@@ -202754,7 +202754,7 @@
     "Ömeguita": "Duda"
    },
    "closes": 1798056000,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Billy": 191,
     "Ömeguita": 217,
@@ -202769,6 +202769,17 @@
     "xhe": 219,
     "Terrak": 20,
     "Thila": 18
+   },
+   "team": {
+    "Terrak": 20,
+    "Thila": 18,
+    "Txojanba": 54,
+    "Docma": 38,
+    "Sacotico": 174,
+    "cicladosano": 19,
+    "xhe": 219,
+    "Emar/Rata": 47,
+    "Lenaoxton": 63
    }
   },
   {
@@ -202955,6 +202966,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Gloul": "Confirmados",
     "Grem": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Reckless": "Confirmados",
@@ -202966,6 +202978,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Gloul": 169,
     "Grem": 31,
     "Arcash/Deadkel": 62,
     "Reckless": 151,
