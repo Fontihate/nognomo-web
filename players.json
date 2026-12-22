@@ -202999,11 +202999,13 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Brencor": "Confirmados",
     "17:00": "Confirmados"
    },
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Brencor": 49,
     "17:00": 176
    }
   },
