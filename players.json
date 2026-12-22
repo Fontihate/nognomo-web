@@ -202853,6 +202853,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Grem": "Confirmados",
+    "Terrak": "Confirmados",
     "Antha": "Confirmados",
     "YunSam": "Confirmados",
     "cicladosano": "Confirmados",
@@ -202897,6 +202899,8 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Grem": 31,
+    "Terrak": 20,
     "Antha": 199,
     "YunSam": 145,
     "cicladosano": 19,
@@ -202945,6 +202949,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Grem": "Confirmados",
+    "Terrak": "Confirmados",
     "Antha": "Confirmados",
     "cicladosano": "Confirmados",
     "Faletelol": "Confirmados",
@@ -202986,6 +202992,8 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Grem": 31,
+    "Terrak": 20,
     "Antha": 199,
     "cicladosano": 19,
     "Faletelol": 59,
@@ -203033,7 +203041,6 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
-    "Kalak": "Confirmados",
     "robuyo": "Confirmados",
     "Nardur": "Confirmados",
     "Reckless": "Confirmados",
@@ -203049,7 +203056,6 @@
    "closes": 1798565400,
    "roster": true,
    "sets": {
-    "Kalak": 267,
     "robuyo": 9,
     "Nardur": 138,
     "Reckless": 151,
