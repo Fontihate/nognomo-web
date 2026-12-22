@@ -202999,6 +202999,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Billy": "Confirmados",
     "sneats": "Confirmados",
     "skiizik": "Confirmados",
     "Kilya": "Confirmados",
@@ -203054,6 +203055,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Billy": 191,
     "sneats": 39,
     "skiizik": 175,
     "Kilya": 11,
@@ -203113,6 +203115,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Arcash/Deadkel": "Confirmados",
     "Reckless": "Confirmados",
     "YunSam": "Confirmados",
     "Fuwar": "Confirmados",
@@ -203122,6 +203125,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Arcash/Deadkel": 62,
     "Reckless": 151,
     "YunSam": 145,
     "Fuwar": 326,
@@ -203137,6 +203141,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Billy": "Confirmados",
     "sneats": "Confirmados",
     "skiizik": "Confirmados",
     "Kilya": "Confirmados",
@@ -203190,6 +203195,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Billy": 40,
     "sneats": 39,
     "skiizik": 175,
     "Kilya": 11,
