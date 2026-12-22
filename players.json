@@ -202739,12 +202739,14 @@
    "k": "raid",
    "note": "Lidera Paris",
    "asis": {
+    "Gloul": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Paris": "Confirmados"
    },
    "closes": 1798030800,
    "roster": false,
    "sets": {
+    "Gloul": 169,
     "Inspector Debilleteras": 266,
     "Paris": 140
    }
@@ -202757,12 +202759,14 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Gloul": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Paris": "Confirmados"
    },
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Gloul": 169,
     "Inspector Debilleteras": 266,
     "Paris": 140
    }
@@ -203008,6 +203012,8 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "xhe": "Confirmados",
+    "Axx (Ardi Beltza)": "Confirmados",
     "Paris": "Confirmados",
     "calentito chill": "Confirmados",
     "Gloul": "Confirmados",
@@ -203022,6 +203028,8 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "xhe": 219,
+    "Axx (Ardi Beltza)": 141,
     "Paris": 140,
     "calentito chill": 28,
     "Gloul": 169,
