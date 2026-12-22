@@ -202530,26 +202530,6 @@
    }
   },
   {
-   "id": "rh-1582081629038452860",
-   "d": "2026-12-19",
-   "t": "22:00",
-   "n": "40 · PUG DE KAKOMENA",
-   "k": "raid40",
-   "note": "Lidera kak0mena (Islero) · DRAGONES DE ONYXIA (ATTUNEMENT)",
-   "asis": {
-    "Reckless": "Confirmados",
-    "Minicunga": "Confirmados",
-    "kak0mena (Islero)": "Confirmados"
-   },
-   "closes": 1797714000,
-   "roster": false,
-   "sets": {
-    "Reckless": 151,
-    "Minicunga": 227,
-    "kak0mena (Islero)": 200
-   }
-  },
-  {
    "id": "rh-1582027903292678165",
    "d": "2026-12-20",
    "t": "18:00",
