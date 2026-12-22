@@ -202817,6 +202817,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Torvik": "Confirmados",
     "Morge Simpson": "Confirmados",
     "Czecras": "Confirmados",
     "calentito chill": "Confirmados",
@@ -202876,6 +202877,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Torvik": 155,
     "Morge Simpson": 331,
     "Czecras": 171,
     "calentito chill": 28,
@@ -203199,21 +203201,21 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Emsis": "Confirmados",
     "Fuwar": "Confirmados",
     "Nardur": "Confirmados",
     "Thila": "Confirmados",
     "bladorz": "Confirmados",
-    "Emsis": "Confirmados",
     "Kay": "Confirmados"
    },
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Emsis": 43,
     "Fuwar": 51,
     "Nardur": 138,
     "Thila": 32,
     "bladorz": 5,
-    "Emsis": 43,
     "Kay": 23
    }
   },
