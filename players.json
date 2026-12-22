@@ -202824,6 +202824,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Axx (Ardi Beltza)": "Confirmados",
     "Caramba": "Confirmados",
     "Grem": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
@@ -202834,6 +202835,7 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Axx (Ardi Beltza)": 141,
     "Caramba": 13,
     "Grem": 31,
     "Mommy Issu - Titat": 33,
