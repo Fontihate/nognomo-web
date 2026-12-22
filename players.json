@@ -21763,8 +21763,8 @@
    "spec": "Paladin Holy",
    "tag": "Raid",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD47uKBF47t20ocAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL47vXAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFAR476-AS46QU",
-   "updated": "2026-12-21T23:05:19+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARAB43RUBC0UD8AosCAD47uKBF47t20ocAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL47vXAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFBR476-8AhvvAS476w",
+   "updated": "2026-12-22T15:08:44+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -21860,18 +21860,18 @@
     "Off Hand": {
      "id": 279262,
      "name": "Evergreen Shield",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1220623",
+     "enchant": "Enchant Shield - Critical Strike"
     },
     "Ranged": {
-     "id": 272436,
-     "name": "Libram of Economy",
+     "id": 279248,
+     "name": "Libram of Infusion",
      "enchant_id": null,
      "enchant": null
     }
    },
    "tree": {
-    "time": 1797894292,
+    "time": 1797952085,
     "source": "addon",
     "points": {
      "s1310911": 1,
@@ -21897,7 +21897,7 @@
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-21T23:05:19+00:00",
+    "at": "2026-12-22T15:08:44+00:00",
     "slots": {
      "Head": {
       "id": 260212,
@@ -21992,12 +21992,12 @@
      "Off Hand": {
       "id": 279262,
       "name": "Evergreen Shield",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1220623",
+      "enchant": "Enchant Shield - Critical Strike"
      },
      "Ranged": {
-      "id": 272436,
-      "name": "Libram of Economy",
+      "id": 279248,
+      "name": "Libram of Infusion",
       "enchant_id": null,
       "enchant": null
      }
@@ -22150,8 +22150,8 @@
       "enchant": null
      },
      {
-      "id": 279248,
-      "name": "Libram of Infusion",
+      "id": 272436,
+      "name": "Libram of Economy",
       "enchant_id": null,
       "enchant": null
      }
@@ -22430,7 +22430,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A6AhiJEwXiJ4gJgCAARAB43RUBC0UD8AosCAD47uKBF47t20ocAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL47vXAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFAR476-AS46QU"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcR8A6_x8A6AhiJEwXiJ4gJgCAARAB43RUBC0UD8AosCAD47uKBF47t20ocAG47-6BH41Ym1UcBI4vKH0oYBJzJx1jaBK4vKGzJcAL47vXAMzqaAN46QXAO0QIBP0QuzHCBQ1ML8AooFBR476-8AhvvAS476w"
   },
   {
    "id": 305,
@@ -181273,15 +181273,15 @@
    }
   },
   {
-   "id": 163,
+   "id": 259,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee (Cheap) · Pre-BiS",
    "fuente": null,
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB0PV1UYBCzgT8AosDADy5fBF0RC0oZAG46PtBHza21UYBIzJvzIiBJ0On8Aok3BKza3zJcAL46P4AMy8KAN1MRAO43RNBPy_88AhfjBQxW-0oiBR0O41jYBSy1NyyM",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB0PV1UYBCzgT8AosDADy5fBF0RC0oZAG46PtBHza21UYBIzJvzIiBJ0On8Aok3BKza3zJcAL46P4AMy8KAN1MRAO43RNBPy_88AhfjBQxW-0oiBR0O41jYBSy1NyyM",
+   "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB0PV1UYBCzgT8AosDADy5fBF0RC0oZAG46PtBHza21UYBIzJvzIiBJ0On8Aok3BKza3zJcAL46P4AMy8KAN1MRAOzJtBPy_88AhfjBQxW-0oiBR0O41jYBSy1NyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB0PV1UYBCzgT8AosDADy5fBF0RC0oZAG46PtBHza21UYBIzJvzIiBJ0On8Aok3BKza3zJcAL46P4AMy8KAN1MRAOzJtBPy_88AhfjBQxW-0oiBR0O41jYBSy1NyyM",
    "slots": {
     "Head": {
      "id": 18421,
@@ -181356,8 +181356,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 260205,
-     "name": "Highborne Research Tablet",
+     "id": 13965,
+     "name": "Blackhand's Breadth",
      "enchant_id": null,
      "enchant": null
     },
@@ -181503,15 +181503,15 @@
    }
   },
   {
-   "id": 162,
+   "id": 258,
    "class": "hunter",
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee · Pre-BiS",
    "fuente": null,
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41ad1UYBCzgT8AosDAD0TeBF41Yj0oZAG46PtBHza21UYBI4vIhzIiBJ0On8Aok3BKza3zJcAL46P4AM0ddAN1MRAO43RNBPy_88AhfjBQwKg0oiBR0O41jYBS0NzyyM",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41ad1UYBCzgT8AosDAD0TeBF41Yj0oZAG46PtBHza21UYBI4vIhzIiBJ0On8Aok3BKza3zJcAL46P4AM0ddAN1MRAO43RNBPy_88AhfjBQwKg0oiBR0O41jYBS0NzyyM",
+   "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41ad1UYBCzgT8AosDAD0TeBF41Yj0oZAG46PtBHza21UYBI4vIhzIiBJ0On8Aok3BKza3zJcAL46P4AM0ddAN1MRAOzJtBPy_88AhfjBQwKg0oiBR0O41jYBS0NzyyM",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB41ad1UYBCzgT8AosDAD0TeBF41Yj0oZAG46PtBHza21UYBI4vIhzIiBJ0On8Aok3BKza3zJcAL46P4AM0ddAN1MRAOzJtBPy_88AhfjBQwKg0oiBR0O41jYBS0NzyyM",
    "slots": {
     "Head": {
      "id": 252605,
@@ -181586,8 +181586,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 260205,
-     "name": "Highborne Research Tablet",
+     "id": 13965,
+     "name": "Blackhand's Breadth",
      "enchant_id": null,
      "enchant": null
     },
@@ -182381,15 +182381,15 @@
    }
   },
   {
-   "id": 169,
+   "id": 255,
    "class": "mage",
    "spec": "Mage Arcane",
    "role": "dps",
    "name": "Pre-BiS",
    "fuente": null,
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzfAN1LcAOzJwAP46P7BQ1NP8AooFBR0dT8AhfbASzJS",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzfAN1LcAOzJwAP46P7BQ1NP8AooFBR0dT8AhfbASzJS",
+   "origen": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzhAN1LcAOzJwAP46P7BQ1NP8AooFBR0dT8AhfbASzJS",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAARBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo0ocAG0PFBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AgCaAL46P2AMyzhAN1LcAOzJwAP46P7BQ1NP8AooFBR0dT8AhfbASzJS",
    "slots": {
     "Head": {
      "id": 226935,
@@ -182452,8 +182452,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 12543,
-     "name": "Songstone of Ironforge",
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
      "enchant_id": null,
      "enchant": null
     },
@@ -183162,130 +183162,15 @@
    }
   },
   {
-   "id": 176,
-   "class": "paladin",
-   "spec": "Paladin Protection",
-   "role": "tank",
-   "name": "Offensive · Pre-BiS",
-   "fuente": null,
-   "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB407H1UcBC0fC8AosBBD4vJ51QnBF4vJ98AqFSAG4vJ7BH1TB1UcBI4vJ-8AqFSBJ4vJ68AhvwBK4vJ_8AgCWAL1OBAM0ddAN46QVAO0wABP46P78AhfjBQtH0oiBRwBxzzPAS1aD",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB407H1UcBC0fC8AosBBD4vJ51QnBF4vJ98AqFSAG4vJ7BH1TB1UcBI4vJ-8AqFSBJ4vJ68AhvwBK4vJ_8AgCWAL1OBAM0ddAN46QVAO0wABP46P78AhfjBQtH0oiBRwBxzzPAS1aD",
-   "slots": {
-    "Head": {
-     "id": 250599,
-     "name": "Stalwart Helm",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
-    },
-    "Neck": {
-     "id": 19426,
-     "name": "Orb of the Darkmoon",
-     "enchant_id": "spell:1249057",
-     "enchant": "Enchant Necklace - Spell Power"
-    },
-    "Shoulders": {
-     "id": 226969,
-     "name": "Soulforge Spaulders",
-     "enchant_id": "spell:22599",
-     "enchant": "Chromatic Mantle of the Dawn"
-    },
-    "Chest": {
-     "id": 226973,
-     "name": "Soulforge Breastplate",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Waist": {
-     "id": 226971,
-     "name": "Soulforge Belt",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 22753,
-     "name": "Sentinel's Lamellar Legguards",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
-    },
-    "Feet": {
-     "id": 226974,
-     "name": "Soulforge Warboots",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 226970,
-     "name": "Soulforge Bracers",
-     "enchant_id": "spell:1220624",
-     "enchant": "Enchant Bracer - Greater Spellpower"
-    },
-    "Hands": {
-     "id": 226975,
-     "name": "Soulforge Gauntlets",
-     "enchant_id": "spell:1213622",
-     "enchant": "Enchant Gloves - Holy Power"
-    },
-    "Ring 1": {
-     "id": 22433,
-     "name": "Don Mauricio's Band of Domination",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 19325,
-     "name": "Don Julio's Band",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 20512,
-     "name": "Sanctified Orb",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 871,
-     "name": "Flurry Axe",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Off Hand": {
-     "id": 1169,
-     "name": "Blackskull Shield",
-     "enchant_id": "spell:16623",
-     "enchant": "Thorium Shield Spike"
-    },
-    "Ranged": {
-     "id": 23203,
-     "name": "Libram of Fervor",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "id": 206,
+   "id": 256,
    "class": "paladin",
    "spec": "Paladin Retribution",
    "role": "dps",
    "name": "Unsealed Wrath P1 · Fase 1",
    "fuente": null,
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47ur8AosBAD48VBBF48VA0oZAG47sEBH48U_1UYBI48U-0oXBJ48Jz8AhvwBK48U98AolgAL47sHAM471pAN1MRAO45ujBP47uO8AhfjBQ47qp0oiAS1aD",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47ur8AosBAD48VBBF48VA0oZAG47sEBH48U_1UYBI48U-0oXBJ48Jz8AhvwBK48U98AolgAL47sHAM471pAN1MRAO45ujBP47uO8AhfjBQ47qp0oiAS1aD",
+   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47ur8AosBAD48VBBF48VA0oZAG47sEBH48U_1UYBI48U-0oXBJ48Jz8AhvwBK48U98AolgAL47sHAM471pAN1MRAO0aQBP47uO8AhfjBQ47qp0oiAS1aD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47ur8AosBAD48VBBF48VA0oZAG47sEBH48U_1UYBI48U-0oXBJ48Jz8AhvwBK48U98AolgAL47sHAM471pAN1MRAO0aQBP47uO8AhfjBQ47qp0oiAS1aD",
    "slots": {
     "Head": {
      "id": 278488,
@@ -183360,8 +183245,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 270275,
-     "name": "Cleansed Vilebranch Medallion",
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
      "enchant_id": null,
      "enchant": null
     },
@@ -184539,15 +184424,15 @@
    }
   },
   {
-   "id": 179,
+   "id": 257,
    "class": "priest",
    "spec": "Priest Shadow",
    "role": "dps",
    "name": "Pre-BiS",
    "fuente": null,
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJrBFzMY8AqFSAG0PFhhHyPs1-T1UchhIyPn1-T8AqFShhJzBB2Ht8AhvwBKzMi8AqFSALyzfAM1AbAN46QWAOzJwAP46P7BQzJR8AhfcASzA0",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJrBFzMY8AqFSAG0PFhhHyPs1-T1UchhIyPn1-T8AqFShhJzBB2Ht8AhvwBKzMi8AqFSALyzfAM1AbAN46QWAOzJwAP46P7BQzJR8AhfcASzA0",
+   "origen": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJrBFzMY8AqFSAG0PFhhHyPs1-T1UchhIyPn1-T8AqFShhJzBB2Ht8AhvwBKzMi8AqFSALyzhAM1AbAN46QWAOzJwAP46P7BQzJR8AhfcASzA0",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD4vJrBFzMY8AqFSAG0PFhhHyPs1-T1UchhIyPn1-T8AqFShhJzBB2Ht8AhvwBKzMi8AqFSALyzhAM1AbAN46QWAOzJwAP46P7BQzJR8AhfcASzA0",
    "slots": {
     "Head": {
      "id": 22267,
@@ -184604,8 +184489,8 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 12543,
-     "name": "Songstone of Ironforge",
+     "id": 12545,
+     "name": "Eye of Orgrimmar",
      "enchant_id": null,
      "enchant": null
     },
@@ -202389,7 +202274,7 @@
     "Beren 🥔": 139,
     "Lopu": 11,
     "Critikarrier": 34,
-    "Brencor": 49,
+    "Brencor": 305,
     "calentito chill": 28,
     "Emsis": 43,
     "Mommy Issu - Titat": 33,
@@ -202471,7 +202356,7 @@
     "Caramba": 13,
     "Emsis": 43,
     "Porco": 140,
-    "Brencor": 49,
+    "Brencor": 305,
     "Critikarrier": 34,
     "Torvik": 155,
     "Antha": 46,
@@ -202513,7 +202398,7 @@
     "Emar": 218,
     "Bily": 191,
     "xhe": 219,
-    "Brencor": 49,
+    "Brencor": 305,
     "Txojanba": 54,
     "Stenald": 254,
     "Emsis": 43,
@@ -202770,7 +202655,7 @@
     "Mommy Issu - Titat": 33,
     "Czecras": 171,
     "Caramba": 13,
-    "Brencor": 49,
+    "Brencor": 305,
     "YunSam": 145,
     "Corle": 37,
     "Emsis": 43
@@ -202848,7 +202733,7 @@
     "Yykk": 44,
     "Corle": 37,
     "Caramba": 13,
-    "Brencor": 49,
+    "Brencor": 305,
     "Mommy Issu - Titat": 33,
     "Reckless": 151,
     "calentito chill": 28,
@@ -202999,13 +202884,15 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Yykk": "Confirmados",
     "Brencor": "Confirmados",
     "17:00": "Confirmados"
    },
    "closes": 1798387200,
    "roster": false,
    "sets": {
-    "Brencor": 49,
+    "Yykk": 44,
+    "Brencor": 305,
     "17:00": 176
    }
   },
@@ -203111,7 +202998,7 @@
     "Axx (Ardi Beltza)": 141,
     "Critikarrier": 34,
     "robuyo": 8,
-    "Brencor": 49,
+    "Brencor": 305,
     "Arcash/Deadkel": 62,
     "Cille": 22,
     "Vicentarro": 161,
@@ -203252,7 +203139,7 @@
     "Corle": 37,
     "Critikarrier": 34,
     "robuyo": 8,
-    "Brencor": 49,
+    "Brencor": 305,
     "Arcash/Deadkel": 62,
     "Cille": 22,
     "Dayn": 10,
