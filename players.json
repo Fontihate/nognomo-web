@@ -173927,6 +173927,12 @@
       "enchant": null
      },
      {
+      "id": 272641,
+      "name": "Premier Kodohide Headguard",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 10588,
       "name": "Goblin Rocket Helmet",
       "enchant_id": "spell:15389",
@@ -173965,6 +173971,12 @@
       "enchant": null
      },
      {
+      "id": 18639,
+      "name": "Ultra-Flash Shadow Reflector",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 11122,
       "name": "Carrot on a Stick",
       "enchant_id": null,
@@ -173981,6 +173993,12 @@
      {
       "id": 13968,
       "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 2820,
+      "name": "Nifty Stopwatch",
       "enchant_id": null,
       "enchant": null
      },
@@ -174017,20 +174035,6 @@
       "enchant": null
      }
     ],
-    "Feet": [
-     {
-      "id": 10724,
-      "name": "Gnomish Rocket Boots",
-      "enchant_id": "spell:9783",
-      "enchant": "Mithril Spurs"
-     },
-     {
-      "id": 7391,
-      "name": "Swift Boots",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Legs": [
      {
       "id": 273416,
@@ -174039,10 +174043,32 @@
       "enchant": "Lesser Arcane Amalgamation"
      }
     ],
+    "Feet": [
+     {
+      "id": 7391,
+      "name": "Swift Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 10724,
+      "name": "Gnomish Rocket Boots",
+      "enchant_id": "spell:9783",
+      "enchant": "Mithril Spurs"
+     }
+    ],
     "Ring 2": [
      {
       "id": 22257,
       "name": "Bloodclot Band",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 4984,
+      "name": "Skull of Impending Doom",
       "enchant_id": null,
       "enchant": null
      }
@@ -188842,6 +188868,56 @@
    "ic": -1,
    "icon": "inv_mace_07"
   },
+  "2820": {
+   "n": "Nifty Stopwatch",
+   "q": 2,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 50,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_pocketwatch_01"
+  },
+  "4984": {
+   "n": "Skull of Impending Doom",
+   "q": 2,
+   "sl": "Held In Off-hand",
+   "sub": "",
+   "v": [
+    0,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 41,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_bone_elfskull_01"
+  },
   "6414": {
    "n": "Seal of Sylvanas",
    "q": 3,
@@ -193567,6 +193643,31 @@
    "ic": -1,
    "icon": "inv_hammer_22"
   },
+  "18639": {
+   "n": "Ultra-Flash Shadow Reflector",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_enggizmos_16"
+  },
   "18681": {
    "n": "Burial Shawl",
    "q": 3,
@@ -198142,6 +198243,31 @@
    "ic": -1,
    "icon": "inv_chest_leather_07"
   },
+  "272641": {
+   "n": "Premier Kodohide Headguard",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    24,
+    9,
+    6,
+    0,
+    0,
+    26
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_09"
+  },
   "272642": {
    "n": "Premier Kodohide Shoulders",
    "q": 3,
@@ -202640,6 +202766,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Hectortitas": "Confirmados",
     "Gyoon": "Confirmados",
     "xhe": "Confirmados",
     "Stenald": "Confirmados",
@@ -202675,6 +202802,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Hectortitas": 159,
     "Gyoon": 156,
     "xhe": 219,
     "Stenald": 254,
@@ -202714,6 +202842,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Hectortitas": "Confirmados",
     "Gyoon": "Confirmados",
     "Sacotico": "Confirmados",
     "xhe": "Confirmados",
@@ -202747,6 +202876,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Hectortitas": 159,
     "Gyoon": 156,
     "Sacotico": 174,
     "xhe": 219,
