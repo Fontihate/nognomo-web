@@ -202766,6 +202766,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Sacotico": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "tragicnosense": "Confirmados",
@@ -202805,6 +202806,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Cazalleta": 208,
     "Sacotico": 174,
     "Mommy Issu - Titat": 33,
     "tragicnosense": 329,
@@ -202848,6 +202850,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Feromona": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "tragicnosense": "Confirmados",
@@ -202885,6 +202888,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "Feromona": 223,
     "Mommy Issu - Titat": 33,
     "tragicnosense": 329,
