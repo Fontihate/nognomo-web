@@ -202789,7 +202789,6 @@
     "Reckless": "Confirmados",
     "cicladosano": "Confirmados",
     "xhe": "Confirmados",
-    "Kay": "Confirmados",
     "Terrak": "Confirmados",
     "Thila": "Confirmados",
     "Ömeguita": "Duda"
@@ -202806,7 +202805,6 @@
     "Reckless": 151,
     "cicladosano": 19,
     "xhe": 219,
-    "Kay": 23,
     "Terrak": 20,
     "Thila": 18
    }
@@ -202853,6 +202851,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Caramba": "Confirmados",
     "Zeon": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Yykk": "Confirmados",
@@ -202903,6 +202902,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Caramba": 13,
     "Zeon": 15,
     "Lenaoxton": 63,
     "Yykk": 44,
@@ -202957,6 +202957,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Caramba": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Yykk": "Confirmados",
     "Kukucha": "Confirmados",
@@ -203005,6 +203006,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Caramba": 13,
     "Lenaoxton": 63,
     "Yykk": 44,
     "Kukucha": 16,
@@ -203107,6 +203109,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Morge Simpson": "Confirmados",
     "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "YunSam": "Confirmados",
@@ -203115,6 +203118,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Morge Simpson": 331,
     "Talon": 216,
     "kak0mena (Islero)": 200,
     "YunSam": 145,
