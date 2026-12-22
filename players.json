@@ -202766,6 +202766,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "tragicnosense": "Confirmados",
     "Hectortitas": "Confirmados",
     "Gyoon": "Confirmados",
     "xhe": "Confirmados",
@@ -202802,6 +202803,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "tragicnosense": 329,
     "Hectortitas": 159,
     "Gyoon": 156,
     "xhe": 219,
@@ -202842,6 +202844,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "tragicnosense": "Confirmados",
     "Hectortitas": "Confirmados",
     "Gyoon": "Confirmados",
     "Sacotico": "Confirmados",
@@ -202876,6 +202879,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "tragicnosense": 329,
     "Hectortitas": 159,
     "Gyoon": 156,
     "Sacotico": 174,
