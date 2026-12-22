@@ -202853,6 +202853,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Faletelol": "Confirmados",
     "Cazalleta": "Confirmados",
     "Sacotico": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
@@ -202893,6 +202894,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Faletelol": 59,
     "Cazalleta": 208,
     "Sacotico": 174,
     "Mommy Issu - Titat": 33,
@@ -202937,6 +202939,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Faletelol": "Confirmados",
     "Cazalleta": "Confirmados",
     "Feromona": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
@@ -202975,6 +202978,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Faletelol": 59,
     "Cazalleta": 208,
     "Feromona": 223,
     "Mommy Issu - Titat": 33,
