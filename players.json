@@ -202949,6 +202949,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Axx (Ardi Beltza)": "Confirmados",
     "Grem": "Confirmados",
     "Terrak": "Confirmados",
     "Antha": "Confirmados",
@@ -202992,6 +202993,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Axx (Ardi Beltza)": 141,
     "Grem": 31,
     "Terrak": 20,
     "Antha": 199,
