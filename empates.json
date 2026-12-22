@@ -3073,76 +3073,48 @@
   ]
  },
  "Warlock Destruction": {
-  "Sageblade": [
-   {
-    "id": 278221,
-    "n": "Eventide Blade"
-   },
-   {
-    "id": 278454,
-    "n": "Astralthorn Dagger"
-   },
-   {
-    "id": 279513,
-    "n": "Dream's Divide"
-   }
-  ],
-  "Prism of Duality": [
-   {
-    "id": 18467,
-    "n": "Royal Seal of Eldre'Thalas"
-   },
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
-   },
-   {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
-   },
-   {
-    "id": 13968,
-    "n": "Eye of the Beast"
-   }
-  ],
-  "Astral Veil": [
-   {
-    "id": 278270,
-    "n": "Decayer's Drape"
-   },
-   {
-    "id": 17078,
-    "n": "Sapphiron Drape"
-   }
-  ],
-  "Songstone of Ironforge": [
-   {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   },
-   {
-    "id": 278921,
-    "n": "Ring of Violet Diamonds"
-   }
-  ],
   "Black Court Bindings": [
    {
     "id": 280208,
     "n": "Bracers of the Unmade King"
    }
   ],
-  "Weakness Analyzer": [
+  "Decayer's Drape": [
    {
-    "id": 18467,
-    "n": "Royal Seal of Eldre'Thalas"
-   },
+    "id": 278539,
+    "n": "Astral Veil"
+   }
+  ],
+  "Warden's Signet of Brilliance": [
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   }
+  ],
+  "Royal Seal of Eldre'Thalas": [
    {
     "id": 12930,
     "n": "Briarwood Reed"
    },
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
+    "id": 278304,
+    "n": "Prism of Duality"
+   }
+  ],
+  "Weakness Analyzer": [
+   {
+    "id": 278304,
+    "n": "Prism of Duality"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   }
+  ],
+  "Soulrip Staff": [
+   {
+    "id": 228166,
+    "n": "Key to the Kingdom"
    }
   ],
   "King's Covenant": [
@@ -3151,66 +3123,38 @@
     "n": "Shockseed Amulet"
    }
   ],
-  "Warden's Signet of Brilliance": [
+  "Parallax": [
    {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
+    "id": 278229,
+    "n": "Soulrip Staff"
    },
    {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   },
-   {
-    "id": 278921,
-    "n": "Ring of Violet Diamonds"
-   },
-   {
-    "id": 22433,
-    "n": "Don Mauricio's Band of Domination"
+    "id": 228166,
+    "n": "Key to the Kingdom"
    }
   ],
-  "Blackthorne Boots": [
+  "Ban'thok Sash": [
    {
-    "id": 278455,
-    "n": "Footwraps of Serenity"
+    "id": 18405,
+    "n": "Belt of the Archmage"
    },
    {
-    "id": 278254,
-    "n": "Footwraps of the Fallen Watch"
+    "id": 272393,
+    "n": "Magician's Cord"
    }
   ],
-  "Demonheart Robes": [
+  "Sandworm Skin Gloves": [
    {
-    "id": 278236,
-    "n": "Robe of Withered Boughs"
+    "id": 14146,
+    "n": "Gloves of Spell Mastery"
    },
    {
-    "id": 278541,
-    "n": "Vest of Unshackled Beasts"
-   }
-  ],
-  "Burial Shawl": [
-   {
-    "id": 19050,
-    "n": "Mantle of the Timbermaw"
+    "id": 226911,
+    "n": "Deathmist Wraps"
    },
    {
-    "id": 18720,
-    "n": "Shroud of the Nathrezim"
-   }
-  ],
-  "Channeler's Ring": [
-   {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
-   },
-   {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
-   },
-   {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
+    "id": 13253,
+    "n": "Hands of Power"
    }
   ],
   "Rune Band of Wizardry": [
@@ -3227,7 +3171,25 @@
     "n": "Eye of Orgrimmar"
    }
   ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   }
+  ],
   "Omnicast Boots": [
+   {
+    "id": 272554,
+    "n": "Premier Centurion's Felweave Boots"
+   },
    {
     "id": 275606,
     "n": "Venomspew Footpads"
@@ -3235,22 +3197,24 @@
   ],
   "Nacreous Shell Necklace": [
    {
-    "id": 19426,
-    "n": "Orb of the Darkmoon"
-   },
-   {
     "id": 23125,
     "n": "Chains of the Lich"
-   }
-  ],
-  "Eye of the Beast": [
-   {
-    "id": 18467,
-    "n": "Royal Seal of Eldre'Thalas"
    },
    {
-    "id": 12930,
-    "n": "Briarwood Reed"
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
+   }
+  ],
+  "Sublime Wristguards": [
+   {
+    "id": 272555,
+    "n": "Premier Legionnaire's Felweave Bracers"
+   }
+  ],
+  "Sageblade": [
+   {
+    "id": 272683,
+    "n": "Premier High Warlord's Spellblade"
    }
   ]
  },

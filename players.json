@@ -202853,6 +202853,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Yykk": "Confirmados",
     "Typhosy": "Confirmados",
     "Grem": "Confirmados",
     "Terrak": "Confirmados",
@@ -202900,6 +202901,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Yykk": 44,
     "Typhosy": 148,
     "Grem": 31,
     "Terrak": 20,
@@ -202951,6 +202953,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Yykk": "Confirmados",
     "Kukucha": "Confirmados",
     "Typhosy": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
@@ -202997,6 +203000,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Yykk": 44,
     "Kukucha": 16,
     "Typhosy": 148,
     "Axx (Ardi Beltza)": 141,
