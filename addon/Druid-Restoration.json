@@ -1,0 +1,235 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Druid",
+   "spec": "Restoration",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 252561,
+     "nombre": "Living Crown",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 18723,
+     "nombre": "Animated Chain Necklace",
+     "ench": "Enchant Necklace - Healing Power",
+     "de": "Stratholme · Ramstein the Gorger"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 226785,
+     "nombre": "Feralheart Mantle",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 12462,
+     "nombre": "Embrace of the Wind Serpent",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "The Temple of Atal'Hakkar · Avatar of Hakkar"
+    },
+    {
+     "hueco": "Waist",
+     "id": 14553,
+     "nombre": "Sash of Mercy",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Legs",
+     "id": 16694,
+     "nombre": "Devout Skirt",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "Stratholme · Baron Rivendare"
+    },
+    {
+     "hueco": "Feet",
+     "id": 226781,
+     "nombre": "Feralheart Sandals",
+     "ench": "Enchant Boots - Speed",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 226782,
+     "nombre": "Feralheart Bindings",
+     "ench": "Enchant Bracer - Healing Power",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 226784,
+     "nombre": "Feralheart Gauntlets",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 22334,
+     "nombre": "Band of Mending",
+     "de": "Stratholme · varios bosses"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 272407,
+     "nombre": "Blessed Band of Light",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272439,
+     "nombre": "Serenity Field",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 19288,
+     "nombre": "Darkmoon Card: Blue Dragon",
+     "de": "Misión · Darkmoon Beast Deck"
+    },
+    {
+     "hueco": "Back",
+     "id": 18510,
+     "nombre": "Hide of the Wild",
+     "ench": "Enchant Cloak - Greater Resistance",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 13360,
+     "nombre": "Gift of the Elven Magi",
+     "ench": "Enchant Weapon - Insight",
+     "de": "Stratholme · Balnazzar"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 19312,
+     "nombre": "Lei of the Lifegiver",
+     "ench": "Enchant Off-Hand - Wisdom",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Relic",
+     "id": 272429,
+     "nombre": "Idol of Synthesis",
+     "de": "Vendedor · Pix Xizzix (STV), 50 Tarnished Undermine Real"
+    }
+   ]
+  },
+  {
+   "clase": "Druid",
+   "spec": "Restoration",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 280977,
+     "nombre": "Grovekeeper Cover",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278913,
+     "nombre": "Umbrinoth's Heart",
+     "ench": "Enchant Necklace - Healing Power"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280976,
+     "nombre": "Grovekeeper Pauldrons",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280974,
+     "nombre": "Grovekeeper Chestguard",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278272,
+     "nombre": "Belt of Restorative Gales",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Legs",
+     "id": 280971,
+     "nombre": "Grovekeeper Legguards",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Feet",
+     "id": 278522,
+     "nombre": "Footpads of the Sisterhood",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278505,
+     "nombre": "Shackles of Lost Sisters",
+     "ench": "Enchant Bracer - Healing Power",
+     "de": "Hyjal Summit · Kathris"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280965,
+     "nombre": "Grovekeeper Handguards",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "The Barrow Deeps · Ravus"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278498,
+     "nombre": "Astraea's Promise",
+     "de": "Hyjal Summit · Time-Lost Battalion"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 275983,
+     "nombre": "Warden's Signet of Resolve",
+     "de": "Reputación · The Watchers, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272439,
+     "nombre": "Serenity Field",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 19288,
+     "nombre": "Darkmoon Card: Blue Dragon",
+     "de": "Misión · Darkmoon Beast Deck"
+    },
+    {
+     "hueco": "Back",
+     "id": 278317,
+     "nombre": "Shroud of Vitality",
+     "ench": "Enchant Cloak - Greater Resistance",
+     "de": "Hyjal Summit · Elder Minderel"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 266153,
+     "nombre": "Taldramir, the Whispering Wood",
+     "ench": "Enchant Weapon - Insight"
+    },
+    {
+     "hueco": "Relic",
+     "id": 279250,
+     "nombre": "Idol of Swiftness",
+     "de": "Crafteo · Encantamiento"
+    }
+   ]
+  }
+ ]
+}

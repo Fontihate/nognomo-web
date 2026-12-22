@@ -1,0 +1,222 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Warlock",
+   "spec": "Affliction",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 22267,
+     "nombre": "Spellweaver's Turban",
+     "de": "Blackrock Spire · General Drakkisath"
+    },
+    {
+     "hueco": "Neck",
+     "id": 22403,
+     "nombre": "Nacreous Shell Necklace",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Stratholme · Cannon Master Willey"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 19050,
+     "nombre": "Mantle of the Timbermaw",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Chest",
+     "id": 14136,
+     "nombre": "Robe of Winter Night",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 10255,
+     "nombre": "Master's Belt",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Legs",
+     "id": 22342,
+     "nombre": "Leggings of Torment",
+     "de": "Blackrock Spire · Lord Valthalak"
+    },
+    {
+     "hueco": "Feet",
+     "id": 10247,
+     "nombre": "Master's Boots",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 13409,
+     "nombre": "Tearfall Bracers",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Stratholme · The Unforgiven"
+    },
+    {
+     "hueco": "Hands",
+     "id": 18407,
+     "nombre": "Felcloth Gloves",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272406,
+     "nombre": "Channeler's Ring",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 22433,
+     "nombre": "Don Mauricio's Band of Domination",
+     "de": "Scholomance · Darkmaster Gandling"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 18467,
+     "nombre": "Royal Seal of Eldre'Thalas",
+     "de": "Misión · Harnessing Shadows"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Back",
+     "id": 272411,
+     "nombre": "Arcanoweave Cloak",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 22383,
+     "nombre": "Sageblade",
+     "ench": "Enchant Weapon - Spell Power",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 19309,
+     "nombre": "Tome of Shadow Force",
+     "ench": "Enchant Off-Hand - Wisdom",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 13396,
+     "nombre": "Skul's Ghastly Touch",
+     "de": "Stratholme · Skul"
+    }
+   ]
+  },
+  {
+   "clase": "Warlock",
+   "spec": "Affliction",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278280,
+     "nombre": "Tempestwing Circlet",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278495,
+     "nombre": "King's Covenant",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 278946,
+     "nombre": "Deepburn Mantle"
+    },
+    {
+     "hueco": "Chest",
+     "id": 14153,
+     "nombre": "Robe of the Void",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 18405,
+     "nombre": "Belt of the Archmage",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Legs",
+     "id": 279495,
+     "nombre": "Leggings of Overwhelming Power",
+     "de": "The Barrow Deeps · Well of Sorrow"
+    },
+    {
+     "hueco": "Feet",
+     "id": 278463,
+     "nombre": "Shriekstep Slippers",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 19595,
+     "nombre": "Dryad's Wrist Bindings",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Reputación · Warsong Outriders, exaltado"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278971,
+     "nombre": "Gloves of Distant Self"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278981,
+     "nombre": "Signet of Darkhallow",
+     "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 275982,
+     "nombre": "Warden's Signet of Brilliance",
+     "de": "Reputación · The Watchers, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 18467,
+     "nombre": "Royal Seal of Eldre'Thalas",
+     "de": "Misión · Harnessing Shadows"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Back",
+     "id": 278539,
+     "nombre": "Astral Veil",
+     "de": "Hyjal Summit · Vaelorian"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278229,
+     "nombre": "Soulrip Staff",
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "Hyjal Summit · Kathris"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278226,
+     "nombre": "Wand of Forgotten Wails",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    }
+   ]
+  }
+ ]
+}

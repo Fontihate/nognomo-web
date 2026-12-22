@@ -1,0 +1,476 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Warrior",
+   "spec": "Fury",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 12640,
+     "nombre": "Lionheart Helm",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 15411,
+     "nombre": "Mark of Fordring",
+     "ench": "Enchant Necklace - Strength",
+     "de": "Misión · In Dreams"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 22241,
+     "nombre": "Dark Warder's Pauldrons",
+     "de": "Blackrock Depths · Warder Stilgiss"
+    },
+    {
+     "hueco": "Chest",
+     "id": 252484,
+     "nombre": "Timbermaw Tunic",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 272403,
+     "nombre": "Valiant's Waistguard",
+     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Legs",
+     "id": 15062,
+     "nombre": "Devilsaur Leggings",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Feet",
+     "id": 287033,
+     "nombre": "Furbolg Berserker's Boots",
+     "ench": "Enchant Boots - Greater Agility",
+     "de": "Blackmaw Hold · varios enemigos"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 12936,
+     "nombre": "Battleborn Armbraces",
+     "ench": "Enchant Bracer - Superior Strength",
+     "de": "Blackrock Spire · Warchief Rend Blackhand"
+    },
+    {
+     "hueco": "Hands",
+     "id": 15063,
+     "nombre": "Devilsaur Gauntlets",
+     "ench": "Enchant Gloves - Greater Strength",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272408,
+     "nombre": "Cutthroat's Signet",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 19325,
+     "nombre": "Don Julio's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 13965,
+     "nombre": "Blackhand's Breadth",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Back",
+     "id": 272414,
+     "nombre": "Howler's Furs",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 22384,
+     "nombre": "Persuader",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 871,
+     "nombre": "Flurry Axe",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 19107,
+     "nombre": "Bloodseeker",
+     "de": "Misión · The Legend of Korrak"
+    }
+   ]
+  },
+  {
+   "clase": "Warrior",
+   "spec": "Fury",
+   "lista": "pre-raid",
+   "build": "2H",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 12640,
+     "nombre": "Lionheart Helm",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 15411,
+     "nombre": "Mark of Fordring",
+     "ench": "Enchant Necklace - Agility",
+     "de": "Misión · In Dreams"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 22241,
+     "nombre": "Dark Warder's Pauldrons",
+     "de": "Blackrock Depths · Warder Stilgiss"
+    },
+    {
+     "hueco": "Chest",
+     "id": 252484,
+     "nombre": "Timbermaw Tunic",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 272403,
+     "nombre": "Valiant's Waistguard",
+     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Legs",
+     "id": 15062,
+     "nombre": "Devilsaur Leggings",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Feet",
+     "id": 226857,
+     "nombre": "Battleboots of Heroism",
+     "ench": "Enchant Boots - Greater Agility",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 13400,
+     "nombre": "Vambraces of the Sadist",
+     "ench": "Enchant Bracer - Superior Strength",
+     "de": "Stratholme · Timmy the Cruel"
+    },
+    {
+     "hueco": "Hands",
+     "id": 15063,
+     "nombre": "Devilsaur Gauntlets",
+     "ench": "Enchant Gloves - Greater Strength",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272408,
+     "nombre": "Cutthroat's Signet",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 19325,
+     "nombre": "Don Julio's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 11815,
+     "nombre": "Hand of Justice",
+     "de": "Blackrock Depths · Emperor Dagran Thaurissan"
+    },
+    {
+     "hueco": "Back",
+     "id": 272414,
+     "nombre": "Howler's Furs",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 647,
+     "nombre": "Destiny",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Stratholme · Hearthsinger Forresten"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 19107,
+     "nombre": "Bloodseeker",
+     "de": "Misión · The Legend of Korrak"
+    }
+   ]
+  },
+  {
+   "clase": "Warrior",
+   "spec": "Fury",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 12640,
+     "nombre": "Lionheart Helm",
+     "ench": "Lesser Arcane Amalgamation (s:15397)",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
+     "ench": "Enchant Necklace - Strength",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280903,
+     "nombre": "Shoulders of Glory",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Back",
+     "id": 278412,
+     "nombre": "Cloak of the Unerring",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278452,
+     "nombre": "Warplate of Burden",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278322,
+     "nombre": "Bearclaw Bracers",
+     "ench": "Enchant Bracer - Superior Strength",
+     "de": "Hyjal Summit · Elder Minderel"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278537,
+     "nombre": "Great-Horn Gauntlets",
+     "ench": "Enchant Gloves - Greater Strength",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278303,
+     "nombre": "Shattering Star Girdle",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278486,
+     "nombre": "Mortal King Legguards",
+     "ench": "Lesser Arcane Amalgamation (s:15397)",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280900,
+     "nombre": "Greaves of Glory",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278311,
+     "nombre": "Ring of Last Light",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 13965,
+     "nombre": "Blackhand's Breadth",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 17068,
+     "nombre": "Deathbringer",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 278220,
+     "nombre": "Stormwraith's Talon",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278666,
+     "nombre": "Crystalstring Hornbow",
+     "de": "The Barrow Deeps · Chillhowl"
+    }
+   ]
+  },
+  {
+   "clase": "Warrior",
+   "spec": "Fury",
+   "lista": "raid",
+   "build": "alt",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 12640,
+     "nombre": "Lionheart Helm",
+     "ench": "Lesser Arcane Amalgamation (s:15397)",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
+     "ench": "Enchant Necklace - Strength",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280903,
+     "nombre": "Shoulders of Glory",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Back",
+     "id": 278412,
+     "nombre": "Cloak of the Unerring",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278452,
+     "nombre": "Warplate of Burden",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278549,
+     "nombre": "Bracers of Royal Authority",
+     "ench": "Enchant Bracer - Superior Strength",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278537,
+     "nombre": "Great-Horn Gauntlets",
+     "ench": "Enchant Gloves - Greater Strength",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278303,
+     "nombre": "Shattering Star Girdle",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278486,
+     "nombre": "Mortal King Legguards",
+     "ench": "Lesser Arcane Amalgamation (s:15397)",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280900,
+     "nombre": "Greaves of Glory",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278311,
+     "nombre": "Ring of Last Light",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 19325,
+     "nombre": "Don Julio's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 13965,
+     "nombre": "Blackhand's Breadth",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 17068,
+     "nombre": "Deathbringer",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 278220,
+     "nombre": "Stormwraith's Talon",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278666,
+     "nombre": "Crystalstring Hornbow",
+     "de": "The Barrow Deeps · Chillhowl"
+    }
+   ]
+  }
+ ]
+}

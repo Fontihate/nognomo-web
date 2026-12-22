@@ -1,0 +1,123 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Paladin",
+   "spec": "Holy",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278247,
+     "nombre": "Hood of Twisted Renewal",
+     "ench": "Lesser Arcane Amalgamation (s:15404)",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Neck",
+     "id": 1443,
+     "nombre": "Jeweled Amulet of Cainwyn",
+     "ench": "Enchant Necklace - Healing Power",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 278263,
+     "nombre": "Spritewing Mantle",
+     "de": "Hyjal Summit · Vaelorian"
+    },
+    {
+     "hueco": "Back",
+     "id": 17078,
+     "nombre": "Sapphiron Drape",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278422,
+     "nombre": "Gloomhide Chestguard",
+     "ench": "Enchant Chest - Superior Intellect",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278321,
+     "nombre": "Snowdrift Bindings",
+     "ench": "Enchant Bracer - Healing Power",
+     "de": "Hyjal Summit · Elder Minderel"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278407,
+     "nombre": "Gloves of Flourishing Grace",
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278295,
+     "nombre": "Girdle of Soothing Winds",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278408,
+     "nombre": "Chaps of Faded Reverie",
+     "ench": "Lesser Arcane Amalgamation (s:15404)",
+     "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280932,
+     "nombre": "Justice Treads",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278498,
+     "nombre": "Astraea's Promise",
+     "de": "Hyjal Summit · Time-Lost Battalion"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 18403,
+     "nombre": "Dragonslayer's Signet",
+     "de": "Onyxia · misión con su cabeza"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 18371,
+     "nombre": "Mindtap Talisman",
+     "de": "Dire Maul · Magister Kalendris"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 11832,
+     "nombre": "Burst of Knowledge",
+     "de": "Blackrock Depths · Ambassador Flamelash"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278551,
+     "nombre": "Matron's Call",
+     "ench": "Enchant Weapon - Revelation",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 279262,
+     "nombre": "Evergreen Shield",
+     "ench": "Enchant Shield - Critical Strike",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Relic",
+     "id": 279248,
+     "nombre": "Libram of Infusion",
+     "de": "Crafteo · Encantamiento"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Hunter",
+   "spec": "Marksmanship",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 252605,
+     "nombre": "Black Dragonscale Helm",
+     "ench": "Lesser Arcane Amalgamation (s:15402)",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 22340,
+     "nombre": "Pendant of Celerity",
+     "ench": "Enchant Necklace - Agility",
+     "de": "Blackrock Spire · Lord Valthalak"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 18686,
+     "nombre": "Bone Golem Shoulders",
+     "de": "Scholomance · Rattlegore"
+    },
+    {
+     "hueco": "Chest",
+     "id": 252483,
+     "nombre": "Dawn Armor",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 272397,
+     "nombre": "Ranger's Belt",
+     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Legs",
+     "id": 15062,
+     "nombre": "Devilsaur Leggings",
+     "ench": "Lesser Arcane Amalgamation (s:15402)",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Feet",
+     "id": 13967,
+     "nombre": "Windreaver Greaves",
+     "ench": "Enchant Boots - Minor Speed",
+     "de": "Scholomance · Kirtonos the Herald"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 226885,
+     "nombre": "Beastmaster's Bindings",
+     "ench": "Enchant Bracer - Superior Agility",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 15063,
+     "nombre": "Devilsaur Gauntlets",
+     "ench": "Enchant Gloves - Greater Agility",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272408,
+     "nombre": "Cutthroat's Signet",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 19325,
+     "nombre": "Don Julio's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 13965,
+     "nombre": "Blackhand's Breadth",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Back",
+     "id": 13340,
+     "nombre": "Cape of the Black Baron",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Stratholme · Baron Rivendare"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 250619,
+     "nombre": "Legionite Glaive",
+     "ench": "Enchant 2H Weapon - Agility",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 19107,
+     "nombre": "Bloodseeker",
+     "ench": "Sniper Scope",
+     "de": "Misión · The Legend of Korrak"
+    }
+   ]
+  },
+  {
+   "clase": "Hunter",
+   "spec": "Marksmanship",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 252605,
+     "nombre": "Black Dragonscale Helm",
+     "ench": "Lesser Arcane Amalgamation (s:15402)",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278271,
+     "nombre": "Seed of Unreason",
+     "ench": "Enchant Necklace - Agility",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280897,
+     "nombre": "Wildstalker's Spaulders",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Chest",
+     "id": 252483,
+     "nombre": "Dawn Armor",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278308,
+     "nombre": "Moonsplitter Cord",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278436,
+     "nombre": "Leggings of Borrowed Flesh",
+     "ench": "Lesser Arcane Amalgamation (s:15402)",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280894,
+     "nombre": "Wildstalker's Greaves",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278499,
+     "nombre": "Kindred Bands",
+     "ench": "Enchant Bracer - Superior Agility",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278205,
+     "nombre": "Longwatch Handguards",
+     "ench": "Enchant Gloves - Greater Agility",
+     "de": "Hyjal Summit · Bandalar, Summit Guardian"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278433,
+     "nombre": "Loop of Lingering Echoes",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 19325,
+     "nombre": "Don Julio's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 13965,
+     "nombre": "Blackhand's Breadth",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Back",
+     "id": 278962,
+     "nombre": "Omenfur Pelt",
+     "ench": "Enchant Cloak - Agility",
+     "de": "The Barrow Deeps · Elder Tangleclaw"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278669,
+     "nombre": "Blackmaw Chopper",
+     "ench": "Enchant 2H Weapon - Agility",
+     "de": "The Barrow Deeps · Elder Tangleclaw"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278219,
+     "nombre": "Featherstorm Longbow",
+     "ench": "SAF-T Ultra Precision Scope",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    }
+   ]
+  }
+ ]
+}

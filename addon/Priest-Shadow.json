@@ -1,0 +1,225 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Priest",
+   "spec": "Shadow",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 22267,
+     "nombre": "Spellweaver's Turban",
+     "ench": "Arcanum of Focus",
+     "de": "Blackrock Spire · General Drakkisath"
+    },
+    {
+     "hueco": "Neck",
+     "id": 22403,
+     "nombre": "Nacreous Shell Necklace",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Stratholme · Cannon Master Willey"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 226955,
+     "nombre": "Virtuous Epaulets",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 14136,
+     "nombre": "Robe of Winter Night",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 18405,
+     "nombre": "Belt of the Archmage",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Legs",
+     "id": 10252,
+     "nombre": "Master's Leggings of Shadow Wrath",
+     "ench": "Arcanum of Focus",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Feet",
+     "id": 10247,
+     "nombre": "Master's Boots of Shadow Wrath",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 13409,
+     "nombre": "Tearfall Bracers of Shadow Wrath",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Stratholme · The Unforgiven"
+    },
+    {
+     "hueco": "Hands",
+     "id": 14146,
+     "nombre": "Gloves of Spell Mastery",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Darkshore · Lord Sinslayer"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 12545,
+     "nombre": "Eye of Orgrimmar",
+     "de": "Misión · The Princess Saved?"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 21563,
+     "nombre": "Don Rodrigo's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 13968,
+     "nombre": "Eye of the Beast",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Back",
+     "id": 272411,
+     "nombre": "Arcanoweave Cloak",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 13937,
+     "nombre": "Headmaster's Charge",
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "Scholomance · Darkmaster Gandling"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 13396,
+     "nombre": "Skul's Ghastly Touch",
+     "de": "Stratholme · Skul"
+    }
+   ]
+  },
+  {
+   "clase": "Priest",
+   "spec": "Shadow",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278615,
+     "nombre": "Crown of the Hollow Queen",
+     "ench": "Arcanum of Focus",
+     "de": "The Barrow Deeps · Chillhowl"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278546,
+     "nombre": "Shockseed Amulet",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 278946,
+     "nombre": "Deepburn Mantle"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278236,
+     "nombre": "Robe of Withered Boughs",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Waist",
+     "id": 18405,
+     "nombre": "Belt of the Archmage",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Legs",
+     "id": 279495,
+     "nombre": "Leggings of Overwhelming Power",
+     "ench": "Arcanum of Focus",
+     "de": "The Barrow Deeps · Well of Sorrow"
+    },
+    {
+     "hueco": "Feet",
+     "id": 278463,
+     "nombre": "Shriekstep Slippers",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 280208,
+     "nombre": "Bracers of the Unmade King",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278971,
+     "nombre": "Gloves of Distant Self",
+     "ench": "Mystic Rugged Armor Kit"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 275982,
+     "nombre": "Warden's Signet of Brilliance",
+     "de": "Reputación · The Watchers, exaltado"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278981,
+     "nombre": "Signet of Darkhallow",
+     "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 278304,
+     "nombre": "Prism of Duality",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Back",
+     "id": 278270,
+     "nombre": "Decayer's Drape",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278229,
+     "nombre": "Soulrip Staff",
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "Hyjal Summit · Kathris"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278226,
+     "nombre": "Wand of Forgotten Wails",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    }
+   ]
+  }
+ ]
+}

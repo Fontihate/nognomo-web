@@ -1,0 +1,234 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Shaman",
+   "spec": "Elemental",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 227002,
+     "nombre": "Coif of The Five Thunders",
+     "ench": "Arcanum of Focus",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Neck",
+     "id": 22403,
+     "nombre": "Nacreous Shell Necklace",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Stratholme · Cannon Master Willey"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 227003,
+     "nombre": "Pauldrons of The Five Thunders",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280057,
+     "nombre": "Robes of Dark Summons",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Blackmaw Hold · Impaan the Imprisoner"
+    },
+    {
+     "hueco": "Waist",
+     "id": 227008,
+     "nombre": "Cord of The Five Thunders",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Legs",
+     "id": 252486,
+     "nombre": "Ironfeather Leggings",
+     "ench": "Arcanum of Focus",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Feet",
+     "id": 227007,
+     "nombre": "Slippers of The Five Thunders",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 227001,
+     "nombre": "Bindings of The Five Thunders",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 227006,
+     "nombre": "Gauntlets of The Five Thunders",
+     "ench": "Enchant Gloves - Natural Power",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272406,
+     "nombre": "Channeler's Ring",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 22339,
+     "nombre": "Rune Band of Wizardry",
+     "de": "Blackrock Spire · Lord Valthalak"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 18471,
+     "nombre": "Royal Seal of Eldre'Thalas",
+     "de": "Misión · Frost Shock and You"
+    },
+    {
+     "hueco": "Back",
+     "id": 272411,
+     "nombre": "Arcanoweave Cloak",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 13937,
+     "nombre": "Headmaster's Charge",
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "Scholomance · Darkmaster Gandling"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23199,
+     "nombre": "Totem of the Storm",
+     "de": "Drop de mundo (BOE)"
+    }
+   ]
+  },
+  {
+   "clase": "Shaman",
+   "spec": "Elemental",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278457,
+     "nombre": "Starsong Circlet",
+     "ench": "Arcanum of Focus",
+     "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278495,
+     "nombre": "King's Covenant",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 278959,
+     "nombre": "Skyhowl Spaulder",
+     "de": "The Barrow Deeps · Elder Tangleclaw"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278307,
+     "nombre": "Starshaper Vestments",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Waist",
+     "id": 279489,
+     "nombre": "Starcaller Cord",
+     "de": "Hyjal Summit · Vaelorian"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278414,
+     "nombre": "Miststalker Leggings",
+     "ench": "Arcanum of Focus",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    },
+    {
+     "hueco": "Feet",
+     "id": 278301,
+     "nombre": "Phasewalkers",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 279494,
+     "nombre": "Vambraces of Echoing Stone",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "The Barrow Deeps · Amethrax"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278988,
+     "nombre": "Legionmaster's Handgrips",
+     "ench": "Enchant Gloves - Natural Power",
+     "de": "The Barrow Deeps · Umbrinoth"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278981,
+     "nombre": "Signet of Darkhallow",
+     "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278395,
+     "nombre": "Band of the Bound Wyrm",
+     "de": "Hyjal Summit · Nythus the Dreambound"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 278304,
+     "nombre": "Prism of Duality",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Back",
+     "id": 278270,
+     "nombre": "Decayer's Drape",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278209,
+     "nombre": "Bandalar's Grasp",
+     "ench": "Enchant Weapon - Revelation",
+     "de": "Hyjal Summit · Bandalar, Summit Guardian"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 278658,
+     "nombre": "Crystalline Rampart",
+     "ench": "Enchant Shield - Critical Strike",
+     "de": "The Barrow Deeps · Amethrax"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23199,
+     "nombre": "Totem of the Storm",
+     "de": "Drop de mundo (BOE)"
+    }
+   ]
+  }
+ ]
+}

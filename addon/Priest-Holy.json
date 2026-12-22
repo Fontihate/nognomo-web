@@ -1,0 +1,356 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Priest",
+   "spec": "Holy",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 226947,
+     "nombre": "Virtuous Crown",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Neck",
+     "id": 1443,
+     "nombre": "Jeweled Amulet of Cainwyn",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 226951,
+     "nombre": "Virtuous Mantle",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 14154,
+     "nombre": "Truefaith Vestments",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 272394,
+     "nombre": "Penitent's Cinch",
+     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Legs",
+     "id": 226946,
+     "nombre": "Virtuous Skirt",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Feet",
+     "id": 226952,
+     "nombre": "Virtuous Sandals",
+     "ench": "Enchant Boots - Speed",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 226949,
+     "nombre": "Virtuous Bracers",
+     "ench": "Enchant Bracer - Healing Power",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 226950,
+     "nombre": "Virtuous Mitts",
+     "ench": "Enchant Gloves - Healing Power",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272407,
+     "nombre": "Blessed Band of Light",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 16058,
+     "nombre": "Fordring's Seal",
+     "de": "Misión · In Dreams"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 18469,
+     "nombre": "Royal Seal of Eldre'Thalas",
+     "de": "Misión · Holy Bologna: What the Light Won't Tell You"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272439,
+     "nombre": "Serenity Field",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Back",
+     "id": 18510,
+     "nombre": "Hide of the Wild",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 13360,
+     "nombre": "Gift of the Elven Magi",
+     "ench": "Enchant Weapon - Insight",
+     "de": "Stratholme · Balnazzar"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 15805,
+     "nombre": "Penelope's Rose",
+     "ench": "Enchant Off-Hand - Wisdom",
+     "de": "Misión · Kirtonos the Herald"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 22254,
+     "nombre": "Wand of Eternal Light",
+     "de": "Blackrock Depths · varios bosses"
+    }
+   ]
+  },
+  {
+   "clase": "Priest",
+   "spec": "Holy",
+   "lista": "pre-raid",
+   "build": "Hide/Truefaith",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 260212,
+     "nombre": "Bad Hat",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "Misión · Deadliest Catch"
+    },
+    {
+     "hueco": "Neck",
+     "id": 1443,
+     "nombre": "Jeweled Amulet of Cainwyn",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 14139,
+     "nombre": "Mooncloth Shoulders",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Chest",
+     "id": 14154,
+     "nombre": "Truefaith Vestments",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 272394,
+     "nombre": "Penitent's Cinch",
+     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Legs",
+     "id": 18386,
+     "nombre": "Padre's Trousers",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "Dire Maul · Illyanna Ravenoak"
+    },
+    {
+     "hueco": "Feet",
+     "id": 13282,
+     "nombre": "Ogreseer Tower Boots",
+     "ench": "Enchant Boots - Speed",
+     "de": "Blackrock Spire · Spirestone Lord Magus"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 13958,
+     "nombre": "Wyrmthalak's Shackles",
+     "ench": "Enchant Bracer - Healing Power",
+     "de": "Misión · Warlord's Command"
+    },
+    {
+     "hueco": "Hands",
+     "id": 12554,
+     "nombre": "Hands of the Exalted Herald",
+     "ench": "Enchant Gloves - Healing Power",
+     "de": "Blackrock Depths · Princess Moira Bronzebeard "
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272407,
+     "nombre": "Blessed Band of Light",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 16058,
+     "nombre": "Fordring's Seal",
+     "de": "Misión · In Dreams"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 18469,
+     "nombre": "Royal Seal of Eldre'Thalas",
+     "de": "Misión · Holy Bologna: What the Light Won't Tell You"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272439,
+     "nombre": "Serenity Field",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Back",
+     "id": 18510,
+     "nombre": "Hide of the Wild",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 13360,
+     "nombre": "Gift of the Elven Magi",
+     "ench": "Enchant Weapon - Insight",
+     "de": "Stratholme · Balnazzar"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 15805,
+     "nombre": "Penelope's Rose",
+     "ench": "Enchant Off-Hand - Wisdom",
+     "de": "Misión · Kirtonos the Herald"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 22254,
+     "nombre": "Wand of Eternal Light",
+     "de": "Blackrock Depths · varios bosses"
+    }
+   ]
+  },
+  {
+   "clase": "Priest",
+   "spec": "Holy",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 280918,
+     "nombre": "Halo of Conviction",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Neck",
+     "id": 1443,
+     "nombre": "Jeweled Amulet of Cainwyn",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280917,
+     "nombre": "Pauldrons of Conviction",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280912,
+     "nombre": "Robes of Conviction",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278272,
+     "nombre": "Belt of Restorative Gales",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Legs",
+     "id": 280915,
+     "nombre": "Leggings of Conviction",
+     "ench": "Lesser Arcane Amalgamation (s:15406)",
+     "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Feet",
+     "id": 278455,
+     "nombre": "Footwraps of Serenity",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278505,
+     "nombre": "Shackles of Lost Sisters",
+     "ench": "Enchant Bracer - Healing Power",
+     "de": "Hyjal Summit · Kathris"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280913,
+     "nombre": "Handguards of Conviction",
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "The Barrow Deeps · Ravus"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278498,
+     "nombre": "Astraea's Promise",
+     "de": "Hyjal Summit · Time-Lost Battalion"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 275983,
+     "nombre": "Warden's Signet of Resolve",
+     "de": "Reputación · The Watchers, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 19288,
+     "nombre": "Darkmoon Card: Blue Dragon",
+     "de": "Misión · Darkmoon Beast Deck"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 11832,
+     "nombre": "Burst of Knowledge",
+     "de": "Blackrock Depths · Ambassador Flamelash"
+    },
+    {
+     "hueco": "Back",
+     "id": 278317,
+     "nombre": "Shroud of Vitality",
+     "de": "Hyjal Summit · Elder Minderel"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278223,
+     "nombre": "Fang of the Forlorn",
+     "ench": "Enchant Weapon - Insight",
+     "de": "Hyjal Summit · Elder Minderel"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 15805,
+     "nombre": "Penelope's Rose",
+     "ench": "Enchant Off-Hand - Excellent Spirit",
+     "de": "Misión · Kirtonos the Herald"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 279246,
+     "nombre": "Torch of Light",
+     "de": "Crafteo · Encantamiento"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Mage",
+   "spec": "Fire",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 226935,
+     "nombre": "Sorcerer's Crown",
+     "ench": "Arcanum of Focus",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Neck",
+     "id": 22403,
+     "nombre": "Nacreous Shell Necklace",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Stratholme · Cannon Master Willey"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 226936,
+     "nombre": "Sorcerer's Mantle",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 14152,
+     "nombre": "Robe of the Archmage",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 18405,
+     "nombre": "Belt of the Archmage",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Legs",
+     "id": 226933,
+     "nombre": "Sorcerer's Leggings",
+     "ench": "Arcanum of Focus",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Feet",
+     "id": 226931,
+     "nombre": "Sorcerer's Sandals",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 226929,
+     "nombre": "Sorcerer's Bindings",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 226930,
+     "nombre": "Sorcerer's Gauntlets",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272406,
+     "nombre": "Channeler's Ring",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 22339,
+     "nombre": "Rune Band of Wizardry",
+     "de": "Blackrock Spire · Lord Valthalak"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 13968,
+     "nombre": "Eye of the Beast",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Back",
+     "id": 272411,
+     "nombre": "Arcanoweave Cloak",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 944,
+     "nombre": "Elemental Mage Staff",
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 13938,
+     "nombre": "Bonecreeper Stylus",
+     "de": "Scholomance · Darkmaster Gandling"
+    }
+   ]
+  },
+  {
+   "clase": "Mage",
+   "spec": "Fire",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 280455,
+     "nombre": "Manaflare Crown",
+     "ench": "Arcanum of Focus",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278495,
+     "nombre": "King's Covenant",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 278946,
+     "nombre": "Deepburn Mantle"
+    },
+    {
+     "hueco": "Chest",
+     "id": 14152,
+     "nombre": "Robe of the Archmage",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 18405,
+     "nombre": "Belt of the Archmage",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278389,
+     "nombre": "Wildweave Pants",
+     "ench": "Arcanum of Focus",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280452,
+     "nombre": "Manaflare Boots",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 279047,
+     "nombre": "Black Court Bindings",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278971,
+     "nombre": "Gloves of Distant Self",
+     "ench": "Mystic Rugged Armor Kit"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278981,
+     "nombre": "Signet of Darkhallow",
+     "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278395,
+     "nombre": "Band of the Bound Wyrm",
+     "de": "Hyjal Summit · Nythus the Dreambound"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 278304,
+     "nombre": "Prism of Duality",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Back",
+     "id": 278270,
+     "nombre": "Decayer's Drape",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278229,
+     "nombre": "Soulrip Staff",
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "Hyjal Summit · Kathris"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278226,
+     "nombre": "Wand of Forgotten Wails",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    }
+   ]
+  }
+ ]
+}

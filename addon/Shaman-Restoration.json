@@ -1,0 +1,236 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Shaman",
+   "spec": "Restoration",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 252561,
+     "nombre": "Living Crown",
+     "ench": "Arcanum of Focus",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 18723,
+     "nombre": "Animated Chain Necklace",
+     "ench": "Enchant Necklace - Healing Power",
+     "de": "Stratholme · Ramstein the Gorger"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 274222,
+     "nombre": "Premier Linkmail Pauldrons",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "PvP"
+    },
+    {
+     "hueco": "Chest",
+     "id": 13346,
+     "nombre": "Robes of the Exalted",
+     "ench": "Enchant Chest - Major Intellect",
+     "de": "Stratholme · Baron Rivendare"
+    },
+    {
+     "hueco": "Waist",
+     "id": 14553,
+     "nombre": "Sash of Mercy",
+     "de": "Drop de mundo (BOE)"
+    },
+    {
+     "hueco": "Legs",
+     "id": 18386,
+     "nombre": "Padre's Trousers",
+     "ench": "Arcanum of Focus",
+     "de": "Dire Maul · Illyanna Ravenoak"
+    },
+    {
+     "hueco": "Feet",
+     "id": 274217,
+     "nombre": "Premier Linkmail Walkers",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "PvP"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 13969,
+     "nombre": "Loomguard Armbraces",
+     "ench": "Enchant Bracer - Lesser Healing Power",
+     "de": "Scholomance · Kirtonos the Herald"
+    },
+    {
+     "hueco": "Hands",
+     "id": 12554,
+     "nombre": "Hands of the Exalted Herald",
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "Blackrock Depths · Princess Moira Bronzebeard "
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 22334,
+     "nombre": "Band of Mending",
+     "de": "Stratholme · varios bosses"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 16058,
+     "nombre": "Fordring's Seal",
+     "de": "Misión · In Dreams"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272439,
+     "nombre": "Serenity Field",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 11819,
+     "nombre": "Second Wind",
+     "de": "Blackrock Depths · Golem Lord Argelmach"
+    },
+    {
+     "hueco": "Back",
+     "id": 18510,
+     "nombre": "Hide of the Wild",
+     "ench": "Enchant Cloak - Greater Resistance",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 13360,
+     "nombre": "Gift of the Elven Magi",
+     "ench": "Enchant Weapon - Insight",
+     "de": "Stratholme · Balnazzar"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 19312,
+     "nombre": "Lei of the Lifegiver",
+     "ench": "Enchant Off-Hand - Wisdom",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Relic",
+     "id": 249398,
+     "nombre": "Polished Driftwood Icon",
+     "de": "Crafteo · Encantamiento"
+    }
+   ]
+  },
+  {
+   "clase": "Shaman",
+   "spec": "Restoration",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278940,
+     "nombre": "Circlet of Preserved Moments",
+     "ench": "Arcanum of Focus"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278913,
+     "nombre": "Umbrinoth's Heart",
+     "ench": "Enchant Necklace - Healing Power"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 278481,
+     "nombre": "Final Bloom Spaulders",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278422,
+     "nombre": "Gloomhide Chestguard",
+     "ench": "Enchant Chest - Major Intellect",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278272,
+     "nombre": "Belt of Restorative Gales",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278408,
+     "nombre": "Chaps of Faded Reverie",
+     "ench": "Arcanum of Focus",
+     "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Feet",
+     "id": 278522,
+     "nombre": "Footpads of the Sisterhood",
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278505,
+     "nombre": "Shackles of Lost Sisters",
+     "ench": "Enchant Bracer - Healing Power",
+     "de": "Hyjal Summit · Kathris"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278947,
+     "nombre": "Hands of the Ancestors",
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "The Barrow Deeps · Elder Tangleclaw"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278498,
+     "nombre": "Astraea's Promise",
+     "de": "Hyjal Summit · Time-Lost Battalion"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 275983,
+     "nombre": "Warden's Signet of Resolve",
+     "de": "Reputación · The Watchers, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272439,
+     "nombre": "Serenity Field",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 11819,
+     "nombre": "Second Wind",
+     "de": "Blackrock Depths · Golem Lord Argelmach"
+    },
+    {
+     "hueco": "Back",
+     "id": 278317,
+     "nombre": "Shroud of Vitality",
+     "ench": "Enchant Cloak - Greater Resistance",
+     "de": "Hyjal Summit · Elder Minderel"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278664,
+     "nombre": "Gallowsbough",
+     "ench": "Enchant 2H Weapon - Mighty Healing Power",
+     "de": "The Barrow Deeps · Khalith the Dreadspinner"
+    },
+    {
+     "hueco": "Relic",
+     "id": 249398,
+     "nombre": "Polished Driftwood Icon",
+     "de": "Crafteo · Encantamiento"
+    }
+   ]
+  }
+ ]
+}

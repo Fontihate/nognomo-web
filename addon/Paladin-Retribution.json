@@ -1,0 +1,229 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Paladin",
+   "spec": "Retribution",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 12640,
+     "nombre": "Lionheart Helm",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 15411,
+     "nombre": "Mark of Fordring",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Misión · In Dreams"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 226969,
+     "nombre": "Soulforge Spaulders",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 226973,
+     "nombre": "Soulforge Breastplate",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Waist",
+     "id": 226971,
+     "nombre": "Soulforge Belt",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Legs",
+     "id": 252606,
+     "nombre": "Pristine Scorpid Leggings",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Feet",
+     "id": 226974,
+     "nombre": "Soulforge Warboots",
+     "ench": "Enchant Boots - Greater Agility",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 226970,
+     "nombre": "Soulforge Bracers",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 226975,
+     "nombre": "Soulforge Gauntlets",
+     "ench": "Enchant Gloves - Holy Power",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 19325,
+     "nombre": "Don Julio's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 272406,
+     "nombre": "Channeler's Ring",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272437,
+     "nombre": "Adaptive Combat Assistant",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Back",
+     "id": 272411,
+     "nombre": "Arcanoweave Cloak",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 647,
+     "nombre": "Destiny",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Stratholme · Hearthsinger Forresten"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23203,
+     "nombre": "Libram of Fervor",
+     "de": "Drop de mundo (BOE)"
+    }
+   ]
+  },
+  {
+   "clase": "Paladin",
+   "spec": "Retribution",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278488,
+     "nombre": "Thaloruun, Crown of the Wild King",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278475,
+     "nombre": "Gorget of Remorse",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Hyjal Summit · Nythus the Dreambound"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280929,
+     "nombre": "Justice Spaulders",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280928,
+     "nombre": "Justice Breastplate",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278308,
+     "nombre": "Moonsplitter Cord",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Legs",
+     "id": 280927,
+     "nombre": "Justice Leggings",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Tier · boss por confirmar"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280926,
+     "nombre": "Justice Greaves",
+     "ench": "Enchant Boots - Greater Agility",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 280211,
+     "nombre": "Bracers of Borrowed Power",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280925,
+     "nombre": "Justice Gauntlets",
+     "ench": "Enchant Gloves - Superior Strength",
+     "de": "Tier · boss por confirmar"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278311,
+     "nombre": "Ring of Last Light",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278921,
+     "nombre": "Ring of Violet Diamonds",
+     "de": "The Barrow Deeps · Amethrax"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 19120,
+     "nombre": "Rune of the Guard Captain",
+     "de": "Misión · Job Opening: Guard Captain of Revantusk Village"
+    },
+    {
+     "hueco": "Back",
+     "id": 278446,
+     "nombre": "Cloak of the Verdant Conclave",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278217,
+     "nombre": "Wyr'raendor, the Rotcleaver",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23203,
+     "nombre": "Libram of Fervor",
+     "de": "Drop de mundo (BOE)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Paladin",
+   "spec": "Protection",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 250599,
+     "nombre": "Stalwart Helm",
+     "ench": "Lesser Arcane Amalgamation (s:15389)",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 19426,
+     "nombre": "Orb of the Darkmoon",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Misión · 1200 Tickets - Orb of the Darkmoon"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 226969,
+     "nombre": "Soulforge Spaulders",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 226992,
+     "nombre": "Soulforge Chestguards",
+     "ench": "Enchant Chest - Major Stamina",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Waist",
+     "id": 226986,
+     "nombre": "Soulforge Waistguard",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Legs",
+     "id": 226988,
+     "nombre": "Soulforge Legguards",
+     "ench": "Lesser Arcane Amalgamation (s:15389)",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Feet",
+     "id": 287033,
+     "nombre": "Furbolg Berserker's Boots",
+     "ench": "Enchant Boots - Greater Stamina",
+     "de": "Blackmaw Hold · varios enemigos"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 226985,
+     "nombre": "Soulforge Wristguards",
+     "ench": "Enchant Bracer - Superior Deflection",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 226990,
+     "nombre": "Soulforge Handguards",
+     "ench": "Enchant Gloves - Greater Agility",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 272409,
+     "nombre": "Ring of Awareness",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 22339,
+     "nombre": "Rune Band of Wizardry",
+     "de": "Blackrock Spire · Lord Valthalak"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 14557,
+     "nombre": "The Lion Horn of Stormwind",
+     "de": "Drop de mundo"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272437,
+     "nombre": "Adaptive Combat Assistant",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Back",
+     "id": 272411,
+     "nombre": "Arcanoweave Cloak",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 22383,
+     "nombre": "Sageblade",
+     "ench": "Enchant Weapon - Agility",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 19321,
+     "nombre": "The Immovable Object",
+     "ench": "Enchant Shield - Lesser Block",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23203,
+     "nombre": "Libram of Fervor",
+     "de": "Drop de mundo (BOE)"
+    }
+   ]
+  }
+ ]
+}

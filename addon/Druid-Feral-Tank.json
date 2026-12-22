@@ -1,0 +1,232 @@
+{
+ "bando": "Horde",
+ "listas": [
+  {
+   "clase": "Druid",
+   "spec": "Feral Tank",
+   "lista": "pre-raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 226801,
+     "nombre": "Feralheart Faceguard",
+     "ench": "Lesser Arcane Amalgamation (s:15400)",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Neck",
+     "id": 275736,
+     "nombre": "Horn of Ve'han",
+     "ench": "Enchant Necklace - Deflection",
+     "de": "Misión · Work Well Done"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 226798,
+     "nombre": "Feralheart Pauldrons",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 226804,
+     "nombre": "Feralheart Armor",
+     "ench": "Rugged Armor Kit",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Waist",
+     "id": 226797,
+     "nombre": "Feralheart Waistguard",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Legs",
+     "id": 226799,
+     "nombre": "Feralheart Legguards",
+     "ench": "Rugged Armor Kit",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Feet",
+     "id": 226803,
+     "nombre": "Feralheart Treads",
+     "ench": "Enchant Boots - Minor Speed",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 226796,
+     "nombre": "Feralheart Wristguards",
+     "ench": "Enchant Bracer - Superior Deflection",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 226802,
+     "nombre": "Feralheart Grips",
+     "ench": "Rugged Armor Kit",
+     "de": "Misión · Just Compensation"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 260216,
+     "nombre": "Ouroboros Ring",
+     "de": "Misión · Blackmaw Reclamation"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 15855,
+     "nombre": "Ring of Protection",
+     "de": "Misión · Hidden Treasures"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 10418,
+     "nombre": "Glimmering Mithril Insignia",
+     "de": "Misión · Did You Lose This?"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272437,
+     "nombre": "Adaptive Combat Assistant",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Back",
+     "id": 18413,
+     "nombre": "Cloak of Warding",
+     "ench": "Enchant Cloak - Superior Defense",
+     "de": "Crafteo · Sastrería"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 18531,
+     "nombre": "Unyielding Maul",
+     "ench": "Enchant Weapon - Recovery",
+     "de": "Dire Maul · Tribute"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23198,
+     "nombre": "Idol of Brutality",
+     "de": "Stratholme · Magistrate Barthilas"
+    }
+   ]
+  },
+  {
+   "clase": "Druid",
+   "spec": "Feral Tank",
+   "lista": "pre-raid",
+   "build": "Hybrid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 226801,
+     "nombre": "Feralheart Faceguard",
+     "ench": "Lesser Arcane Amalgamation (s:15400)",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Neck",
+     "id": 19491,
+     "nombre": "Amulet of the Darkmoon",
+     "ench": "Enchant Necklace - Agility",
+     "de": "Misión · 1200 Tickets - Amulet of the Darkmoon"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 226798,
+     "nombre": "Feralheart Pauldrons",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Chest",
+     "id": 226804,
+     "nombre": "Feralheart Armor",
+     "ench": "Rugged Armor Kit",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Waist",
+     "id": 272396,
+     "nombre": "Shifter's Belt",
+     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Legs",
+     "id": 226799,
+     "nombre": "Feralheart Legguards",
+     "ench": "Rugged Armor Kit",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Feet",
+     "id": 226803,
+     "nombre": "Feralheart Treads",
+     "ench": "Enchant Boots - Minor Speed",
+     "de": "Misión · Anthion's Parting Words"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 226796,
+     "nombre": "Feralheart Wristguards",
+     "ench": "Enchant Bracer - Superior Stamina",
+     "de": "Misión · An Earnest Proposition"
+    },
+    {
+     "hueco": "Hands",
+     "id": 13258,
+     "nombre": "Slaghide Gauntlets of the Bear",
+     "ench": "Rugged Armor Kit",
+     "de": "Blackrock Spire · Urok Doomhowl"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 19325,
+     "nombre": "Don Julio's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 260216,
+     "nombre": "Ouroboros Ring",
+     "de": "Misión · Blackmaw Reclamation"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 10418,
+     "nombre": "Glimmering Mithril Insignia",
+     "de": "Misión · Did You Lose This?"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272437,
+     "nombre": "Adaptive Combat Assistant",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Back",
+     "id": 272415,
+     "nombre": "Stalwart Cloak",
+     "ench": "Enchant Cloak - Superior Defense",
+     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 18531,
+     "nombre": "Unyielding Maul",
+     "ench": "Enchant Weapon - Recovery",
+     "de": "Dire Maul · Tribute"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23198,
+     "nombre": "Idol of Brutality",
+     "de": "Stratholme · Magistrate Barthilas"
+    }
+   ]
+  }
+ ]
+}
