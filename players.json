@@ -202813,6 +202813,8 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Caramba": "Confirmados",
+    "Grem": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Yykk": "Confirmados",
     "Brencor": "Confirmados",
@@ -202821,6 +202823,8 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Caramba": 13,
+    "Grem": 31,
     "Mommy Issu - Titat": 33,
     "Yykk": 44,
     "Brencor": 49,
@@ -202835,6 +202839,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Reckless": "Confirmados",
     "Billy": "Confirmados",
     "sneats": "Confirmados",
     "skiizik": "Confirmados",
@@ -202880,7 +202885,6 @@
     "Dayn": "Confirmados",
     "Kolmor": "Confirmados",
     "chechu": "Confirmados",
-    "Reckless": "Confirmados",
     "Nardur": "Confirmados",
     "Thila": "Confirmados",
     "bladorz": "Confirmados",
@@ -202891,6 +202895,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Reckless": 151,
     "Billy": 191,
     "sneats": 39,
     "skiizik": 175,
@@ -202936,7 +202941,6 @@
     "Dayn": 10,
     "Kolmor": 173,
     "chechu": 166,
-    "Reckless": 151,
     "Nardur": 138,
     "Thila": 32,
     "bladorz": 5,
@@ -202951,6 +202955,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Grem": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Reckless": "Confirmados",
     "YunSam": "Confirmados",
@@ -202961,6 +202966,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Grem": 31,
     "Arcash/Deadkel": 62,
     "Reckless": 151,
     "YunSam": 145,
@@ -202977,6 +202983,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Reckless": "Confirmados",
     "Zeon": "Confirmados",
     "Vasilisk": "Confirmados",
     "Billy": "Confirmados",
@@ -203033,6 +203040,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Reckless": 151,
     "Zeon": 15,
     "Vasilisk": 154,
     "Billy": 40,
