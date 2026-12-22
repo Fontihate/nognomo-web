@@ -27631,8 +27631,8 @@
     {
      "id": 202,
      "name": "Engineering",
-     "skill": 175,
-     "max": 225
+     "skill": 262,
+     "max": 300
     },
     {
      "id": 185,
@@ -28894,8 +28894,8 @@
     {
      "id": 202,
      "name": "Engineering",
-     "skill": 175,
-     "max": 225
+     "skill": 262,
+     "max": 300
     },
     {
      "id": 185,
@@ -52963,7 +52963,7 @@
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 264,
+     "skill": 273,
      "max": 300
     },
     {
@@ -55164,7 +55164,7 @@
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 264,
+     "skill": 273,
      "max": 300
     },
     {
@@ -55687,7 +55687,7 @@
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 264,
+     "skill": 273,
      "max": 300
     },
     {
@@ -151796,6 +151796,12 @@
       "name": "Helm of the New Moon",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 12960,
+      "name": "Tribal War Feathers",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Neck": [
@@ -151804,6 +151810,12 @@
       "name": "Nacreous Shell Necklace",
       "enchant_id": "spell:1249057",
       "enchant": "Enchant Necklace - Spell Power"
+     },
+     {
+      "id": 18723,
+      "name": "Animated Chain Necklace",
+      "enchant_id": null,
+      "enchant": null
      },
      {
       "id": 12929,
@@ -151840,6 +151852,12 @@
       "name": "Feralheart Sash",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 226780,
+      "name": "Feralheart Cord",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Legs": [
@@ -151864,6 +151882,12 @@
       "enchant": "Mystic Thick Armor Kit"
      },
      {
+      "id": 22247,
+      "name": "Faith Healer's Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 13391,
       "name": "The Postmaster's Treads",
       "enchant_id": "spell:1254767",
@@ -151876,12 +151900,24 @@
       "name": "Feralheart Wraps",
       "enchant_id": "spell:1220624",
       "enchant": "Enchant Bracer - Greater Spellpower"
+     },
+     {
+      "id": 226782,
+      "name": "Feralheart Bindings",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Hands": [
      {
       "id": 226777,
       "name": "Feralheart Hands",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     {
+      "id": 226784,
+      "name": "Feralheart Gauntlets",
       "enchant_id": "spell:1254767",
       "enchant": "Mystic Thick Armor Kit"
      }
@@ -151934,6 +151970,12 @@
       "name": "Arcanoweave Cloak",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 275711,
+      "name": "Chimaera Wing Cape",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Main Hand": [
@@ -151942,12 +151984,26 @@
       "name": "Lord Valthalak's Staff of Command",
       "enchant_id": "spell:1248805",
       "enchant": "Enchant Weapon - Revelation"
+     },
+     {
+      "id": 18491,
+      "name": "Lorespinner",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Ranged": [
      {
       "id": 272430,
       "name": "Swarming Idol",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 22319,
+      "name": "Tome of Divine Right",
       "enchant_id": null,
       "enchant": null
      }
@@ -160408,16 +160464,22 @@
       "name": "Ritssyn's Wand of Bad Mojo",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 279246,
+      "name": "Torch of Light",
+      "enchant_id": null,
+      "enchant": null
      }
     ]
    },
    "log": "PCHw1Y9AJ6NzRTvB",
    "prof": [
     {
-     "id": 186,
-     "name": "Mining",
-     "skill": 300,
-     "max": 300
+     "id": 333,
+     "name": "Enchanting",
+     "skill": 3,
+     "max": 75
     },
     {
      "id": 202,
@@ -161792,10 +161854,10 @@
    "log": "rkFmQB24XtDNcnHM",
    "prof": [
     {
-     "id": 186,
-     "name": "Mining",
-     "skill": 300,
-     "max": 300
+     "id": 333,
+     "name": "Enchanting",
+     "skill": 3,
+     "max": 75
     },
     {
      "id": 202,
@@ -182382,13 +182444,13 @@
    }
   },
   {
-   "id": 223,
+   "id": 252,
    "class": "mage",
    "spec": "Mage Fire",
    "role": "dps",
    "name": "Fase 1",
    "fuente": null,
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni8AqFSAG0PFBH47vY1UcBI48Nk8AqFSBJ473n8AhvwBK48Nj8AqFSAL472lAM47HuAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD472CBFzMo8AqFSAG0PFBH47tV1UcBI48Nk8AqFSBJ473n8AhvwBK472b8AqFSAL472lAM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280455,
@@ -182403,14 +182465,14 @@
      "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
-     "id": 280454,
-     "name": "Manaflare Mantle",
+     "id": 278946,
+     "name": "Deepburn Mantle",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 280450,
-     "name": "Manaflare Robes",
+     "id": 14152,
+     "name": "Robe of the Archmage",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
@@ -182421,8 +182483,8 @@
      "enchant": null
     },
     "Legs": {
-     "id": 278520,
-     "name": "Moonscribe Trousers",
+     "id": 278389,
+     "name": "Wildweave Pants",
      "enchant_id": "spell:22844",
      "enchant": "Arcanum of Focus"
     },
@@ -182439,8 +182501,8 @@
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
-     "id": 280451,
-     "name": "Manaflare Gloves",
+     "id": 278971,
+     "name": "Gloves of Distant Self",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
@@ -182451,8 +182513,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 275982,
-     "name": "Warden's Signet of Brilliance",
+     "id": 278395,
+     "name": "Band of the Bound Wyrm",
      "enchant_id": null,
      "enchant": null
     },
@@ -199342,6 +199404,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_wrench_01"
+  },
+  "275711": {
+   "n": "Chimaera Wing Cape",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    22,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_10"
   },
   "275736": {
    "n": "Horn of Ve'han",
