@@ -202945,6 +202945,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Antha": "Confirmados",
     "cicladosano": "Confirmados",
     "Faletelol": "Confirmados",
     "Cazalleta": "Confirmados",
@@ -202985,6 +202986,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Antha": 199,
     "cicladosano": 19,
     "Faletelol": 59,
     "Cazalleta": 208,
@@ -203081,11 +203083,13 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "YunSam": "Confirmados",
     "Cille": "Confirmados"
    },
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "YunSam": 145,
     "Cille": 22
    }
   },
