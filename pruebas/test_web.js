@@ -539,9 +539,10 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   const bySet = await sw.evaluate(() => [...document.querySelectorAll('#bisT td')].filter(td => /En el BIS por el bonus de set/.test(td.textContent))
     .map(td => Comun.setOf(+td.querySelector('[data-item]').dataset.item)?.n));
   assert.ok(bySet.length && bySet.every(n => n), 'las piezas cambiadas son de un set: ' + bySet);
-  // Un set nuevo no rompe otro que da más: el BIS de priest sigue con 6 piezas de Virtuous
+  // Un set nuevo no rompe otro que da más: el BIS de priest sigue con 4 piezas o más de Virtuous (el de 4 da 20 MP5; desde el 22-12,
+  // con Shackles of Lost Sisters y Last Seer's Handwraps, 4/8: las dos dan 44 puntos y el bonus de 6, +23 de curación)
   await sw.click('[data-bc="priest"]');
-  await sw.waitForFunction(() => /Vestments of the Virtuous\s*6\/8/.test(document.querySelector('#bisGP .stbox.sets')?.innerText || ''));
+  await sw.waitForFunction(() => /Vestments of the Virtuous\s*[4-8]\/8/.test(document.querySelector('#bisGP .stbox.sets')?.innerText || ''));
   assert.ok(await sw.evaluate(() => Comun.setOf(226945).b.some(([n, , v]) => n === 4 && v && v[3] === 20)), 'el bonus de efecto de Virtuous cuenta como 20 MP5');
 
   // Plan de equipo (plan.html): se llega desde el perfil, en DPS con una columna y en tanks con dos
