@@ -202898,6 +202898,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Czecras": "Confirmados",
     "calentito chill": "Confirmados",
     "Reckless": "Confirmados",
     "Billy": "Confirmados",
@@ -202955,6 +202956,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Czecras": 171,
     "calentito chill": 28,
     "Reckless": 151,
     "Billy": 191,
@@ -203056,6 +203058,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Czecras": "Confirmados",
     "calentito chill": "Confirmados",
     "Reckless": "Confirmados",
     "Zeon": "Confirmados",
@@ -203114,6 +203117,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Czecras": 171,
     "calentito chill": 28,
     "Reckless": 151,
     "Zeon": 15,
