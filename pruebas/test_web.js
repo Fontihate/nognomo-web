@@ -159,7 +159,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   assert(mats.startsWith('NO GNOMO Warrior · mats^'), mats);
   assert(mats.includes(`"${prices.n[flask[1][0][0]][0]}";;;;;;;;;;;#;;${3 * flask[1][0][1]}`), mats);
   assert(mats.includes(`"Winterfall E'ko";;;;;;;;;;;#;;5`), mats);
-  await cn.locator('#panel .cmore').nth(1).click();  // Winterfall Firewater no se craftea: los materiales de la Distilled
+  await cn.locator('#panel .cmore[title*="Winterfall Firewater"]').click();  // Winterfall Firewater no se craftea: los materiales de la Distilled
   await cn.locator('#panel .cr:has(a[href$="item=12820"]) .cq').fill('4');
   const dist = prices.r['246948'], fw = await cn.locator('#panel .csht').inputValue();
   assert(fw.includes(`"${prices.n[dist[1][0][0]][0]}";;;;;;;;;;;#;;${Math.ceil(4 / dist[0]) * dist[1][0][1]}`), fw);
@@ -167,7 +167,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   await cn.locator('#panel .cr:has(a[href$="item=12820"]) .cq').fill('');
   await cn.locator('#panel select').selectOption('cons');
   const folded = cn.locator('#panel .calts .cq').first();  // una opción plegada (+N opciones): también se compra, y con cantidad se ve
-  await cn.locator('#panel .cmore').first().click();
+  await cn.locator('#panel .cr:has(+ .calts .cq) .cmore').first().click();  // la primera con precio (los flasks de Hyjal aún no tienen)
   await folded.fill('2');
   await cn.reload();
   await cn.locator('#panel .csht').waitFor();
