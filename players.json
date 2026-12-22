@@ -203113,6 +203113,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "YunSam": "Confirmados",
     "Fuwar": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Stenald": "Confirmados"
@@ -203120,6 +203121,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "YunSam": 145,
     "Fuwar": 326,
     "kak0mena (Islero)": 200,
     "Stenald": 254
@@ -203293,6 +203295,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Gagskull": "Confirmados",
     "Morge Simpson": "Confirmados",
     "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
@@ -203302,6 +203305,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Gagskull": 224,
     "Morge Simpson": 331,
     "Talon": 216,
     "kak0mena (Islero)": 200,
