@@ -202853,6 +202853,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Antha": "Confirmados",
+    "YunSam": "Confirmados",
     "cicladosano": "Confirmados",
     "Faletelol": "Confirmados",
     "Cazalleta": "Confirmados",
@@ -202895,6 +202897,8 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Antha": 199,
+    "YunSam": 145,
     "cicladosano": 19,
     "Faletelol": 59,
     "Cazalleta": 208,
