@@ -144141,6 +144141,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797724832,
     "source": "log",
@@ -144416,7 +144417,6 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
     "time": 1797952536,
     "source": "log",
@@ -202977,6 +202977,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Zeon": "Confirmados",
     "Vasilisk": "Confirmados",
     "Billy": "Confirmados",
     "sneats": "Confirmados",
@@ -203032,6 +203033,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Zeon": 15,
     "Vasilisk": 154,
     "Billy": 40,
     "sneats": 39,
