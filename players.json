@@ -203091,12 +203091,14 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "kak0mena (Islero)": "Confirmados",
     "YunSam": "Confirmados",
     "Cille": "Confirmados"
    },
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "kak0mena (Islero)": 200,
     "YunSam": 145,
     "Cille": 22
    }
