@@ -202999,6 +202999,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "sneats": "Confirmados",
     "skiizik": "Confirmados",
     "Kilya": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
@@ -203053,6 +203054,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "sneats": 39,
     "skiizik": 175,
     "Kilya": 11,
     "Alejandro Sombritas": 35,
@@ -203111,6 +203113,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "sneats": "Confirmados",
     "skiizik": "Confirmados",
     "Kilya": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
@@ -203163,6 +203166,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "sneats": 39,
     "skiizik": 175,
     "Kilya": 11,
     "Alejandro Sombritas": 35,
