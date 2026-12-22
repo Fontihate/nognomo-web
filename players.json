@@ -202880,6 +202880,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Morge Simpson": "Confirmados",
     "Czecras": "Confirmados",
     "calentito chill": "Confirmados",
     "Reckless": "Confirmados",
@@ -202938,6 +202939,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Morge Simpson": 331,
     "Czecras": 171,
     "calentito chill": 28,
     "Reckless": 151,
@@ -203000,6 +203002,10 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Morge Simpson": "Confirmados",
+    "Gyoon": "Confirmados",
+    "Talon": "Confirmados",
+    "Vasilisk": "Confirmados",
     "Varannis": "Confirmados",
     "Critikarrier": "Confirmados",
     "xhe": "Confirmados",
@@ -203018,6 +203024,10 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Morge Simpson": 331,
+    "Gyoon": 156,
+    "Talon": 216,
+    "Vasilisk": 154,
     "Varannis": 167,
     "Critikarrier": 34,
     "xhe": 219,
@@ -203042,6 +203052,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Morge Simpson": "Confirmados",
     "Czecras": "Confirmados",
     "calentito chill": "Confirmados",
     "Reckless": "Confirmados",
@@ -203101,6 +203112,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Morge Simpson": 331,
     "Czecras": 171,
     "calentito chill": 28,
     "Reckless": 151,
