@@ -202927,6 +202927,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Sacotico": "Confirmados",
     "Txojanba": "Confirmados",
     "Emar/Rata": "Confirmados",
@@ -202943,6 +202944,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Cazalleta": 208,
     "Sacotico": 174,
     "Txojanba": 54,
     "Emar/Rata": 47,
@@ -202997,6 +202999,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "skiizik": "Confirmados",
     "Kilya": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
     "Caramba": "Confirmados",
@@ -203050,6 +203053,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "skiizik": 175,
     "Kilya": 11,
     "Alejandro Sombritas": 35,
     "Caramba": 13,
@@ -203107,6 +203111,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "skiizik": "Confirmados",
     "Kilya": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
     "Caramba": "Confirmados",
@@ -203158,6 +203163,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "skiizik": 175,
     "Kilya": 11,
     "Alejandro Sombritas": 35,
     "Caramba": 13,
