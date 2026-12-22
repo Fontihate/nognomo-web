@@ -202848,11 +202848,11 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Grem": "Confirmados",
     "Corle": "Confirmados",
     "calentito chill": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Caramba": "Confirmados",
-    "Grem": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Yykk": "Confirmados",
     "Brencor": "Confirmados",
@@ -202861,11 +202861,11 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Grem": 31,
     "Corle": 37,
     "calentito chill": 28,
     "Axx (Ardi Beltza)": 141,
     "Caramba": 13,
-    "Grem": 31,
     "Mommy Issu - Titat": 33,
     "Yykk": 44,
     "Brencor": 49,
@@ -203002,6 +203002,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Gagskull": "Confirmados",
     "Morge Simpson": "Confirmados",
     "Gyoon": "Confirmados",
     "Talon": "Confirmados",
@@ -203024,6 +203025,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Gagskull": 224,
     "Morge Simpson": 331,
     "Gyoon": 156,
     "Talon": 216,
