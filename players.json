@@ -202853,6 +202853,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "cicladosano": "Confirmados",
     "Faletelol": "Confirmados",
     "Cazalleta": "Confirmados",
     "Sacotico": "Confirmados",
@@ -202894,6 +202895,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "cicladosano": 19,
     "Faletelol": 59,
     "Cazalleta": 208,
     "Sacotico": 174,
@@ -202939,6 +202941,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "cicladosano": "Confirmados",
     "Faletelol": "Confirmados",
     "Cazalleta": "Confirmados",
     "Feromona": "Confirmados",
@@ -202978,6 +202981,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "cicladosano": 19,
     "Faletelol": 59,
     "Cazalleta": 208,
     "Feromona": 223,
