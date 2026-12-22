@@ -202678,6 +202678,7 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Yun Sam": "Confirmados",
     "Gyoon": "Confirmados",
     "Gloul": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
@@ -202686,6 +202687,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Yun Sam": 145,
     "Gyoon": 156,
     "Gloul": 169,
     "Inspector Debilleteras": 266,
@@ -202785,6 +202787,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Kilya": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Grem": "Confirmados",
     "Corle": "Confirmados",
@@ -202799,6 +202802,7 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Kilya": 11,
     "Beren 🥔": 139,
     "Grem": 31,
     "Corle": 37,
