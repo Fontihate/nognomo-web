@@ -202732,6 +202732,24 @@
    }
   },
   {
+   "id": "rh-1585000383858737265",
+   "d": "2026-12-23",
+   "t": "14:00",
+   "n": "Que hora os viene mejor?",
+   "k": "raid",
+   "note": "Lidera Paris",
+   "asis": {
+    "Inspector Debilleteras": "Confirmados",
+    "Paris": "Confirmados"
+   },
+   "closes": 1798030800,
+   "roster": false,
+   "sets": {
+    "Inspector Debilleteras": 266,
+    "Paris": 140
+   }
+  },
+  {
    "id": "rh-1584995192359100517",
    "d": "2026-12-23",
    "t": "21:00",
@@ -202739,11 +202757,13 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Inspector Debilleteras": "Confirmados",
     "Paris": "Confirmados"
    },
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Inspector Debilleteras": 266,
     "Paris": 140
    }
   },
