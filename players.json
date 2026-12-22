@@ -202785,6 +202785,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Beren 🥔": "Confirmados",
     "Grem": "Confirmados",
     "Corle": "Confirmados",
     "calentito chill": "Confirmados",
@@ -202798,6 +202799,7 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Beren 🥔": 139,
     "Grem": 31,
     "Corle": 37,
     "calentito chill": 28,
