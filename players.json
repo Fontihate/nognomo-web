@@ -102908,7 +102908,6 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
     "time": 1797896814,
     "source": "log",
@@ -103180,6 +103179,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797724546,
     "source": "log",
@@ -202578,11 +202578,13 @@
     "xhe": "Confirmados",
     "Kay": "Confirmados",
     "Terrak": "Confirmados",
-    "Thila": "Confirmados"
+    "Thila": "Confirmados",
+    "Ömeguita": "Duda"
    },
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Ömeguita": 217,
     "Sacotico": 174,
     "Txojanba": 54,
     "Emar/Rata": 47,
@@ -202638,6 +202640,11 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "xhe": "Confirmados",
+    "Stenald": "Confirmados",
+    "Beren 🥔": "Confirmados",
+    "Dormamu": "Confirmados",
+    "Talon": "Confirmados",
     "Fuwar": "Confirmados",
     "Txojanba": "Confirmados",
     "Yolo": "Confirmados",
@@ -202667,6 +202674,11 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "xhe": 219,
+    "Stenald": 254,
+    "Beren 🥔": 139,
+    "Dormamu": 184,
+    "Talon": 216,
     "Fuwar": 51,
     "Txojanba": 54,
     "Yolo": 144,
@@ -202700,6 +202712,11 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "xhe": "Confirmados",
+    "Stenald": "Confirmados",
+    "Beren 🥔": "Confirmados",
+    "Dormamu": "Confirmados",
+    "Talon": "Confirmados",
     "Ömeguita": "Confirmados",
     "Fuwar": "Confirmados",
     "Txojanba": "Confirmados",
@@ -202726,6 +202743,11 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "xhe": 219,
+    "Stenald": 254,
+    "Beren 🥔": 139,
+    "Dormamu": 184,
+    "Talon": 216,
     "Ömeguita": 217,
     "Fuwar": 51,
     "Txojanba": 54,
@@ -202798,6 +202820,22 @@
     "Grem": 31,
     "Vasilisk": 154,
     "Nardur": 138
+   }
+  },
+  {
+   "id": "rh-1584720947712364737",
+   "d": "2026-12-29",
+   "t": "21:00",
+   "n": "10 · Barrow deeps",
+   "k": "raid10",
+   "note": "Lidera Cille · Martes 29 a las 21:00",
+   "asis": {
+    "Cille": "Confirmados"
+   },
+   "closes": 1798488000,
+   "roster": false,
+   "sets": {
+    "Cille": 22
    }
   },
   {
