@@ -62650,7 +62650,6 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
     "time": 1797611745,
     "source": "log",
@@ -79049,6 +79048,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797724546,
     "source": "log",
@@ -202951,6 +202951,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kukucha": "Confirmados",
     "Typhosy": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Grem": "Confirmados",
@@ -202996,6 +202997,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Kukucha": 16,
     "Typhosy": 148,
     "Axx (Ardi Beltza)": 141,
     "Grem": 31,
@@ -203095,6 +203097,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "YunSam": "Confirmados",
     "Cille": "Confirmados"
@@ -203102,6 +203105,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Talon": 216,
     "kak0mena (Islero)": 200,
     "YunSam": 145,
     "Cille": 22
