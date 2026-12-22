@@ -203106,6 +203106,26 @@
    }
   },
   {
+   "id": "rh-1584926525223084033",
+   "d": "2026-12-28",
+   "t": "21:00",
+   "n": "20 · HYJAL FUPUG",
+   "k": "raid20",
+   "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
+   "asis": {
+    "Fuwar": "Confirmados",
+    "kak0mena (Islero)": "Confirmados",
+    "Stenald": "Confirmados"
+   },
+   "closes": 1798488000,
+   "roster": false,
+   "sets": {
+    "Fuwar": 326,
+    "kak0mena (Islero)": 200,
+    "Stenald": 254
+   }
+  },
+  {
    "id": "rh-1584290216594907170",
    "d": "2026-12-28",
    "t": "21:00",
