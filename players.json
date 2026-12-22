@@ -202732,6 +202732,22 @@
    }
   },
   {
+   "id": "rh-1584995192359100517",
+   "d": "2026-12-23",
+   "t": "21:00",
+   "n": "10 · BARROW DEEPS",
+   "k": "raid10",
+   "note": "Lidera Paris",
+   "asis": {
+    "Paris": "Confirmados"
+   },
+   "closes": 1798056000,
+   "roster": false,
+   "sets": {
+    "Paris": 140
+   }
+  },
+  {
    "id": "rh-1584293525237932113",
    "d": "2026-12-23",
    "t": "21:00",
@@ -202831,7 +202847,7 @@
     "Mommy Issu - Titat": "Confirmados",
     "Yykk": "Confirmados",
     "Brencor": "Confirmados",
-    "17:00": "Confirmados"
+    "Emsis": "Confirmados"
    },
    "closes": 1798387200,
    "roster": false,
@@ -202843,7 +202859,7 @@
     "Mommy Issu - Titat": 33,
     "Yykk": 44,
     "Brencor": 49,
-    "17:00": 176
+    "Emsis": 176
    }
   },
   {
