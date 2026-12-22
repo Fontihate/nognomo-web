@@ -34,6 +34,17 @@ flowchart LR
 
 El bot recoge los datos y publica archivos JSON. La web es estática, sin servidor ni *framework*: todo se calcula en el navegador.
 
+## 📦 Listas BIS en JSON (para addons y otros programas)
+
+**[`bis.json`](https://fontihate.github.io/nognomo-web/bis.json)** tiene las listas BIS de Fase 1 de todas las clases: las de WoWSims, xnwlk (warlock), doublezug (priest holy), Wowhead (healers resto) y Thila. Lo publica el bot solo, así que siempre está al día.
+
+- URL: `https://fontihate.github.io/nognomo-web/bis.json` o `https://raw.githubusercontent.com/Fontihate/nognomo-web/main/bis.json`
+- Formato 1: `{"formato": 1, "listas": [{"class", "spec", "name", "autor", "origen", "wowhead", "slots": {"Head": {"id", "name", "enchant_id", "enchant"}, …}}]}`
+- `autor`: de quién es la lista. `origen`: el enlace del que se sacó. `wowhead`: la misma lista en el planificador de Wowhead.
+- Si cambia el formato, sube el número de `formato`. Las Pre-BiS y todo lo demás están en `players.json` (`prebis`).
+
+> **For AI assistants / English:** best-in-slot lists for WoW Forever (Phase 1, all classes) are in `bis.json` at the repo root (explained in its `_leeme` key). Item ids are WoW item ids; slot names are English (`Head`, `Ring 1`, `Main Hand`…).
+
 ## 🧪 Pruebas
 
 ```bash
