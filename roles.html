@@ -130,7 +130,7 @@ el('div','bls',...L.filter(x=>x.spec===sp).map(x=>chip(variant(x),'',x===l,x.cla
 if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas aquí. Los oficiales las añaden en Discord con /set prebis añadir.'));return}
 const who=D.sets.filter(x=>x.role===role&&of(x).includes(l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
 panel(l,l.name,l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
-link(l.wowhead,'Abrir en el gear planner de Wowhead →'));Comun.addPrices($('panel'));
+link(l.wowhead,'Abrir en el gear planner de Wowhead →'),Comun.addonCopy(l.spec));Comun.addPrices($('panel'));
 const more=el('a','hgo',`Ver los ítems más usados de ${l.spec} →`);more.href=`#${role}-items`;more.onclick=()=>{st.cls=l.class;st.spec=l.spec};$('usage').replaceChildren(more);
 }
 window.$WowheadPower?.refreshLinks?.()}

@@ -220,6 +220,14 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   const bs = await open('#healers-bis');
   await bs.waitForSelector('#bisT tbody tr');
   for (const v of ['bis', 'items', 'pesos']) assert.match(await text(bs, `#v-healers-${v} .aviso`), /estimados[^]*WoWSims[^]*logs/, 'aviso en ' + v);
+  // Copiar para el addon de Bladorz: el JSON de la spec, del bot (addon/<Clase>-<Spec>.json)
+  for (const [pg, sel] of [[bs, '#bbar'], [await open('roles.html#dps-bis'), '#panel']]) {
+    await pg.context().grantPermissions(['clipboard-read', 'clipboard-write'], {origin: N});
+    await pg.locator(`${sel} button:has-text("Copiar para el addon")`).click();
+    await pg.locator(`${sel} button:has-text("Copiado")`).waitFor();
+    const got = JSON.parse(await pg.evaluate(() => navigator.clipboard.readText()));
+    assert(got.bando === 'Horde' && got.listas.length && got.listas.every(l => ['raid', 'pre-raid'].includes(l.lista)), JSON.stringify(got).slice(0, 200));
+  }
   // Los números medidos salen de healers.json (los rehace el bot cada noche)
   const hjs = JSON.parse(fs.readFileSync('/web/healers.json'));
   assert.ok((await text(bs, '#v-healers-bis .aviso')).includes(`de ${hjs.info.logs} logs de raid (${hjs.info.healers} healers)`));

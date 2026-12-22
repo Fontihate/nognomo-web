@@ -185,6 +185,7 @@ $('bbar').querySelectorAll('[data-bc]').forEach(b=>b.onclick=()=>{st.bc=b.datase
 const c=st.bc,C=CL[c],LL=(D.lists||[]).filter(l=>l.class===c),fix=LL.find(l=>l.id===st.bl),label=l=>(l.spec.slice(c.length+1)+' · '+l.name);
 if(LL.length){$('bbar').insertAdjacentHTML('beforeend',`<select id="bList" aria-label="Lista"><option value="">Pre-raid</option>${LL.map(l=>`<option value="${+l.id}"${l===fix?' selected':''}>${esc(label(l))}</option>`).join('')}</select>`);
 $('bList').onchange=e=>{st.bl=+e.target.value;renderBis();$('bList').focus()}}
+$('bbar').append(Comun.addonCopy({druid:'Druid Restoration',shaman:'Shaman Restoration',priest:'Priest Holy',paladin:'Paladin Holy'}[c]));
 // la tabla de alternativas es de la nuestra: una lista subida solo tiene una pieza por hueco
 const tab=$('bisT').parentNode;tab.hidden=tab.previousElementSibling.hidden=!!fix;
 const p=fix?{name:label(fix),cls:c,gear:fix.gear,rows:[],swapped:[]}:bisSet(c,st.bsc);

@@ -441,5 +441,21 @@ const Comun = (() => {
 
   // un set dormido no se simula (activo.py del bot, 2026-12-21): se despierta solo
   const DORMIDO = 'Sin simular: se activa al apuntarse a una raid, salir en un log de raid o subir su equipo.';
-  return {DORMIDO, from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, shopTerm, gold, loadSets, setOf, setsOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
+  // Copia las listas BIS de una spec en el formato del addon de Bladorz (/ng › Gestión › Listas BiS): addon/<Clase>-<Spec>.json, del bot
+  function addonCopy(spec) {
+    const b = el('button', 'chip', 'Copiar para el addon'), back = () => { b.textContent = 'Copiar para el addon'; };
+    b.type = 'button';
+    b.title = `Las listas de ${spec} para pegar en el addon: /ng › Gestión › Listas BiS`;
+    b.onclick = async () => {
+      try {
+        const r = await fetch(`addon/${spec.replace(/ /g, '-')}.json`, {cache: 'no-cache'});
+        if (!r.ok) throw r.status;
+        await navigator.clipboard.writeText(await r.text());
+        b.textContent = 'Copiado: pégalo en el addon';
+      } catch (e) { b.textContent = 'No se ha podido copiar'; }
+      setTimeout(back, 3000);
+    };
+    return b;
+  }
+  return {addonCopy, DORMIDO, from, simAt, whIcon, profileHref, consView, addNotes, loadPrices, addPrices, addShop, shopTerm, gold, loadSets, setOf, setsOf, setStats, addSets, loadTalents, talIcon, talents, talHTML, SLOTS, CL, el, link, html, icon, chip, chips, options, fecha, same, short, label, people, sheet, roster};
 })();
