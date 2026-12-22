@@ -1669,16 +1669,6 @@
     "n": "Zarla's Snack Pouch"
    }
   ],
-  "Crown of the Hollow Queen": [
-   {
-    "id": 278280,
-    "n": "Tempestwing Circlet"
-   },
-   {
-    "id": 226957,
-    "n": "Virtuous Cowl"
-   }
-  ],
   "Wand of Forgotten Wails": [
    {
     "id": 278667,
@@ -1691,19 +1681,35 @@
     "n": "King's Covenant"
    }
   ],
+  "Crown of the Hollow Queen": [
+   {
+    "id": 278280,
+    "n": "Tempestwing Circlet"
+   },
+   {
+    "id": 279484,
+    "n": "Shawl of the Seventh Vision"
+   },
+   {
+    "id": 226957,
+    "n": "Virtuous Cowl"
+   },
+   {
+    "id": 278247,
+    "n": "Hood of Twisted Renewal"
+   }
+  ],
   "Warden's Signet of Brilliance": [
    {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
    }
   ],
-  "Soulrip Staff": [
-   {
-    "id": 228166,
-    "n": "Key to the Kingdom"
-   }
-  ],
   "Weakness Analyzer": [
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
    {
     "id": 270225,
     "n": "Jewel of the Guard Captain"
@@ -1713,18 +1719,24 @@
     "n": "Eye of the Beast"
    }
   ],
+  "Soulrip Staff": [
+   {
+    "id": 228166,
+    "n": "Key to the Kingdom"
+   }
+  ],
   "Headmaster's Charge": [
    {
     "id": 280023,
     "n": "Nanaya's Control Spire"
    },
    {
-    "id": 18353,
-    "n": "Stoneflower Staff"
-   },
-   {
     "id": 18534,
     "n": "Rod of the Ogre Magi"
+   },
+   {
+    "id": 18353,
+    "n": "Stoneflower Staff"
    },
    {
     "id": 22335,
@@ -1737,16 +1749,6 @@
     "n": "Mantle of the Timbermaw"
    }
   ],
-  "Songstone of Ironforge": [
-   {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   },
-   {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
-   }
-  ],
   "Spellweaver's Turban": [
    {
     "id": 226957,
@@ -1755,12 +1757,12 @@
   ],
   "Nacreous Shell Necklace": [
    {
-    "id": 19426,
-    "n": "Orb of the Darkmoon"
-   },
-   {
     "id": 18691,
     "n": "Dark Advisor's Pendant"
+   },
+   {
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
    },
    {
     "id": 12929,
@@ -1777,10 +1779,6 @@
    {
     "id": 22342,
     "n": "Leggings of Torment"
-   },
-   {
-    "id": 13170,
-    "n": "Skyshroud Leggings"
    }
   ],
   "Master's Boots of Shadow Wrath": [
@@ -1789,38 +1787,24 @@
     "n": "Virtuous Slippers"
    },
    {
-    "id": 18102,
-    "n": "Dragonrider Boots"
-   },
-   {
-    "id": 11822,
-    "n": "Omnicast Boots"
+    "id": 275606,
+    "n": "Venomspew Footpads"
    }
   ],
   "Don Rodrigo's Band": [
    {
     "id": 275982,
     "n": "Warden's Signet of Brilliance"
-   },
-   {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
-   }
-  ],
-  "Eye of the Beast": [
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
    }
   ],
   "Tearfall Bracers of Shadow Wrath": [
    {
-    "id": 18497,
-    "n": "Sublime Wristguards"
-   },
-   {
     "id": 272571,
     "n": "Premier Legionnaire's Satin Bracers"
+   },
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
    }
   ]
  },

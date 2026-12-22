@@ -202759,6 +202759,7 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Gyoon": "Confirmados",
     "Gloul": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Paris": "Confirmados"
@@ -202766,6 +202767,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Gyoon": 156,
     "Gloul": 169,
     "Inspector Debilleteras": 266,
     "Paris": 140
@@ -202864,6 +202866,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Corle": "Confirmados",
     "calentito chill": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Caramba": "Confirmados",
@@ -202876,6 +202879,7 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Corle": 37,
     "calentito chill": 28,
     "Axx (Ardi Beltza)": 141,
     "Caramba": 13,
@@ -203012,6 +203016,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Critikarrier": "Confirmados",
     "xhe": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Paris": "Confirmados",
@@ -203028,6 +203033,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Critikarrier": 34,
     "xhe": 219,
     "Axx (Ardi Beltza)": 141,
     "Paris": 140,
