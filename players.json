@@ -202640,6 +202640,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Gyoon": "Confirmados",
     "xhe": "Confirmados",
     "Stenald": "Confirmados",
     "Beren 🥔": "Confirmados",
@@ -202674,6 +202675,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Gyoon": 156,
     "xhe": 219,
     "Stenald": 254,
     "Beren 🥔": 139,
@@ -202712,6 +202714,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Gyoon": "Confirmados",
     "Sacotico": "Confirmados",
     "xhe": "Confirmados",
     "Stenald": "Confirmados",
@@ -202744,6 +202747,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Gyoon": 156,
     "Sacotico": 174,
     "xhe": 219,
     "Stenald": 254,
