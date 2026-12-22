@@ -173658,8 +173658,8 @@
    "spec": "Warlock Affliction",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD0UABFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI78AhvwBK0PH8AqFSAL46P2AM1OBANzJwAO46QWBP46P7zHCBQzJs8AooFBR1LN8AhfbAS1No",
-   "updated": "2026-12-21T18:35:10+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD48USBFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI78AhvwBK0PH8AqFSAL46P2AM1OBAN0QDAO46QWBP46P7zHCBQzJs8AooFBRzAJ8AhfbAS1No",
+   "updated": "2026-12-22T20:38:57+00:00",
    "class": "warlock",
    "slots": {
     "Head": {
@@ -173675,8 +173675,8 @@
      "enchant": "Enchant Necklace - Spell Power"
     },
     "Shoulders": {
-     "id": 18720,
-     "name": "Shroud of the Nathrezim",
+     "id": 280882,
+     "name": "Demonheart Spaulders",
      "enchant_id": null,
      "enchant": null
     },
@@ -173729,8 +173729,8 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 13968,
-     "name": "Eye of the Beast",
+     "id": 18467,
+     "name": "Royal Seal of Eldre'Thalas",
      "enchant_id": null,
      "enchant": null
     },
@@ -173753,8 +173753,8 @@
      "enchant": "Enchant Weapon - Revelation"
     },
     "Off Hand": {
-     "id": 22253,
-     "name": "Tome of the Lost",
+     "id": 13353,
+     "name": "Book of the Dead",
      "enchant_id": "spell:1219579",
      "enchant": "Enchant Off-Hand - Wisdom"
     },
@@ -173766,31 +173766,31 @@
     }
    },
    "tree": {
-    "time": 1797878110,
-    "source": "log",
+    "time": 1797971905,
+    "source": "addon",
     "points": {
-     "e130633": 3,
-     "e130619": 5,
-     "e130630": 1,
-     "e130632": 2,
-     "e130637": 5,
-     "e130639": 1,
-     "e130640": 5,
-     "e130641": 3,
-     "e130642": 1,
-     "e130644": 2,
-     "e130646": 1,
-     "e130647": 3,
-     "e130649": 2,
-     "e130651": 2,
-     "e130654": 5,
-     "e130655": 5,
-     "e137874": 5
+     "s1316697": 1,
+     "s18271": 5,
+     "s17804": 3,
+     "s18265": 1,
+     "s18094": 2,
+     "s18288": 1,
+     "s427712": 3,
+     "s18827": 2,
+     "s18182": 2,
+     "s17810": 5,
+     "s18174": 5,
+     "s1310949": 5,
+     "s18788": 1,
+     "s1235316": 2,
+     "s18731": 3,
+     "s18697": 5,
+     "s17793": 5
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-13T20:07:28+00:00",
+    "at": "2026-12-22T20:38:57+00:00",
     "slots": {
      "Head": {
       "id": 22267,
@@ -173805,8 +173805,8 @@
       "enchant": "Enchant Necklace - Spell Power"
      },
      "Shoulders": {
-      "id": 18720,
-      "name": "Shroud of the Nathrezim",
+      "id": 280882,
+      "name": "Demonheart Spaulders",
       "enchant_id": null,
       "enchant": null
      },
@@ -173859,8 +173859,8 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 13968,
-      "name": "Eye of the Beast",
+      "id": 18467,
+      "name": "Royal Seal of Eldre'Thalas",
       "enchant_id": null,
       "enchant": null
      },
@@ -173883,8 +173883,8 @@
       "enchant": "Enchant Weapon - Revelation"
      },
      "Off Hand": {
-      "id": 22253,
-      "name": "Tome of the Lost",
+      "id": 13353,
+      "name": "Book of the Dead",
       "enchant_id": "spell:1219579",
       "enchant": "Enchant Off-Hand - Wisdom"
      },
@@ -173896,24 +173896,6 @@
      }
     }
    },
-   "key": "edd529514925",
-   "alts": {
-    "Trinket 2": [
-     {
-      "id": 270225,
-      "name": "Jewel of the Guard Captain",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "n8VaX7LD1brtPAxk",
    "prof": [
     {
      "id": 197,
@@ -174185,7 +174167,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6kvi4DZhjJK0xjBCFAARAB1LbBC1Nj8AosBAD0UABFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI78AhvwBK0PH8AqFSAL46P2AM1OBANzJwAO46QWBP46P7zHCBQzJs8AooFBR1LN8AhfbAS1No"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6kvi4DZhjJK0xjBCFAARAB1LbBC1Nj8AosBAD48USBFzMY8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ4vI78AhvwBK0PH8AqFSAL46P2AM1OBAN0QDAO46QWBP46P7zHCBQzJs8AooFBRzAJ8AhfbAS1No"
   },
   {
    "id": 328,
@@ -203018,6 +203000,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Varannis": "Confirmados",
     "Critikarrier": "Confirmados",
     "xhe": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
@@ -203035,6 +203018,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Varannis": 167,
     "Critikarrier": 34,
     "xhe": 219,
     "Axx (Ardi Beltza)": 141,
