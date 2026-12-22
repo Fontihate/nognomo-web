@@ -203178,6 +203178,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Kezz": "Confirmados",
     "robuyo": "Confirmados",
     "Nardur": "Confirmados",
     "Reckless": "Confirmados",
@@ -203193,6 +203194,7 @@
    "closes": 1798565400,
    "roster": true,
    "sets": {
+    "Kezz": 248,
     "robuyo": 9,
     "Nardur": 138,
     "Reckless": 151,
