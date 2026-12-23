@@ -120572,7 +120572,7 @@
    "tag": "pre-raid",
    "source": "addon",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsBHza58AqFUBIyzpzJPBJ45sMzJTBK0ZJ0oMAL47HgAMy8KANzJtAO0aQBPy_88AhfjBQ48FG0oiAS1Nd",
-   "updated": "2026-12-21T18:35:10+00:00",
+   "updated": "2026-12-23T14:19:05+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -120618,10 +120618,10 @@
      "enchant": "Enchant Boots - Agility"
     },
     "Wrist": {
-     "id": 270124,
-     "name": "Warpwood Bracers",
-     "enchant_id": "spell:13939",
-     "enchant": "Enchant Bracer - Greater Strength"
+     "id": 278977,
+     "name": "Nightwarden Bindings",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
     },
     "Hands": {
      "id": 19049,
@@ -120673,7 +120673,7 @@
     }
    },
    "tree": {
-    "time": 1797878110,
+    "time": 1798035545,
     "source": "log",
     "points": {
      "e129603": 2,
@@ -120799,18 +120799,9 @@
      }
     }
    },
-   "key": "c8f0959ca881",
-   "alts": {
-    "Back": [
-     {
-      "id": 278215,
-      "name": "Drape of the Black Thorn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "xBTgCWKXPbdF7Y82",
+   "key": "e6c2b2f324b6",
+   "alts": {},
+   "log": "xPbqnWyhwG29p7FV",
    "prof": [
     {
      "id": 171,
@@ -120844,6 +120835,624 @@
     }
    ],
    "seen": [
+    [
+     1798035545,
+     1,
+     {
+      "Head": {
+       "id": 13404,
+       "name": "Mask of the Unforgiven",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 15411,
+       "name": "Mark of Fordring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 13358,
+       "name": "Wyrmtongue Shoulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 13340,
+       "name": "Cape of the Black Baron",
+       "enchant_id": "spell:1219587",
+       "enchant": "Enchant Cloak - Agility"
+      },
+      "Chest": {
+       "id": 252484,
+       "name": "Timbermaw Tunic",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 278977,
+       "name": "Nightwarden Bindings",
+       "enchant_id": "spell:1248599",
+       "enchant": "Enchant Bracer - Superior Agility"
+      },
+      "Hands": {
+       "id": 19049,
+       "name": "Timbermaw Brawlers",
+       "enchant_id": "spell:20012",
+       "enchant": "Enchant Gloves - Greater Agility"
+      },
+      "Waist": {
+       "id": 272396,
+       "name": "Shifter's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 15065,
+       "name": "Warbear Woolies",
+       "enchant_id": "spell:1254772",
+       "enchant": "Forceful Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 12553,
+       "name": "Swiftwalker Boots",
+       "enchant_id": "spell:13935",
+       "enchant": "Enchant Boots - Agility"
+      },
+      "Ring 1": {
+       "id": 13098,
+       "name": "Painweaver Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275968,
+       "name": "Initiate's Signet of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 279910,
+       "name": "Beastslayer's Trident",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 22397,
+       "name": "Idol of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1798035441,
+     1,
+     {
+      "Head": {
+       "id": 13404,
+       "name": "Mask of the Unforgiven",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 15411,
+       "name": "Mark of Fordring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 13358,
+       "name": "Wyrmtongue Shoulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 13340,
+       "name": "Cape of the Black Baron",
+       "enchant_id": "spell:1219587",
+       "enchant": "Enchant Cloak - Agility"
+      },
+      "Chest": {
+       "id": 252484,
+       "name": "Timbermaw Tunic",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 278977,
+       "name": "Nightwarden Bindings",
+       "enchant_id": "spell:1248599",
+       "enchant": "Enchant Bracer - Superior Agility"
+      },
+      "Hands": {
+       "id": 19049,
+       "name": "Timbermaw Brawlers",
+       "enchant_id": "spell:20012",
+       "enchant": "Enchant Gloves - Greater Agility"
+      },
+      "Waist": {
+       "id": 272396,
+       "name": "Shifter's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 15065,
+       "name": "Warbear Woolies",
+       "enchant_id": "spell:1254772",
+       "enchant": "Forceful Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 12553,
+       "name": "Swiftwalker Boots",
+       "enchant_id": "spell:13935",
+       "enchant": "Enchant Boots - Agility"
+      },
+      "Ring 1": {
+       "id": 13098,
+       "name": "Painweaver Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275968,
+       "name": "Initiate's Signet of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 279910,
+       "name": "Beastslayer's Trident",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 22397,
+       "name": "Idol of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1798035440,
+     1,
+     {
+      "Head": {
+       "id": 13404,
+       "name": "Mask of the Unforgiven",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 15411,
+       "name": "Mark of Fordring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 13358,
+       "name": "Wyrmtongue Shoulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 13340,
+       "name": "Cape of the Black Baron",
+       "enchant_id": "spell:1219587",
+       "enchant": "Enchant Cloak - Agility"
+      },
+      "Chest": {
+       "id": 252484,
+       "name": "Timbermaw Tunic",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 278977,
+       "name": "Nightwarden Bindings",
+       "enchant_id": "spell:1248599",
+       "enchant": "Enchant Bracer - Superior Agility"
+      },
+      "Hands": {
+       "id": 19049,
+       "name": "Timbermaw Brawlers",
+       "enchant_id": "spell:20012",
+       "enchant": "Enchant Gloves - Greater Agility"
+      },
+      "Waist": {
+       "id": 272396,
+       "name": "Shifter's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 15065,
+       "name": "Warbear Woolies",
+       "enchant_id": "spell:1254772",
+       "enchant": "Forceful Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 12553,
+       "name": "Swiftwalker Boots",
+       "enchant_id": "spell:13935",
+       "enchant": "Enchant Boots - Agility"
+      },
+      "Ring 1": {
+       "id": 13098,
+       "name": "Painweaver Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275968,
+       "name": "Initiate's Signet of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 279910,
+       "name": "Beastslayer's Trident",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 22397,
+       "name": "Idol of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1798035440,
+     1,
+     {
+      "Head": {
+       "id": 13404,
+       "name": "Mask of the Unforgiven",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 15411,
+       "name": "Mark of Fordring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 13358,
+       "name": "Wyrmtongue Shoulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 13340,
+       "name": "Cape of the Black Baron",
+       "enchant_id": "spell:1219587",
+       "enchant": "Enchant Cloak - Agility"
+      },
+      "Chest": {
+       "id": 252484,
+       "name": "Timbermaw Tunic",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 278977,
+       "name": "Nightwarden Bindings",
+       "enchant_id": "spell:1248599",
+       "enchant": "Enchant Bracer - Superior Agility"
+      },
+      "Hands": {
+       "id": 19049,
+       "name": "Timbermaw Brawlers",
+       "enchant_id": "spell:20012",
+       "enchant": "Enchant Gloves - Greater Agility"
+      },
+      "Waist": {
+       "id": 272396,
+       "name": "Shifter's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 15065,
+       "name": "Warbear Woolies",
+       "enchant_id": "spell:1254772",
+       "enchant": "Forceful Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 12553,
+       "name": "Swiftwalker Boots",
+       "enchant_id": "spell:13935",
+       "enchant": "Enchant Boots - Agility"
+      },
+      "Ring 1": {
+       "id": 13098,
+       "name": "Painweaver Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275968,
+       "name": "Initiate's Signet of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 279910,
+       "name": "Beastslayer's Trident",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 22397,
+       "name": "Idol of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1798032935,
+     1,
+     {
+      "Head": {
+       "id": 13404,
+       "name": "Mask of the Unforgiven",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 15411,
+       "name": "Mark of Fordring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 13358,
+       "name": "Wyrmtongue Shoulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 13340,
+       "name": "Cape of the Black Baron",
+       "enchant_id": "spell:1219587",
+       "enchant": "Enchant Cloak - Agility"
+      },
+      "Chest": {
+       "id": 252484,
+       "name": "Timbermaw Tunic",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 278977,
+       "name": "Nightwarden Bindings",
+       "enchant_id": "spell:1248599",
+       "enchant": "Enchant Bracer - Superior Agility"
+      },
+      "Hands": {
+       "id": 19049,
+       "name": "Timbermaw Brawlers",
+       "enchant_id": "spell:20012",
+       "enchant": "Enchant Gloves - Greater Agility"
+      },
+      "Waist": {
+       "id": 272396,
+       "name": "Shifter's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 15065,
+       "name": "Warbear Woolies",
+       "enchant_id": "spell:1254772",
+       "enchant": "Forceful Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 12553,
+       "name": "Swiftwalker Boots",
+       "enchant_id": "spell:13935",
+       "enchant": "Enchant Boots - Agility"
+      },
+      "Ring 1": {
+       "id": 13098,
+       "name": "Painweaver Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275968,
+       "name": "Initiate's Signet of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 279910,
+       "name": "Beastslayer's Trident",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 22397,
+       "name": "Idol of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
+    [
+     1798020667,
+     1,
+     {
+      "Head": {
+       "id": 13404,
+       "name": "Mask of the Unforgiven",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 15411,
+       "name": "Mark of Fordring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 13358,
+       "name": "Wyrmtongue Shoulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 278215,
+       "name": "Drape of the Black Thorn",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 252484,
+       "name": "Timbermaw Tunic",
+       "enchant_id": "spell:20025",
+       "enchant": "Enchant Chest - Greater Stats"
+      },
+      "Wrist": {
+       "id": 270124,
+       "name": "Warpwood Bracers",
+       "enchant_id": "spell:13939",
+       "enchant": "Enchant Bracer - Greater Strength"
+      },
+      "Hands": {
+       "id": 19049,
+       "name": "Timbermaw Brawlers",
+       "enchant_id": "spell:20012",
+       "enchant": "Enchant Gloves - Greater Agility"
+      },
+      "Waist": {
+       "id": 272396,
+       "name": "Shifter's Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 15065,
+       "name": "Warbear Woolies",
+       "enchant_id": "spell:1254772",
+       "enchant": "Forceful Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 12553,
+       "name": "Swiftwalker Boots",
+       "enchant_id": "spell:13935",
+       "enchant": "Enchant Boots - Agility"
+      },
+      "Ring 1": {
+       "id": 13098,
+       "name": "Painweaver Band",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275968,
+       "name": "Initiate's Signet of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 19120,
+       "name": "Rune of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 279910,
+       "name": "Beastslayer's Trident",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 22397,
+       "name": "Idol of Ferocity",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
     [
      1797878110,
      1,
@@ -120949,7 +121558,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vxU8BRvj6CHq4CXhDgNAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsBHza58AqFUBIyzpzJPBJ45sMzJTBK0ZJ0oMAL47HgAMy8KANzJtAO0aQBPy_88AhfjBQ48FG0oiAS1Nd"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vxU8BRvj6CHq4CXhDgNAAQABzA8ACzgTADzAOBF41Yk0oZAG46PsBHza58AqFUBIyzpzJPBJ472h8Aok3BK0ZJ0oMAL47HgAMy8KANzJtAO0aQBPy_88AhfjBQ48FG0oiAS1Nd"
   },
   {
    "id": 232,
@@ -120958,7 +121567,7 @@
    "tag": "",
    "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BCy8D8AosEADzAOBFzAi0ZRAGyo6BH0Na0ZRBI48FC0ZRBJ0UG8Aol5BK0Op0ZRALznPAM465FANzJtAO47TnBP0PN0oPBQ0RD2idAS1Z-",
-   "updated": "2026-12-21T18:35:10+00:00",
+   "updated": "2026-12-23T10:11:07+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -121059,7 +121668,7 @@
     }
    },
    "tree": {
-    "time": 1797878110,
+    "time": 1798020667,
     "source": "log",
     "points": {
      "e129608": 2,
@@ -121185,8 +121794,104 @@
      }
     }
    },
-   "alts": {},
-   "log": "xBTgCWKXPbdF7Y82",
+   "key": "b333b5136a14",
+   "alts": {
+    "Neck": [
+     {
+      "id": 15411,
+      "name": "Mark of Fordring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 252484,
+      "name": "Timbermaw Tunic",
+      "enchant_id": "spell:20025",
+      "enchant": "Enchant Chest - Greater Stats"
+     }
+    ],
+    "Waist": [
+     {
+      "id": 272396,
+      "name": "Shifter's Belt",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Legs": [
+     {
+      "id": 15065,
+      "name": "Warbear Woolies",
+      "enchant_id": "spell:1254772",
+      "enchant": "Forceful Rugged Armor Kit"
+     }
+    ],
+    "Feet": [
+     {
+      "id": 12553,
+      "name": "Swiftwalker Boots",
+      "enchant_id": "spell:13935",
+      "enchant": "Enchant Boots - Agility"
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 270124,
+      "name": "Warpwood Bracers",
+      "enchant_id": "spell:13939",
+      "enchant": "Enchant Bracer - Greater Strength"
+     }
+    ],
+    "Hands": [
+     {
+      "id": 19049,
+      "name": "Timbermaw Brawlers",
+      "enchant_id": "spell:20012",
+      "enchant": "Enchant Gloves - Greater Agility"
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 275968,
+      "name": "Initiate's Signet of Ferocity",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13098,
+      "name": "Painweaver Band",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 278215,
+      "name": "Drape of the Black Thorn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 22397,
+      "name": "Idol of Ferocity",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "9h4TZAMXRCBHj2qL",
    "prof": [
     {
      "id": 171,
@@ -121220,6 +121925,204 @@
     }
    ],
    "seen": [
+    [
+     1798020667,
+     1,
+     {
+      "Head": {
+       "id": 13404,
+       "name": "Mask of the Unforgiven",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 13091,
+       "name": "Medallion of Grand Marshal Morris",
+       "enchant_id": "spell:1249060",
+       "enchant": "Enchant Necklace - Deflection"
+      },
+      "Shoulders": {
+       "id": 13358,
+       "name": "Wyrmtongue Shoulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 18413,
+       "name": "Cloak of Warding",
+       "enchant_id": "spell:20015",
+       "enchant": "Enchant Cloak - Superior Defense"
+      },
+      "Chest": {
+       "id": 13378,
+       "name": "Songbird Blouse",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Wrist": {
+       "id": 18726,
+       "name": "Magistrate's Cuffs",
+       "enchant_id": "spell:1248665",
+       "enchant": "Enchant Bracer - Superior Deflection"
+      },
+      "Hands": {
+       "id": 18377,
+       "name": "Quickdraw Gloves",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Waist": {
+       "id": 11866,
+       "name": "Nagmara's Whipping Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 18298,
+       "name": "Unbridled Leggings",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Feet": {
+       "id": 279906,
+       "name": "Potent Treads",
+       "enchant_id": "spell:19057",
+       "enchant": "Rugged Armor Kit"
+      },
+      "Ring 1": {
+       "id": 15855,
+       "name": "Ring of Protection",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 275045,
+       "name": "Ogre Horn Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 276743,
+       "name": "Fingerbreaker Stamp",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 18531,
+       "name": "Unyielding Maul",
+       "enchant_id": "spell:27837",
+       "enchant": "Enchant 2H Weapon - Agility"
+      },
+      "Ranged": {
+       "id": 23198,
+       "name": "Idol of Brutality",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {
+      "Neck": [
+       {
+        "id": 15411,
+        "name": "Mark of Fordring",
+        "enchant_id": null,
+        "enchant": null
+       }
+      ],
+      "Chest": [
+       {
+        "id": 252484,
+        "name": "Timbermaw Tunic",
+        "enchant_id": "spell:20025",
+        "enchant": "Enchant Chest - Greater Stats"
+       }
+      ],
+      "Waist": [
+       {
+        "id": 272396,
+        "name": "Shifter's Belt",
+        "enchant_id": null,
+        "enchant": null
+       }
+      ],
+      "Legs": [
+       {
+        "id": 15065,
+        "name": "Warbear Woolies",
+        "enchant_id": "spell:1254772",
+        "enchant": "Forceful Rugged Armor Kit"
+       }
+      ],
+      "Feet": [
+       {
+        "id": 12553,
+        "name": "Swiftwalker Boots",
+        "enchant_id": "spell:13935",
+        "enchant": "Enchant Boots - Agility"
+       }
+      ],
+      "Wrist": [
+       {
+        "id": 270124,
+        "name": "Warpwood Bracers",
+        "enchant_id": "spell:13939",
+        "enchant": "Enchant Bracer - Greater Strength"
+       }
+      ],
+      "Hands": [
+       {
+        "id": 19049,
+        "name": "Timbermaw Brawlers",
+        "enchant_id": "spell:20012",
+        "enchant": "Enchant Gloves - Greater Agility"
+       }
+      ],
+      "Ring 2": [
+       {
+        "id": 275968,
+        "name": "Initiate's Signet of Ferocity",
+        "enchant_id": null,
+        "enchant": null
+       },
+       {
+        "id": 13098,
+        "name": "Painweaver Band",
+        "enchant_id": null,
+        "enchant": null
+       }
+      ],
+      "Trinket 2": [
+       {
+        "id": 19120,
+        "name": "Rune of the Guard Captain",
+        "enchant_id": null,
+        "enchant": null
+       }
+      ],
+      "Back": [
+       {
+        "id": 278215,
+        "name": "Drape of the Black Thorn",
+        "enchant_id": null,
+        "enchant": null
+       }
+      ],
+      "Ranged": [
+       {
+        "id": 22397,
+        "name": "Idol of Ferocity",
+        "enchant_id": null,
+        "enchant": null
+       }
+      ]
+     }
+    ],
     [
      1797878110,
      1,
