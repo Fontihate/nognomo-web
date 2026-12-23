@@ -205107,6 +205107,28 @@
    }
   },
   {
+   "id": "rh-1585246589612720189",
+   "d": "2026-12-23",
+   "t": "21:00",
+   "n": "10 · Barrow deeps",
+   "k": "raid10",
+   "note": "Lidera chechu",
+   "asis": {
+    "Fuwar": "Confirmados",
+    "Yolo": "Confirmados",
+    "chechu": "Confirmados",
+    "sneats": "Confirmados"
+   },
+   "closes": 1798056000,
+   "roster": false,
+   "sets": {
+    "Fuwar": 51,
+    "Yolo": 144,
+    "chechu": 166,
+    "sneats": 39
+   }
+  },
+  {
    "id": "rh-1584995192359100517",
    "d": "2026-12-23",
    "t": "21:00",
