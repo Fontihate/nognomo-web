@@ -205120,6 +205120,7 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Javixo": "Confirmados",
     "Guiko": "Confirmados",
     "Yun Sam": "Confirmados",
     "Gyoon": "Confirmados",
@@ -205130,6 +205131,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Javixo": 245,
     "Guiko": 231,
     "Yun Sam": 145,
     "Gyoon": 156,
