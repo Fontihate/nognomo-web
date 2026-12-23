@@ -7912,6 +7912,12 @@
       "name": "Slamshot Shoulders",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 274255,
+      "name": "Premier General's Lamellar Pauldrons",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Chest": [
@@ -7946,6 +7952,12 @@
      {
       "id": 14623,
       "name": "Deathbone Legguards",
+      "enchant_id": "spell:1306907",
+      "enchant": "Wild Leather Armor Kit"
+     },
+     {
+      "id": 274254,
+      "name": "Premier General's Lamellar Legplates",
       "enchant_id": "spell:1306907",
       "enchant": "Wild Leather Armor Kit"
      }
@@ -7988,8 +8000,8 @@
      {
       "id": 274250,
       "name": "Premier Champion's Lamellar Gloves",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1306907",
+      "enchant": "Wild Leather Armor Kit"
      }
     ],
     "Trinket 2": [
@@ -8042,14 +8054,14 @@
     ],
     "Ring 1": [
      {
-      "id": 275975,
-      "name": "Tracker's Signet of Vigilance",
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
       "enchant_id": null,
       "enchant": null
      },
      {
-      "id": 22433,
-      "name": "Don Mauricio's Band of Domination",
+      "id": 275975,
+      "name": "Tracker's Signet of Vigilance",
       "enchant_id": null,
       "enchant": null
      },
@@ -23751,7 +23763,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 299,
+     "skill": 300,
      "max": 300
     },
     {
@@ -24231,7 +24243,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 299,
+     "skill": 300,
      "max": 300
     },
     {
@@ -44591,7 +44603,7 @@
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 268,
+     "skill": 269,
      "max": 300
     },
     {
@@ -45891,7 +45903,7 @@
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 268,
+     "skill": 269,
      "max": 300
     },
     {
@@ -51132,7 +51144,7 @@
     {
      "id": 165,
      "name": "Leatherworking",
-     "skill": 291,
+     "skill": 300,
      "max": 300
     },
     {
@@ -51530,7 +51542,7 @@
     {
      "id": 165,
      "name": "Leatherworking",
-     "skill": 291,
+     "skill": 300,
      "max": 300
     },
     {
@@ -78540,6 +78552,30 @@
       "enchant_id": null,
       "enchant": null
      }
+    ],
+    "Neck": [
+     {
+      "id": 18723,
+      "name": "Animated Chain Necklace",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Shoulders": [
+     {
+      "id": 22405,
+      "name": "Mantle of the Scarlet Crusade",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Feet": [
+     {
+      "id": 18322,
+      "name": "Waterspout Boots",
+      "enchant_id": null,
+      "enchant": null
+     }
     ]
    },
    "prof": [
@@ -84339,7 +84375,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 233,
+     "skill": 234,
      "max": 300
     },
     {
@@ -84839,7 +84875,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 233,
+     "skill": 234,
      "max": 300
     },
     {
@@ -153025,6 +153061,12 @@
       "enchant": null
      },
      {
+      "id": 226778,
+      "name": "Feralheart Spaulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 13961,
       "name": "Halycon's Muzzle",
       "enchant_id": null,
@@ -153061,6 +153103,12 @@
       "enchant": "Mystic Rugged Armor Kit"
      },
      {
+      "id": 226779,
+      "name": "Feralheart Kilt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 10842,
       "name": "Windscale Sarong",
       "enchant_id": "spell:1254767",
@@ -153073,6 +153121,12 @@
       "name": "Waterspout Boots",
       "enchant_id": "spell:1254767",
       "enchant": "Mystic Thick Armor Kit"
+     },
+     {
+      "id": 226774,
+      "name": "Feralheart Galoshes",
+      "enchant_id": null,
+      "enchant": null
      },
      {
       "id": 22247,
@@ -161906,8 +161960,22 @@
     ],
     "Trinket 1": [
      {
+      "id": 13515,
+      "name": "Ramstein's Lightning Bolts",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 2820,
       "name": "Nifty Stopwatch",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
       "enchant_id": null,
       "enchant": null
      }
@@ -174922,8 +174990,8 @@
       "enchant": null
      },
      {
-      "id": 18639,
-      "name": "Ultra-Flash Shadow Reflector",
+      "id": 1404,
+      "name": "Tidal Charm",
       "enchant_id": null,
       "enchant": null
      },
@@ -174948,8 +175016,8 @@
       "enchant": null
      },
      {
-      "id": 274444,
-      "name": "Greater Insignia of the Horde",
+      "id": 2820,
+      "name": "Nifty Stopwatch",
       "enchant_id": null,
       "enchant": null
      },
@@ -174968,6 +175036,12 @@
      {
       "id": 274641,
       "name": "Theka's Last Breath",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
       "enchant_id": null,
       "enchant": null
      }
@@ -174994,6 +175068,22 @@
       "enchant": "Lesser Arcane Amalgamation"
      }
     ],
+    "Ring 2": [
+     {
+      "id": 22257,
+      "name": "Bloodclot Band",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Feet": [
      {
       "id": 7189,
@@ -175010,22 +175100,6 @@
      {
       "id": 7391,
       "name": "Swift Boots",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Ring 2": [
-     {
-      "id": 22257,
-      "name": "Bloodclot Band",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Ranged": [
-     {
-      "id": 263411,
-      "name": "Idol of Shifting Tides",
       "enchant_id": null,
       "enchant": null
      }
@@ -188662,6 +188736,31 @@
    "ic": -1,
    "icon": "inv_gauntlets_13"
   },
+  "1404": {
+   "n": "Tidal Charm",
+   "q": 2,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 41,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_rune_01"
+  },
   "1443": {
    "n": "Jeweled Amulet of Cainwyn",
    "q": 4,
@@ -191287,6 +191386,31 @@
    "ic": -1,
    "icon": "inv_misc_bandana_01"
   },
+  "13515": {
+   "n": "Ramstein's Lightning Bolts",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_gear_06"
+  },
   "13524": {
    "n": "Skull of Burning Shadows",
    "q": 3,
@@ -193487,31 +193611,6 @@
    "ic": -1,
    "icon": "inv_hammer_22"
   },
-  "18639": {
-   "n": "Ultra-Flash Shadow Reflector",
-   "q": 3,
-   "sl": "Trinket",
-   "sub": "",
-   "v": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 60,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_misc_enggizmos_16"
-  },
   "18681": {
    "n": "Burial Shawl",
    "q": 3,
@@ -195137,6 +195236,31 @@
    "ic": -1,
    "icon": "inv_belt_15"
   },
+  "226774": {
+   "n": "Feralheart Galoshes",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    22,
+    16,
+    10,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_08"
+  },
   "226775": {
    "n": "Feralheart Wraps",
    "q": 3,
@@ -195186,6 +195310,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_gauntlets_17"
+  },
+  "226778": {
+   "n": "Feralheart Spaulders",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    19,
+    12,
+    0,
+    0,
+    0,
+    11
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_01"
+  },
+  "226779": {
+   "n": "Feralheart Kilt",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    25,
+    16,
+    11,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 66,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_08"
   },
   "226780": {
    "n": "Feralheart Cord",
@@ -198861,6 +199035,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_plate_09"
+  },
+  "274254": {
+   "n": "Premier General's Lamellar Legplates",
+   "q": 4,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    34,
+    19,
+    0,
+    0,
+    0.5,
+    35
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_04"
+  },
+  "274255": {
+   "n": "Premier General's Lamellar Pauldrons",
+   "q": 4,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    25,
+    12,
+    0,
+    4,
+    0,
+    27
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_20"
   },
   "274256": {
    "n": "Premier Lamellar Gauntlets",
@@ -202635,6 +202859,7 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Reckless": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Javixo": "Confirmados",
     "Yun Sam": "Confirmados",
@@ -202645,6 +202870,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Reckless": 151,
     "Inspector Debilleteras": 266,
     "Javixo": 245,
     "Yun Sam": 145,
@@ -202746,6 +202972,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Reckless": "Confirmados",
     "Czecras": "Confirmados",
     "Kilya": "Confirmados",
     "Beren 🥔": "Confirmados",
@@ -202762,6 +202989,7 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Reckless": 151,
     "Czecras": 171,
     "Kilya": 11,
     "Beren 🥔": 139,
@@ -203148,10 +203376,11 @@
    "id": "rh-1585295101981368422",
    "d": "2026-12-29",
    "t": "21:00",
-   "n": "MARTES 21:00",
-   "k": "raid",
-   "note": "Lidera chechu",
+   "n": "~10 · MARTES 21:00",
+   "k": "raid10",
+   "note": "Lidera chechu · Tamaño estimado por los apuntados",
    "asis": {
+    "Reckless": "Confirmados",
     "Cazalleta": "Confirmados",
     "vak3ro": "Confirmados",
     "sneats": "Confirmados",
@@ -203165,6 +203394,7 @@
    "closes": 1798574400,
    "roster": false,
    "sets": {
+    "Reckless": 151,
     "Cazalleta": 208,
     "vak3ro": 24,
     "sneats": 39,
