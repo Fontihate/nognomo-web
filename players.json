@@ -205094,6 +205094,7 @@
    "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "Kolmor": "Confirmados",
     "Ömeguita": "Confirmados",
     "Torvik": "Confirmados",
     "Fuwar": "Confirmados",
@@ -205104,6 +205105,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Kolmor": 173,
     "Ömeguita": 217,
     "Torvik": 155,
     "Fuwar": 51,
@@ -205125,18 +205127,18 @@
     "Yun Sam": "Confirmados",
     "Gyoon": "Confirmados",
     "Gloul": "Confirmados",
-    "Inspector Debilleteras": "Confirmados",
-    "Paris": "Confirmados"
+    "Paris": "Confirmados",
+    "Inspector Debilleteras": "Duda"
    },
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Inspector Debilleteras": 266,
     "Javixo": 245,
     "Guiko": 231,
     "Yun Sam": 145,
     "Gyoon": 156,
     "Gloul": 169,
-    "Inspector Debilleteras": 266,
     "Paris": 140
    }
   },
@@ -205637,6 +205639,8 @@
    "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "sneats": "Confirmados",
+    "Kolmor": "Confirmados",
     "Ömeguita": "Confirmados",
     "Fuwar": "Confirmados",
     "Dayn": "Confirmados",
@@ -205646,6 +205650,8 @@
    "closes": 1798574400,
    "roster": false,
    "sets": {
+    "sneats": 39,
+    "Kolmor": 173,
     "Ömeguita": 217,
     "Fuwar": 51,
     "Dayn": 10,
