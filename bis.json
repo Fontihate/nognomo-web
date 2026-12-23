@@ -7,14 +7,14 @@
    "spec": "Druid Balance",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47uZ1UcBC47u_8AosBAD472CBF47sD8AqFSAG0PFBH47tu1UcBI47ri8AqFSBJ48Jw8AhvwBK47198AgCaAL47HuAM472lAN47sAAO46QWAP47reBQ47q18AhfcAS46QO",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47uZ1UcBC47u_8AosBAD472CBF47sD8AqFSAG0PFBH47tu1UcBI47ri8AqFSBJ48Jw8AhvwBK47198AgCaAL47HuAM472lAN47sAAO46QWAP47reBQ47q18AhfcAS46QO",
+   "origen": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47uZ1UYBC47u_8AosBAD472CBF47sD8AqFSAG0PFBH47tu1UYBI47ri8AqFSBJ48Jw8AhvwBK47198AgCaAL47HuAM472lAN47sAAO46QWAP47reBQ47q18AhfcAS46QO",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47uZ1UYBC47u_8AosBAD472CBF47sD8AqFSAG0PFBH47tu1UYBI47ri8AqFSBJ48Jw8AhvwBK47198AgCaAL47HuAM472lAN47sAAO46QWAP47reBQ47q18AhfcAS46QO",
    "slots": {
     "Head": {
      "id": 278457,
      "name": "Starsong Circlet",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 278495,
@@ -43,8 +43,8 @@
     "Legs": {
      "id": 278414,
      "name": "Miststalker Leggings",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
      "id": 278274,
@@ -755,14 +755,14 @@
    "spec": "Mage Arcane",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47vY1UcBI48Nk8AqFSBJ48Jw8AhvwBK48Nj8AgCaAL472lAM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47vY1UcBI48Nk8AqFSBJ48Jw8AhvwBK48Nj8AgCaAL472lAM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UYBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47vY1UYBI48Nk8AqFSBJ48Jw8AhvwBK48Nj8AgCaAL472lAM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UYBC47u_8AosBAD48NmBF48Ni0ocAG0PFBH47vY1UYBI48Nk8AqFSBJ48Jw8AhvwBK48Nj8AgCaAL472lAM47tbAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280455,
      "name": "Manaflare Crown",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 278495,
@@ -791,8 +791,8 @@
     "Legs": {
      "id": 278520,
      "name": "Moonscribe Trousers",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
      "id": 280452,
@@ -967,14 +967,14 @@
    "spec": "Mage Frost",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47vy8AosBAD48NmBFzMo8AqFSAG0PFBH48Nl1UcBI48Nk8AqFSBJ48Jw8AhvwBK48NjzJcAL47HuAM472lAN46QWAO47sAAP48JtBQ4vcm8AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC47vy8AosBAD48NmBFzMo8AqFSAG0PFBH48Nl1UcBI48Nk8AqFSBJ48Jw8AhvwBK48NjzJcAL47HuAM472lAN46QWAO47sAAP48JtBQ4vcm8AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UYBC47vy8AosBAD48NmBFzMo8AqFSAG0PFBH48Nl1UcBI48Nk8AqFSBJ48Jw8AhvwBK48NjzJcAL47HuAM472lAN46QWAO47sAAP48JtBQ4vcm8AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UYBC47vy8AosBAD48NmBFzMo8AqFSAG0PFBH48Nl1UcBI48Nk8AqFSBJ48Jw8AhvwBK48NjzJcAL47HuAM472lAN46QWAO47sAAP48JtBQ4vcm8AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280455,
      "name": "Manaflare Crown",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 278546,
@@ -2405,14 +2405,14 @@
    "spec": "Shaman Elemental",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB47uZ1UcBC47u_8AosBAD472PBF47sD8AqFSAG47-hBH47tu1UcBI47r98AqFSBJ47-m8AhvwBK472s8AollAL472lAM47tbAN46QWAO47sAAP47reBQ47qh8AooFBR47xi8AhvvAS1Z_A",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB47uZ1UcBC47u_8AosBAD472PBF47sD8AqFSAG47-hBH47tu1UcBI47r98AqFSBJ47-m8AhvwBK472s8AollAL472lAM47tbAN46QWAO47sAAP47reBQ47qh8AooFBR47xi8AhvvAS1Z_A",
+   "origen": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB47uZ1UYBC47u_8AosBAD472PBF47sD8AqFSAG47-hBH47tu1UYBI47r98AqFSBJ47-m8AhvwBK472s8AollAL472lAM47tbAN46QWAO47sAAP47reBQ47qh8AooFBR47xi8AhvvAS1Z_A",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARBB47uZ1UYBC47u_8AosBAD472PBF47sD8AqFSAG47-hBH47tu1UYBI47r98AqFSBJ47-m8AhvwBK472s8AollAL472lAM47tbAN46QWAO47sAAP47reBQ47qh8AooFBR47xi8AhvvAS1Z_A",
    "slots": {
     "Head": {
      "id": 278457,
      "name": "Starsong Circlet",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 278495,
@@ -2441,8 +2441,8 @@
     "Legs": {
      "id": 278414,
      "name": "Miststalker Leggings",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
      "id": 278301,
@@ -3047,8 +3047,8 @@
    "spec": "Warlock Destruction",
    "name": "Incinerate DS · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/gnome/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/gnome/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
