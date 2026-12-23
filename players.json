@@ -205287,6 +205287,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Meuca": "Confirmados",
     "Torvik": "Confirmados",
     "Morge Simpson": "Confirmados",
     "Czecras": "Confirmados",
@@ -205347,6 +205348,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Meuca": 57,
     "Torvik": 155,
     "Morge Simpson": 331,
     "Czecras": 171,
@@ -205475,6 +205477,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Meuca": "Confirmados",
     "Morge Simpson": "Confirmados",
     "Czecras": "Confirmados",
     "calentito chill": "Confirmados",
@@ -205535,6 +205538,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Meuca": 57,
     "Morge Simpson": 331,
     "Czecras": 171,
     "calentito chill": 28,
@@ -205651,6 +205655,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Meuca": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
     "Reckless": "Confirmados",
     "Gagskull": "Confirmados",
@@ -205663,6 +205668,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Meuca": 198,
     "Alejandro Sombritas": 35,
     "Reckless": 151,
     "Gagskull": 224,
