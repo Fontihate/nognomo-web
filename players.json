@@ -203016,6 +203016,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "vak3ro": "Confirmados",
     "Meuca": "Confirmados",
     "Torvik": "Confirmados",
     "Morge Simpson": "Confirmados",
@@ -203076,6 +203077,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "vak3ro": 24,
     "Meuca": 57,
     "Torvik": 155,
     "Morge Simpson": 331,
@@ -203206,6 +203208,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "vak3ro": "Confirmados",
     "Meuca": "Confirmados",
     "Morge Simpson": "Confirmados",
     "Czecras": "Confirmados",
@@ -203267,6 +203270,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "vak3ro": 24,
     "Meuca": 57,
     "Morge Simpson": 331,
     "Czecras": 171,
@@ -203384,6 +203388,7 @@
    "k": "raid10",
    "note": "Lidera chechu · Tamaño estimado por los apuntados",
    "asis": {
+    "Torvik": "Confirmados",
     "Antha": "Confirmados",
     "Reckless": "Confirmados",
     "Cazalleta": "Confirmados",
@@ -203399,6 +203404,7 @@
    "closes": 1798574400,
    "roster": false,
    "sets": {
+    "Torvik": 155,
     "Antha": 199,
     "Reckless": 151,
     "Cazalleta": 208,
