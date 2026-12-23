@@ -67748,8 +67748,8 @@
    "spec": "Warrior Protection",
    "tag": "BiS preraid",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARABz07AC47D4ADz09AFz06AGy82AH0TiAIz0-AJ4vIRAKy9KALyl1AM0ERAN46QVAO0QCAPyoEAQy5sBRy0azzPAS0US",
-   "updated": "2026-12-21T23:36:11+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARABz07BC47D48AorbADz09AFz06AGy82AH0TiAIz0-BJ4vIR0oKBKy9K0oNALyl1AM0ERAN46QVAO0QCAPyoEBQy5s0oiBRy0azzPAS491D",
+   "updated": "2026-12-23T18:11:05+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -67761,8 +67761,8 @@
     "Neck": {
      "id": 275736,
      "name": "Horn of Ve'han",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
      "id": 16733,
@@ -67797,14 +67797,14 @@
     "Wrist": {
      "id": 226865,
      "name": "Wristguards of Heroism",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
     },
     "Hands": {
      "id": 13162,
      "name": "Reiver Claws",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
     },
     "Ring 1": {
      "id": 11669,
@@ -67839,8 +67839,8 @@
     "Main Hand": {
      "id": 12940,
      "name": "Dal'Rend's Sacred Charge",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
      "id": 12602,
@@ -67849,14 +67849,14 @@
      "enchant": "Thorium Shield Spike"
     },
     "Ranged": {
-     "id": 18738,
-     "name": "Carapace Spine Crossbow",
+     "id": 287075,
+     "name": "Belgrom's Revenge",
      "enchant_id": null,
      "enchant": null
     }
    },
    "tree": {
-    "time": 1797896099,
+    "time": 1798049403,
     "source": "addon",
     "points": {
      "s16462": 3,
@@ -67881,7 +67881,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-21T23:36:11+00:00",
+    "at": "2026-12-23T18:11:05+00:00",
     "slots": {
      "Head": {
       "id": 16731,
@@ -67892,8 +67892,8 @@
      "Neck": {
       "id": 275736,
       "name": "Horn of Ve'han",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1249019",
+      "enchant": "Enchant Necklace - Strength"
      },
      "Shoulders": {
       "id": 16733,
@@ -67928,14 +67928,14 @@
      "Wrist": {
       "id": 226865,
       "name": "Wristguards of Heroism",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20010",
+      "enchant": "Enchant Bracer - Superior Strength"
      },
      "Hands": {
       "id": 13162,
       "name": "Reiver Claws",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20013",
+      "enchant": "Enchant Gloves - Greater Strength"
      },
      "Ring 1": {
       "id": 11669,
@@ -67970,8 +67970,8 @@
      "Main Hand": {
       "id": 12940,
       "name": "Dal'Rend's Sacred Charge",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
       "id": 12602,
@@ -67980,8 +67980,8 @@
       "enchant": "Thorium Shield Spike"
      },
      "Ranged": {
-      "id": 18738,
-      "name": "Carapace Spine Crossbow",
+      "id": 287075,
+      "name": "Belgrom's Revenge",
       "enchant_id": null,
       "enchant": null
      }
@@ -68452,7 +68452,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcCDK4gXgkhS6fy556wirJAARABz07AC47D4ADz09AFz06AGy82AH0TiAIz0-AJ4vIRAKy9KALyl1AM0ERAN46QVAO0QCAPyoEAQy5sBRy0azzPAS0US"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcCDK4gXgkhS6fy556wirJAARABz07BC47D48AorbADz09AFz06AGy82AH0TiAIz0-BJ4vIR0oKBKy9K0oNALyl1AM0ERAN46QVAO0QCAPyoEBQy5s0oiBRy0azzPAS491D"
   },
   {
    "id": 264,
