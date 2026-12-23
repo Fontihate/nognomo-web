@@ -205251,6 +205251,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Czecras": "Confirmados",
     "Kilya": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Grem": "Confirmados",
@@ -205266,6 +205267,7 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Czecras": 171,
     "Kilya": 11,
     "Beren 🥔": 139,
     "Grem": 31,
@@ -205338,7 +205340,6 @@
     "Dayn": "Confirmados",
     "Kolmor": "Confirmados",
     "chechu": "Confirmados",
-    "Nardur": "Confirmados",
     "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados",
@@ -205399,7 +205400,6 @@
     "Dayn": 10,
     "Kolmor": 173,
     "chechu": 166,
-    "Nardur": 138,
     "Thila": 32,
     "bladorz": 5,
     "Emsis": 43
