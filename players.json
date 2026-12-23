@@ -202867,11 +202867,13 @@
     "Yun Sam": "Confirmados",
     "Gyoon": "Confirmados",
     "Gloul": "Confirmados",
-    "Paris": "Confirmados"
+    "Paris": "Confirmados",
+    "Feromona": "Duda"
    },
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Feromona": 223,
     "Reckless": 151,
     "Inspector Debilleteras": 266,
     "Javixo": 245,
