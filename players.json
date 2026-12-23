@@ -203152,6 +203152,7 @@
    "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "Cazalleta": "Confirmados",
     "vak3ro": "Confirmados",
     "sneats": "Confirmados",
     "Kolmor": "Confirmados",
@@ -203164,6 +203165,7 @@
    "closes": 1798574400,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "vak3ro": 24,
     "sneats": 39,
     "Kolmor": 173,
