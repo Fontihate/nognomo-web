@@ -205087,35 +205087,14 @@
    }
   },
   {
-   "id": "rh-1585000383858737265",
-   "d": "2026-12-23",
-   "t": "14:00",
-   "n": "Que hora os viene mejor?",
-   "k": "raid",
-   "note": "Lidera Paris",
-   "asis": {
-    "Guiko": "Confirmados",
-    "Gloul": "Confirmados",
-    "Inspector Debilleteras": "Confirmados",
-    "Paris": "Confirmados"
-   },
-   "closes": 1798030800,
-   "roster": false,
-   "sets": {
-    "Guiko": 231,
-    "Gloul": 169,
-    "Inspector Debilleteras": 266,
-    "Paris": 140
-   }
-  },
-  {
    "id": "rh-1585246589612720189",
    "d": "2026-12-23",
    "t": "21:00",
-   "n": "10 · Barrow deeps",
-   "k": "raid10",
+   "n": "HOY 21:00",
+   "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "Ömeguita": "Confirmados",
     "Torvik": "Confirmados",
     "Fuwar": "Confirmados",
     "Yolo": "Confirmados",
@@ -205125,6 +205104,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Ömeguita": 217,
     "Torvik": 155,
     "Fuwar": 51,
     "Yolo": 144,
@@ -205648,6 +205628,30 @@
    }
   },
   {
+   "id": "rh-1585295101981368422",
+   "d": "2026-12-29",
+   "t": "21:00",
+   "n": "MARTES 21:00",
+   "k": "raid",
+   "note": "Lidera chechu",
+   "asis": {
+    "Ömeguita": "Confirmados",
+    "Fuwar": "Confirmados",
+    "Dayn": "Confirmados",
+    "Yolo": "Confirmados",
+    "chechu": "Confirmados"
+   },
+   "closes": 1798574400,
+   "roster": false,
+   "sets": {
+    "Ömeguita": 217,
+    "Fuwar": 51,
+    "Dayn": 10,
+    "Yolo": 144,
+    "chechu": 166
+   }
+  },
+  {
    "id": "rh-1584720947712364737",
    "d": "2026-12-29",
    "t": "21:00",
@@ -205655,6 +205659,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Gloul": "Confirmados",
     "Meuca": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
     "Reckless": "Confirmados",
@@ -205668,6 +205673,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Gloul": 169,
     "Meuca": 198,
     "Alejandro Sombritas": 35,
     "Reckless": 151,
