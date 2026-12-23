@@ -202874,7 +202874,7 @@
     "Ömeguita": "Duda"
    },
    "closes": 1798056000,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Billy": 191,
     "Ömeguita": 217,
@@ -202889,17 +202889,6 @@
     "xhe": 219,
     "Terrak": 20,
     "Thila": 18
-   },
-   "team": {
-    "Terrak": 20,
-    "Thila": 18,
-    "Txojanba": 54,
-    "Docma": 38,
-    "Sacotico": 174,
-    "cicladosano": 19,
-    "xhe": 219,
-    "Emar/Rata": 47,
-    "Lenaoxton": 63
    }
   },
   {
