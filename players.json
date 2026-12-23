@@ -78996,8 +78996,8 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNAQ47q0AS46QM",
-   "updated": "2026-12-21T23:15:10+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM",
+   "updated": "2026-12-23T20:54:13+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -79081,14 +79081,14 @@
     "Back": {
      "id": 18413,
      "name": "Cloak of Warding",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
     },
     "Main Hand": {
      "id": 278228,
      "name": "Halberd of Regret",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248760",
+     "enchant": "Enchant Weapon - Recovery"
     },
     "Ranged": {
      "id": 272428,
@@ -79098,7 +79098,7 @@
     }
    },
    "tree": {
-    "time": 1797894850,
+    "time": 1798059233,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -79125,7 +79125,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-21T23:15:10+00:00",
+    "at": "2026-12-23T20:54:13+00:00",
     "slots": {
      "Head": {
       "id": 13404,
@@ -79208,14 +79208,14 @@
      "Back": {
       "id": 18413,
       "name": "Cloak of Warding",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:20015",
+      "enchant": "Enchant Cloak - Superior Defense"
      },
      "Main Hand": {
       "id": 278228,
       "name": "Halberd of Regret",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1248760",
+      "enchant": "Enchant Weapon - Recovery"
      },
      "Ranged": {
       "id": 272428,
@@ -79363,7 +79363,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhAP0PNAQ47q0AS46QM"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM"
   },
   {
    "id": 267,
