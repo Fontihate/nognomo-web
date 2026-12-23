@@ -2783,10 +2783,6 @@
    {
     "id": 278270,
     "n": "Decayer's Drape"
-   },
-   {
-    "id": 17078,
-    "n": "Sapphiron Drape"
    }
   ],
   "Moonwake Bands": [
@@ -2803,38 +2799,26 @@
    {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
-   },
-   {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   }
-  ],
-  "Prism of Duality": [
-   {
-    "id": 18467,
-    "n": "Royal Seal of Eldre'Thalas"
-   },
-   {
-    "id": 13968,
-    "n": "Eye of the Beast"
-   }
-  ],
-  "Soulrip Staff": [
-   {
-    "id": 228166,
-    "n": "Key to the Kingdom"
-   }
-  ],
-  "Weakness Analyzer": [
-   {
-    "id": 18467,
-    "n": "Royal Seal of Eldre'Thalas"
    }
   ],
   "Decayer's Drape": [
    {
     "id": 278539,
     "n": "Astral Veil"
+   }
+  ],
+  "Weakness Analyzer": [
+   {
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    }
   ],
   "Wildweave Pants": [
@@ -2847,28 +2831,16 @@
     "n": "Moonscribe Trousers"
    }
   ],
-  "Tearfall Bracers": [
+  "Soulrip Staff": [
    {
-    "id": 272555,
-    "n": "Premier Legionnaire's Felweave Bracers"
-   },
-   {
-    "id": 18497,
-    "n": "Sublime Wristguards"
-   },
-   {
-    "id": 226907,
-    "n": "Deathmist Bracers"
-   },
-   {
-    "id": 10136,
-    "n": "High Councillor's Bracers"
+    "id": 228166,
+    "n": "Key to the Kingdom"
    }
   ],
-  "Therazane's Touch": [
+  "Prism of Duality": [
    {
-    "id": 13353,
-    "n": "Book of the Dead"
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
    }
   ],
   "Ban'thok Sash": [
@@ -2889,6 +2861,10 @@
    {
     "id": 12930,
     "n": "Briarwood Reed"
+   },
+   {
+    "id": 20534,
+    "n": "Abyss Shard"
    }
   ],
   "Rune Band of Wizardry": [
@@ -2905,14 +2881,26 @@
     "n": "Eye of Orgrimmar"
    }
   ],
+  "Therazane's Touch": [
+   {
+    "id": 19311,
+    "n": "Tome of Fiery Arcana"
+   }
+  ],
+  "Sublime Wristguards": [
+   {
+    "id": 272555,
+    "n": "Premier Legionnaire's Felweave Bracers"
+   }
+  ],
   "Sandworm Skin Gloves": [
+   {
+    "id": 18408,
+    "n": "Inferno Gloves"
+   },
    {
     "id": 14146,
     "n": "Gloves of Spell Mastery"
-   },
-   {
-    "id": 18407,
-    "n": "Felcloth Gloves"
    },
    {
     "id": 226911,
@@ -2927,6 +2915,10 @@
    {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
    }
   ],
   "Omnicast Boots": [
@@ -2943,26 +2935,14 @@
     "n": "Venomspew Footpads"
    }
   ],
-  "Bonecreeper Stylus": [
-   {
-    "id": 18761,
-    "n": "Oblivion's Touch"
-   }
-  ],
-  "Leggings of Torment": [
-   {
-    "id": 13170,
-    "n": "Skyshroud Leggings"
-   }
-  ],
   "Nacreous Shell Necklace": [
-   {
-    "id": 23125,
-    "n": "Chains of the Lich"
-   },
    {
     "id": 19426,
     "n": "Orb of the Darkmoon"
+   },
+   {
+    "id": 23125,
+    "n": "Chains of the Lich"
    }
   ],
   "Sageblade": [
@@ -2971,10 +2951,32 @@
     "n": "Premier High Warlord's Spellblade"
    }
   ],
-  "Sublime Wristguards": [
+  "Leggings of Torment": [
+   {
+    "id": 13170,
+    "n": "Skyshroud Leggings"
+   },
+   {
+    "id": 16699,
+    "n": "Dreadmist Leggings"
+   },
+   {
+    "id": 272630,
+    "n": "Premier Felweave Legguards"
+   }
+  ],
+  "Tearfall Bracers": [
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
+   },
    {
     "id": 272555,
     "n": "Premier Legionnaire's Felweave Bracers"
+   },
+   {
+    "id": 226907,
+    "n": "Deathmist Bracers"
    }
   ]
  },
