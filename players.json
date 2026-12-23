@@ -205094,6 +205094,7 @@
    "k": "raid",
    "note": "Lidera Paris",
    "asis": {
+    "Guiko": "Confirmados",
     "Gloul": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Paris": "Confirmados"
@@ -205101,6 +205102,7 @@
    "closes": 1798030800,
    "roster": false,
    "sets": {
+    "Guiko": 231,
     "Gloul": 169,
     "Inspector Debilleteras": 266,
     "Paris": 140
@@ -205136,6 +205138,7 @@
    "k": "raid10",
    "note": "Lidera Paris",
    "asis": {
+    "Guiko": "Confirmados",
     "Yun Sam": "Confirmados",
     "Gyoon": "Confirmados",
     "Gloul": "Confirmados",
@@ -205145,6 +205148,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Guiko": 231,
     "Yun Sam": 145,
     "Gyoon": 156,
     "Gloul": 169,
@@ -205671,7 +205675,6 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
-    "Emsis": "Confirmados",
     "Fuwar": "Confirmados",
     "Nardur": "Confirmados",
     "Thila": "Confirmados",
@@ -205681,7 +205684,6 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
-    "Emsis": 43,
     "Fuwar": 51,
     "Nardur": 138,
     "Thila": 32,
