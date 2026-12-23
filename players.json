@@ -202829,6 +202829,7 @@
    "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "Antha": "Confirmados",
     "vak3ro": "Confirmados",
     "Kolmor": "Confirmados",
     "Ömeguita": "Confirmados",
@@ -202841,6 +202842,7 @@
    "closes": 1798056000,
    "roster": false,
    "sets": {
+    "Antha": 199,
     "vak3ro": 24,
     "Kolmor": 173,
     "Ömeguita": 217,
@@ -203380,6 +203382,7 @@
    "k": "raid10",
    "note": "Lidera chechu · Tamaño estimado por los apuntados",
    "asis": {
+    "Antha": "Confirmados",
     "Reckless": "Confirmados",
     "Cazalleta": "Confirmados",
     "vak3ro": "Confirmados",
@@ -203394,6 +203397,7 @@
    "closes": 1798574400,
    "roster": false,
    "sets": {
+    "Antha": 199,
     "Reckless": 151,
     "Cazalleta": 208,
     "vak3ro": 24,
