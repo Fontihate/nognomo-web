@@ -286,7 +286,8 @@
     {
      "hueco": "Hands",
      "id": 278971,
-     "nombre": "Gloves of Distant Self"
+     "nombre": "Gloves of Distant Self",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {
      "hueco": "Finger 1",
@@ -392,7 +393,8 @@
      "hueco": "Hands",
      "id": 278971,
      "nombre": "Gloves of Distant Self",
-     "ench": "Enchant Gloves - Minor Haste"
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {
      "hueco": "Finger 1",

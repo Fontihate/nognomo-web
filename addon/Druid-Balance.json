@@ -58,7 +58,7 @@
      "id": 10256,
      "nombre": "Adventurer's Bracers of Magic",
      "ench": "Enchant Bracer - Greater Spellpower",
-     "de": "Drop de mundo (BOE)"
+     "de": "Drop de mundo"
     },
     {
      "hueco": "Hands",
@@ -174,7 +174,8 @@
      "hueco": "Hands",
      "id": 278941,
      "nombre": "Songwood Grasps",
-     "ench": "Enchant Gloves - Arcane Power"
+     "ench": "Enchant Gloves - Arcane Power",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {
      "hueco": "Finger 1",

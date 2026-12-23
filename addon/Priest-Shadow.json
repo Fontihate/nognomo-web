@@ -44,14 +44,14 @@
      "id": 10252,
      "nombre": "Master's Leggings of Shadow Wrath",
      "ench": "Arcanum of Focus",
-     "de": "Drop de mundo (BOE)"
+     "de": "Drop de mundo"
     },
     {
      "hueco": "Feet",
      "id": 10247,
      "nombre": "Master's Boots of Shadow Wrath",
      "ench": "Mystic Rugged Armor Kit",
-     "de": "Drop de mundo (BOE)"
+     "de": "Drop de mundo"
     },
     {
      "hueco": "Wrist",
@@ -174,7 +174,8 @@
      "hueco": "Hands",
      "id": 278971,
      "nombre": "Gloves of Distant Self",
-     "ench": "Mystic Rugged Armor Kit"
+     "ench": "Mystic Rugged Armor Kit",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {
      "hueco": "Finger 1",

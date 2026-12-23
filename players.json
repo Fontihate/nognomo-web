@@ -77922,7 +77922,7 @@
    "tag": "",
    "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB4vKNzf9AC47D4ADzS4BF4vKQ8A2z7AG46P1BH4vKM8A2z7BI4vKP8A2z7BJ4vKJ8Aol5BK4vKO8A2z7AL1MjAM47-4ANyS3AO1MRAP46P_BQ1NP0oiBR0To0oRAS1aB",
-   "updated": "2026-12-19T23:57:23+00:00",
+   "updated": "2026-12-22T20:52:54+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -78029,28 +78029,28 @@
     }
    },
    "tree": {
-    "time": 1797724546,
+    "time": 1797972774,
     "source": "log",
     "points": {
-     "s20127": 5,
-     "s20189": 3,
-     "s1224697": 2,
-     "s1311015": 1,
-     "s20150": 2,
-     "s20143": 4,
-     "s1310994": 1,
-     "s20468": 3,
-     "s20096": 5,
-     "s20925": 1,
-     "s20177": 4,
-     "s1311034": 3,
-     "s1328544": 1,
-     "s20060": 5,
-     "s25956": 2,
-     "s20117": 3,
-     "s9452": 3,
-     "s26022": 2,
-     "s1311087": 1
+     "e130349": 1,
+     "e130350": 5,
+     "e130351": 4,
+     "e130352": 1,
+     "e130354": 4,
+     "e130356": 2,
+     "e130358": 3,
+     "e130360": 5,
+     "e130362": 3,
+     "e137872": 2,
+     "e137873": 1,
+     "e137876": 1,
+     "e137877": 3,
+     "e130429": 1,
+     "e130431": 3,
+     "e130436": 5,
+     "e130428": 2,
+     "e130432": 3,
+     "e130434": 2
     }
    },
    "role": "tank",
@@ -78161,6 +78161,18 @@
      }
     }
    },
+   "key": "45dded708ff1",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 272440,
+      "name": "Defender's Grip Stabilizer",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "18LgkV7vp64qd9C3",
    "prof": [
     {
      "id": 171,
@@ -78193,7 +78205,117 @@
      "max": 225
     }
    ],
-   "seen": [],
+   "seen": [
+    [
+     1797972774,
+     1,
+     {
+      "Head": {
+       "id": 226989,
+       "name": "Soulforge Faceguard",
+       "enchant_id": "spell:15389",
+       "enchant": "Lesser Arcane Amalgamation"
+      },
+      "Neck": {
+       "id": 275736,
+       "name": "Horn of Ve'han",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 14552,
+       "name": "Stockade Pauldrons",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272415,
+       "name": "Stalwart Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 226992,
+       "name": "Soulforge Chestguards",
+       "enchant_id": "spell:1306907",
+       "enchant": "Wild Leather Armor Kit"
+      },
+      "Wrist": {
+       "id": 226985,
+       "name": "Soulforge Wristguards",
+       "enchant_id": "spell:1248665",
+       "enchant": "Enchant Bracer - Superior Deflection"
+      },
+      "Hands": {
+       "id": 226990,
+       "name": "Soulforge Handguards",
+       "enchant_id": "spell:1306907",
+       "enchant": "Wild Leather Armor Kit"
+      },
+      "Waist": {
+       "id": 272405,
+       "name": "Redeemer's Waistcord",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226988,
+       "name": "Soulforge Legguards",
+       "enchant_id": "spell:1306907",
+       "enchant": "Wild Leather Armor Kit"
+      },
+      "Feet": {
+       "id": 226991,
+       "name": "Soulforge Sabatons",
+       "enchant_id": "spell:1306907",
+       "enchant": "Wild Leather Armor Kit"
+      },
+      "Ring 1": {
+       "id": 22339,
+       "name": "Rune Band of Wizardry",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 279512,
+       "name": "Ring of Feral Hunger",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 22321,
+       "name": "Heart of Wyrmthalak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 272440,
+       "name": "Defender's Grip Stabilizer",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 22383,
+       "name": "Sageblade",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Off Hand": {
+       "id": 18696,
+       "name": "Intricately Runed Shield",
+       "enchant_id": "spell:20017",
+       "enchant": "Enchant Shield - Greater Stamina"
+      },
+      "Ranged": {
+       "id": 23201,
+       "name": "Libram of Divinity",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ]
+   ],
    "race": "undead",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAR4ixo6ZMhj5L8A6H4hhAARBB4vKNzf9AC47D4ADzS4BF4vKQ8A2z7AG46P1BH4vKM8A2z7BI4vKP8A2z7BJ4vKJ8Aol5BK4vKO8A2z7AL1MjAM47-4ANyS3AO1MRAP46P_BQ1NP0oiBR0To0oRAS1aB"
   },
@@ -113828,7 +113950,7 @@
    "tag": "",
    "source": "log",
    "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQAB1KvAC1JmAD4vJ5AF0FRAG4vJ7AH4vJ8AI4vJ-BJ4vJ68AhvwBK4vJ_0oNAL46P2AM46P4ANyoHAOzJtAP46P7BQy_F0oiAS46QT",
-   "updated": "2026-12-20T20:18:40+00:00",
+   "updated": "2026-12-22T20:41:41+00:00",
    "class": "paladin",
    "slots": {
     "Head": {
@@ -113929,7 +114051,7 @@
     }
    },
    "tree": {
-    "time": 1797797920,
+    "time": 1797972101,
     "source": "log",
     "points": {
      "e130425": 1,
@@ -114054,9 +114176,18 @@
      }
     }
    },
-   "key": "99158606ec74",
-   "alts": {},
-   "log": "qKzBR7mFgNnpjxfL",
+   "key": "ddb254dc82c9",
+   "alts": {
+    "Trinket 2": [
+     {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ]
+   },
+   "log": "cnKZmgQ37WkNVAXb",
    "prof": [
     {
      "id": 186,
@@ -114090,6 +114221,109 @@
     }
    ],
    "seen": [
+    [
+     1797972101,
+     1,
+     {
+      "Head": {
+       "id": 22223,
+       "name": "Foreman's Head Protector",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Neck": {
+       "id": 22150,
+       "name": "Beads of Ogre Might",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Shoulders": {
+       "id": 226969,
+       "name": "Soulforge Spaulders",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Back": {
+       "id": 272411,
+       "name": "Arcanoweave Cloak",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Chest": {
+       "id": 17777,
+       "name": "Relentless Chain",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Wrist": {
+       "id": 226970,
+       "name": "Soulforge Bracers",
+       "enchant_id": "spell:1220624",
+       "enchant": "Enchant Bracer - Greater Spellpower"
+      },
+      "Hands": {
+       "id": 226975,
+       "name": "Soulforge Gauntlets",
+       "enchant_id": "spell:20013",
+       "enchant": "Enchant Gloves - Greater Strength"
+      },
+      "Waist": {
+       "id": 226971,
+       "name": "Soulforge Belt",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Legs": {
+       "id": 226972,
+       "name": "Soulforge Legplates",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Feet": {
+       "id": 226974,
+       "name": "Soulforge Warboots",
+       "enchant_id": "spell:1254767",
+       "enchant": "Mystic Thick Armor Kit"
+      },
+      "Ring 1": {
+       "id": 272406,
+       "name": "Channeler's Ring",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Ring 2": {
+       "id": 272408,
+       "name": "Cutthroat's Signet",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 1": {
+       "id": 13965,
+       "name": "Blackhand's Breadth",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Trinket 2": {
+       "id": 270225,
+       "name": "Jewel of the Guard Captain",
+       "enchant_id": null,
+       "enchant": null
+      },
+      "Main Hand": {
+       "id": 13285,
+       "name": "The Blackrock Slicer",
+       "enchant_id": "spell:20034",
+       "enchant": "Enchant Weapon - Crusader"
+      },
+      "Ranged": {
+       "id": 272435,
+       "name": "Libram of Law",
+       "enchant_id": null,
+       "enchant": null
+      }
+     },
+     {}
+    ],
     [
      1797797920,
      1,

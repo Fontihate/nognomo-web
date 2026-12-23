@@ -289,7 +289,8 @@
      "hueco": "Hands",
      "id": 278971,
      "nombre": "Gloves of Distant Self",
-     "ench": "Enchant Gloves - Minor Haste"
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {
      "hueco": "Finger 1",
@@ -325,7 +326,8 @@
      "hueco": "Main Hand",
      "id": 278671,
      "nombre": "Parallax",
-     "ench": "Enchant 2H Weapon - Spellblasting"
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {
      "hueco": "Ranged",
@@ -395,7 +397,8 @@
      "hueco": "Hands",
      "id": 278971,
      "nombre": "Gloves of Distant Self",
-     "ench": "Enchant Gloves - Minor Haste"
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {
      "hueco": "Finger 1",

@@ -25,7 +25,7 @@
      "id": 274222,
      "nombre": "Premier Linkmail Pauldrons",
      "ench": "Chromatic Mantle of the Dawn (s:22599)",
-     "de": "PvP"
+     "de": "Solo Alianza"
     },
     {
      "hueco": "Chest",
@@ -52,7 +52,7 @@
      "id": 274217,
      "nombre": "Premier Linkmail Walkers",
      "ench": "Mystic Rugged Armor Kit",
-     "de": "PvP"
+     "de": "Solo Alianza"
     },
     {
      "hueco": "Wrist",
@@ -130,13 +130,15 @@
      "hueco": "Head",
      "id": 278940,
      "nombre": "Circlet of Preserved Moments",
-     "ench": "Arcanum of Focus"
+     "ench": "Arcanum of Focus",
+     "de": "The Barrow Deeps · Del'lynar Songwood"
     },
     {
      "hueco": "Neck",
      "id": 278913,
      "nombre": "Umbrinoth's Heart",
-     "ench": "Enchant Necklace - Healing Power"
+     "ench": "Enchant Necklace - Healing Power",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Shoulder",
