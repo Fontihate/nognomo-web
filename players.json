@@ -202822,38 +202822,6 @@
    }
   },
   {
-   "id": "rh-1585246589612720189",
-   "d": "2026-12-23",
-   "t": "21:00",
-   "n": "HOY 21:00",
-   "k": "raid",
-   "note": "Lidera chechu",
-   "asis": {
-    "Antha": "Confirmados",
-    "vak3ro": "Confirmados",
-    "Kolmor": "Confirmados",
-    "Ömeguita": "Confirmados",
-    "Torvik": "Confirmados",
-    "Fuwar": "Confirmados",
-    "Yolo": "Confirmados",
-    "chechu": "Confirmados",
-    "sneats": "Confirmados"
-   },
-   "closes": 1798056000,
-   "roster": false,
-   "sets": {
-    "Antha": 199,
-    "vak3ro": 24,
-    "Kolmor": 173,
-    "Ömeguita": 217,
-    "Torvik": 155,
-    "Fuwar": 51,
-    "Yolo": 144,
-    "chechu": 166,
-    "sneats": 39
-   }
-  },
-  {
    "id": "rh-1584995192359100517",
    "d": "2026-12-23",
    "t": "21:00",
@@ -203016,6 +202984,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Gloul": "Confirmados",
     "vak3ro": "Confirmados",
     "Meuca": "Confirmados",
     "Torvik": "Confirmados",
@@ -203077,6 +203046,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Gloul": 169,
     "vak3ro": 24,
     "Meuca": 57,
     "Torvik": 155,
