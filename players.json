@@ -56179,6 +56179,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1796857223,
     "source": "log",
@@ -165344,6 +165345,7 @@
      "enchant": "Mystic Thick Armor Kit"
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1796857223,
     "source": "log",
