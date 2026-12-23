@@ -234,26 +234,10 @@
     "n": "Idol of the Wild Court"
    }
   ],
-  "Decayer's Drape": [
-   {
-    "id": 278539,
-    "n": "Astral Veil"
-   }
-  ],
-  "Soulrip Staff": [
-   {
-    "id": 228166,
-    "n": "Key to the Kingdom"
-   }
-  ],
   "Weakness Analyzer": [
    {
     "id": 12930,
     "n": "Briarwood Reed"
-   },
-   {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
    }
   ],
   "Starshaper Vestments": [
@@ -262,18 +246,16 @@
     "n": "Robe of Withered Boughs"
    }
   ],
-  "Channeler's Ring": [
+  "Soulrip Staff": [
    {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
-   },
+    "id": 228166,
+    "n": "Key to the Kingdom"
+   }
+  ],
+  "Decayer's Drape": [
    {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   },
-   {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
+    "id": 278539,
+    "n": "Astral Veil"
    }
   ],
   "Rune Band of Wizardry": [
@@ -284,32 +266,42 @@
    {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
    },
    {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
    }
   ],
   "Orb of the Darkmoon": [
    {
-    "id": 23125,
-    "n": "Chains of the Lich"
-   },
-   {
     "id": 22403,
     "n": "Nacreous Shell Necklace"
-   }
-  ],
-  "Adventurer's Bracers of Magic": [
+   },
    {
-    "id": 18497,
-    "n": "Sublime Wristguards"
+    "id": 23125,
+    "n": "Chains of the Lich"
    }
   ],
   "Eye of the Beast": [
    {
     "id": 12930,
     "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
+   }
+  ],
+  "Adventurer's Bracers of Magic": [
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
    }
   ]
  },
@@ -853,40 +845,42 @@
  "Hunter Marksmanship": {},
  "Hunter Survival": {},
  "Mage Arcane": {
-  "Band of the Bound Wyrm": [
+  "Soulrip Staff": [
    {
-    "id": 18403,
-    "n": "Dragonslayer's Signet"
-   },
+    "id": 228166,
+    "n": "Key to the Kingdom"
+   }
+  ],
+  "Band of the Bound Wyrm": [
    {
     "id": 12545,
     "n": "Eye of Orgrimmar"
    },
    {
-    "id": 275738,
-    "n": "Jereman's Bauble"
-   },
-   {
     "id": 278921,
     "n": "Ring of Violet Diamonds"
+   },
+   {
+    "id": 278498,
+    "n": "Astraea's Promise"
+   },
+   {
+    "id": 18403,
+    "n": "Dragonslayer's Signet"
    }
   ],
   "Weakness Analyzer": [
-   {
-    "id": 18468,
-    "n": "Royal Seal of Eldre'Thalas"
-   },
    {
     "id": 22268,
     "n": "Draconic Infused Emblem"
    },
    {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
+    "id": 19288,
+    "n": "Darkmoon Card: Blue Dragon"
    },
    {
-    "id": 13968,
-    "n": "Eye of the Beast"
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    }
   ],
   "Decayer's Drape": [
@@ -903,13 +897,11 @@
     "n": "Sapphiron Drape"
    }
   ],
-  "Soulrip Staff": [
-   {
-    "id": 228166,
-    "n": "Key to the Kingdom"
-   }
-  ],
   "Belt of the Archmage": [
+   {
+    "id": 272393,
+    "n": "Magician's Cord"
+   },
    {
     "id": 278428,
     "n": "Cincture of Possession"
@@ -919,12 +911,6 @@
    {
     "id": 280453,
     "n": "Manaflare Pants"
-   }
-  ],
-  "King's Covenant": [
-   {
-    "id": 278546,
-    "n": "Shockseed Amulet"
    }
   ],
   "Therazane's Touch": [
@@ -937,28 +923,30 @@
     "n": "Obsidian Bauble"
    }
   ],
-  "Eye of the Beast": [
+  "Bonecreeper Stylus": [
    {
-    "id": 18468,
-    "n": "Royal Seal of Eldre'Thalas"
-   },
-   {
-    "id": 272438,
-    "n": "Weakness Analyzer"
+    "id": 18761,
+    "n": "Oblivion's Touch"
    }
   ],
   "Draconic Infused Emblem": [
    {
-    "id": 18468,
-    "n": "Royal Seal of Eldre'Thalas"
-   },
-   {
     "id": 272438,
     "n": "Weakness Analyzer"
    },
    {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
+   },
+   {
     "id": 276744,
     "n": "Zarla's Snack Pouch"
+   }
+  ],
+  "Eye of the Beast": [
+   {
+    "id": 272438,
+    "n": "Weakness Analyzer"
    },
    {
     "id": 270225,
@@ -967,30 +955,24 @@
   ],
   "Robe of the Archmage": [
    {
-    "id": 13314,
-    "n": "Alanna's Embrace"
-   }
-  ],
-  "Bonecreeper Stylus": [
-   {
-    "id": 18761,
-    "n": "Oblivion's Touch"
+    "id": 226932,
+    "n": "Sorcerer's Robes"
    },
    {
-    "id": 18338,
-    "n": "Wand of Arcane Potency"
-   }
-  ],
-  "Nacreous Shell Necklace": [
-   {
-    "id": 14558,
-    "n": "Lady Maye's Pendant"
+    "id": 13314,
+    "n": "Alanna's Embrace"
    }
   ],
   "Sageblade": [
    {
     "id": 272683,
     "n": "Premier High Warlord's Spellblade"
+   }
+  ],
+  "Nacreous Shell Necklace": [
+   {
+    "id": 14558,
+    "n": "Lady Maye's Pendant"
    }
   ]
  },
@@ -1071,36 +1053,34 @@
   ]
  },
  "Mage Frost": {
-  "Key to the Kingdom": [
-   {
-    "id": 278229,
-    "n": "Soulrip Staff"
-   },
-   {
-    "id": 944,
-    "n": "Elemental Mage Staff"
-   }
-  ],
   "Wand of Forgotten Wails": [
    {
     "id": 19108,
     "n": "Wand of Biting Cold"
    }
   ],
-  "Cloak of Wild Majesty": [
+  "Key to the Kingdom": [
    {
-    "id": 17078,
-    "n": "Sapphiron Drape"
+    "id": 278229,
+    "n": "Soulrip Staff"
    },
+   {
+    "id": 272603,
+    "n": "Premier High Warlord's War Staff"
+   },
+   {
+    "id": 944,
+    "n": "Elemental Mage Staff"
+   }
+  ],
+  "Cloak of Wild Majesty": [
    {
     "id": 278270,
     "n": "Decayer's Drape"
-   }
-  ],
-  "Warden's Signet of Brilliance": [
+   },
    {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
+    "id": 17078,
+    "n": "Sapphiron Drape"
    }
   ],
   "Prism of Duality": [
@@ -1111,6 +1091,10 @@
    {
     "id": 270225,
     "n": "Jewel of the Guard Captain"
+   },
+   {
+    "id": 13968,
+    "n": "Eye of the Beast"
    }
   ],
   "Shockseed Amulet": [
@@ -1119,10 +1103,24 @@
     "n": "King's Covenant"
    }
   ],
-  "Bracers of the Unmade King": [
+  "Weakness Analyzer": [
    {
-    "id": 278928,
-    "n": "Manaflow Bracers"
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
+   }
+  ],
+  "Warden's Signet of Brilliance": [
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
    }
   ],
   "Eye of the Beast": [
@@ -1155,6 +1153,10 @@
    {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 22433,
+    "n": "Don Mauricio's Band of Domination"
    }
   ],
   "Rune Band of Wizardry": [
@@ -1171,6 +1173,12 @@
     "n": "Watcher's Signet of Brilliance"
    }
   ],
+  "Elemental Mage Staff": [
+   {
+    "id": 272603,
+    "n": "Premier High Warlord's War Staff"
+   }
+  ],
   "Nacreous Shell Necklace": [
    {
     "id": 19426,
@@ -1183,20 +1191,6 @@
    {
     "id": 20037,
     "n": "Arcane Crystal Pendant"
-   }
-  ],
-  "Weakness Analyzer": [
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
-   },
-   {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
-   },
-   {
-    "id": 22268,
-    "n": "Draconic Infused Emblem"
    }
   ]
  },
@@ -1519,20 +1513,6 @@
   ]
  },
  "Paladin Shockadin": {
-  "Abysswalker Greathammer": [
-   {
-    "id": 278217,
-    "n": "Wyr'raendor, the Rotcleaver"
-   },
-   {
-    "id": 278661,
-    "n": "Hexcalibur"
-   },
-   {
-    "id": 278614,
-    "n": "Strataspike"
-   }
-  ],
   "Stalwart Helm": [
    {
     "id": 12640,
@@ -1543,22 +1523,52 @@
     "n": "Thaloruun, Crown of the Wild King"
    }
   ],
+  "Abysswalker Greathammer": [
+   {
+    "id": 278217,
+    "n": "Wyr'raendor, the Rotcleaver"
+   }
+  ],
   "Girdle of the Drowned": [
    {
     "id": 278308,
     "n": "Moonsplitter Cord"
    },
    {
-    "id": 279497,
-    "n": "Warbelt of the Wildlord"
-   },
-   {
     "id": 278616,
     "n": "Winterhide Cinch"
    },
    {
-    "id": 18405,
-    "n": "Belt of the Archmage"
+    "id": 278916,
+    "n": "Waistguard of Hidden Splendor"
+   },
+   {
+    "id": 278268,
+    "n": "Girdle of Living Granite"
+   }
+  ],
+  "King's Covenant": [
+   {
+    "id": 278475,
+    "n": "Gorget of Remorse"
+   },
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
+   },
+   {
+    "id": 278271,
+    "n": "Seed of Unreason"
+   }
+  ],
+  "Astral Veil": [
+   {
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
+   },
+   {
+    "id": 278446,
+    "n": "Cloak of the Verdant Conclave"
    }
   ],
   "Don Julio's Band": [
@@ -1575,40 +1585,8 @@
     "n": "Loop of Lingering Echoes"
    },
    {
-    "id": 278547,
-    "n": "Nighthunt Signet"
-   }
-  ],
-  "King's Covenant": [
-   {
-    "id": 278475,
-    "n": "Gorget of Remorse"
-   },
-   {
-    "id": 278298,
-    "n": "Skywarden Pendant"
-   }
-  ],
-  "Astral Veil": [
-   {
-    "id": 18204,
-    "n": "Eskhandar's Pelt"
-   },
-   {
-    "id": 278446,
-    "n": "Cloak of the Verdant Conclave"
-   }
-  ],
-  "Darkmoon Card: Maelstrom": [
-   {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
-   }
-  ],
-  "Heart of Wyrmthalak": [
-   {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
    }
   ],
   "Justice Leggings": [
@@ -1617,16 +1595,40 @@
     "n": "Undertow Legplates"
    }
   ],
-  "Pristine Scorpid Leggings": [
+  "Heart of Wyrmthalak": [
    {
-    "id": 250598,
-    "n": "Champion's Legplates"
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   }
+  ],
+  "Ring of Violet Diamonds": [
+   {
+    "id": 284716,
+    "n": "Band of the Better Half"
+   }
+  ],
+  "Darkmoon Card: Maelstrom": [
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
    }
   ],
   "Libram of Fervor": [
    {
     "id": 272435,
     "n": "Libram of Law"
+   }
+  ],
+  "Destiny": [
+   {
+    "id": 272682,
+    "n": "Premier High Warlord's Destroyer"
+   }
+  ],
+  "Pristine Scorpid Leggings": [
+   {
+    "id": 250598,
+    "n": "Champion's Legplates"
    }
   ],
   "Channeler's Ring": [
@@ -2379,6 +2381,10 @@
    {
     "id": 12930,
     "n": "Briarwood Reed"
+   },
+   {
+    "id": 270225,
+    "n": "Jewel of the Guard Captain"
    }
   ],
   "Starcaller Cord": [
@@ -2391,22 +2397,26 @@
    {
     "id": 278931,
     "n": "Breastplate of the Drowned Moon"
-   }
-  ],
-  "Royal Seal of Eldre'Thalas": [
-   {
-    "id": 13968,
-    "n": "Eye of the Beast"
    },
    {
-    "id": 12930,
-    "n": "Briarwood Reed"
+    "id": 278541,
+    "n": "Vest of Unshackled Beasts"
+   }
+  ],
+  "Bandalar's Grasp": [
+   {
+    "id": 279513,
+    "n": "Dream's Divide"
    }
   ],
   "Channeler's Ring": [
    {
     "id": 275982,
     "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 19325,
+    "n": "Don Julio's Band"
    },
    {
     "id": 275977,
@@ -2419,8 +2429,22 @@
     "n": "Warden's Signet of Brilliance"
    },
    {
+    "id": 19325,
+    "n": "Don Julio's Band"
+   },
+   {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
+   }
+  ],
+  "Royal Seal of Eldre'Thalas": [
+   {
+    "id": 13968,
+    "n": "Eye of the Beast"
+   },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
    }
   ]
  },
