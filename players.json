@@ -206291,11 +206291,13 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
-    "Thila": "Confirmados"
+    "Thila": "Confirmados",
+    "xhe": "Tarde"
    },
    "closes": 1798574400,
    "roster": false,
    "sets": {
+    "xhe": 219,
     "Thila": 18
    }
   },
