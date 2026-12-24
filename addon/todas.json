@@ -134,7 +134,8 @@
     {
      "hueco": "Shoulder",
      "id": 278946,
-     "nombre": "Deepburn Mantle"
+     "nombre": "Deepburn Mantle",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Chest",
@@ -2417,7 +2418,8 @@
     {
      "hueco": "Shoulder",
      "id": 278946,
-     "nombre": "Deepburn Mantle"
+     "nombre": "Deepburn Mantle",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Chest",
@@ -2896,7 +2898,7 @@
      "id": 287033,
      "nombre": "Furbolg Berserker's Boots",
      "ench": "Enchant Boots - Greater Stamina",
-     "de": "Blackmaw Hold · varios enemigos"
+     "de": "Drop de mundo"
     },
     {
      "hueco": "Wrist",
@@ -3785,7 +3787,8 @@
     {
      "hueco": "Shoulder",
      "id": 278946,
-     "nombre": "Deepburn Mantle"
+     "nombre": "Deepburn Mantle",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Chest",
@@ -5767,7 +5770,8 @@
     {
      "hueco": "Shoulder",
      "id": 278946,
-     "nombre": "Deepburn Mantle"
+     "nombre": "Deepburn Mantle",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Chest",
@@ -6100,7 +6104,8 @@
     {
      "hueco": "Shoulder",
      "id": 278946,
-     "nombre": "Deepburn Mantle"
+     "nombre": "Deepburn Mantle",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Chest",
@@ -6206,7 +6211,8 @@
     {
      "hueco": "Shoulder",
      "id": 278946,
-     "nombre": "Deepburn Mantle"
+     "nombre": "Deepburn Mantle",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Chest",
@@ -7009,7 +7015,7 @@
      "id": 287033,
      "nombre": "Furbolg Berserker's Boots",
      "ench": "Enchant Boots - Greater Agility",
-     "de": "Blackmaw Hold · varios enemigos"
+     "de": "Drop de mundo"
     },
     {
      "hueco": "Wrist",
@@ -7480,7 +7486,7 @@
      "id": 287033,
      "nombre": "Furbolg Berserker's Boots",
      "ench": "Enchant Boots - Greater Stamina",
-     "de": "Blackmaw Hold · varios enemigos"
+     "de": "Drop de mundo"
     },
     {
      "hueco": "Wrist",
@@ -7600,7 +7606,7 @@
      "id": 287033,
      "nombre": "Furbolg Berserker's Boots",
      "ench": "Enchant Boots - Greater Agility",
-     "de": "Blackmaw Hold · varios enemigos"
+     "de": "Drop de mundo"
     },
     {
      "hueco": "Wrist",
@@ -7847,7 +7853,8 @@
      "hueco": "Wrist",
      "id": 278948,
      "nombre": "Destructive Bindings",
-     "ench": "Enchant Bracer - Superior Strength"
+     "ench": "Enchant Bracer - Superior Strength",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Hands",
