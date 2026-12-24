@@ -322,12 +322,8 @@
     "n": "Leggings of the White Summit"
    },
    {
-    "id": 278958,
-    "n": "Greatbear Legguards"
-   },
-   {
-    "id": 18736,
-    "n": "Plaguehound Leggings"
+    "id": 279488,
+    "n": "Nightsaber Leggings"
    }
   ],
   "Timbermaw Tunic": [
@@ -340,38 +336,92 @@
     "n": "Scarletfang Vest"
    }
   ],
+  "Don Julio's Band": [
+   {
+    "id": 278311,
+    "n": "Ring of Last Light"
+   },
+   {
+    "id": 278433,
+    "n": "Loop of Lingering Echoes"
+   },
+   {
+    "id": 284716,
+    "n": "Band of the Better Half"
+   },
+   {
+    "id": 272408,
+    "n": "Cutthroat's Signet"
+   }
+  ],
   "Gloomrunner's Ring": [
    {
     "id": 278311,
     "n": "Ring of Last Light"
    },
    {
-    "id": 19325,
-    "n": "Don Julio's Band"
-   },
-   {
-    "id": 284716,
-    "n": "Band of the Better Half"
-   }
-  ],
-  "Loop of Lingering Echoes": [
-   {
-    "id": 278311,
-    "n": "Ring of Last Light"
-   },
-   {
     "id": 284716,
     "n": "Band of the Better Half"
    },
    {
-    "id": 19325,
-    "n": "Don Julio's Band"
+    "id": 278433,
+    "n": "Loop of Lingering Echoes"
+   },
+   {
+    "id": 272408,
+    "n": "Cutthroat's Signet"
    }
   ],
   "Bands of the Abyss": [
    {
     "id": 278502,
     "n": "Stillwind's Bindings"
+   }
+  ],
+  "Cloak of the Unerring": [
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
+   },
+   {
+    "id": 278259,
+    "n": "Phantom Commander Cloak"
+   }
+  ],
+  "Amulet of the Darkmoon": [
+   {
+    "id": 18404,
+    "n": "Onyxia Tooth Pendant"
+   },
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
+   },
+   {
+    "id": 278475,
+    "n": "Gorget of Remorse"
+   },
+   {
+    "id": 278933,
+    "n": "Riptide Pendant"
+   }
+  ],
+  "Behemoth Bones": [
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 280032,
+    "n": "Bolt's Charged Eyeball"
+   },
+   {
+    "id": 18537,
+    "n": "Counterattack Lodestone"
+   },
+   {
+    "id": 278939,
+    "n": "The Hanging Thread"
    }
   ],
   "Stillwater Striders": [
@@ -388,66 +438,10 @@
     "n": "Boots of Hidden Tracks"
    }
   ],
-  "Amulet of the Darkmoon": [
-   {
-    "id": 278475,
-    "n": "Gorget of Remorse"
-   },
-   {
-    "id": 278298,
-    "n": "Skywarden Pendant"
-   },
-   {
-    "id": 18404,
-    "n": "Onyxia Tooth Pendant"
-   },
-   {
-    "id": 278933,
-    "n": "Riptide Pendant"
-   }
-  ],
-  "Cloak of the Unerring": [
-   {
-    "id": 278962,
-    "n": "Omenfur Pelt"
-   },
-   {
-    "id": 278259,
-    "n": "Phantom Commander Cloak"
-   }
-  ],
-  "Behemoth Bones": [
-   {
-    "id": 19120,
-    "n": "Rune of the Guard Captain"
-   },
-   {
-    "id": 18537,
-    "n": "Counterattack Lodestone"
-   },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
-   },
+  "Blackhand's Breadth": [
    {
     "id": 280032,
     "n": "Bolt's Charged Eyeball"
-   }
-  ],
-  "Howling Idol": [
-   {
-    "id": 22397,
-    "n": "Idol of Ferocity"
-   }
-  ],
-  "Blackhand's Breadth": [
-   {
-    "id": 19120,
-    "n": "Rune of the Guard Captain"
-   },
-   {
-    "id": 278304,
-    "n": "Prism of Duality"
    }
   ],
   "Slaghide Gauntlets of the Bear": [
@@ -464,18 +458,8 @@
     "n": "Feralheart Fists"
    },
    {
-    "id": 16712,
-    "n": "Shadowcraft Gloves"
-   }
-  ],
-  "Feralheart Faceguard": [
-   {
-    "id": 226792,
-    "n": "Feralheart Cap"
-   },
-   {
-    "id": 279253,
-    "n": "Outlaw's Collar"
+    "id": 15063,
+    "n": "Devilsaur Gauntlets"
    }
   ],
   "Glimmering Mithril Insignia": [
@@ -496,24 +480,6 @@
     "n": "Heart of Wyrmthalak"
    }
   ],
-  "Ouroboros Ring": [
-   {
-    "id": 272408,
-    "n": "Cutthroat's Signet"
-   },
-   {
-    "id": 2246,
-    "n": "Myrmidon's Signet"
-   },
-   {
-    "id": 18302,
-    "n": "Band of Vigor"
-   },
-   {
-    "id": 13098,
-    "n": "Painweaver Band"
-   }
-  ],
   "Feralheart Armor": [
    {
     "id": 252484,
@@ -528,14 +494,20 @@
     "n": "Breastplate of Bloodthirst"
    }
   ],
+  "Feralheart Faceguard": [
+   {
+    "id": 226792,
+    "n": "Feralheart Cap"
+   },
+   {
+    "id": 279253,
+    "n": "Outlaw's Collar"
+   }
+  ],
   "Stalwart Cloak": [
    {
     "id": 13340,
     "n": "Cape of the Black Baron"
-   },
-   {
-    "id": 272414,
-    "n": "Howler's Furs"
    },
    {
     "id": 287044,
@@ -546,44 +518,46 @@
     "n": "Fel Cape"
    }
   ],
+  "Ouroboros Ring": [
+   {
+    "id": 272408,
+    "n": "Cutthroat's Signet"
+   },
+   {
+    "id": 13098,
+    "n": "Painweaver Band"
+   },
+   {
+    "id": 18302,
+    "n": "Band of Vigor"
+   },
+   {
+    "id": 9533,
+    "n": "Masons Fraternity Ring"
+   }
+  ],
   "Adaptive Combat Assistant": [
    {
     "id": 13965,
     "n": "Blackhand's Breadth"
    },
    {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   },
-   {
     "id": 280032,
     "n": "Bolt's Charged Eyeball"
    },
    {
-    "id": 11815,
-    "n": "Hand of Justice"
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 18537,
+    "n": "Counterattack Lodestone"
    }
   ],
   "Feralheart Pauldrons": [
    {
     "id": 226790,
     "n": "Feralheart Epaulets"
-   },
-   {
-    "id": 22241,
-    "n": "Dark Warder's Pauldrons"
-   }
-  ],
-  "Feralheart Wristguards": [
-   {
-    "id": 226788,
-    "n": "Feralheart Bands"
-   }
-  ],
-  "Feralheart Treads": [
-   {
-    "id": 226794,
-    "n": "Feralheart Walkers"
    }
   ],
   "Feralheart Legguards": [
@@ -592,28 +566,30 @@
     "n": "Warbear Woolies"
    },
    {
+    "id": 226791,
+    "n": "Feralheart Trousers"
+   },
+   {
     "id": 18736,
     "n": "Plaguehound Leggings"
+   }
+  ],
+  "Feralheart Treads": [
+   {
+    "id": 226794,
+    "n": "Feralheart Walkers"
+   }
+  ],
+  "Feralheart Wristguards": [
+   {
+    "id": 226788,
+    "n": "Feralheart Bands"
    }
   ],
   "Idol of Ferocity": [
    {
     "id": 272427,
     "n": "Howling Idol"
-   },
-   {
-    "id": 263411,
-    "n": "Idol of Shifting Tides"
-   },
-   {
-    "id": 23198,
-    "n": "Idol of Brutality"
-   }
-  ],
-  "Don Julio's Band": [
-   {
-    "id": 272408,
-    "n": "Cutthroat's Signet"
    }
   ]
  },
