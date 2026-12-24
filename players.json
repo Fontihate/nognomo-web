@@ -206291,6 +206291,7 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
+    "Alejandro Sombritas": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Thila": "Confirmados",
     "xhe": "Tarde"
@@ -206299,6 +206300,7 @@
    "roster": false,
    "sets": {
     "xhe": 219,
+    "Alejandro Sombritas": 35,
     "Lenaoxton": 63,
     "Thila": 18
    }
@@ -206354,7 +206356,6 @@
     "Cazalleta": "Confirmados",
     "Gloul": "Confirmados",
     "Meuca": "Confirmados",
-    "Alejandro Sombritas": "Confirmados",
     "Reckless": "Confirmados",
     "Morge Simpson": "Confirmados",
     "Talon": "Confirmados",
@@ -206367,7 +206368,6 @@
     "Cazalleta": 208,
     "Gloul": 169,
     "Meuca": 198,
-    "Alejandro Sombritas": 35,
     "Reckless": 151,
     "Morge Simpson": 331,
     "Talon": 216,
