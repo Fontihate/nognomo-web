@@ -175978,6 +175978,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Javixo (Bru Tota)": "Confirmados",
     "Muu Soliny": "Confirmados",
     "Gloul": "Confirmados",
     "vak3ro": "Confirmados",
@@ -176041,6 +176042,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Javixo (Bru Tota)": 245,
     "Muu Soliny": 157,
     "Gloul": 169,
     "vak3ro": 24,
