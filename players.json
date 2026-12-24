@@ -24910,7 +24910,7 @@
     {
      "id": 129,
      "name": "First Aid",
-     "skill": 264,
+     "skill": 279,
      "max": 300
     }
    ],
@@ -60156,12 +60156,6 @@
       "name": "Cord of The Five Thunders",
       "enchant_id": null,
       "enchant": null
-     },
-     {
-      "id": 278295,
-      "name": "Girdle of Soothing Winds",
-      "enchant_id": null,
-      "enchant": null
      }
     ],
     "Off Hand": [
@@ -60184,12 +60178,6 @@
       "name": "Nacreous Shell Necklace",
       "enchant_id": "spell:1249057",
       "enchant": "Enchant Necklace - Spell Power"
-     },
-     {
-      "id": 278453,
-      "name": "Whisperchain Amulet",
-      "enchant_id": null,
-      "enchant": null
      }
     ],
     "Shoulders": [
@@ -91403,10 +91391,10 @@
    },
    "prof": [
     {
-     "id": 164,
-     "name": "Blacksmithing",
-     "skill": 300,
-     "max": 300
+     "id": 197,
+     "name": "Tailoring",
+     "skill": 120,
+     "max": 150
     },
     {
      "id": 171,
@@ -203992,31 +203980,6 @@
    "ic": -1,
    "icon": "inv_pants_cloth_02"
   },
-  "278453": {
-   "n": "Whisperchain Amulet",
-   "q": 4,
-   "sl": "Neck",
-   "sub": "",
-   "v": [
-    24,
-    0,
-    0,
-    0,
-    1.0,
-    13
-   ],
-   "cm": 0,
-   "ef": "",
-   "ar": 0,
-   "rl": 0,
-   "b": "",
-   "il": 70,
-   "u": 0,
-   "dps": 0,
-   "set": "",
-   "ic": -1,
-   "icon": "inv_jewelry_necklace_04"
-  },
   "278455": {
    "n": "Footwraps of Serenity",
    "q": 4,
@@ -207079,6 +207042,7 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
+    "Txojanba": "Confirmados",
     "Docma": "Confirmados",
     "Billy": "Confirmados",
     "Terrak": "Confirmados",
@@ -207091,6 +207055,7 @@
    "roster": false,
    "sets": {
     "xhe": 219,
+    "Txojanba": 54,
     "Docma": 38,
     "Billy": 191,
     "Terrak": 20,
