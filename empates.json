@@ -2607,12 +2607,6 @@
   ]
  },
  "Warlock Affliction": {
-  "Dryad's Wrist Bindings": [
-   {
-    "id": 280208,
-    "n": "Bracers of the Unmade King"
-   }
-  ],
   "Tempestwing Circlet": [
    {
     "id": 278615,
@@ -2623,10 +2617,10 @@
     "n": "Shawl of the Seventh Vision"
    }
   ],
-  "Astral Veil": [
+  "Dryad's Wrist Bindings": [
    {
-    "id": 17078,
-    "n": "Sapphiron Drape"
+    "id": 280208,
+    "n": "Bracers of the Unmade King"
    }
   ],
   "Royal Seal of Eldre'Thalas": [
@@ -2637,6 +2631,16 @@
    {
     "id": 13968,
     "n": "Eye of the Beast"
+   },
+   {
+    "id": 20534,
+    "n": "Abyss Shard"
+   }
+  ],
+  "Astral Veil": [
+   {
+    "id": 17078,
+    "n": "Sapphiron Drape"
    }
   ],
   "Master's Belt": [
@@ -2663,34 +2667,34 @@
     "n": "Premier Centurion's Felweave Boots"
    },
    {
-    "id": 18102,
-    "n": "Dragonrider Boots"
-   },
-   {
     "id": 11822,
     "n": "Omnicast Boots"
    },
    {
     "id": 275606,
     "n": "Venomspew Footpads"
+   },
+   {
+    "id": 18102,
+    "n": "Dragonrider Boots"
    }
   ],
   "Tearfall Bracers": [
    {
-    "id": 18497,
-    "n": "Sublime Wristguards"
-   },
-   {
     "id": 272555,
     "n": "Premier Legionnaire's Felweave Bracers"
+   },
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
    },
    {
     "id": 226907,
     "n": "Deathmist Bracers"
    },
    {
-    "id": 14629,
-    "n": "Necropile Cuffs"
+    "id": 275390,
+    "n": "Shallow Bindings"
    }
   ],
   "Tome of Shadow Force": [
@@ -2705,16 +2709,16 @@
     "n": "Warden's Signet of Brilliance"
    },
    {
-    "id": 13001,
-    "n": "Maiden's Circle"
-   },
-   {
     "id": 12545,
     "n": "Eye of Orgrimmar"
    },
    {
-    "id": 275738,
-    "n": "Jereman's Bauble"
+    "id": 13001,
+    "n": "Maiden's Circle"
+   },
+   {
+    "id": 22339,
+    "n": "Rune Band of Wizardry"
    }
   ],
   "Don Mauricio's Band of Domination": [
@@ -2737,20 +2741,16 @@
   ],
   "Nacreous Shell Necklace": [
    {
-    "id": 19426,
-    "n": "Orb of the Darkmoon"
-   },
-   {
     "id": 18691,
     "n": "Dark Advisor's Pendant"
    },
    {
-    "id": 23125,
-    "n": "Chains of the Lich"
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
    },
    {
-    "id": 22149,
-    "n": "Beads of Ogre Mojo"
+    "id": 23125,
+    "n": "Chains of the Lich"
    }
   ],
   "Sageblade": [
