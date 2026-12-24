@@ -206307,6 +206307,7 @@
    "k": "raid10",
    "note": "Lidera chechu · Tamaño estimado por los apuntados",
    "asis": {
+    "Feromona": "Confirmados",
     "Torvik": "Confirmados",
     "Antha": "Confirmados",
     "Reckless": "Confirmados",
@@ -206323,6 +206324,7 @@
    "closes": 1798574400,
    "roster": false,
    "sets": {
+    "Feromona": 223,
     "Torvik": 155,
     "Antha": 199,
     "Reckless": 151,
