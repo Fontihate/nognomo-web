@@ -207005,6 +207005,7 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
+    "Docma": "Confirmados",
     "Billy": "Confirmados",
     "Terrak": "Confirmados",
     "Alejandro Sombritas": "Confirmados",
@@ -207016,6 +207017,7 @@
    "roster": false,
    "sets": {
     "xhe": 219,
+    "Docma": 38,
     "Billy": 191,
     "Terrak": 20,
     "Alejandro Sombritas": 35,
