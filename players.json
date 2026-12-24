@@ -206720,6 +206720,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Javixo": "Confirmados",
     "Kezz": "Confirmados",
     "Cazalleta": "Confirmados",
     "Terrak": "Confirmados",
@@ -206751,6 +206752,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Javixo": 245,
     "Kezz": 248,
     "Cazalleta": 208,
     "Terrak": 20,
