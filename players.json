@@ -207049,11 +207049,13 @@
     "Alejandro Sombritas": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Thila": "Confirmados",
+    "cicladosano": "Duda",
     "xhe": "Tarde"
    },
    "closes": 1798576200,
    "roster": false,
    "sets": {
+    "cicladosano": 19,
     "xhe": 219,
     "Txojanba": 54,
     "Docma": 38,
