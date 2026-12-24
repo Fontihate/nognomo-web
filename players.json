@@ -206291,6 +206291,7 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
+    "Lenaoxton": "Confirmados",
     "Thila": "Confirmados",
     "xhe": "Tarde"
    },
@@ -206298,6 +206299,7 @@
    "roster": false,
    "sets": {
     "xhe": 219,
+    "Lenaoxton": 63,
     "Thila": 18
    }
   },
