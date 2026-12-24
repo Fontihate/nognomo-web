@@ -1185,8 +1185,8 @@
    "spec": "Paladin Retribution",
    "name": "Unsealed Wrath P1 · Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47ur8AosBAD48VBBF48VA0oZAG47sEBH48U_1UYBI48U-0oXBJ48Jz8AhvwBK48U98AolgAL47sHAM471pAN1MRAO0aQBP47uO8AhfjBQ47qp0oiAS1aD",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47ur8AosBAD48VBBF48VA0oZAG47sEBH48U_1UYBI48U-0oXBJ48Jz8AhvwBK48U98AolgAL47sHAM471pAN1MRAO0aQBP47uO8AhfjBQ47qp0oiAS1aD",
+   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG472tBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AolgAL471pAM48J0ANyoHAO1MRBP47uO8AhfjBQ47x20oiAS1aD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG472tBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AolgAL471pAM48J0ANyoHAO1MRBP47uO8AhfjBQ47x20oiAS1aD",
    "slots": {
     "Head": {
      "id": 278488,
@@ -1195,20 +1195,126 @@
      "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
-     "id": 278475,
-     "name": "Gorget of Remorse",
-     "enchant_id": "spell:1249057",
-     "enchant": "Enchant Necklace - Spell Power"
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
-     "id": 280929,
-     "name": "Justice Spaulders",
+     "id": 278915,
+     "name": "Pauldrons of Shattered Summits",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 280928,
-     "name": "Justice Breastplate",
+     "id": 278452,
+     "name": "Warplate of Burden",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278989,
+     "name": "Worldbreaker Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278932,
+     "name": "Undertow Legplates",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 278459,
+     "name": "Direclaw Greaves",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 278948,
+     "name": "Destructive Bindings",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 279503,
+     "name": "Talons of the Iron Raven",
+     "enchant_id": "spell:1248640",
+     "enchant": "Enchant Gloves - Superior Strength"
+    },
+    "Ring 1": {
+     "id": 278921,
+     "name": "Ring of Violet Diamonds",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11815,
+     "name": "Hand of Justice",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278678,
+     "name": "Drazhuul, Harvester of Empires",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Paladin Shockadin",
+   "name": "Holy Shock P1 · Fase 1",
+   "autor": "WoWSims",
+   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47-q8AosBAD471jBF47vE0oZAG47sEBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AgCWAL471pAM48J0AN1MRAO0aQBP47ts8AhfjBQ47x28AhfcAS1aD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47-q8AosBAD471jBF47vE0oZAG47sEBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AgCWAL471pAM48J0AN1MRAO0aQBP47ts8AhfjBQ47x28AhfcAS1aD",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 278915,
+     "name": "Pauldrons of Shattered Summits",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 278500,
+     "name": "Convergence Plate",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
@@ -1219,38 +1325,38 @@
      "enchant": null
     },
     "Legs": {
-     "id": 280927,
-     "name": "Justice Leggings",
+     "id": 278932,
+     "name": "Undertow Legplates",
      "enchant_id": "spell:22840",
      "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
-     "id": 280926,
-     "name": "Justice Greaves",
+     "id": 278459,
+     "name": "Direclaw Greaves",
      "enchant_id": "spell:20023",
      "enchant": "Enchant Boots - Greater Agility"
     },
     "Wrist": {
-     "id": 280211,
-     "name": "Bracers of Borrowed Power",
+     "id": 278948,
+     "name": "Destructive Bindings",
      "enchant_id": "spell:1220624",
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
-     "id": 280925,
-     "name": "Justice Gauntlets",
-     "enchant_id": "spell:1248640",
-     "enchant": "Enchant Gloves - Superior Strength"
+     "id": 279503,
+     "name": "Talons of the Iron Raven",
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
     },
     "Ring 1": {
-     "id": 278311,
-     "name": "Ring of Last Light",
+     "id": 278921,
+     "name": "Ring of Violet Diamonds",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 278921,
-     "name": "Ring of Violet Diamonds",
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
      "enchant_id": null,
      "enchant": null
     },
@@ -1267,16 +1373,16 @@
      "enchant": null
     },
     "Back": {
-     "id": 278446,
-     "name": "Cloak of the Verdant Conclave",
+     "id": 278412,
+     "name": "Cloak of the Unerring",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 278217,
-     "name": "Wyr'raendor, the Rotcleaver",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
+     "id": 278678,
+     "name": "Drazhuul, Harvester of Empires",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
     },
     "Ranged": {
      "id": 23203,
@@ -1739,8 +1845,8 @@
    "spec": "Priest Shadow",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB47w31UcBC47vy8AosBAD472CBF47q88AqFSAG0PFBH47-n1UcBI47uf8AqFSBJ48Jw8AhvwBK472b8AqFSAL47HuAM472lAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB47w31UcBC47vy8AosBAD472CBF47q88AqFSAG0PFBH47-n1UcBI47uf8AqFSBJ48Jw8AhvwBK472b8AqFSAL47HuAM472lAN46QWAO47sAAP47reBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB47w31UcBC47vy8AosBAD472CBF47vt8AqFSAG0PFBH47-n1UcBI47uf8AqFSBJ48Jw8AhvwBK472b8AqFSAL472lAM47HuAN46QWAO47sABP47rezCyBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAAQBB47w31UcBC47vy8AosBAD472CBF47vt8AqFSAG0PFBH47-n1UcBI47uf8AqFSBJ48Jw8AhvwBK472b8AqFSAL472lAM47HuAN46QWAO47sABP47rezCyBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 278615,
@@ -1761,8 +1867,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 278236,
-     "name": "Robe of Withered Boughs",
+     "id": 278541,
+     "name": "Vest of Unshackled Beasts",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
@@ -1797,14 +1903,14 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
-     "id": 275982,
-     "name": "Warden's Signet of Brilliance",
+     "id": 278981,
+     "name": "Signet of Darkhallow",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 278981,
-     "name": "Signet of Darkhallow",
+     "id": 275982,
+     "name": "Warden's Signet of Brilliance",
      "enchant_id": null,
      "enchant": null
     },
@@ -1823,8 +1929,8 @@
     "Back": {
      "id": 278270,
      "name": "Decayer's Drape",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13522",
+     "enchant": "Enchant Cloak - Lesser Shadow Resistance"
     },
     "Main Hand": {
      "id": 278229,
@@ -2517,8 +2623,8 @@
    "spec": "Shaman Enhancement",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB48Vd1UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ47vD8AhvwBK47198AolgAL471pAM47sHAN1MRAO47sABP47vr8AhfjBQ47qp8AhfcAS46QQ",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB48Vd1UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ47vD8AhvwBK47198AolgAL471pAM47sHAN1MRAO47sABP47vr8AhfjBQ47qp8AhfcAS46QQ",
+   "origen": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB48Vd1UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ472E8AhvwBK47198AolgAL471pAM47sHAN1MRAO0c5BP47vr8AhfjBQ47qp8AhfcAS46QQ",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB48Vd1UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ472E8AhvwBK47198AolgAL471pAM47sHAN1MRAO0c5BP47vr8AhfjBQ47qp8AhfcAS46QQ",
    "slots": {
     "Head": {
      "id": 280957,
@@ -2563,8 +2669,8 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 278499,
-     "name": "Kindred Bands",
+     "id": 278948,
+     "name": "Destructive Bindings",
      "enchant_id": "spell:1220624",
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
@@ -2593,8 +2699,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 278304,
-     "name": "Prism of Duality",
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
      "enchant_id": null,
      "enchant": null
     },

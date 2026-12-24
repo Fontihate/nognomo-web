@@ -3093,81 +3093,80 @@
     },
     {
      "hueco": "Neck",
-     "id": 278475,
-     "nombre": "Gorget of Remorse",
-     "ench": "Enchant Necklace - Spell Power",
-     "de": "Hyjal Summit · Nythus the Dreambound"
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
+     "ench": "Enchant Necklace - Strength",
+     "de": "The Barrow Deeps · Darlissa"
     },
     {
      "hueco": "Shoulder",
-     "id": 280929,
-     "nombre": "Justice Spaulders",
-     "de": "Hyjal Summit · Kathris the Haunted"
+     "id": 278915,
+     "nombre": "Pauldrons of Shattered Summits",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Chest",
-     "id": 280928,
-     "nombre": "Justice Breastplate",
+     "id": 278452,
+     "nombre": "Warplate of Burden",
      "ench": "Enchant Chest - Greater Stats",
-     "de": "Hyjal Summit · The Wild King"
+     "de": "Raid · boss por confirmar"
     },
     {
      "hueco": "Waist",
-     "id": 278308,
-     "nombre": "Moonsplitter Cord",
-     "de": "Hyjal Summit · Anara Chillwind"
+     "id": 278989,
+     "nombre": "Worldbreaker Belt"
     },
     {
      "hueco": "Legs",
-     "id": 280927,
-     "nombre": "Justice Leggings",
+     "id": 278932,
+     "nombre": "Undertow Legplates",
      "ench": "Arcanum of Rapidity (s:22840)",
-     "de": "Tier · boss por confirmar"
+     "de": "The Barrow Deeps · Well of Sorrow"
     },
     {
      "hueco": "Feet",
-     "id": 280926,
-     "nombre": "Justice Greaves",
+     "id": 278459,
+     "nombre": "Direclaw Greaves",
      "ench": "Enchant Boots - Greater Agility",
-     "de": "Hyjal Summit · Tracker Stillwind"
+     "de": "Raid · boss por confirmar"
     },
     {
      "hueco": "Wrist",
-     "id": 280211,
-     "nombre": "Bracers of Borrowed Power",
+     "id": 278948,
+     "nombre": "Destructive Bindings",
      "ench": "Enchant Bracer - Greater Spellpower",
-     "de": "Hyjal Summit · The Wild King"
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Hands",
-     "id": 280925,
-     "nombre": "Justice Gauntlets",
+     "id": 279503,
+     "nombre": "Talons of the Iron Raven",
      "ench": "Enchant Gloves - Superior Strength",
-     "de": "Tier · boss por confirmar"
+     "de": "The Barrow Deeps · Cache of the Warden"
     },
     {
      "hueco": "Finger 1",
-     "id": 278311,
-     "nombre": "Ring of Last Light",
-     "de": "Hyjal Summit · Anara Chillwind"
-    },
-    {
-     "hueco": "Finger 2",
      "id": 278921,
      "nombre": "Ring of Violet Diamonds",
      "de": "The Barrow Deeps · Amethrax"
     },
     {
+     "hueco": "Finger 2",
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
+    },
+    {
      "hueco": "Trinket 1",
-     "id": 22321,
-     "nombre": "Heart of Wyrmthalak",
-     "de": "Blackrock Spire · Overlord Wyrmthalak"
+     "id": 11815,
+     "nombre": "Hand of Justice",
+     "de": "Blackrock Depths · Emperor Dagran Thaurissan"
     },
     {
      "hueco": "Trinket 2",
-     "id": 19120,
-     "nombre": "Rune of the Guard Captain",
-     "de": "Misión · Job Opening: Guard Captain of Revantusk Village"
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
     },
     {
      "hueco": "Back",
@@ -3178,10 +3177,10 @@
     },
     {
      "hueco": "Main Hand",
-     "id": 278217,
-     "nombre": "Wyr'raendor, the Rotcleaver",
+     "id": 278678,
+     "nombre": "Drazhuul, Harvester of Empires",
      "ench": "Enchant Weapon - Crusader",
-     "de": "Hyjal Summit · Ancient of Decay"
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Relic",
@@ -3294,6 +3293,118 @@
      "nombre": "Destiny",
      "ench": "Enchant 2H Weapon - Spellblasting",
      "de": "Stratholme · Hearthsinger Forresten"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23203,
+     "nombre": "Libram of Fervor",
+     "de": "Drop de mundo (BOE)"
+    }
+   ]
+  },
+  {
+   "clase": "Paladin",
+   "spec": "Shockadin",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278488,
+     "nombre": "Thaloruun, Crown of the Wild King",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Neck",
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 278915,
+     "nombre": "Pauldrons of Shattered Summits",
+     "de": "The Barrow Deeps · Umbrinoth"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278500,
+     "nombre": "Convergence Plate",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278308,
+     "nombre": "Moonsplitter Cord",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278932,
+     "nombre": "Undertow Legplates",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "The Barrow Deeps · Well of Sorrow"
+    },
+    {
+     "hueco": "Feet",
+     "id": 278459,
+     "nombre": "Direclaw Greaves",
+     "ench": "Enchant Boots - Greater Agility",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278948,
+     "nombre": "Destructive Bindings",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "The Barrow Deeps · Umbrinoth"
+    },
+    {
+     "hueco": "Hands",
+     "id": 279503,
+     "nombre": "Talons of the Iron Raven",
+     "ench": "Enchant Gloves - Holy Power",
+     "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278921,
+     "nombre": "Ring of Violet Diamonds",
+     "de": "The Barrow Deeps · Amethrax"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 19120,
+     "nombre": "Rune of the Guard Captain",
+     "de": "Misión · Job Opening: Guard Captain of Revantusk Village"
+    },
+    {
+     "hueco": "Back",
+     "id": 278412,
+     "nombre": "Cloak of the Unerring",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278678,
+     "nombre": "Drazhuul, Harvester of Empires",
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Relic",
@@ -3792,10 +3903,10 @@
     },
     {
      "hueco": "Chest",
-     "id": 278236,
-     "nombre": "Robe of Withered Boughs",
+     "id": 278541,
+     "nombre": "Vest of Unshackled Beasts",
      "ench": "Mystic Rugged Armor Kit",
-     "de": "Hyjal Summit · Ancient of Decay"
+     "de": "Hyjal Summit · Elder Minderel"
     },
     {
      "hueco": "Waist",
@@ -3833,15 +3944,15 @@
     },
     {
      "hueco": "Finger 1",
-     "id": 275982,
-     "nombre": "Warden's Signet of Brilliance",
-     "de": "Reputación · The Watchers, exaltado"
-    },
-    {
-     "hueco": "Finger 2",
      "id": 278981,
      "nombre": "Signet of Darkhallow",
      "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 275982,
+     "nombre": "Warden's Signet of Brilliance",
+     "de": "Reputación · The Watchers, exaltado"
     },
     {
      "hueco": "Trinket 1",
@@ -3859,6 +3970,7 @@
      "hueco": "Back",
      "id": 278270,
      "nombre": "Decayer's Drape",
+     "ench": "Enchant Cloak - Lesser Shadow Resistance",
      "de": "Hyjal Summit · Ancient of Decay"
     },
     {
@@ -5345,10 +5457,10 @@
     },
     {
      "hueco": "Wrist",
-     "id": 278499,
-     "nombre": "Kindred Bands",
+     "id": 278948,
+     "nombre": "Destructive Bindings",
      "ench": "Enchant Bracer - Greater Spellpower",
-     "de": "Hyjal Summit · Sylvestris Dusksong"
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Hands",
@@ -5377,9 +5489,9 @@
     },
     {
      "hueco": "Trinket 2",
-     "id": 278304,
-     "nombre": "Prism of Duality",
-     "de": "Hyjal Summit · Anara Chillwind"
+     "id": 19289,
+     "nombre": "Darkmoon Card: Maelstrom",
+     "de": "Misión · Darkmoon Elementals Deck"
     },
     {
      "hueco": "Back",

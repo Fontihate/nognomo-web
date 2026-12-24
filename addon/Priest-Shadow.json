@@ -139,10 +139,10 @@
     },
     {
      "hueco": "Chest",
-     "id": 278236,
-     "nombre": "Robe of Withered Boughs",
+     "id": 278541,
+     "nombre": "Vest of Unshackled Beasts",
      "ench": "Mystic Rugged Armor Kit",
-     "de": "Hyjal Summit · Ancient of Decay"
+     "de": "Hyjal Summit · Elder Minderel"
     },
     {
      "hueco": "Waist",
@@ -180,15 +180,15 @@
     },
     {
      "hueco": "Finger 1",
-     "id": 275982,
-     "nombre": "Warden's Signet of Brilliance",
-     "de": "Reputación · The Watchers, exaltado"
-    },
-    {
-     "hueco": "Finger 2",
      "id": 278981,
      "nombre": "Signet of Darkhallow",
      "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 275982,
+     "nombre": "Warden's Signet of Brilliance",
+     "de": "Reputación · The Watchers, exaltado"
     },
     {
      "hueco": "Trinket 1",
@@ -206,6 +206,7 @@
      "hueco": "Back",
      "id": 278270,
      "nombre": "Decayer's Drape",
+     "ench": "Enchant Cloak - Lesser Shadow Resistance",
      "de": "Hyjal Summit · Ancient of Decay"
     },
     {
