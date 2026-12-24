@@ -40681,8 +40681,8 @@
     {
      "id": 164,
      "name": "Blacksmithing",
-     "skill": 211,
-     "max": 225
+     "skill": 235,
+     "max": 300
     },
     {
      "id": 202,
@@ -40958,8 +40958,8 @@
     {
      "id": 164,
      "name": "Blacksmithing",
-     "skill": 211,
-     "max": 225
+     "skill": 235,
+     "max": 300
     },
     {
      "id": 202,
@@ -41236,8 +41236,8 @@
     {
      "id": 164,
      "name": "Blacksmithing",
-     "skill": 211,
-     "max": 225
+     "skill": 235,
+     "max": 300
     },
     {
      "id": 202,
@@ -41756,6 +41756,12 @@
       "name": "Virtuous Gown",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 272576,
+      "name": "Premier Warlord's Satin Robes",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Legs": [
@@ -42257,6 +42263,12 @@
      {
       "id": 226960,
       "name": "Virtuous Gown",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 272576,
+      "name": "Premier Warlord's Satin Robes",
       "enchant_id": null,
       "enchant": null
      }
@@ -91670,6 +91682,12 @@
       "enchant": null
      },
      {
+      "id": 275972,
+      "name": "Tracker's Signet of Ferocity",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 13345,
       "name": "Seal of Rivendare",
       "enchant_id": null,
@@ -117744,6 +117762,244 @@
    ],
    "race": "undead",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcJ1HwJG4RvjS4VCg7DAgpJAARBB4vHtzgKBC0PE8AosDBD4vHq1QkBF48UPzJVAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN48HhAOy9MBPy_88AhfjBQymE0oiBRzAY0oiBS0Nz1Tb"
+  },
+  {
+   "id": 340,
+   "character": "Señor Caramba",
+   "spec": "Warrior Arms",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBBy1A1UYBC1Jm8AorbAD4vIKBF4vIOzJVAG46RgAH4vILBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN46QVAOyoHBP46P-8AhfjAQ0dbAS4vcl",
+   "updated": "2026-12-24T16:36:20+00:00",
+   "class": "warrior",
+   "slots": {
+    "Head": {
+     "id": 12640,
+     "name": "Lionheart Helm",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 22150,
+     "name": "Beads of Ogre Might",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 226858,
+     "name": "Spaulders of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226862,
+     "name": "Breastplate of Heroism",
+     "enchant_id": "spell:13941",
+     "enchant": "Enchant Chest - Stats"
+    },
+    "Waist": {
+     "id": 272512,
+     "name": "Premier Legionnaire's Mortarplate Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 226859,
+     "name": "Legplates of Heroism",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 226857,
+     "name": "Battleboots of Heroism",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 226863,
+     "name": "Bracers of Heroism",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 226861,
+     "name": "Gauntlets of Heroism",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 272408,
+     "name": "Cutthroat's Signet",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 11815,
+     "name": "Hand of Justice",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272414,
+     "name": "Howler's Furs",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 19323,
+     "name": "The Unstoppable Force",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 228165,
+     "name": "Dragonslayer's Javelin",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "dormido": true,
+   "tree": {
+    "time": 1798130156,
+    "source": "log",
+    "points": {
+     "s16462": 5,
+     "s12286": 3,
+     "s12295": 3,
+     "s12290": 2,
+     "s12296": 1,
+     "s12834": 3,
+     "s1310222": 1,
+     "s12163": 3,
+     "s16493": 2,
+     "s1289682": 2,
+     "s12292": 1,
+     "s1290261": 5,
+     "s12294": 1,
+     "s12321": 5,
+     "s12320": 5,
+     "s12323": 1,
+     "s16487": 3,
+     "s12317": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-24T16:36:20+00:00",
+    "slots": {
+     "Head": {
+      "id": 12640,
+      "name": "Lionheart Helm",
+      "enchant_id": "spell:22840",
+      "enchant": "Arcanum of Rapidity"
+     },
+     "Neck": {
+      "id": 22150,
+      "name": "Beads of Ogre Might",
+      "enchant_id": "spell:1249019",
+      "enchant": "Enchant Necklace - Strength"
+     },
+     "Shoulders": {
+      "id": 226858,
+      "name": "Spaulders of Heroism",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226862,
+      "name": "Breastplate of Heroism",
+      "enchant_id": "spell:13941",
+      "enchant": "Enchant Chest - Stats"
+     },
+     "Waist": {
+      "id": 272512,
+      "name": "Premier Legionnaire's Mortarplate Girdle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 226859,
+      "name": "Legplates of Heroism",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 226857,
+      "name": "Battleboots of Heroism",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226863,
+      "name": "Bracers of Heroism",
+      "enchant_id": "spell:20010",
+      "enchant": "Enchant Bracer - Superior Strength"
+     },
+     "Hands": {
+      "id": 226861,
+      "name": "Gauntlets of Heroism",
+      "enchant_id": "spell:20013",
+      "enchant": "Enchant Gloves - Greater Strength"
+     },
+     "Ring 1": {
+      "id": 272408,
+      "name": "Cutthroat's Signet",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 19325,
+      "name": "Don Julio's Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 11815,
+      "name": "Hand of Justice",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272414,
+      "name": "Howler's Furs",
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
+     },
+     "Main Hand": {
+      "id": 19323,
+      "name": "The Unstoppable Force",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 228165,
+      "name": "Dragonslayer's Javelin",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "seen": [],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcR4iyx7DBtBI8BfvrFAAAQBBy1A1UYBC1Jm8AorbAD4vIKBF4vIOzJVAG46RgAH4vILBI4vIJ8A8MUBJ4vIP0oKBK4vIN0oNAL46P4AM0ddAN46QVAOyoHBP46P-8AhfjAQ0dbAS4vcl"
   },
   {
    "id": 13,
@@ -151072,8 +151328,8 @@
      {
       "id": 273413,
       "name": "Premier Warlord's Kodohide Hauberk",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1306907",
+      "enchant": "Wild Leather Armor Kit"
      }
     ],
     "Ring 1": [
@@ -151118,8 +151374,8 @@
       "enchant": null
      },
      {
-      "id": 274641,
-      "name": "Theka's Last Breath",
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
       "enchant_id": null,
       "enchant": null
      },
@@ -151142,8 +151398,8 @@
       "enchant": null
      },
      {
-      "id": 274444,
-      "name": "Greater Insignia of the Horde",
+      "id": 274641,
+      "name": "Theka's Last Breath",
       "enchant_id": null,
       "enchant": null
      }
@@ -151198,18 +151454,18 @@
       "enchant": null
      }
     ],
-    "Ranged": [
-     {
-      "id": 263411,
-      "name": "Idol of Shifting Tides",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Off Hand": [
      {
       "id": 4984,
       "name": "Skull of Impending Doom",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ranged": [
+     {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
       "enchant_id": null,
       "enchant": null
      }
@@ -155149,6 +155405,12 @@
       "name": "Spellweaver's Turban",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 227002,
+      "name": "Coif of The Five Thunders",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Shoulders": [
@@ -155171,12 +155433,24 @@
       "name": "Chestplate of Tranquility",
       "enchant_id": "spell:1254767",
       "enchant": "Mystic Thick Armor Kit"
+     },
+     {
+      "id": 227004,
+      "name": "Vest of The Five Thunders",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
      }
     ],
     "Legs": [
      {
       "id": 18378,
       "name": "Silvermoon Leggings",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
+     },
+     {
+      "id": 272636,
+      "name": "Premier Mail Legguards",
       "enchant_id": "spell:1254767",
       "enchant": "Mystic Thick Armor Kit"
      }
@@ -155213,6 +155487,12 @@
       "name": "Premier Mail Vices",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 273337,
+      "name": "Premier Champion's Mail Gauntlets",
+      "enchant_id": "spell:1254767",
+      "enchant": "Mystic Thick Armor Kit"
      }
     ],
     "Ring 2": [
@@ -170450,6 +170730,31 @@
    "ic": -1,
    "icon": "inv_bracer_02"
   },
+  "227002": {
+   "n": "Coif of The Five Thunders",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    21,
+    25,
+    0,
+    0,
+    1.0,
+    12
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_04"
+  },
   "227003": {
    "n": "Pauldrons of The Five Thunders",
    "q": 3,
@@ -170474,6 +170779,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shoulder_29"
+  },
+  "227004": {
+   "n": "Vest of The Five Thunders",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    16,
+    25,
+    11,
+    0,
+    0,
+    14
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_chain_11"
   },
   "227005": {
    "n": "Kilt of The Five Thunders",
@@ -171800,6 +172130,31 @@
    "ic": -1,
    "icon": "inv_belt_13"
   },
+  "272576": {
+   "n": "Premier Warlord's Satin Robes",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    22,
+    17,
+    0,
+    0,
+    0,
+    35
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_leather_01"
+  },
   "272577": {
    "n": "Premier General's Satin Leggings",
    "q": 4,
@@ -171900,6 +172255,31 @@
    "ic": -1,
    "icon": "inv_chest_leather_07"
   },
+  "272636": {
+   "n": "Premier Mail Legguards",
+   "q": 3,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    14,
+    8,
+    0,
+    0,
+    0.5,
+    26
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_09"
+  },
   "272642": {
    "n": "Premier Kodohide Shoulders",
    "q": 3,
@@ -171974,6 +172354,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_boots_plate_06"
+  },
+  "273337": {
+   "n": "Premier Champion's Mail Gauntlets",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    17,
+    14,
+    0,
+    0,
+    0,
+    27
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_11"
   },
   "273338": {
    "n": "Premier Legionnaire's Mail Waistband",
@@ -175531,6 +175936,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD y cumple de Emsis",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Reckless": "Confirmados",
     "Czecras": "Confirmados",
     "Kilya": "Confirmados",
@@ -175548,6 +175954,7 @@
    "closes": 1798387200,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "Reckless": 151,
     "Czecras": 171,
     "Kilya": 11,
@@ -176022,6 +176429,7 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Txojanba": "Confirmados",
     "Docma": "Confirmados",
     "Billy": "Confirmados",
@@ -176037,6 +176445,7 @@
    "sets": {
     "cicladosano": 19,
     "xhe": 219,
+    "Cazalleta": 208,
     "Txojanba": 54,
     "Docma": 38,
     "Billy": 191,
@@ -176054,6 +176463,7 @@
    "k": "raid",
    "note": "Lidera Paris · Que dia os viene mejor? = Miercoles 30 - 21pm, Lunes 4 - 17pm, Martes 5 - 17pm",
    "asis": {
+    "Yun Sam": "Confirmados",
     "Gloul": "Confirmados",
     "Gagskull": "Confirmados",
     "Paris": "Confirmados"
@@ -176061,6 +176471,7 @@
    "closes": 1798646400,
    "roster": false,
    "sets": {
+    "Yun Sam": 145,
     "Gloul": 169,
     "Gagskull": 224,
     "Paris": 140
