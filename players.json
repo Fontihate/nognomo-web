@@ -47511,20 +47511,6 @@
       "enchant": null
      }
     ],
-    "Back": [
-     {
-      "id": 12465,
-      "name": "Nightfall Drape",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 10231,
-      "name": "Engraved Cape",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Chest": [
      {
       "id": 226960,
@@ -47573,6 +47559,20 @@
      {
       "id": 19812,
       "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 12465,
+      "name": "Nightfall Drape",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 10231,
+      "name": "Engraved Cape",
       "enchant_id": null,
       "enchant": null
      }
@@ -48014,20 +48014,6 @@
       "enchant": null
      }
     ],
-    "Back": [
-     {
-      "id": 12465,
-      "name": "Nightfall Drape",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 10231,
-      "name": "Engraved Cape",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Chest": [
      {
       "id": 226960,
@@ -48076,6 +48062,20 @@
      {
       "id": 19812,
       "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 12465,
+      "name": "Nightfall Drape",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 10231,
+      "name": "Engraved Cape",
       "enchant_id": null,
       "enchant": null
      }
