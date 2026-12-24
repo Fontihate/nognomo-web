@@ -7914,6 +7914,12 @@
       "enchant": null
      },
      {
+      "id": 274241,
+      "name": "Premier General's Scaled Pauldrons",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 274255,
       "name": "Premier General's Lamellar Pauldrons",
       "enchant_id": null,
@@ -8032,6 +8038,12 @@
     ],
     "Head": [
      {
+      "id": 274239,
+      "name": "Premier Warlord's Scaled Faceguard",
+      "enchant_id": "spell:22846",
+      "enchant": "Arcanum of Protection"
+     },
+     {
       "id": 274253,
       "name": "Premier Warlord's Lamellar Faceguard",
       "enchant_id": null,
@@ -8056,21 +8068,7 @@
       "enchant": null
      }
     ],
-    "Neck": [
-     {
-      "id": 278323,
-      "name": "Great Bear's Mark",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Ring 1": [
-     {
-      "id": 22433,
-      "name": "Don Mauricio's Band of Domination",
-      "enchant_id": null,
-      "enchant": null
-     },
      {
       "id": 275975,
       "name": "Tracker's Signet of Vigilance",
@@ -8078,8 +8076,30 @@
       "enchant": null
      },
      {
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 22331,
       "name": "Band of the Steadfast Hero",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 280015,
+      "name": "Venomvessel Ring",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 278323,
+      "name": "Great Bear's Mark",
       "enchant_id": null,
       "enchant": null
      }
@@ -8109,7 +8129,7 @@
     {
      "id": 185,
      "name": "Cooking",
-     "skill": 1,
+     "skill": 2,
      "max": 75
     },
     {
@@ -8397,7 +8417,7 @@
     {
      "id": 185,
      "name": "Cooking",
-     "skill": 1,
+     "skill": 2,
      "max": 75
     },
     {
@@ -47367,12 +47387,24 @@
       "name": "Virtuous Bracers",
       "enchant_id": "spell:23802",
       "enchant": "Enchant Bracer - Healing Power"
+     },
+     {
+      "id": 226953,
+      "name": "Virtuous Wraps",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Hands": [
      {
       "id": 226950,
       "name": "Virtuous Mitts",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 272572,
+      "name": "Premier Champion's Satin Gloves",
       "enchant_id": null,
       "enchant": null
      },
@@ -47389,6 +47421,12 @@
       "name": "Penitent's Cinch",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 272573,
+      "name": "Premier Legionnaire's Satin Cinch",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Feet": [
@@ -47397,6 +47435,12 @@
       "name": "Virtuous Sandals",
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
+     },
+     {
+      "id": 272570,
+      "name": "Premier Centurion's Satin Boots",
+      "enchant_id": null,
+      "enchant": null
      },
      {
       "id": 278455,
@@ -47425,7 +47469,35 @@
       "enchant": null
      }
     ],
+    "Head": [
+     {
+      "id": 226957,
+      "name": "Virtuous Cowl",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 10588,
+      "name": "Goblin Rocket Helmet",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 18728,
+      "name": "Anastari Heirloom",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Shoulders": [
+     {
+      "id": 226955,
+      "name": "Virtuous Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 279487,
       "name": "Shoulders of the First Priestess",
@@ -47439,23 +47511,13 @@
       "enchant": null
      }
     ],
-    "Trinket 1": [
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Head": [
-     {
-      "id": 10588,
-      "name": "Goblin Rocket Helmet",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Back": [
+     {
+      "id": 12465,
+      "name": "Nightfall Drape",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 10231,
       "name": "Engraved Cape",
@@ -47463,12 +47525,72 @@
       "enchant": null
      }
     ],
+    "Chest": [
+     {
+      "id": 226960,
+      "name": "Virtuous Gown",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Legs": [
+     {
+      "id": 272577,
+      "name": "Premier General's Satin Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 226946,
       "name": "Virtuous Skirt",
       "enchant_id": "spell:22844",
       "enchant": "Arcanum of Focus"
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 17045,
+      "name": "Blood of the Martyr",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 275973,
+      "name": "Tracker's Signet of Brilliance",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 13349,
+      "name": "Scepter of the Unholy",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 19309,
+      "name": "Tome of Shadow Force",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Ranged": [
@@ -47770,6 +47892,12 @@
       "enchant": null
      },
      {
+      "id": 272572,
+      "name": "Premier Champion's Satin Gloves",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 273431,
       "name": "Premier Champion's Silken Gloves",
       "enchant_id": null,
@@ -47782,6 +47910,12 @@
       "name": "Virtuous Sandals",
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
+     },
+     {
+      "id": 272570,
+      "name": "Premier Centurion's Satin Boots",
+      "enchant_id": null,
+      "enchant": null
      },
      {
       "id": 278455,
@@ -47816,6 +47950,12 @@
       "name": "Premier Legionnaire's Silken Cinch",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 272573,
+      "name": "Premier Legionnaire's Satin Cinch",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Wrist": [
@@ -47824,9 +47964,43 @@
       "name": "Premier Legionnaire's Silken Bracers",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 226953,
+      "name": "Virtuous Wraps",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Head": [
+     {
+      "id": 226957,
+      "name": "Virtuous Cowl",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 10588,
+      "name": "Goblin Rocket Helmet",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Neck": [
+     {
+      "id": 18728,
+      "name": "Anastari Heirloom",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Shoulders": [
+     {
+      "id": 226955,
+      "name": "Virtuous Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 279487,
       "name": "Shoulders of the First Priestess",
@@ -47840,23 +48014,13 @@
       "enchant": null
      }
     ],
-    "Trinket 1": [
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Head": [
-     {
-      "id": 10588,
-      "name": "Goblin Rocket Helmet",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Back": [
+     {
+      "id": 12465,
+      "name": "Nightfall Drape",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 10231,
       "name": "Engraved Cape",
@@ -47864,12 +48028,72 @@
       "enchant": null
      }
     ],
+    "Chest": [
+     {
+      "id": 226960,
+      "name": "Virtuous Gown",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Legs": [
+     {
+      "id": 272577,
+      "name": "Premier General's Satin Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 226946,
       "name": "Virtuous Skirt",
       "enchant_id": "spell:22844",
       "enchant": "Arcanum of Focus"
+     }
+    ],
+    "Ring 1": [
+     {
+      "id": 17045,
+      "name": "Blood of the Martyr",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 275973,
+      "name": "Tracker's Signet of Brilliance",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 1": [
+     {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Main Hand": [
+     {
+      "id": 13349,
+      "name": "Scepter of the Unholy",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 19309,
+      "name": "Tome of Shadow Force",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Ranged": [
@@ -49898,6 +50122,288 @@
    ],
    "race": "undead",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIwIjR6U0g66wxk5AAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqAH47uQBI4vJv8A8MUBJ4vJl1jaAK4vJuAL1MeAMzqaAN46QXAO0c4AP46P9BQzAQ8AonVBR0dQ8AhfbAS47sB"
+  },
+  {
+   "id": 339,
+   "character": "Dayn Spain",
+   "spec": "Priest Shadow",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB4vJtAC0UIAD4vJrAF4vJwAG46SdAH46ShAI46SaAJ4vJpAK46ScALz51AM47HlAN46QWAO46vsAPyyRBQzAF8AooFAR0dNAS47sB",
+   "updated": "2026-12-24T09:52:32+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 226957,
+     "name": "Virtuous Cowl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 18728,
+     "name": "Anastari Heirloom",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 226955,
+     "name": "Virtuous Epaulets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226960,
+     "name": "Virtuous Gown",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 272573,
+     "name": "Premier Legionnaire's Satin Cinch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 272577,
+     "name": "Premier General's Satin Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 272570,
+     "name": "Premier Centurion's Satin Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226953,
+     "name": "Virtuous Wraps",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 272572,
+     "name": "Premier Champion's Satin Gloves",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 17045,
+     "name": "Blood of the Martyr",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275973,
+     "name": "Tracker's Signet of Brilliance",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 274444,
+     "name": "Greater Insignia of the Horde",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 12465,
+     "name": "Nightfall Drape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13349,
+     "name": "Scepter of the Unholy",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Off Hand": {
+     "id": 19309,
+     "name": "Tome of Shadow Force",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 278305,
+     "name": "Wand of Pale Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "dormido": true,
+   "tree": {
+    "time": 1798105913,
+    "source": "log",
+    "points": {
+     "s14913": 3,
+     "s15260": 5,
+     "s15326": 5,
+     "s15270": 5,
+     "s15273": 4,
+     "s15275": 2,
+     "s17322": 2,
+     "s15392": 2,
+     "s15407": 1,
+     "s1225139": 2,
+     "s1326159": 5,
+     "s15286": 1,
+     "s15257": 3,
+     "s15487": 1,
+     "s1309950": 2,
+     "s1310076": 2,
+     "s15259": 5,
+     "s15473": 1
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-24T09:52:32+00:00",
+    "slots": {
+     "Head": {
+      "id": 226957,
+      "name": "Virtuous Cowl",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 18728,
+      "name": "Anastari Heirloom",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 226955,
+      "name": "Virtuous Epaulets",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226960,
+      "name": "Virtuous Gown",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 272573,
+      "name": "Premier Legionnaire's Satin Cinch",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 272577,
+      "name": "Premier General's Satin Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 272570,
+      "name": "Premier Centurion's Satin Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 226953,
+      "name": "Virtuous Wraps",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 272572,
+      "name": "Premier Champion's Satin Gloves",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 17045,
+      "name": "Blood of the Martyr",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 275973,
+      "name": "Tracker's Signet of Brilliance",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 12465,
+      "name": "Nightfall Drape",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 13349,
+      "name": "Scepter of the Unholy",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     },
+     "Off Hand": {
+      "id": 19309,
+      "name": "Tome of Shadow Force",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 278305,
+      "name": "Wand of Pale Light",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "prof": [
+    {
+     "id": 186,
+     "name": "Mining",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 202,
+     "name": "Engineering",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 185,
+     "name": "Cooking",
+     "skill": 225,
+     "max": 300
+    },
+    {
+     "id": 356,
+     "name": "Fishing",
+     "skill": 229,
+     "max": 300
+    },
+    {
+     "id": 129,
+     "name": "First Aid",
+     "skill": 109,
+     "max": 150
+    }
+   ],
+   "seen": [],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcABDR8BlRy5M6qiJAARAB4vJtAC0UIAD4vJrAF4vJwAG46SdAH46ShAI46SaAJ4vJpAK46ScALz51AM47HlAN46QWAO46vsAPyyRBQzAF8AooFAR0dNAS47sB"
   },
   {
    "id": 309,
@@ -77858,7 +78364,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 236,
+     "skill": 237,
      "max": 300
     },
     {
@@ -163852,6 +164358,14 @@
       "enchant": null
      }
     ],
+    "Back": [
+     {
+      "id": 279269,
+      "name": "Fel Cape",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Legs": [
      {
       "id": 280066,
@@ -163868,24 +164382,24 @@
       "enchant": null
      }
     ],
-    "Trinket 1": [
+    "Trinket 2": [
      {
-      "id": 13515,
-      "name": "Ramstein's Lightning Bolts",
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
       "enchant_id": null,
       "enchant": null
-     },
+     }
+    ],
+    "Trinket 1": [
      {
       "id": 2820,
       "name": "Nifty Stopwatch",
       "enchant_id": null,
       "enchant": null
-     }
-    ],
-    "Trinket 2": [
+     },
      {
-      "id": 274444,
-      "name": "Greater Insignia of the Horde",
+      "id": 13515,
+      "name": "Ramstein's Lightning Bolts",
       "enchant_id": null,
       "enchant": null
      }
@@ -200878,6 +201392,106 @@
    "ic": -1,
    "icon": "inv_helmet_17"
   },
+  "272570": {
+   "n": "Premier Centurion's Satin Boots",
+   "q": 4,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    20,
+    13,
+    0,
+    0,
+    0,
+    27
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_05"
+  },
+  "272572": {
+   "n": "Premier Champion's Satin Gloves",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    14,
+    15,
+    0,
+    0,
+    0,
+    27
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_gauntlets_27"
+  },
+  "272573": {
+   "n": "Premier Legionnaire's Satin Cinch",
+   "q": 4,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    11,
+    17,
+    0,
+    0,
+    0,
+    27
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_13"
+  },
+  "272577": {
+   "n": "Premier General's Satin Leggings",
+   "q": 4,
+   "sl": "Legs",
+   "sub": "",
+   "v": [
+    19,
+    19,
+    0,
+    0,
+    0.5,
+    35
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_pants_07"
+  },
   "272609": {
    "n": "Premier Linked Greaves",
    "q": 3,
@@ -201627,6 +202241,56 @@
    "set": "",
    "ic": -1,
    "icon": "inv_helmet_05"
+  },
+  "274239": {
+   "n": "Premier Warlord's Scaled Faceguard",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    14,
+    8,
+    0,
+    0,
+    1.0,
+    35
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_05"
+  },
+  "274241": {
+   "n": "Premier General's Scaled Pauldrons",
+   "q": 4,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    14,
+    8,
+    0,
+    0,
+    0,
+    27
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_20"
   },
   "274244": {
    "n": "Premier Lamellar Breastplate",
@@ -202527,6 +203191,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_ring_25"
+  },
+  "275973": {
+   "n": "Tracker's Signet of Brilliance",
+   "q": 3,
+   "sl": "Finger",
+   "sub": "",
+   "v": [
+    10,
+    0,
+    0,
+    0,
+    1.0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_ring_09"
   },
   "275975": {
    "n": "Tracker's Signet of Vigilance",
@@ -203877,6 +204566,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shield_1h_raidhyjalc60_d_01"
+  },
+  "279269": {
+   "n": "Fel Cape",
+   "q": 4,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_01"
   },
   "279487": {
    "n": "Shoulders of the First Priestess",
@@ -206317,6 +207031,7 @@
    "k": "raid10",
    "note": "Lidera chechu · Tamaño estimado por los apuntados",
    "asis": {
+    "Axx (Ardi Beltza)": "Confirmados",
     "Feromona": "Confirmados",
     "Torvik": "Confirmados",
     "Antha": "Confirmados",
@@ -206334,6 +207049,7 @@
    "closes": 1798574400,
    "roster": false,
    "sets": {
+    "Axx (Ardi Beltza)": 141,
     "Feromona": 223,
     "Torvik": 155,
     "Antha": 199,
@@ -206357,6 +207073,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Axx (Ardi Beltza)": "Confirmados",
     "Cazalleta": "Confirmados",
     "Gloul": "Confirmados",
     "Meuca": "Confirmados",
@@ -206369,6 +207086,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Axx (Ardi Beltza)": 141,
     "Cazalleta": 208,
     "Gloul": 169,
     "Meuca": 198,
