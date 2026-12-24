@@ -227,6 +227,119 @@
      "de": "Blackrock Depths · Lord Roccor"
     }
    ]
+  },
+  {
+   "clase": "Druid",
+   "spec": "Feral DPS",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278488,
+     "nombre": "Thaloruun, Crown of the Wild King",
+     "ench": "Lesser Arcane Amalgamation (s:15402)",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Neck",
+     "id": 19491,
+     "nombre": "Amulet of the Darkmoon",
+     "ench": "Enchant Necklace - Agility",
+     "de": "Misión · 1200 Tickets - Amulet of the Darkmoon"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 278660,
+     "nombre": "Twin Fang Mantle",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "The Barrow Deeps · Khalith the Dreadspinner"
+    },
+    {
+     "hueco": "Chest",
+     "id": 252484,
+     "nombre": "Timbermaw Tunic",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Waist",
+     "id": 272396,
+     "nombre": "Shifter's Belt",
+     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Legs",
+     "id": 15065,
+     "nombre": "Warbear Woolies",
+     "ench": "Lesser Arcane Amalgamation (s:15402)",
+     "de": "Crafteo · Peletería"
+    },
+    {
+     "hueco": "Feet",
+     "id": 278930,
+     "nombre": "Stillwater Striders",
+     "ench": "Enchant Boots - Greater Agility",
+     "de": "The Barrow Deeps · Well of Sorrow"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278435,
+     "nombre": "Bands of the Abyss",
+     "ench": "Enchant Bracer - Superior Agility",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280209,
+     "nombre": "Gloves of Stolen Divinity",
+     "ench": "Enchant Gloves - Greater Agility",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 19325,
+     "nombre": "Don Julio's Band",
+     "de": "Reputación · Frostwolf Clan, exaltado"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278426,
+     "nombre": "Gloomrunner's Ring",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 13965,
+     "nombre": "Blackhand's Breadth",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 280065,
+     "nombre": "Behemoth Bones",
+     "de": "Blackmaw Hold · Blackmaw Behemoth"
+    },
+    {
+     "hueco": "Back",
+     "id": 278412,
+     "nombre": "Cloak of the Unerring",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278477,
+     "nombre": "Sorlandris, Branch of a Thousand Shapes",
+     "ench": "Enchant 2H Weapon - Superior Impact",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Relic",
+     "id": 220606,
+     "nombre": "Idol of the Dream",
+     "de": "Crafteo · Encantamiento"
+    }
+   ]
   }
  ]
 }

@@ -227,6 +227,119 @@
      "de": "Stratholme · Magistrate Barthilas"
     }
    ]
+  },
+  {
+   "clase": "Druid",
+   "spec": "Feral Tank",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278273,
+     "nombre": "Roostkeeper's Visage",
+     "ench": "Lesser Arcanum of Voracity",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Neck",
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
+     "ench": "Enchant Necklace - Strength",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280987,
+     "nombre": "Grovekeeper Spaulders",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Back",
+     "id": 278446,
+     "nombre": "Cloak of the Verdant Conclave",
+     "ench": "Enchant Cloak - Superior Defense",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280988,
+     "nombre": "Grovekeeper Armor",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278300,
+     "nombre": "Astral Bindings",
+     "ench": "Enchant Bracer - Superior Stamina",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280991,
+     "nombre": "Grovekeeper Gauntlets",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Tier · boss por confirmar"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278965,
+     "nombre": "Lover's Guile",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Legs",
+     "id": 280989,
+     "nombre": "Grovekeeper Leggings",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Tier · boss por confirmar"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280990,
+     "nombre": "Grovekeeper Treads",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278945,
+     "nombre": "The Uncertain Circle",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 278208,
+     "nombre": "Seed of Eternity",
+     "de": "Hyjal Summit · Bandalar, Summit Guardian"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 278939,
+     "nombre": "The Hanging Thread",
+     "de": "The Barrow Deeps · Khalith the Dreadspinner"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278228,
+     "nombre": "Halberd of Regret",
+     "ench": "Enchant Weapon - Recovery",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Relic",
+     "id": 279251,
+     "nombre": "Idol of the Ursine Twins",
+     "de": "Crafteo · Encantamiento"
+    }
+   ]
   }
  ]
 }

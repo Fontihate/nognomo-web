@@ -110,6 +110,218 @@
   },
   {
    "class": "druid",
+   "spec": "Druid Feral DPS",
+   "name": "Fase 1",
+   "autor": "Thila",
+   "origen": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47u4zgKBC0gD8AosDBD47xk1QnBF41Yk0oZAG46PsBHza5zgKBI471y0oXBJ47uD8Aok3BK48Jx0oMAL0ddAM47t6ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS4tme",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47u4zgKBC0gD8AosDBD47xk1QnBF41Yk0oZAG46PsBHza5zgKBI471y0oXBJ47uD8Aok3BK48Jx0oMAL0ddAM47t6ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS4tme",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 19491,
+     "name": "Amulet of the Darkmoon",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 278660,
+     "name": "Twin Fang Mantle",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 252484,
+     "name": "Timbermaw Tunic",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272396,
+     "name": "Shifter's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15065,
+     "name": "Warbear Woolies",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 278930,
+     "name": "Stillwater Striders",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 278435,
+     "name": "Bands of the Abyss",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280209,
+     "name": "Gloves of Stolen Divinity",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278426,
+     "name": "Gloomrunner's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278412,
+     "name": "Cloak of the Unerring",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278477,
+     "name": "Sorlandris, Branch of a Thousand Shapes",
+     "enchant_id": "spell:20030",
+     "enchant": "Enchant 2H Weapon - Superior Impact"
+    },
+    "Ranged": {
+     "id": 220606,
+     "name": "Idol of the Dream",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "class": "druid",
+   "spec": "Druid Feral Tank",
+   "name": "Fase 1",
+   "autor": "Thila",
+   "origen": "https://sixtyupgrades.com/forever/set/aBzj9KqwJMn1UeSmf6Q7yD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB47rhzgIBC47-q8AorbBD48V71QnBF48V88A2z7AG472VBH48V98A2z7BI48V-8A8MUBJ47r80oLBK48V_8A2z7AL48J0AM472BAN47qgAO4717BP47uO0oPBQ47q08AonYAS476z",
+   "slots": {
+    "Head": {
+     "id": 278273,
+     "name": "Roostkeeper's Visage",
+     "enchant_id": "spell:15400",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 280987,
+     "name": "Grovekeeper Spaulders",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
+    },
+    "Chest": {
+     "id": 280988,
+     "name": "Grovekeeper Armor",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Wrist": {
+     "id": 278300,
+     "name": "Astral Bindings",
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
+    },
+    "Hands": {
+     "id": 280991,
+     "name": "Grovekeeper Gauntlets",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Waist": {
+     "id": 278965,
+     "name": "Lover's Guile",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280989,
+     "name": "Grovekeeper Leggings",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Feet": {
+     "id": 280990,
+     "name": "Grovekeeper Treads",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Ring 1": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 278208,
+     "name": "Seed of Eternity",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 278939,
+     "name": "The Hanging Thread",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 278228,
+     "name": "Halberd of Regret",
+     "enchant_id": "spell:1248760",
+     "enchant": "Enchant Weapon - Recovery"
+    },
+    "Ranged": {
+     "id": 279251,
+     "name": "Idol of the Ursine Twins",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "class": "druid",
    "spec": "Druid Restoration",
    "name": "Fase 1",
    "autor": "Wowhead",
@@ -1175,6 +1387,118 @@
     "Ranged": {
      "id": 279248,
      "name": "Libram of Infusion",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Paladin Protection",
+   "name": "Fase 1",
+   "autor": "Thila",
+   "origen": "https://www.wowsims.com/forever/paladin/protection/?i=gt#eJyrYJU6zbOBmVWASaqdkYud4+UkQYkPwlzsHPf/C0jMZedi53g3SVBiB0hk3X8Bic/WXOwcG97ySvS7cLFzvP4vIDHNgYud49UkQYl71lwsHA/+CnCxc7yZJAhVAGGwcEx4I8DFwtHfLMjFwnHgL4i99QJI5ft1jBInQIaf+Csg8R5kwuKtjFo7WCVYuQ4wMYwCioDQh9EgpDOwusvKxUAICo2mb6qA0fRNd7CLSU7XwNTYwMjQwMjY0NjUwNDU2FDX1MDI2NjAwMDIwBAAe0E5ZA==",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB48VJ1UcBC47u_8AosEBD48VO1QnBF4vKQ8A2z7AG47rABH48VM8A2z7BI48VL8A2z7BJ47vL8Aol5BK48VK8AgCWAL47HwAM471vAN47qgAO46QVBP47uO8AhfjBQ1NP1S9BR47qo8AhfdAS1aD",
+   "slots": {
+    "Head": {
+     "id": 280937,
+     "name": "Justice Greathelm",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 278495,
+     "name": "King's Covenant",
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
+    },
+    "Shoulders": {
+     "id": 280942,
+     "name": "Justice Pauldrons",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Chest": {
+     "id": 226992,
+     "name": "Soulforge Chestguards",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Wrist": {
+     "id": 278507,
+     "name": "Dream Prison Shackles",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 280938,
+     "name": "Justice Handguards",
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
+    },
+    "Waist": {
+     "id": 278240,
+     "name": "Rootbound Girdle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280940,
+     "name": "Justice Legguards",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Feet": {
+     "id": 280939,
+     "name": "Justice Sabatons",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Ring 1": {
+     "id": 275984,
+     "name": "Warden's Signet of Vigilance",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278927,
+     "name": "Purified Loop",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 278208,
+     "name": "Seed of Eternity",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 22383,
+     "name": "Sageblade",
+     "enchant_id": "spell:22749",
+     "enchant": "Enchant Weapon - Spell Power"
+    },
+    "Off Hand": {
+     "id": 278216,
+     "name": "Bulwark of Lost Seasons",
+     "enchant_id": "spell:1219581",
+     "enchant": "Enchant Shield - Excellent Stamina"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
      "enchant_id": null,
      "enchant": null
     }

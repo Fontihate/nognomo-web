@@ -120,6 +120,126 @@
      "de": "Drop de mundo (BOE)"
     }
    ]
+  },
+  {
+   "clase": "Paladin",
+   "spec": "Protection",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 280937,
+     "nombre": "Justice Greathelm",
+     "ench": "Arcanum of Focus",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278495,
+     "nombre": "King's Covenant",
+     "ench": "Enchant Necklace - Deflection",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280942,
+     "nombre": "Justice Pauldrons",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Back",
+     "id": 278446,
+     "nombre": "Cloak of the Verdant Conclave",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Chest",
+     "id": 226992,
+     "nombre": "Soulforge Chestguards",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278507,
+     "nombre": "Dream Prison Shackles",
+     "ench": "Enchant Bracer - Superior Deflection",
+     "de": "Hyjal Summit · Nythus the Dreambound"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280938,
+     "nombre": "Justice Handguards",
+     "ench": "Enchant Gloves - Holy Power",
+     "de": "Tier · boss por confirmar"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278240,
+     "nombre": "Rootbound Girdle",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Legs",
+     "id": 280940,
+     "nombre": "Justice Legguards",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Tier · boss por confirmar"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280939,
+     "nombre": "Justice Sabatons",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 275984,
+     "nombre": "Warden's Signet of Vigilance",
+     "de": "Reputación · The Watchers, exaltado"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278927,
+     "nombre": "Purified Loop",
+     "de": "The Barrow Deeps · Well of Sorrow"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 278208,
+     "nombre": "Seed of Eternity",
+     "de": "Hyjal Summit · Bandalar, Summit Guardian"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 272437,
+     "nombre": "Adaptive Combat Assistant",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 22383,
+     "nombre": "Sageblade",
+     "ench": "Enchant Weapon - Spell Power",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 278216,
+     "nombre": "Bulwark of Lost Seasons",
+     "ench": "Enchant Shield - Excellent Stamina",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23203,
+     "nombre": "Libram of Fervor",
+     "de": "Drop de mundo (BOE)"
+    }
+   ]
   }
  ]
 }
