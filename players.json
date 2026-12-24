@@ -175699,6 +175699,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Thila": "Confirmados",
     "Javixo": "Confirmados",
     "Kezz": "Confirmados",
     "Cazalleta": "Confirmados",
@@ -175731,6 +175732,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Thila": 32,
     "Javixo": 245,
     "Kezz": 248,
     "Cazalleta": 208,
@@ -176052,11 +176054,15 @@
    "k": "raid",
    "note": "Lidera Paris · Que dia os viene mejor? = Miercoles 30 - 21pm, Lunes 4 - 17pm, Martes 5 - 17pm",
    "asis": {
+    "Gloul": "Confirmados",
+    "Gagskull": "Confirmados",
     "Paris": "Confirmados"
    },
    "closes": 1798646400,
    "roster": false,
    "sets": {
+    "Gloul": 169,
+    "Gagskull": 224,
     "Paris": 140
    }
   },
