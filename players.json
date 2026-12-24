@@ -113,6 +113,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1794376881,
     "source": "log",
@@ -10171,38 +10172,6 @@
    },
    "alts": {},
    "log": "DdvXZH9nhaNByGjR",
-   "prof": [
-    {
-     "id": 186,
-     "name": "Mining",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 182,
-     "name": "Herbalism",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 185,
-     "name": "Cooking",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 356,
-     "name": "Fishing",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 129,
-     "name": "First Aid",
-     "skill": 300,
-     "max": 300
-    }
-   ],
    "seen": [
     [
      1794376881,
@@ -10771,38 +10740,6 @@
     ]
    },
    "log": "V6BcKPDwZzyX2rxa",
-   "prof": [
-    {
-     "id": 186,
-     "name": "Mining",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 182,
-     "name": "Herbalism",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 185,
-     "name": "Cooking",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 356,
-     "name": "Fishing",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 129,
-     "name": "First Aid",
-     "skill": 300,
-     "max": 300
-    }
-   ],
    "seen": [
     [
      1795715518,
@@ -77699,6 +77636,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797724546,
     "source": "log",
@@ -115300,38 +115238,6 @@
      }
     }
    },
-   "prof": [
-    {
-     "id": 165,
-     "name": "Leatherworking",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 393,
-     "name": "Skinning",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 185,
-     "name": "Cooking",
-     "skill": 5,
-     "max": 75
-    },
-    {
-     "id": 356,
-     "name": "Fishing",
-     "skill": 20,
-     "max": 75
-    },
-    {
-     "id": 129,
-     "name": "First Aid",
-     "skill": 67,
-     "max": 75
-    }
-   ],
    "seen": [],
    "race": "orc",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcH4ivxR4iyj44YxhxJ4ixgBAAQAB41adACzgTADzz9BFzJY8AqFUAG4vKqBH41ae8AqFUBI48Gx8AqFUAJ4vKpBK4vKu8AqFUAL46P4AM46P2ANy95AOzJtAPy_8AQy6JAS44DU"
@@ -206592,6 +206498,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Muu Soliny": "Confirmados",
     "Gloul": "Confirmados",
     "vak3ro": "Confirmados",
     "Meuca": "Confirmados",
@@ -206654,6 +206561,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Muu Soliny": 157,
     "Gloul": 169,
     "vak3ro": 24,
     "Meuca": 57,
@@ -206720,6 +206628,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Thila": "Confirmados",
     "Javixo": "Confirmados",
     "Kezz": "Confirmados",
     "Cazalleta": "Confirmados",
@@ -206752,6 +206661,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Thila": 32,
     "Javixo": 245,
     "Kezz": 248,
     "Cazalleta": 208,
