@@ -206998,34 +206998,6 @@
    }
   },
   {
-   "id": "rh-1585446645808758846",
-   "d": "2026-12-29",
-   "t": "21:00",
-   "n": "10 · Barrow Deeps",
-   "k": "raid10",
-   "note": "Lidera Thila · Sonya",
-   "asis": {
-    "Docma": "Confirmados",
-    "Billy": "Confirmados",
-    "Terrak": "Confirmados",
-    "Alejandro Sombritas": "Confirmados",
-    "Lenaoxton": "Confirmados",
-    "Thila": "Confirmados",
-    "xhe": "Tarde"
-   },
-   "closes": 1798574400,
-   "roster": false,
-   "sets": {
-    "xhe": 219,
-    "Docma": 38,
-    "Billy": 191,
-    "Terrak": 20,
-    "Alejandro Sombritas": 35,
-    "Lenaoxton": 63,
-    "Thila": 18
-   }
-  },
-  {
    "id": "rh-1585295101981368422",
    "d": "2026-12-29",
    "t": "21:00",
@@ -207097,6 +207069,34 @@
     "Talon": 216,
     "kak0mena (Islero)": 200,
     "Cille": 22
+   }
+  },
+  {
+   "id": "rh-1585446645808758846",
+   "d": "2026-12-29",
+   "t": "21:30",
+   "n": "10 · Barrow Deeps",
+   "k": "raid10",
+   "note": "Lidera Thila · Sonya",
+   "asis": {
+    "Docma": "Confirmados",
+    "Billy": "Confirmados",
+    "Terrak": "Confirmados",
+    "Alejandro Sombritas": "Confirmados",
+    "Lenaoxton": "Confirmados",
+    "Thila": "Confirmados",
+    "xhe": "Tarde"
+   },
+   "closes": 1798576200,
+   "roster": false,
+   "sets": {
+    "xhe": 219,
+    "Docma": 38,
+    "Billy": 191,
+    "Terrak": 20,
+    "Alejandro Sombritas": 35,
+    "Lenaoxton": 63,
+    "Thila": 18
    }
   },
   {
