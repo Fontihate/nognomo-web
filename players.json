@@ -176041,6 +176041,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Critikarrier": "Confirmados",
     "Javixo (Bru Tota)": "Confirmados",
     "Gangalee": "Confirmados",
     "Terrak": "Confirmados",
@@ -176056,6 +176057,7 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Critikarrier": 34,
     "Javixo (Bru Tota)": 245,
     "Gangalee": 210,
     "Terrak": 20,
