@@ -176041,6 +176041,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Gangalee": "Confirmados",
     "Terrak": "Confirmados",
     "Talon": "Confirmados",
     "Meuca": "Confirmados",
@@ -176054,6 +176055,7 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Gangalee": 210,
     "Terrak": 20,
     "Talon": 216,
     "Meuca": 57,
@@ -176597,6 +176599,7 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
+    "Gangalee": "Confirmados",
     "Cazalleta": "Confirmados",
     "Txojanba": "Confirmados",
     "Docma": "Confirmados",
@@ -176613,6 +176616,7 @@
    "sets": {
     "cicladosano": 19,
     "xhe": 219,
+    "Gangalee": 210,
     "Cazalleta": 208,
     "Txojanba": 54,
     "Docma": 38,
