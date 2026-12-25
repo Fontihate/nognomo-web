@@ -176041,6 +176041,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Terrak": "Confirmados",
     "Talon": "Confirmados",
     "Meuca": "Confirmados",
     "Yun Sam": "Confirmados",
@@ -176053,6 +176054,7 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Terrak": 20,
     "Talon": 216,
     "Meuca": 57,
     "Yun Sam": 145,
