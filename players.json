@@ -176231,6 +176231,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Emar/Rata": "Confirmados",
     "Ömeguita": "Confirmados",
     "Meuca": "Confirmados",
     "Tsugi": "Confirmados",
@@ -176267,6 +176268,7 @@
    "closes": 1798488000,
    "roster": true,
    "sets": {
+    "Emar/Rata": 47,
     "Ömeguita": 217,
     "Meuca": 57,
     "Tsugi": 327,
