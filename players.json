@@ -176041,6 +176041,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Javixo (Bru Tota)": "Confirmados",
     "Gangalee": "Confirmados",
     "Terrak": "Confirmados",
     "Talon": "Confirmados",
@@ -176055,6 +176056,7 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Javixo (Bru Tota)": 245,
     "Gangalee": 210,
     "Terrak": 20,
     "Talon": 216,
@@ -176227,6 +176229,7 @@
    "k": "raid20",
    "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
    "asis": {
+    "Ömeguita": "Confirmados",
     "Meuca": "Confirmados",
     "Tsugi": "Confirmados",
     "Thila": "Confirmados",
@@ -176262,6 +176265,7 @@
    "closes": 1798488000,
    "roster": true,
    "sets": {
+    "Ömeguita": 217,
     "Meuca": 57,
     "Tsugi": 327,
     "Thila": 32,
