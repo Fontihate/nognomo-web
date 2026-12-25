@@ -176641,22 +176641,22 @@
    "k": "raid",
    "note": "Lidera Paris · Que dia os viene mejor? = Miercoles 30 - 21pm, Lunes 4 - 17pm, Martes 5 - 17pm",
    "asis": {
+    "Gagskull": "Confirmados",
     "Gyoon": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Javixo (Bru Tota)": "Confirmados",
     "Yun Sam": "Confirmados",
     "Gloul": "Confirmados",
-    "Gagskull": "Confirmados",
     "Paris": "Confirmados"
    },
    "closes": 1798646400,
    "roster": false,
    "sets": {
+    "Gagskull": 224,
     "Gyoon": 156,
     "Javixo (Bru Tota)": 245,
     "Yun Sam": 145,
     "Gloul": 169,
-    "Gagskull": 224,
     "Paris": 140
    }
   },
