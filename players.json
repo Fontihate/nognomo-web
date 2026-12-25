@@ -89541,6 +89541,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797009635,
     "source": "log",
@@ -175924,6 +175925,28 @@
    }
   },
   {
+   "id": "rh-1586071133147500595",
+   "d": "2026-12-27",
+   "t": "19:00",
+   "n": "40 · Onyxia para malitos",
+   "k": "raid40",
+   "note": "Lidera Fuwar",
+   "asis": {
+    "Corle": "Confirmados",
+    "Fuwar": "Confirmados",
+    "Reckless": "Confirmados",
+    "Paris": "Confirmados"
+   },
+   "closes": 1798394400,
+   "roster": false,
+   "sets": {
+    "Corle": 37,
+    "Fuwar": 326,
+    "Reckless": 151,
+    "Paris": 140
+   }
+  },
+  {
    "id": "rh-1584290167609368678",
    "d": "2026-12-27",
    "t": "21:00",
@@ -175931,6 +175954,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kezz": "Confirmados",
     "Javixo (Bru Tota)": "Confirmados",
     "Muu Soliny": "Confirmados",
     "Gloul": "Confirmados",
@@ -175991,9 +176015,10 @@
     "Ömeguita": "Duda"
    },
    "closes": 1798401600,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Ömeguita": 217,
+    "Kezz": 248,
     "Javixo (Bru Tota)": 245,
     "Muu Soliny": 157,
     "Gloul": 169,
@@ -176049,6 +176074,28 @@
     "Thila": 32,
     "bladorz": 5,
     "Emsis": 43
+   },
+   "team": {
+    "Hectortitas": 159,
+    "Arcash/Deadkel": 62,
+    "Cille": 22,
+    "Yolo": 144,
+    "Vicentarro": 161,
+    "Docma": 38,
+    "Txojanba": 54,
+    "bladorz": 5,
+    "Sacotico": 174,
+    "Emsis": 43,
+    "Thila": 32,
+    "Alejandro Sombritas": 35,
+    "Torvik": 155,
+    "Mommy Issu - Titat": 33,
+    "Axx (Ardi Beltza)": 141,
+    "Faletelol": 59,
+    "Emar/Rata": 47,
+    "Billy": 40,
+    "Fuwar": 51,
+    "Antha": 199
    }
   },
   {
@@ -176092,7 +176139,7 @@
     "Stenald": "Confirmados"
    },
    "closes": 1798488000,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Meuca": 57,
     "Tsugi": 327,
@@ -176122,6 +176169,28 @@
     "Fuwar": 326,
     "kak0mena (Islero)": 200,
     "Stenald": 254
+   },
+   "team": {
+    "Critikarrier": 34,
+    "Terrak": 20,
+    "kak0mena (Islero)": 200,
+    "Paris": 140,
+    "Gloul": 169,
+    "Caramba": 13,
+    "YunSam": 145,
+    "Fuwar": 326,
+    "xhe": 219,
+    "Stenald": 254,
+    "calentito chill": 28,
+    "Muu Soliny": 157,
+    "Talon": 216,
+    "Corle": 31,
+    "Reckless": 151,
+    "Vasilisk": 154,
+    "Gyoon": 156,
+    "Varannis": 167,
+    "Tsugi": 327,
+    "Guiko": null
    }
   },
   {
@@ -176132,6 +176201,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kezz": "Confirmados",
     "Javixo (Bru Tota)": "Confirmados",
     "vak3ro": "Confirmados",
     "Meuca": "Confirmados",
@@ -176193,8 +176263,9 @@
     "Emsis": "Confirmados"
    },
    "closes": 1798488000,
-   "roster": false,
+   "roster": true,
    "sets": {
+    "Kezz": 248,
     "Javixo (Bru Tota)": 245,
     "vak3ro": 24,
     "Meuca": 57,
@@ -176252,6 +176323,28 @@
     "Thila": 32,
     "bladorz": 5,
     "Emsis": 43
+   },
+   "team": {
+    "Kolmor": 173,
+    "Czecras": 171,
+    "Beren 🥔": 139,
+    "Zeon": 15,
+    "skiizik": 175,
+    "robuyo": 8,
+    "Kukucha": 16,
+    "chechu": 166,
+    "Kilya": 11,
+    "Feromona": 223,
+    "Cazalleta": 208,
+    "Dormamu": 184,
+    "cicladosano": 19,
+    "Grem": 31,
+    "Lenaoxton": 63,
+    "Nardur": 138,
+    "Typhosy": 148,
+    "Dayn": 10,
+    "Brencor": 49,
+    "sneats": 39
    }
   },
   {
@@ -176430,7 +176523,7 @@
    "closes": 1798646400,
    "roster": false,
    "sets": {
-    "Gyoon": 262,
+    "Gyoon": 156,
     "Javixo (Bru Tota)": 245,
     "Yun Sam": 145,
     "Gloul": 169,
