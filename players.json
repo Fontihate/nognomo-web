@@ -176041,6 +176041,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Meuca": "Confirmados",
     "Yun Sam": "Confirmados",
     "Gyoon": "Confirmados",
     "Corle": "Confirmados",
@@ -176051,6 +176052,7 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Meuca": 57,
     "Yun Sam": 145,
     "Gyoon": 156,
     "Corle": 37,
