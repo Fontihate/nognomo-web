@@ -31667,6 +31667,12 @@
       "enchant": null
      },
      {
+      "id": 10455,
+      "name": "Chained Essence of Eranikus",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
       "id": 22321,
       "name": "Heart of Wyrmthalak",
       "enchant_id": null,
@@ -48484,7 +48490,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 298,
+     "skill": 299,
      "max": 300
     },
     {
@@ -50685,7 +50691,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 298,
+     "skill": 299,
      "max": 300
     },
     {
@@ -51209,7 +51215,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 298,
+     "skill": 299,
      "max": 300
     },
     {
@@ -85249,32 +85255,6 @@
    "key": "139953626274",
    "alts": {},
    "log": "X1N4DVYFq6d7Hrw3",
-   "prof": [
-    {
-     "id": 197,
-     "name": "Tailoring",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 333,
-     "name": "Enchanting",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "id": 185,
-     "name": "Cooking",
-     "skill": 4,
-     "max": 75
-    },
-    {
-     "id": 129,
-     "name": "First Aid",
-     "skill": 300,
-     "max": 300
-    }
-   ],
    "seen": [
     [
      1797847378,
@@ -151484,7 +151464,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 278,
+     "skill": 285,
      "max": 300
     },
     {
@@ -152543,16 +152523,16 @@
       "enchant": null
      },
      {
-      "id": 273414,
-      "name": "Premier Warlord's Kodohide Helmet",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
       "id": 10588,
       "name": "Goblin Rocket Helmet",
       "enchant_id": "spell:15389",
       "enchant": "Lesser Arcane Amalgamation"
+     },
+     {
+      "id": 273414,
+      "name": "Premier Warlord's Kodohide Helmet",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Shoulders": [
@@ -152619,14 +152599,14 @@
       "enchant": null
      },
      {
-      "id": 274444,
-      "name": "Greater Insignia of the Horde",
+      "id": 2820,
+      "name": "Nifty Stopwatch",
       "enchant_id": null,
       "enchant": null
      },
      {
-      "id": 2820,
-      "name": "Nifty Stopwatch",
+      "id": 274444,
+      "name": "Greater Insignia of the Horde",
       "enchant_id": null,
       "enchant": null
      },
@@ -152673,14 +152653,14 @@
     ],
     "Feet": [
      {
-      "id": 7391,
-      "name": "Swift Boots",
+      "id": 7189,
+      "name": "Goblin Rocket Boots",
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
      },
      {
-      "id": 7189,
-      "name": "Goblin Rocket Boots",
+      "id": 7391,
+      "name": "Swift Boots",
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
      },
@@ -152699,18 +152679,18 @@
       "enchant": null
      }
     ],
-    "Off Hand": [
-     {
-      "id": 4984,
-      "name": "Skull of Impending Doom",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Ranged": [
      {
       "id": 263411,
       "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 4984,
+      "name": "Skull of Impending Doom",
       "enchant_id": null,
       "enchant": null
      }
