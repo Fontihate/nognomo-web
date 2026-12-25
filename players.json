@@ -176675,6 +176675,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Emsis": "Confirmados",
     "Fuwar": "Confirmados",
     "Nardur": "Confirmados",
     "Thila": "Confirmados",
@@ -176684,6 +176685,7 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Emsis": 43,
     "Fuwar": 51,
     "Nardur": 138,
     "Thila": 32,
