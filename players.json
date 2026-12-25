@@ -156625,6 +156625,115 @@
    }
   },
   {
+   "id": 279,
+   "class": "druid",
+   "spec": "Druid Feral DPS",
+   "role": "dps",
+   "name": "alt · Fase 1",
+   "fuente": null,
+   "autor": "Thila",
+   "origen": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47u4zgKBC0gD8AosDBD48WB1QnBF48WC0oZAG46PsBH48WDzgKBI48WE0oXBJ47uD8Aok3BK48WF0oMAL0ddAM47t6ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS4tme",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47u4zgKBC0gD8AosDBD48WB1QnBF48WC0oZAG46PsBH48WDzgKBI48WE0oXBJ47uD8Aok3BK48WF0oMAL0ddAM47t6ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS4tme",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 19491,
+     "name": "Amulet of the Darkmoon",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280993,
+     "name": "Grovekeeper Mantle",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 280994,
+     "name": "Grovekeeper Leathers",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 272396,
+     "name": "Shifter's Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280995,
+     "name": "Grovekeeper Kilt",
+     "enchant_id": "spell:15402",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 280996,
+     "name": "Grovekeeper Sandals",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 278435,
+     "name": "Bands of the Abyss",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280997,
+     "name": "Grovekeeper Mitts",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278426,
+     "name": "Gloomrunner's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280065,
+     "name": "Behemoth Bones",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278412,
+     "name": "Cloak of the Unerring",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278477,
+     "name": "Sorlandris, Branch of a Thousand Shapes",
+     "enchant_id": "spell:20030",
+     "enchant": "Enchant 2H Weapon - Superior Impact"
+    },
+    "Ranged": {
+     "id": 220606,
+     "name": "Idol of the Dream",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 150,
    "class": "druid",
    "spec": "Druid Feral DPS",
@@ -175932,6 +176041,8 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Yun Sam": "Confirmados",
+    "Gyoon": "Confirmados",
     "Corle": "Confirmados",
     "Fuwar": "Confirmados",
     "Reckless": "Confirmados",
@@ -175940,6 +176051,8 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Yun Sam": 145,
+    "Gyoon": 156,
     "Corle": 37,
     "Fuwar": 326,
     "Reckless": 151,

@@ -1,97 +1,13 @@
 {
  "Warrior Fury": {
-  "Shattering Star Girdle": [
-   {
-    "id": 278308,
-    "n": "Moonsplitter Cord"
-   },
-   {
-    "id": 279517,
-    "n": "Frost Giant Belt"
-   },
-   {
-    "id": 279497,
-    "n": "Warbelt of the Wildlord"
-   },
-   {
-    "id": 278616,
-    "n": "Winterhide Cinch"
-   }
-  ],
-  "Blackhand's Breadth": [
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
-   },
-   {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   }
-  ],
-  "Bearclaw Bracers": [
-   {
-    "id": 278549,
-    "n": "Bracers of Royal Authority"
-   },
-   {
-    "id": 278977,
-    "n": "Nightwarden Bindings"
-   }
-  ],
-  "Stormwraith's Talon": [
-   {
-    "id": 278224,
-    "n": "Yjn'raathma, Sword of the Still Wind"
-   },
-   {
-    "id": 278218,
-    "n": "Rumination"
-   },
-   {
-    "id": 278447,
-    "n": "Sacred Glade Talwar"
-   },
-   {
-    "id": 18202,
-    "n": "Eskhandar's Left Claw"
-   }
-  ],
-  "Cloak of the Unerring": [
-   {
-    "id": 18204,
-    "n": "Eskhandar's Pelt"
-   }
-  ],
   "Heart of Wyrmthalak": [
    {
-    "id": 11815,
-    "n": "Hand of Justice"
+    "id": 13965,
+    "n": "Blackhand's Breadth"
    },
    {
     "id": 19289,
     "n": "Darkmoon Card: Maelstrom"
-   }
-  ],
-  "Ring of Last Light": [
-   {
-    "id": 19325,
-    "n": "Don Julio's Band"
-   }
-  ],
-  "Shoulders of Glory": [
-   {
-    "id": 278297,
-    "n": "Thundercrest Pauldrons"
-   }
-  ],
-  "Greaves of Glory": [
-   {
-    "id": 278459,
-    "n": "Direclaw Greaves"
    }
   ],
   "Hand of Justice": [
@@ -104,34 +20,54 @@
     "n": "Darkmoon Card: Maelstrom"
    }
   ],
-  "Grips of Fading Life": [
-   {
-    "id": 280209,
-    "n": "Gloves of Stolen Divinity"
-   }
-  ],
   "Eskhandar's Pelt": [
    {
     "id": 278412,
     "n": "Cloak of the Unerring"
    }
   ],
+  "Grips of Fading Life": [
+   {
+    "id": 280209,
+    "n": "Gloves of Stolen Divinity"
+   }
+  ],
+  "Shoulders of Glory": [
+   {
+    "id": 278297,
+    "n": "Thundercrest Pauldrons"
+   }
+  ],
+  "Vest of the Lightless Sky": [
+   {
+    "id": 278452,
+    "n": "Warplate of Burden"
+   }
+  ],
+  "Cloak of the Unerring": [
+   {
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
+   }
+  ],
   "Rumination": [
-   {
-    "id": 18202,
-    "n": "Eskhandar's Left Claw"
-   },
-   {
-    "id": 278220,
-    "n": "Stormwraith's Talon"
-   },
    {
     "id": 278224,
     "n": "Yjn'raathma, Sword of the Still Wind"
    },
    {
-    "id": 278447,
-    "n": "Sacred Glade Talwar"
+    "id": 871,
+    "n": "Flurry Axe"
+   }
+  ],
+  "Persuader": [
+   {
+    "id": 272452,
+    "n": "Premier High Warlord's Blade"
+   },
+   {
+    "id": 1728,
+    "n": "Teebu's Blazing Longsword"
    }
   ],
   "Cutthroat's Signet": [
@@ -144,22 +80,56 @@
     "n": "Engraved Band"
    },
    {
-    "id": 17713,
-    "n": "Blackstone Ring"
-   },
-   {
     "id": 13098,
     "n": "Painweaver Band"
+   },
+   {
+    "id": 17713,
+    "n": "Blackstone Ring"
+   }
+  ],
+  "Blackhand's Breadth": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   }
+  ],
+  "Flurry Axe": [
+   {
+    "id": 272684,
+    "n": "Premier High Warlord's Quickblade"
+   },
+   {
+    "id": 279259,
+    "n": "Ironwood Blade"
+   },
+   {
+    "id": 279261,
+    "n": "Greenhammer"
    }
   ],
   "Dark Warder's Pauldrons": [
    {
-    "id": 12927,
-    "n": "Truestrike Shoulders"
+    "id": 272509,
+    "n": "Premier General's Mortarplate Shoulders"
    },
    {
-    "id": 20517,
-    "n": "Razorsteel Shoulders"
+    "id": 12927,
+    "n": "Truestrike Shoulders"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
    }
   ],
   "Bloodseeker": [
@@ -172,34 +142,10 @@
     "n": "Deep Jungle Rifle"
    }
   ],
-  "Flurry Axe": [
-   {
-    "id": 279259,
-    "n": "Ironwood Blade"
-   },
-   {
-    "id": 279261,
-    "n": "Greenhammer"
-   },
-   {
-    "id": 12590,
-    "n": "Felstriker"
-   },
-   {
-    "id": 19103,
-    "n": "Frostbite"
-   }
-  ],
   "Furbolg Berserker's Boots": [
    {
     "id": 226857,
     "n": "Battleboots of Heroism"
-   }
-  ],
-  "Mark of Fordring": [
-   {
-    "id": 19491,
-    "n": "Amulet of the Darkmoon"
    }
   ],
   "Don Julio's Band": [
@@ -212,12 +158,6 @@
    {
     "id": 13959,
     "n": "Omokk's Girth Restrainer"
-   }
-  ],
-  "Persuader": [
-   {
-    "id": 1728,
-    "n": "Teebu's Blazing Longsword"
    }
   ]
  },
