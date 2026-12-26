@@ -20006,7 +20006,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 17,
+     "skill": 25,
      "max": 75
     },
     {
@@ -20324,8 +20324,8 @@
     {
      "id": 129,
      "name": "First Aid",
-     "skill": 221,
-     "max": 225
+     "skill": 300,
+     "max": 300
     }
    ],
    "seen": [
@@ -64155,7 +64155,7 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 299,
+     "skill": 300,
      "max": 300
     },
     {
@@ -86185,7 +86185,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 288,
+     "skill": 289,
      "max": 300
     },
     {
@@ -86788,7 +86788,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 288,
+     "skill": 289,
      "max": 300
     },
     {
@@ -141492,6 +141492,12 @@
       "name": "Kentic Amice",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 14538,
+      "name": "Deadwalker Mantle",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Legs": [
@@ -141500,28 +141506,104 @@
       "name": "Kilt of the Atal'ai Prophet",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 280066,
+      "name": "Trousers of the Ebon Giant",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Wrist": [
      {
       "id": 226953,
       "name": "Virtuous Wraps",
-      "enchant_id": "spell:13622",
-      "enchant": "Enchant Bracer - Lesser Intellect"
+      "enchant_id": "spell:13939",
+      "enchant": "Enchant Bracer - Greater Strength"
      }
     ],
     "Hands": [
      {
       "id": 226958,
       "name": "Virtuous Hands",
-      "enchant_id": "spell:13620",
-      "enchant": "Enchant Gloves - Fishing"
+      "enchant_id": "spell:13948",
+      "enchant": "Enchant Gloves - Minor Haste"
      }
     ],
     "Main Hand": [
      {
       "id": 275698,
       "name": "Yaely's Mending Tool",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13964,
+      "name": "Witchblade",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Chest": [
+     {
+      "id": 13346,
+      "name": "Robes of the Exalted",
+      "enchant_id": "spell:13858",
+      "enchant": "Enchant Chest - Superior Stamina"
+     }
+    ],
+    "Feet": [
+     {
+      "id": 11822,
+      "name": "Omnicast Boots",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Ring 2": [
+     {
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 16058,
+      "name": "Fordring's Seal",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Trinket 2": [
+     {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 11819,
+      "name": "Second Wind",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 22329,
+      "name": "Scepter of Interminable Focus",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 15805,
+      "name": "Penelope's Rose",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 13524,
+      "name": "Skull of Burning Shadows",
       "enchant_id": null,
       "enchant": null
      }
@@ -141534,48 +141616,10 @@
       "enchant": null
      }
     ],
-    "Chest": [
-     {
-      "id": 13346,
-      "name": "Robes of the Exalted",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Ring 2": [
-     {
-      "id": 16058,
-      "name": "Fordring's Seal",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Trinket 1": [
      {
       "id": 272439,
       "name": "Serenity Field",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Trinket 2": [
-     {
-      "id": 11819,
-      "name": "Second Wind",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Off Hand": [
-     {
-      "id": 15805,
-      "name": "Penelope's Rose",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 13524,
-      "name": "Skull of Burning Shadows",
       "enchant_id": null,
       "enchant": null
      }
@@ -141600,8 +141644,8 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 225,
-     "max": 225
+     "skill": 266,
+     "max": 300
     },
     {
      "id": 185,
@@ -142024,8 +142068,8 @@
     {
      "id": 333,
      "name": "Enchanting",
-     "skill": 225,
-     "max": 225
+     "skill": 266,
+     "max": 300
     },
     {
      "id": 185,
@@ -151956,14 +152000,14 @@
       "enchant": null
      },
      {
-      "id": 10418,
-      "name": "Glimmering Mithril Insignia",
+      "id": 1404,
+      "name": "Tidal Charm",
       "enchant_id": null,
       "enchant": null
      },
      {
-      "id": 1404,
-      "name": "Tidal Charm",
+      "id": 10418,
+      "name": "Glimmering Mithril Insignia",
       "enchant_id": null,
       "enchant": null
      },
@@ -151982,8 +152026,8 @@
       "enchant": null
      },
      {
-      "id": 2820,
-      "name": "Nifty Stopwatch",
+      "id": 277844,
+      "name": "Mirage Mirror",
       "enchant_id": null,
       "enchant": null
      },
@@ -151994,8 +152038,8 @@
       "enchant": null
      },
      {
-      "id": 277844,
-      "name": "Mirage Mirror",
+      "id": 2820,
+      "name": "Nifty Stopwatch",
       "enchant_id": null,
       "enchant": null
      },
@@ -152036,14 +152080,14 @@
     ],
     "Feet": [
      {
-      "id": 7189,
-      "name": "Goblin Rocket Boots",
+      "id": 7391,
+      "name": "Swift Boots",
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
      },
      {
-      "id": 7391,
-      "name": "Swift Boots",
+      "id": 7189,
+      "name": "Goblin Rocket Boots",
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
      },
@@ -152062,18 +152106,18 @@
       "enchant": null
      }
     ],
-    "Off Hand": [
-     {
-      "id": 4984,
-      "name": "Skull of Impending Doom",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Ranged": [
      {
       "id": 263411,
       "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Off Hand": [
+     {
+      "id": 4984,
+      "name": "Skull of Impending Doom",
       "enchant_id": null,
       "enchant": null
      }
@@ -158064,6 +158108,115 @@
    }
   },
   {
+   "id": 283,
+   "class": "hunter",
+   "spec": "Hunter Beast Mastery",
+   "role": "dps",
+   "name": "Turret (pet) · Fase 1",
+   "fuente": null,
+   "autor": "toxickevinferm",
+   "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB48Ui1UYBC47-q8AosDAD48UhBF48Ug0oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK48Ud0oMAL47t6AM47uBANzJtAO0aQBP472S8AhfjBQ47xt2idBS47qr8A22K",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB48Ui1UYBC47-q8AosDAD48UhBF48Ug0oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK48Ud0oMAL47t6AM47uBANzJtAO0aQBP472S8AhfjBQ47xt2idBS47qr8A22K",
+   "slots": {
+    "Head": {
+     "id": 280898,
+     "name": "Wildstalker's Helm",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280897,
+     "name": "Wildstalker's Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280896,
+     "name": "Wildstalker's Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278436,
+     "name": "Leggings of Borrowed Flesh",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280894,
+     "name": "Wildstalker's Greaves",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278499,
+     "name": "Kindred Bands",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280893,
+     "name": "Wildstalker's Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 278426,
+     "name": "Gloomrunner's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278962,
+     "name": "Omenfur Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278669,
+     "name": "Blackmaw Chopper",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 278219,
+     "name": "Featherstorm Longbow",
+     "enchant_id": "spell:1307050",
+     "enchant": "SAF-T Ultra Precision Scope"
+    }
+   }
+  },
+  {
    "id": 200,
    "class": "hunter",
    "spec": "Hunter Beast Mastery",
@@ -158282,6 +158435,115 @@
    }
   },
   {
+   "id": 282,
+   "class": "hunter",
+   "spec": "Hunter Marksmanship",
+   "role": "dps",
+   "name": "Turret (Hawk + pet) · Fase 1",
+   "fuente": null,
+   "autor": "toxickevinferm",
+   "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB48Ui1UYBC47-q8AosDAD48UhBF48Ug0oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK48Ud0oMAL47uBAM47t6ANzJtAO0aQBP472S8AhfjBQ47xt2idBS47qr8A22K",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB48Ui1UYBC47-q8AosDAD48UhBF48Ug0oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK48Ud0oMAL47uBAM47t6ANzJtAO0aQBP472S8AhfjBQ47xt2idBS47qr8A22K",
+   "slots": {
+    "Head": {
+     "id": 280898,
+     "name": "Wildstalker's Helm",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280897,
+     "name": "Wildstalker's Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280896,
+     "name": "Wildstalker's Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278436,
+     "name": "Leggings of Borrowed Flesh",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280894,
+     "name": "Wildstalker's Greaves",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278499,
+     "name": "Kindred Bands",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 280893,
+     "name": "Wildstalker's Gauntlets",
+     "enchant_id": "spell:20012",
+     "enchant": "Enchant Gloves - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278426,
+     "name": "Gloomrunner's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278962,
+     "name": "Omenfur Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278669,
+     "name": "Blackmaw Chopper",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 278219,
+     "name": "Featherstorm Longbow",
+     "enchant_id": "spell:1307050",
+     "enchant": "SAF-T Ultra Precision Scope"
+    }
+   }
+  },
+  {
    "id": 201,
    "class": "hunter",
    "spec": "Hunter Marksmanship",
@@ -158496,6 +158758,121 @@
      "name": "Bloodseeker",
      "enchant_id": "spell:12460",
      "enchant": "Sniper Scope"
+    }
+   }
+  },
+  {
+   "id": 284,
+   "class": "hunter",
+   "spec": "Hunter Survival",
+   "role": "dps",
+   "name": "Melee (pet) · Fase 1",
+   "fuente": null,
+   "autor": "toxickevinferm",
+   "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB47u41UYBC47-q8AosDAD48UhBF47130oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK47qdzJcAL47uBAM472BAN1MRAO0c5BP0L88AhfjBQz6MzIqBR0O41jYBS47xq8A22K",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB47u41UYBC47-q8AosDAD48UhBF47130oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK47qdzJcAL47uBAM472BAN1MRAO0c5BP0L88AhfjBQz6MzIqBR0O41jYBS47xq8A22K",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249059",
+     "enchant": "Enchant Necklace - Agility"
+    },
+    "Shoulders": {
+     "id": 280897,
+     "name": "Wildstalker's Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 278935,
+     "name": "Scarletfang Vest",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278436,
+     "name": "Leggings of Borrowed Flesh",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280894,
+     "name": "Wildstalker's Greaves",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278499,
+     "name": "Kindred Bands",
+     "enchant_id": "spell:1248599",
+     "enchant": "Enchant Bracer - Superior Agility"
+    },
+    "Hands": {
+     "id": 278205,
+     "name": "Longwatch Handguards",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 17068,
+     "name": "Deathbringer",
+     "enchant_id": "spell:13898",
+     "enchant": "Enchant Weapon - Fiery Weapon"
+    },
+    "Off Hand": {
+     "id": 18392,
+     "name": "Distracting Dagger",
+     "enchant_id": "spell:23800",
+     "enchant": "Enchant Weapon - Agility"
+    },
+    "Ranged": {
+     "id": 278666,
+     "name": "Crystalstring Hornbow",
+     "enchant_id": "spell:1307050",
+     "enchant": "SAF-T Ultra Precision Scope"
     }
    }
   },
@@ -167767,6 +168144,31 @@
    "ic": -1,
    "icon": "inv_shield_02"
   },
+  "14538": {
+   "n": "Deadwalker Mantle",
+   "q": 3,
+   "sl": "Shoulder",
+   "sub": "",
+   "v": [
+    0,
+    11,
+    0,
+    0,
+    0,
+    19
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_shoulder_02"
+  },
   "14553": {
    "n": "Sash of Mercy",
    "q": 4,
@@ -169941,6 +170343,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_jewelry_necklace_08"
+  },
+  "22329": {
+   "n": "Scepter of Interminable Focus",
+   "q": 3,
+   "sl": "Held In Off-hand",
+   "sub": "",
+   "v": [
+    0,
+    8,
+    8,
+    0,
+    1.0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 63,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_wand_07"
   },
   "22334": {
    "n": "Band of Mending",

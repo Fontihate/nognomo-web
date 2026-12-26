@@ -363,6 +363,127 @@
     },
     {
      "hueco": "Neck",
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
+     "ench": "Enchant Necklace - Agility",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280897,
+     "nombre": "Wildstalker's Spaulders",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278935,
+     "nombre": "Scarletfang Vest",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "The Barrow Deeps · Khalith the Dreadspinner"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278308,
+     "nombre": "Moonsplitter Cord",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278436,
+     "nombre": "Leggings of Borrowed Flesh",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280894,
+     "nombre": "Wildstalker's Greaves",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278499,
+     "nombre": "Kindred Bands",
+     "ench": "Enchant Bracer - Superior Agility",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278205,
+     "nombre": "Longwatch Handguards",
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "Hyjal Summit · Bandalar, Summit Guardian"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278433,
+     "nombre": "Loop of Lingering Echoes",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278945,
+     "nombre": "The Uncertain Circle",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 19289,
+     "nombre": "Darkmoon Card: Maelstrom",
+     "de": "Misión · Darkmoon Elementals Deck"
+    },
+    {
+     "hueco": "Back",
+     "id": 18204,
+     "nombre": "Eskhandar's Pelt",
+     "ench": "Enchant Cloak - Agility",
+     "de": "The Barrow Deeps · Chillhowl"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 17068,
+     "nombre": "Deathbringer",
+     "ench": "Enchant Weapon - Fiery Weapon",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 18392,
+     "nombre": "Distracting Dagger",
+     "ench": "Enchant Weapon - Agility",
+     "de": "Dire Maul · Prince Tortheldrin"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278666,
+     "nombre": "Crystalstring Hornbow",
+     "ench": "SAF-T Ultra Precision Scope",
+     "de": "The Barrow Deeps · Chillhowl"
+    }
+   ]
+  },
+  {
+   "clase": "Hunter",
+   "spec": "Survival",
+   "lista": "raid",
+   "build": "Melee",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278488,
+     "nombre": "Thaloruun, Crown of the Wild King",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Neck",
      "id": 18205,
      "nombre": "Eskhandar's Collar",
      "ench": "Enchant Necklace - Agility",
@@ -580,120 +701,6 @@
      "nombre": "Featherstorm Longbow",
      "ench": "SAF-T Ultra Precision Scope",
      "de": "Hyjal Summit · Sylvestris Dusksong"
-    }
-   ]
-  },
-  {
-   "clase": "Hunter",
-   "spec": "Survival",
-   "lista": "raid",
-   "build": "Weave",
-   "objetos": [
-    {
-     "hueco": "Head",
-     "id": 252605,
-     "nombre": "Black Dragonscale Helm",
-     "ench": "Lesser Arcane Amalgamation (s:15402)",
-     "de": "Crafteo · Peletería"
-    },
-    {
-     "hueco": "Neck",
-     "id": 278271,
-     "nombre": "Seed of Unreason",
-     "ench": "Enchant Necklace - Agility",
-     "de": "Hyjal Summit · Ancient of Decay"
-    },
-    {
-     "hueco": "Shoulder",
-     "id": 280897,
-     "nombre": "Wildstalker's Spaulders",
-     "de": "Hyjal Summit · Kathris the Haunted"
-    },
-    {
-     "hueco": "Chest",
-     "id": 280896,
-     "nombre": "Wildstalker's Breastplate",
-     "ench": "Enchant Chest - Greater Stats",
-     "de": "Hyjal Summit · The Wild King"
-    },
-    {
-     "hueco": "Waist",
-     "id": 278308,
-     "nombre": "Moonsplitter Cord",
-     "de": "Hyjal Summit · Anara Chillwind"
-    },
-    {
-     "hueco": "Legs",
-     "id": 278436,
-     "nombre": "Leggings of Borrowed Flesh",
-     "ench": "Lesser Arcane Amalgamation (s:15402)",
-     "de": "Hyjal Summit · Gharalis the Abyssal"
-    },
-    {
-     "hueco": "Feet",
-     "id": 280894,
-     "nombre": "Wildstalker's Greaves",
-     "ench": "Enchant Boots - Speed",
-     "de": "Hyjal Summit · Tracker Stillwind"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 278499,
-     "nombre": "Kindred Bands",
-     "ench": "Enchant Bracer - Superior Agility",
-     "de": "Hyjal Summit · Sylvestris Dusksong"
-    },
-    {
-     "hueco": "Hands",
-     "id": 278205,
-     "nombre": "Longwatch Handguards",
-     "ench": "Enchant Gloves - Greater Agility",
-     "de": "Hyjal Summit · Bandalar, Summit Guardian"
-    },
-    {
-     "hueco": "Finger 1",
-     "id": 278433,
-     "nombre": "Loop of Lingering Echoes",
-     "de": "Hyjal Summit · Gharalis the Abyssal"
-    },
-    {
-     "hueco": "Finger 2",
-     "id": 19325,
-     "nombre": "Don Julio's Band",
-     "de": "Reputación · Frostwolf Clan, exaltado"
-    },
-    {
-     "hueco": "Trinket 1",
-     "id": 22321,
-     "nombre": "Heart of Wyrmthalak",
-     "de": "Blackrock Spire · Overlord Wyrmthalak"
-    },
-    {
-     "hueco": "Trinket 2",
-     "id": 13965,
-     "nombre": "Blackhand's Breadth",
-     "de": "Misión · For The Horde!"
-    },
-    {
-     "hueco": "Back",
-     "id": 278259,
-     "nombre": "Phantom Commander Cloak",
-     "ench": "Enchant Cloak - Agility",
-     "de": "Hyjal Summit · Vaelorian"
-    },
-    {
-     "hueco": "Main Hand",
-     "id": 278614,
-     "nombre": "Strataspike",
-     "ench": "Enchant 2H Weapon - Agility",
-     "de": "The Barrow Deeps · Amethrax"
-    },
-    {
-     "hueco": "Ranged",
-     "id": 278666,
-     "nombre": "Crystalstring Hornbow",
-     "ench": "SAF-T Ultra Precision Scope",
-     "de": "The Barrow Deeps · Chillhowl"
     }
    ]
   }

@@ -121,6 +121,120 @@
    "objetos": [
     {
      "hueco": "Head",
+     "id": 280898,
+     "nombre": "Wildstalker's Helm",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Neck",
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
+     "ench": "Enchant Necklace - Agility",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280897,
+     "nombre": "Wildstalker's Spaulders",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280896,
+     "nombre": "Wildstalker's Breastplate",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278308,
+     "nombre": "Moonsplitter Cord",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278436,
+     "nombre": "Leggings of Borrowed Flesh",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280894,
+     "nombre": "Wildstalker's Greaves",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278499,
+     "nombre": "Kindred Bands",
+     "ench": "Enchant Bracer - Superior Agility",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280893,
+     "nombre": "Wildstalker's Gauntlets",
+     "ench": "Enchant Gloves - Greater Agility",
+     "de": "Tier · boss por confirmar"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278426,
+     "nombre": "Gloomrunner's Ring",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 278433,
+     "nombre": "Loop of Lingering Echoes",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 13965,
+     "nombre": "Blackhand's Breadth",
+     "de": "Misión · For The Horde!"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 19120,
+     "nombre": "Rune of the Guard Captain",
+     "de": "Misión · Job Opening: Guard Captain of Revantusk Village"
+    },
+    {
+     "hueco": "Back",
+     "id": 278962,
+     "nombre": "Omenfur Pelt",
+     "ench": "Enchant Cloak - Agility",
+     "de": "The Barrow Deeps · Elder Tangleclaw"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278669,
+     "nombre": "Blackmaw Chopper",
+     "ench": "Enchant 2H Weapon - Agility",
+     "de": "The Barrow Deeps · Elder Tangleclaw"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278219,
+     "nombre": "Featherstorm Longbow",
+     "ench": "SAF-T Ultra Precision Scope",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    }
+   ]
+  },
+  {
+   "clase": "Hunter",
+   "spec": "Beast Mastery",
+   "lista": "raid",
+   "build": "Turret",
+   "objetos": [
+    {
+     "hueco": "Head",
      "id": 252605,
      "nombre": "Black Dragonscale Helm",
      "ench": "Lesser Arcane Amalgamation (s:15402)",
