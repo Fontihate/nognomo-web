@@ -177346,7 +177346,6 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
-    "Ömeguita": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Cazalleta": "Confirmados",
     "Gloul": "Confirmados",
@@ -177355,7 +177354,8 @@
     "Morge Simpson": "Confirmados",
     "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
-    "Cille": "Confirmados"
+    "Cille": "Confirmados",
+    "Ömeguita": "Duda"
    },
    "closes": 1798488000,
    "roster": false,
