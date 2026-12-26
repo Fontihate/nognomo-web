@@ -36,7 +36,7 @@ El bot recoge los datos y publica archivos JSON. La web es estática, sin servid
 
 ## 📦 Listas BIS en JSON (para addons y otros programas)
 
-**[`bis.json`](https://fontihate.github.io/nognomo-web/bis.json)** tiene las listas BIS de Fase 1 de todas las clases: las de WoWSims, xnwlk (warlock), doublezug (priest holy), Wowhead (healers resto) y Thila. Lo publica el bot solo, así que siempre está al día.
+**[`bis.json`](https://fontihate.github.io/nognomo-web/bis.json)** tiene las listas BIS de Fase 1 de todas las clases: las de WoWSims, xnwlk (warlock), toxickevinferm (hunter), doublezug (priest holy), Wowhead (healers resto) y Thila. Lo publica el bot solo, así que siempre está al día.
 
 - URL: `https://fontihate.github.io/nognomo-web/bis.json` o `https://raw.githubusercontent.com/Fontihate/nognomo-web/main/bis.json`
 - Formato 1: `{"formato": 1, "listas": [{"class", "spec", "name", "autor", "origen", "wowhead", "slots": {"Head": {"id", "name", "enchant_id", "enchant"}, …}}]}`
