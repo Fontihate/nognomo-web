@@ -176812,6 +176812,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Caramba": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Grunx": "Confirmados",
     "Critikarrier": "Confirmados",
@@ -176829,6 +176830,7 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Caramba": 13,
     "kak0mena (Islero)": 200,
     "Critikarrier": 34,
     "Javixo (Bru Tota)": 245,
