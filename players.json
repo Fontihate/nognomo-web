@@ -158113,7 +158113,10 @@
    "spec": "Hunter Beast Mastery",
    "role": "dps",
    "name": "Turret (pet) · Fase 1",
-   "fuente": null,
+   "fuente": [
+    "toxickevinferm",
+    "https://toxickevinferm.github.io/hunter-guide/raid/"
+   ],
    "autor": "toxickevinferm",
    "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB48Ui1UYBC47-q8AosDAD48UhBF48Ug0oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK48Ud0oMAL47t6AM47uBANzJtAO0aQBP472S8AhfjBQ47xt2idBS47qr8A22K",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB48Ui1UYBC47-q8AosDAD48UhBF48Ug0oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK48Ud0oMAL47t6AM47uBANzJtAO0aQBP472S8AhfjBQ47xt2idBS47qr8A22K",
@@ -158440,7 +158443,10 @@
    "spec": "Hunter Marksmanship",
    "role": "dps",
    "name": "Turret (Hawk + pet) · Fase 1",
-   "fuente": null,
+   "fuente": [
+    "toxickevinferm",
+    "https://toxickevinferm.github.io/hunter-guide/raid/"
+   ],
    "autor": "toxickevinferm",
    "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB48Ui1UYBC47-q8AosDAD48UhBF48Ug0oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK48Ud0oMAL47uBAM47t6ANzJtAO0aQBP472S8AhfjBQ47xt2idBS47qr8A22K",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAAQBB48Ui1UYBC47-q8AosDAD48UhBF48Ug0oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK48Ud0oMAL47uBAM47t6ANzJtAO0aQBP472S8AhfjBQ47xt2idBS47qr8A22K",
@@ -158767,7 +158773,10 @@
    "spec": "Hunter Survival",
    "role": "dps",
    "name": "Melee (pet) · Fase 1",
-   "fuente": null,
+   "fuente": [
+    "toxickevinferm",
+    "https://toxickevinferm.github.io/hunter-guide/raid/"
+   ],
    "autor": "toxickevinferm",
    "origen": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB47u41UYBC47-q8AosDAD48UhBF47130oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK47qdzJcAL47uBAM472BAN1MRAO0c5BP0L88AhfjBQz6MzIqBR0O41jYBS47xq8A22K",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/orc/FQBgcAAAAARBB47u41UYBC47-q8AosDAD48UhBF47130oZAG47sEBH47uE1UYBI48Ue8A8MUBJ47vD8Aok3BK47qdzJcAL47uBAM472BAN1MRAO0c5BP0L88AhfjBQz6MzIqBR0O41jYBS47xq8A22K",
