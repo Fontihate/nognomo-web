@@ -232,6 +232,125 @@
      "de": "Misión · The Legend of Korrak"
     }
    ]
+  },
+  {
+   "clase": "Warrior",
+   "spec": "Fury",
+   "lista": "raid",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 278488,
+     "nombre": "Thaloruun, Crown of the Wild King",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Neck",
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
+     "ench": "Enchant Necklace - Strength",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280903,
+     "nombre": "Shoulders of Glory",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Chest",
+     "id": 278452,
+     "nombre": "Warplate of Burden",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Raid · boss por confirmar"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278308,
+     "nombre": "Moonsplitter Cord",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Legs",
+     "id": 278486,
+     "nombre": "Mortal King Legguards",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280900,
+     "nombre": "Greaves of Glory",
+     "ench": "Enchant Boots - Greater Agility",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278977,
+     "nombre": "Nightwarden Bindings",
+     "ench": "Enchant Bracer - Superior Strength",
+     "de": "The Barrow Deeps · Cache of the Warden"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278537,
+     "nombre": "Great-Horn Gauntlets",
+     "ench": "Enchant Gloves - Greater Strength",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278311,
+     "nombre": "Ring of Last Light",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 11815,
+     "nombre": "Hand of Justice",
+     "de": "Blackrock Depths · Emperor Dagran Thaurissan"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Back",
+     "id": 278412,
+     "nombre": "Cloak of the Unerring",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 17068,
+     "nombre": "Deathbringer",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Off Hand",
+     "id": 278218,
+     "nombre": "Rumination",
+     "ench": "Enchant Weapon - Crusader",
+     "de": "Hyjal Summit · Vaelorian"
+    },
+    {
+     "hueco": "Ranged",
+     "id": 278666,
+     "nombre": "Crystalstring Hornbow",
+     "de": "The Barrow Deeps · Chillhowl"
+    }
+   ]
   }
  ]
 }

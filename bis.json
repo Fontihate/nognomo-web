@@ -3371,8 +3371,8 @@
    "spec": "Warlock Demonology",
    "name": "Fire Demo · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF47q8AG0PFAH47tVAI48UZBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF47q8AG0PFAH47tVAI48UZBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
@@ -3393,8 +3393,8 @@
      "enchant": null
     },
     "Chest": {
-     "id": 278236,
-     "name": "Robe of Withered Boughs",
+     "id": 280883,
+     "name": "Demonheart Robes",
      "enchant_id": null,
      "enchant": null
     },
@@ -3405,8 +3405,8 @@
      "enchant": null
     },
     "Legs": {
-     "id": 278389,
-     "name": "Wildweave Pants",
+     "id": 280886,
+     "name": "Demonheart Leggings",
      "enchant_id": null,
      "enchant": null
     },
@@ -4005,7 +4005,7 @@
   {
    "class": "warrior",
    "spec": "Warrior Fury",
-   "name": "WoWSims · Fase 1",
+   "name": "Fase 1",
    "autor": "WoWSims",
    "origen": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD48UnBF47uU0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47vp0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQz6M0oiBR47qq0oiAS47xq",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD48UnBF47uU0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47vp0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQz6M0oiBR47qq0oiAS47xq",
