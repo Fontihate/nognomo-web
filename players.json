@@ -178041,7 +178041,7 @@
     "chechu": "Confirmados"
    },
    "closes": 1798574400,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Cazalleta": 208,
     "Axx (Ardi Beltza)": 141,
@@ -178057,6 +178057,18 @@
     "Dayn": 10,
     "Yolo": 144,
     "chechu": 166
+   },
+   "team": {
+    "Kolmor": 173,
+    "chechu": 166,
+    "Yolo": 144,
+    "Antha": 199,
+    "Fuwar": 51,
+    "Torvik": 155,
+    "vak3ro": 24,
+    "sneats": 39,
+    "Feromona": 236,
+    "Dayn": 10
    }
   },
   {
