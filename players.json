@@ -178079,9 +178079,9 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Ömeguita": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
-    "Cazalleta": "Confirmados",
     "Gloul": "Confirmados",
     "Meuca": "Confirmados",
     "Reckless": "Confirmados",
@@ -178093,9 +178093,9 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "Ömeguita": 217,
     "Axx (Ardi Beltza)": 141,
-    "Cazalleta": 208,
     "Gloul": 169,
     "Meuca": 198,
     "Reckless": 151,
@@ -178112,7 +178112,6 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
-    "Cazalleta": "Confirmados",
     "Txojanba": "Confirmados",
     "Docma": "Confirmados",
     "Billy": "Confirmados",
@@ -178128,7 +178127,6 @@
    "sets": {
     "cicladosano": 19,
     "xhe": 219,
-    "Cazalleta": 208,
     "Txojanba": 54,
     "Docma": 38,
     "Billy": 191,
