@@ -146551,7 +146551,6 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
     "time": 1798079449,
     "source": "log",
@@ -176813,6 +176812,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "kak0mena (Islero)": "Confirmados",
     "Grunx": "Confirmados",
     "Critikarrier": "Confirmados",
     "Javixo (Bru Tota)": "Confirmados",
@@ -176829,6 +176829,7 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "kak0mena (Islero)": 200,
     "Critikarrier": 34,
     "Javixo (Bru Tota)": 245,
     "Terrak": 20,
@@ -177414,6 +177415,8 @@
    "k": "raid",
    "note": "Lidera Paris · Que dia os viene mejor? = Miercoles 30 - 21pm, Lunes 4 - 17pm, Martes 5 - 17pm",
    "asis": {
+    "Varannis": "Confirmados",
+    "Pendregon": "Confirmados",
     "Gloul": "Confirmados",
     "Gagskull": "Confirmados",
     "Gyoon": "Confirmados",
@@ -177425,6 +177428,8 @@
    "closes": 1798646400,
    "roster": false,
    "sets": {
+    "Varannis": 338,
+    "Pendregon": 220,
     "Gloul": 169,
     "Gagskull": 224,
     "Gyoon": 156,
