@@ -176043,7 +176043,6 @@
    "asis": {
     "Critikarrier": "Confirmados",
     "Javixo (Bru Tota)": "Confirmados",
-    "Gangalee": "Confirmados",
     "Terrak": "Confirmados",
     "Talon": "Confirmados",
     "Meuca": "Confirmados",
@@ -176059,7 +176058,6 @@
    "sets": {
     "Critikarrier": 34,
     "Javixo (Bru Tota)": 245,
-    "Gangalee": 210,
     "Terrak": 20,
     "Talon": 216,
     "Meuca": 57,
@@ -176607,7 +176605,6 @@
    "k": "raid10",
    "note": "Lidera Thila · Sonya",
    "asis": {
-    "Gangalee": "Confirmados",
     "Cazalleta": "Confirmados",
     "Txojanba": "Confirmados",
     "Docma": "Confirmados",
@@ -176624,7 +176621,6 @@
    "sets": {
     "cicladosano": 19,
     "xhe": 219,
-    "Gangalee": 210,
     "Cazalleta": 208,
     "Txojanba": 54,
     "Docma": 38,
