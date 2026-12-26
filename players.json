@@ -176814,7 +176814,6 @@
    "asis": {
     "Cazalleta": "Confirmados",
     "Caramba": "Confirmados",
-    "kak0mena (Islero)": "Confirmados",
     "Grunx": "Confirmados",
     "Critikarrier": "Confirmados",
     "Javixo (Bru Tota)": "Confirmados",
@@ -176826,14 +176825,15 @@
     "Corle": "Confirmados",
     "Fuwar": "Confirmados",
     "Reckless": "Confirmados",
-    "Paris": "Confirmados"
+    "Paris": "Confirmados",
+    "kak0mena (Islero)": "Tarde"
    },
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "kak0mena (Islero)": 200,
     "Cazalleta": 208,
     "Caramba": 13,
-    "kak0mena (Islero)": 200,
     "Critikarrier": 34,
     "Javixo (Bru Tota)": 245,
     "Terrak": 20,
