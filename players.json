@@ -177346,6 +177346,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Ömeguita": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Cazalleta": "Confirmados",
     "Gloul": "Confirmados",
@@ -177359,6 +177360,7 @@
    "closes": 1798488000,
    "roster": false,
    "sets": {
+    "Ömeguita": 217,
     "Axx (Ardi Beltza)": 141,
     "Cazalleta": 208,
     "Gloul": 169,
@@ -177411,22 +177413,22 @@
    "k": "raid",
    "note": "Lidera Paris · Que dia os viene mejor? = Miercoles 30 - 21pm, Lunes 4 - 17pm, Martes 5 - 17pm",
    "asis": {
+    "Gloul": "Confirmados",
     "Gagskull": "Confirmados",
     "Gyoon": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Javixo (Bru Tota)": "Confirmados",
     "Yun Sam": "Confirmados",
-    "Gloul": "Confirmados",
     "Paris": "Confirmados"
    },
    "closes": 1798646400,
    "roster": false,
    "sets": {
+    "Gloul": 169,
     "Gagskull": 224,
     "Gyoon": 156,
     "Javixo (Bru Tota)": 245,
     "Yun Sam": 145,
-    "Gloul": 169,
     "Paris": 140
    }
   },
