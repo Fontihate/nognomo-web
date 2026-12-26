@@ -142199,6 +142199,285 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL4M_wDAR69Rw5K6qiJAARAB1LbAC48D5ADylIBFyMFzE_AG4vJkAHyYXBI1LHzEsBJ4vJpzEWBK4vJuzEUAL465DAMyqzAN45txAO47ToBP0aRzBNAQ47DSAR0aLAS47Fd"
   },
   {
+   "id": 342,
+   "character": "Turedflag Favorita",
+   "spec": "Rogue Combat",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcAAAAARAByp1AC0a3ADz0kAF0aXAGz0pAHza2AI0r_AJ4vHuAKza3ALyEdAM465EAN0aQAO47NRAP0nuAQzARAR48fTASzAk",
+   "updated": "2026-12-26T18:55:36+00:00",
+   "class": "rogue",
+   "slots": {
+    "Head": {
+     "id": 11925,
+     "name": "Ghostshroud",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 19159,
+     "name": "Woven Ivy Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 16708,
+     "name": "Shadowcraft Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 19127,
+     "name": "Charred Leather Tunic",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 16713,
+     "name": "Shadowcraft Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 15062,
+     "name": "Devilsaur Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 20255,
+     "name": "Whisperwalk Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226830,
+     "name": "Darkmantle Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 15063,
+     "name": "Devilsaur Gauntlets",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 9533,
+     "name": "Masons Fraternity Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275044,
+     "name": "Bloodsport Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 276337,
+     "name": "Thaelemaches' Talisman",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 19982,
+     "name": "Duskbat Drape",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13361,
+     "name": "Skullforge Reaver",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 281587,
+     "name": "Greatflank Flayer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 13380,
+     "name": "Willey's Portable Howitzer",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "dormido": true,
+   "tree": {
+    "time": 1798311335,
+    "source": "log",
+    "points": {
+     "s14138": 5,
+     "s14156": 3,
+     "s14165": 3,
+     "s14983": 2,
+     "s14128": 2,
+     "s14177": 1,
+     "s14162": 3,
+     "s13732": 2,
+     "s13713": 1,
+     "s13705": 3,
+     "s13743": 2,
+     "s13742": 2,
+     "s1329265": 2,
+     "s1310711": 1,
+     "s30919": 2,
+     "s18427": 3,
+     "s13715": 2,
+     "s13877": 1,
+     "s13960": 5,
+     "s1329284": 5,
+     "s13750": 1
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-26T18:55:36+00:00",
+    "slots": {
+     "Head": {
+      "id": 11925,
+      "name": "Ghostshroud",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 19159,
+      "name": "Woven Ivy Necklace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 16708,
+      "name": "Shadowcraft Spaulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 19127,
+      "name": "Charred Leather Tunic",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 16713,
+      "name": "Shadowcraft Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 15062,
+      "name": "Devilsaur Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 20255,
+      "name": "Whisperwalk Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 226830,
+      "name": "Darkmantle Bracers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 15063,
+      "name": "Devilsaur Gauntlets",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 9533,
+      "name": "Masons Fraternity Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 275044,
+      "name": "Bloodsport Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 19120,
+      "name": "Rune of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 276337,
+      "name": "Thaelemaches' Talisman",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 19982,
+      "name": "Duskbat Drape",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 13361,
+      "name": "Skullforge Reaver",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Off Hand": {
+      "id": 281587,
+      "name": "Greatflank Flayer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 13380,
+      "name": "Willey's Portable Howitzer",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "prof": [
+    {
+     "id": 171,
+     "name": "Alchemy",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 182,
+     "name": "Herbalism",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 185,
+     "name": "Cooking",
+     "skill": 75,
+     "max": 150
+    },
+    {
+     "id": 129,
+     "name": "First Aid",
+     "skill": 200,
+     "max": 225
+    }
+   ],
+   "seen": [],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcL1H6hhT7Hw655wzx9JAAARAByp1AC0a3ADz0kAF0aXAGz0pAHza2AI0r_AJ4vHuAKza3ALyEdAM465EAN0aQAO47NRAP0nuAQzARAR48fTASzAk"
+  },
+  {
    "id": 149,
    "character": "Typhosy Thelegend",
    "spec": "Priest Holy",
