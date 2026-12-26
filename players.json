@@ -56223,7 +56223,6 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
     "time": 1798252251,
     "source": "log",
@@ -176466,7 +176465,7 @@
    "roster": false,
    "sets": {
     "Reckless": 151,
-    "Faletelol": 59,
+    "Faletelol": 341,
     "Apocsteel": 178,
     "Cazalleta": 208,
     "Arcash/Deadkel": 309,
