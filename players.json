@@ -177538,14 +177538,15 @@
     "Meuca": "Confirmados",
     "Yun Sam": "Confirmados",
     "Gyoon": "Confirmados",
-    "Corle": "Confirmados",
     "Reckless": "Confirmados",
     "Paris": "Confirmados",
+    "Corle": "Tarde",
     "kak0mena (Islero)": "Tarde"
    },
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Corle": 37,
     "kak0mena (Islero)": 200,
     "Fuwar": 326,
     "Cazalleta": 208,
@@ -177557,7 +177558,6 @@
     "Meuca": 57,
     "Yun Sam": 145,
     "Gyoon": 156,
-    "Corle": 37,
     "Reckless": 151,
     "Paris": 140
    }
