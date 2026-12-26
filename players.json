@@ -176812,6 +176812,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Caramba": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Grunx": "Confirmados",
@@ -176830,6 +176831,7 @@
    "closes": 1798394400,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "Caramba": 13,
     "kak0mena (Islero)": 200,
     "Critikarrier": 34,
