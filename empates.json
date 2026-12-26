@@ -1,5 +1,11 @@
 {
  "Warrior Fury": {
+  "Eskhandar's Pelt": [
+   {
+    "id": 278412,
+    "n": "Cloak of the Unerring"
+   }
+  ],
   "Heart of Wyrmthalak": [
    {
     "id": 13965,
@@ -8,6 +14,12 @@
    {
     "id": 19289,
     "n": "Darkmoon Card: Maelstrom"
+   }
+  ],
+  "Grips of Fading Life": [
+   {
+    "id": 280209,
+    "n": "Gloves of Stolen Divinity"
    }
   ],
   "Hand of Justice": [
@@ -20,28 +32,10 @@
     "n": "Darkmoon Card: Maelstrom"
    }
   ],
-  "Eskhandar's Pelt": [
-   {
-    "id": 278412,
-    "n": "Cloak of the Unerring"
-   }
-  ],
-  "Grips of Fading Life": [
-   {
-    "id": 280209,
-    "n": "Gloves of Stolen Divinity"
-   }
-  ],
   "Shoulders of Glory": [
    {
     "id": 278297,
     "n": "Thundercrest Pauldrons"
-   }
-  ],
-  "Vest of the Lightless Sky": [
-   {
-    "id": 278452,
-    "n": "Warplate of Burden"
    }
   ],
   "Cloak of the Unerring": [
@@ -56,8 +50,18 @@
     "n": "Yjn'raathma, Sword of the Still Wind"
    },
    {
-    "id": 871,
-    "n": "Flurry Axe"
+    "id": 278447,
+    "n": "Sacred Glade Talwar"
+   },
+   {
+    "id": 280207,
+    "n": "Amalgamation Splitter"
+   }
+  ],
+  "Ring of Last Light": [
+   {
+    "id": 19325,
+    "n": "Don Julio's Band"
    }
   ],
   "Persuader": [
@@ -88,20 +92,6 @@
     "n": "Blackstone Ring"
    }
   ],
-  "Blackhand's Breadth": [
-   {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
-   },
-   {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   }
-  ],
   "Flurry Axe": [
    {
     "id": 272684,
@@ -116,6 +106,24 @@
     "n": "Greenhammer"
    }
   ],
+  "Blackhand's Breadth": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 19120,
+    "n": "Rune of the Guard Captain"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   }
+  ],
   "Dark Warder's Pauldrons": [
    {
     "id": 272509,
@@ -126,38 +134,38 @@
     "n": "Truestrike Shoulders"
    }
   ],
-  "Mark of Fordring": [
-   {
-    "id": 19491,
-    "n": "Amulet of the Darkmoon"
-   }
-  ],
-  "Bloodseeker": [
-   {
-    "id": 18323,
-    "n": "Satyr's Bow"
-   },
-   {
-    "id": 280020,
-    "n": "Deep Jungle Rifle"
-   }
-  ],
   "Furbolg Berserker's Boots": [
    {
     "id": 226857,
     "n": "Battleboots of Heroism"
    }
   ],
-  "Don Julio's Band": [
-   {
-    "id": 275981,
-    "n": "Warden's Signet of Ferocity"
-   }
-  ],
   "Valiant's Waistguard": [
    {
     "id": 13959,
     "n": "Omokk's Girth Restrainer"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
+   },
+   {
+    "id": 260219,
+    "n": "Engraved Band"
+   }
+  ],
+  "Bloodseeker": [
+   {
+    "id": 2100,
+    "n": "Precisely Calibrated Boomstick"
    }
   ]
  },
@@ -2557,16 +2565,16 @@
   ]
  },
  "Warlock Demonology": {
-  "Astral Veil": [
-   {
-    "id": 278270,
-    "n": "Decayer's Drape"
-   }
-  ],
   "Moonwake Bands": [
    {
     "id": 280208,
     "n": "Bracers of the Unmade King"
+   }
+  ],
+  "Astral Veil": [
+   {
+    "id": 278270,
+    "n": "Decayer's Drape"
    }
   ],
   "Band of the Bound Wyrm": [
@@ -2577,36 +2585,22 @@
    {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
    }
   ],
-  "Decayer's Drape": [
+  "Prism of Duality": [
    {
-    "id": 278539,
-    "n": "Astral Veil"
+    "id": 18467,
+    "n": "Royal Seal of Eldre'Thalas"
    }
   ],
   "Weakness Analyzer": [
    {
     "id": 18467,
     "n": "Royal Seal of Eldre'Thalas"
-   },
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
-   },
-   {
-    "id": 270225,
-    "n": "Jewel of the Guard Captain"
-   }
-  ],
-  "Wildweave Pants": [
-   {
-    "id": 278934,
-    "n": "Dreadspun Legwraps"
-   },
-   {
-    "id": 278520,
-    "n": "Moonscribe Trousers"
    }
   ],
   "Soulrip Staff": [
@@ -2615,10 +2609,22 @@
     "n": "Key to the Kingdom"
    }
   ],
-  "Prism of Duality": [
+  "Demonheart Robes": [
    {
-    "id": 18467,
-    "n": "Royal Seal of Eldre'Thalas"
+    "id": 278236,
+    "n": "Robe of Withered Boughs"
+   }
+  ],
+  "Decayer's Drape": [
+   {
+    "id": 278539,
+    "n": "Astral Veil"
+   }
+  ],
+  "Demonheart Leggings": [
+   {
+    "id": 278389,
+    "n": "Wildweave Pants"
    }
   ],
   "Ban'thok Sash": [
@@ -2639,10 +2645,6 @@
    {
     "id": 12930,
     "n": "Briarwood Reed"
-   },
-   {
-    "id": 20534,
-    "n": "Abyss Shard"
    }
   ],
   "Rune Band of Wizardry": [
@@ -2665,13 +2667,11 @@
     "n": "Tome of Fiery Arcana"
    }
   ],
-  "Sublime Wristguards": [
-   {
-    "id": 272555,
-    "n": "Premier Legionnaire's Felweave Bracers"
-   }
-  ],
   "Sandworm Skin Gloves": [
+   {
+    "id": 226911,
+    "n": "Deathmist Wraps"
+   },
    {
     "id": 18408,
     "n": "Inferno Gloves"
@@ -2679,10 +2679,12 @@
    {
     "id": 14146,
     "n": "Gloves of Spell Mastery"
-   },
+   }
+  ],
+  "Sublime Wristguards": [
    {
-    "id": 226911,
-    "n": "Deathmist Wraps"
+    "id": 272555,
+    "n": "Premier Legionnaire's Felweave Bracers"
    }
   ],
   "Channeler's Ring": [
@@ -2699,20 +2701,6 @@
     "n": "Eye of Orgrimmar"
    }
   ],
-  "Omnicast Boots": [
-   {
-    "id": 272554,
-    "n": "Premier Centurion's Felweave Boots"
-   },
-   {
-    "id": 18102,
-    "n": "Dragonrider Boots"
-   },
-   {
-    "id": 275606,
-    "n": "Venomspew Footpads"
-   }
-  ],
   "Nacreous Shell Necklace": [
    {
     "id": 19426,
@@ -2721,6 +2709,16 @@
    {
     "id": 23125,
     "n": "Chains of the Lich"
+   }
+  ],
+  "Omnicast Boots": [
+   {
+    "id": 275606,
+    "n": "Venomspew Footpads"
+   },
+   {
+    "id": 272554,
+    "n": "Premier Centurion's Felweave Boots"
    }
   ],
   "Sageblade": [
@@ -2735,26 +2733,18 @@
     "n": "Skyshroud Leggings"
    },
    {
-    "id": 16699,
-    "n": "Dreadmist Leggings"
-   },
-   {
     "id": 272630,
     "n": "Premier Felweave Legguards"
    }
   ],
   "Tearfall Bracers": [
    {
-    "id": 18497,
-    "n": "Sublime Wristguards"
-   },
-   {
     "id": 272555,
     "n": "Premier Legionnaire's Felweave Bracers"
    },
    {
-    "id": 226907,
-    "n": "Deathmist Bracers"
+    "id": 18497,
+    "n": "Sublime Wristguards"
    }
   ]
  },
