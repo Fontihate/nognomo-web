@@ -177248,6 +177248,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Fuwar": "Confirmados",
     "Cazalleta": "Confirmados",
     "Caramba": "Confirmados",
     "Grunx": "Confirmados",
@@ -177259,7 +177260,6 @@
     "Yun Sam": "Confirmados",
     "Gyoon": "Confirmados",
     "Corle": "Confirmados",
-    "Fuwar": "Confirmados",
     "Reckless": "Confirmados",
     "Paris": "Confirmados",
     "kak0mena (Islero)": "Tarde"
@@ -177268,6 +177268,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Fuwar": 326,
     "Cazalleta": 208,
     "Caramba": 13,
     "Critikarrier": 34,
@@ -177278,7 +177279,6 @@
     "Yun Sam": 145,
     "Gyoon": 156,
     "Corle": 37,
-    "Fuwar": 326,
     "Reckless": 151,
     "Paris": 140
    }
@@ -177929,6 +177929,18 @@
     "Emsis": 43,
     "Kay": 23
    }
+  },
+  {
+   "id": "rh-1586408454090784881",
+   "d": "2027-01-31",
+   "t": "23:00",
+   "n": "Alters",
+   "k": "raid",
+   "note": "Lidera Fuwar",
+   "asis": {},
+   "closes": 1801432800,
+   "roster": false,
+   "sets": {}
   }
  ]
 }
