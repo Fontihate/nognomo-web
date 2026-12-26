@@ -178079,6 +178079,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Ömeguita": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Cazalleta": "Confirmados",
     "Gloul": "Confirmados",
@@ -178087,8 +178088,7 @@
     "Morge Simpson": "Confirmados",
     "Talon": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
-    "Cille": "Confirmados",
-    "Ömeguita": "Duda"
+    "Cille": "Confirmados"
    },
    "closes": 1798488000,
    "roster": false,
@@ -178193,6 +178193,26 @@
     "Thila": 32,
     "bladorz": 5,
     "Kay": 23
+   }
+  },
+  {
+   "id": "rh-1586507460242317573",
+   "d": "2027-01-04",
+   "t": "17:00",
+   "n": "10 · BARROW DEEPS",
+   "k": "raid10",
+   "note": "Lidera Paris · Coalicion Galego-Canaria",
+   "asis": {
+    "Axx (Ardi Beltza)": "Confirmados",
+    "Gyoon": "Confirmados",
+    "Paris": "Confirmados"
+   },
+   "closes": 1799078400,
+   "roster": false,
+   "sets": {
+    "Axx (Ardi Beltza)": 141,
+    "Gyoon": 156,
+    "Paris": 140
    }
   },
   {
