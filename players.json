@@ -178205,11 +178205,13 @@
    "asis": {
     "Axx (Ardi Beltza)": "Confirmados",
     "Gyoon": "Confirmados",
-    "Paris": "Confirmados"
+    "Paris": "Confirmados",
+    "Javixo (Bru Tota)": "Duda"
    },
    "closes": 1799078400,
    "roster": false,
    "sets": {
+    "Javixo (Bru Tota)": 245,
     "Axx (Ardi Beltza)": 141,
     "Gyoon": 156,
     "Paris": 140
