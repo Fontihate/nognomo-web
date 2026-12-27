@@ -179562,6 +179562,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Lenaoxton": "Confirmados",
     "Billy": "Confirmados",
     "Docma": "Confirmados",
     "Terrak": "Confirmados",
@@ -179571,6 +179572,7 @@
    "closes": 1798660800,
    "roster": false,
    "sets": {
+    "Lenaoxton": 63,
     "Billy": 191,
     "Docma": 38,
     "Terrak": 20,
