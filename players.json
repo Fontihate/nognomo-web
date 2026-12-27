@@ -178374,6 +178374,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Tsugi": "Confirmados",
     "Fuwar": "Confirmados",
     "Cazalleta": "Confirmados",
     "Caramba": "Confirmados",
@@ -178395,6 +178396,7 @@
    "sets": {
     "Corle": 37,
     "kak0mena (Islero)": 200,
+    "Tsugi": 327,
     "Fuwar": 326,
     "Cazalleta": 208,
     "Caramba": 13,
