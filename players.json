@@ -179627,6 +179627,7 @@
    "k": "raid10",
    "note": "Lidera Paris · Coalicion Galego-Canaria",
    "asis": {
+    "Gloul": "Confirmados",
     "Pendregon": "Confirmados",
     "Varannis": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
@@ -179638,6 +179639,7 @@
    "roster": false,
    "sets": {
     "Javixo (Bru Tota)": 245,
+    "Gloul": 169,
     "Pendregon": 232,
     "Varannis": 167,
     "Axx (Ardi Beltza)": 141,
