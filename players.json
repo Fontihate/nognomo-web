@@ -179731,8 +179731,9 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
-    "xhe": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
+    "Emar/Rata": "Confirmados",
+    "xhe": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Billy": "Confirmados",
     "Docma": "Confirmados",
@@ -179743,8 +179744,9 @@
    "closes": 1798660800,
    "roster": false,
    "sets": {
-    "xhe": 219,
     "Axx (Ardi Beltza)": 141,
+    "Emar/Rata": 47,
+    "xhe": 219,
     "Lenaoxton": 63,
     "Billy": 191,
     "Docma": 38,
