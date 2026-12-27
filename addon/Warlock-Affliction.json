@@ -47,6 +47,7 @@
      "hueco": "Feet",
      "id": 10247,
      "nombre": "Master's Boots",
+     "ench": "Enchant Boots - Speed",
      "de": "Drop de mundo"
     },
     {
@@ -160,6 +161,7 @@
      "hueco": "Feet",
      "id": 278463,
      "nombre": "Shriekstep Slippers",
+     "ench": "Enchant Boots - Speed",
      "de": "Hyjal Summit · Kathris the Haunted"
     },
     {

@@ -64,7 +64,7 @@
      "hueco": "Hands",
      "id": 15063,
      "nombre": "Devilsaur Gauntlets",
-     "ench": "Enchant Gloves - Greater Strength",
+     "ench": "Enchant Gloves - Superior Strength",
      "de": "Crafteo · Peletería"
     },
     {
@@ -134,16 +134,16 @@
     },
     {
      "hueco": "Shoulder",
-     "id": 280903,
-     "nombre": "Shoulders of Glory",
-     "de": "Hyjal Summit · Kathris the Haunted"
+     "id": 278915,
+     "nombre": "Pauldrons of Shattered Summits",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Chest",
-     "id": 278509,
-     "nombre": "Vest of the Lightless Sky",
+     "id": 278452,
+     "nombre": "Warplate of Burden",
      "ench": "Enchant Chest - Greater Stats",
-     "de": "Hyjal Summit · Bandalar, Summit Guardian"
+     "de": "Raid · boss por confirmar"
     },
     {
      "hueco": "Waist",
@@ -160,23 +160,23 @@
     },
     {
      "hueco": "Feet",
-     "id": 280900,
-     "nombre": "Greaves of Glory",
+     "id": 278459,
+     "nombre": "Direclaw Greaves",
      "ench": "Enchant Boots - Greater Agility",
-     "de": "Hyjal Summit · Tracker Stillwind"
+     "de": "Raid · boss por confirmar"
     },
     {
      "hueco": "Wrist",
-     "id": 278977,
-     "nombre": "Nightwarden Bindings",
+     "id": 278948,
+     "nombre": "Destructive Bindings",
      "ench": "Enchant Bracer - Superior Strength",
-     "de": "The Barrow Deeps · Cache of the Warden"
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Hands",
      "id": 278239,
      "nombre": "Grips of Fading Life",
-     "ench": "Enchant Gloves - Greater Strength",
+     "ench": "Enchant Gloves - Superior Strength",
      "de": "Hyjal Summit · Ancient of Decay"
     },
     {
@@ -205,10 +205,10 @@
     },
     {
      "hueco": "Back",
-     "id": 278412,
-     "nombre": "Cloak of the Unerring",
+     "id": 18204,
+     "nombre": "Eskhandar's Pelt",
      "ench": "Enchant Cloak - Agility",
-     "de": "Hyjal Summit · Tracker Stillwind"
+     "de": "The Barrow Deeps · Chillhowl"
     },
     {
      "hueco": "Main Hand",

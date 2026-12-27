@@ -3589,8 +3589,8 @@
    "spec": "Warlock Affliction",
    "name": "Wrack DS · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB47roBC47u_8AosBAD472CAFzMpAG0PFAH47-nAI47ufBJ0hr8AhvwAK472bAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB47roBC47u_8AosBAD472CAFzMpAG0PFAH47-nAI47ufBJ0hr8AhvwAK472bAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB47roBC47u_8AosBAD472CAFzMpAG0PFAH47-nBI47uf8A8MUBJ0hr8AhvwAK472bAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB47roBC47u_8AosBAD472CAFzMpAG0PFAH47-nBI47uf8A8MUBJ0hr8AhvwAK472bAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 278280,
@@ -3631,8 +3631,8 @@
     "Feet": {
      "id": 278463,
      "name": "Shriekstep Slippers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 19595,
@@ -3695,8 +3695,8 @@
    "spec": "Warlock Demonology",
    "name": "Fire Demo · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
@@ -3737,8 +3737,8 @@
     "Feet": {
      "id": 280889,
      "name": "Demonheart Boots",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 279047,
@@ -3801,8 +3801,8 @@
    "spec": "Warlock Demonology",
    "name": "Shadow Demo · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH47-nAI47ufBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH47-nAI47ufBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH47-nBI47uf8A8MUBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH47-nBI47uf8A8MUBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
@@ -3843,8 +3843,8 @@
     "Feet": {
      "id": 278463,
      "name": "Shriekstep Slippers",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 278210,
@@ -3907,8 +3907,8 @@
    "spec": "Warlock Destruction",
    "name": "Incinerate DS · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
@@ -3949,8 +3949,8 @@
     "Feet": {
      "id": 280889,
      "name": "Demonheart Boots",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 279047,
@@ -4013,8 +4013,8 @@
    "spec": "Warlock Destruction",
    "name": "Incinerate Pandemic · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWAI48UZBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
@@ -4055,8 +4055,8 @@
     "Feet": {
      "id": 280889,
      "name": "Demonheart Boots",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
      "id": 279047,
@@ -4119,8 +4119,8 @@
    "spec": "Warrior Arms",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD48UnBF47vN0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47q_0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQ46S80oiAS47xq",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD48UnBF47vN0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47q_0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQ46S80oiAS47xq",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG47sEBH47u21UYBI47ub0oXBJ472E0oKBK47q_8AolgAL47sHAM48J0ANyoHAO1MRBP0L88AhfjBQ46S80oiAS47xq",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG47sEBH47u21UYBI47ub0oXBJ472E0oKBK47q_8AolgAL47sHAM48J0ANyoHAO1MRBP0L88AhfjBQ46S80oiAS47xq",
    "slots": {
     "Head": {
      "id": 278488,
@@ -4135,14 +4135,14 @@
      "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
-     "id": 280903,
-     "name": "Shoulders of Glory",
+     "id": 278915,
+     "name": "Pauldrons of Shattered Summits",
      "enchant_id": null,
      "enchant": null
     },
     "Chest": {
-     "id": 278509,
-     "name": "Vest of the Lightless Sky",
+     "id": 278452,
+     "name": "Warplate of Burden",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
@@ -4159,22 +4159,22 @@
      "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
-     "id": 280900,
-     "name": "Greaves of Glory",
+     "id": 278459,
+     "name": "Direclaw Greaves",
      "enchant_id": "spell:20023",
      "enchant": "Enchant Boots - Greater Agility"
     },
     "Wrist": {
-     "id": 278977,
-     "name": "Nightwarden Bindings",
+     "id": 278948,
+     "name": "Destructive Bindings",
      "enchant_id": "spell:20010",
      "enchant": "Enchant Bracer - Superior Strength"
     },
     "Hands": {
      "id": 278239,
      "name": "Grips of Fading Life",
-     "enchant_id": "spell:20013",
-     "enchant": "Enchant Gloves - Greater Strength"
+     "enchant_id": "spell:1248640",
+     "enchant": "Enchant Gloves - Superior Strength"
     },
     "Ring 1": {
      "id": 278311,
@@ -4201,8 +4201,8 @@
      "enchant": null
     },
     "Back": {
-     "id": 278412,
-     "name": "Cloak of the Unerring",
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
@@ -4331,8 +4331,8 @@
    "spec": "Warrior Fury",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD48UnBF47uU0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47vp0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQz6M0oiBR47qq0oiAS47xq",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD48UnBF47uU0oZAG47sEBH47u21UYBI48Uk0oXBJ472h0oKBK47vp0oNAL47sHAM48J0ANyoHAO1MRBP47ts8AhfjBQz6M0oiBR47qq0oiAS47xq",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG47sEBH47u21UYBI47ub0oXBJ472E0oKBK47vp8AolgAL48J0AM47sHAN0c5AO1MRBP0L88AhfjBQz6M0oiBR47US0oiAS47xq",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG47sEBH47u21UYBI47ub0oXBJ472E0oKBK47vp8AolgAL48J0AM47sHAN0c5AO1MRBP0L88AhfjBQz6M0oiBR47US0oiAS47xq",
    "slots": {
     "Head": {
      "id": 278488,
@@ -4347,8 +4347,8 @@
      "enchant": "Enchant Necklace - Strength"
     },
     "Shoulders": {
-     "id": 280903,
-     "name": "Shoulders of Glory",
+     "id": 278915,
+     "name": "Pauldrons of Shattered Summits",
      "enchant_id": null,
      "enchant": null
     },
@@ -4371,38 +4371,38 @@
      "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
-     "id": 280900,
-     "name": "Greaves of Glory",
+     "id": 278459,
+     "name": "Direclaw Greaves",
      "enchant_id": "spell:20023",
      "enchant": "Enchant Boots - Greater Agility"
     },
     "Wrist": {
-     "id": 278977,
-     "name": "Nightwarden Bindings",
+     "id": 278948,
+     "name": "Destructive Bindings",
      "enchant_id": "spell:20010",
      "enchant": "Enchant Bracer - Superior Strength"
     },
     "Hands": {
      "id": 278537,
      "name": "Great-Horn Gauntlets",
-     "enchant_id": "spell:20013",
-     "enchant": "Enchant Gloves - Greater Strength"
+     "enchant_id": "spell:1248640",
+     "enchant": "Enchant Gloves - Superior Strength"
     },
     "Ring 1": {
-     "id": 278311,
-     "name": "Ring of Last Light",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
      "id": 280212,
      "name": "Band of Fallen Ambition",
      "enchant_id": null,
      "enchant": null
     },
+    "Ring 2": {
+     "id": 278311,
+     "name": "Ring of Last Light",
+     "enchant_id": null,
+     "enchant": null
+    },
     "Trinket 1": {
-     "id": 11815,
-     "name": "Hand of Justice",
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
      "enchant_id": null,
      "enchant": null
     },
@@ -4413,8 +4413,8 @@
      "enchant": null
     },
     "Back": {
-     "id": 278412,
-     "name": "Cloak of the Unerring",
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
@@ -4425,8 +4425,8 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 278218,
-     "name": "Rumination",
+     "id": 276786,
+     "name": "Quel'Shalla, the Perfect Darkness",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
