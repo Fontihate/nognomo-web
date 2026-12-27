@@ -360,6 +360,12 @@
       "name": "Stoneflower Staff",
       "enchant_id": "spell:1219580",
       "enchant": "Enchant 2H Weapon - Spellblasting"
+     },
+     {
+      "id": 6256,
+      "name": "Ítem 6256",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Ring 2": [
@@ -30913,8 +30919,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Ranged": {
      "id": 23199,
@@ -31056,7 +31062,7 @@
      }
     }
    },
-   "key": "904889cb2b98",
+   "key": "0bd8cbd6149a",
    "alts": {
     "Trinket 2": [
      {
@@ -31669,7 +31675,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcJ4jH5CS4iyj44YxwCJAAAQBB0qG1UYACzgTAD4vKrAF4vKwAG4vKqBH4vKs1UYBI4vKv8A8MUAJ4vKpBK4vKuzJcAL47HkAM0ddANzJtAO1MRAP46P7BQ0db0oiAS1Z_A"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcJ4jH5CS4iyj44YxwCJAAAQBB0qG1UYACzgTAD4vKrAF4vKwAG4vKqBH4vKs1UYBI4vKv8A8MUAJ4vKpBK4vKuzJcAL47HkAM0ddANzJtAO1MRBP46P78AhfjBQ0db0oiAS1Z_A"
   },
   {
    "id": 202,
@@ -42781,8 +42787,8 @@
     "Legs": {
      "id": 278448,
      "name": "Lucid Slumber Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Feet": {
      "id": 226959,
@@ -42964,7 +42970,7 @@
      }
     }
    },
-   "key": "1c73280056b7",
+   "key": "bfe4d5411b6f",
    "alts": {
     "Hands": [
      {
@@ -45209,7 +45215,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIwIjR6U0g66wxk5AAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqAH47uQBI4vJv8A8MUBJ4vJl1jaAK4vJuAL1MeAMzqaAN46QXAO0c4AP46P9BQzAQ8AonVBR0dQ8AhfbAS47sB"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIwIjR6U0g66wxk5AAARBB4vJjzgOBC0UD8AosCAD4vJnBF4vJhzJVAG46PqBH47uQ1UcBI4vJv8A8MUBJ4vJl1jaAK4vJuAL1MeAMzqaAN46QXAO0c4AP46P9BQzAQ8AonVBR0dQ8AhfbAS47sB"
   },
   {
    "id": 339,
@@ -48668,8 +48674,8 @@
     "Shoulders": {
      "id": 18681,
      "name": "Burial Shawl",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
     },
     "Chest": {
      "id": 14153,
@@ -48875,7 +48881,7 @@
      }
     }
    },
-   "key": "ee93f64462d4",
+   "key": "f84e05a44f3d",
    "alts": {
     "Trinket 2": [
      {
@@ -50827,7 +50833,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC0Tj8AosBAD0TZBFzMp8AqFSAG46PpBH47128AqFPBIyoO8A8MUBJ0Qh8AhvwBK0PH8AqFPAL1MjAM46P2AN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC0Tj8AosBBD0TZ1QnBFzMp8AqFSAG46PpBH47128AqFPBIyoO8A8MUBJ0Qh8AhvwBK0PH8AqFPAL1MjAM46P2AN46QWAO0QDBP46P70oOBQ0RG8AhfcASzJS"
   },
   {
    "id": 152,
@@ -54205,8 +54211,8 @@
     "Hands": {
      "id": 227014,
      "name": "Grasp of The Five Thunders",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 22334,
@@ -54386,7 +54392,7 @@
      }
     }
    },
-   "key": "e7ae069db535",
+   "key": "91000789ee47",
    "alts": {
     "Trinket 2": [
      {
@@ -54528,6 +54534,14 @@
      {
       "id": 263412,
       "name": "Totem of Charged Flames",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Head": [
+     {
+      "id": 227002,
+      "name": "Coif of The Five Thunders",
       "enchant_id": null,
       "enchant": null
      }
@@ -56527,7 +56541,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARBB4vKlzfMBCy818AosCAD4vKjBF4vKo0ocAG47v0BH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKm8AqFSAL1MeAMzqaAN46QXAO0QHAP0QuBQzAQ8AonVBRzSg0oQAS1aA"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARBB4vKlzfMBCy818AosCAD4vKjBF4vKo0ocAG47v0BH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKmzJcAL1MeAMzqaAN46QXAO0QHAP0QuBQzAQ8AonVBRzSg0oQAS1aA"
   },
   {
    "id": 341,
@@ -59175,8 +59189,8 @@
     "Head": {
      "id": 20134,
      "name": "Skyfury Helm",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 15411,
@@ -59253,8 +59267,8 @@
     "Back": {
      "id": 13340,
      "name": "Cape of the Black Baron",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
      "id": 19323,
@@ -59396,6 +59410,7 @@
      }
     }
    },
+   "key": "65e8acf333b7",
    "alts": {},
    "log": "Pz7HbAWBG9Kajh2N",
    "prof": [
@@ -59639,7 +59654,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcDgJS4iyj44YxwCJJ4ixgBAAQAB0qGACzgTBD4vKr1QlBFzJY8AqFUAG4vKqBH4vKs8AqFUBI4vKv0oXBJ4vKpzJTBK4vKu0oNAL0ERAM0ddANzJtAO1LcAPy_8BQ0db0oiAS1Nb"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcDgJS4iyj44YxwCJJ4ixgBAAQBB0qG1UYACzgTBD4vKr1QlBFzJY8AqFUAG4vKqBH4vKs8AqFUBI4vKv0oXBJ4vKpzJTBK4vKu0oNAL0ERAM0ddANzJtAO1LcBPy_88AhfjBQ0db0oiAS1Nb"
   },
   {
    "id": 51,
@@ -62988,8 +63003,8 @@
     "Legs": {
      "id": 12965,
      "name": "Spiritshroud Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Feet": {
      "id": 22231,
@@ -63191,6 +63206,7 @@
      }
     }
    },
+   "key": "19e321faa90d",
    "alts": {},
    "log": "xBTgCWKXPbdF7Y82",
    "prof": [
@@ -63331,7 +63347,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcN57AIyviR8A8v45Kw7g5DDAARAByMRAC0olAD0EkAFyp0AGysTAHy6FAI1K3AJy0yAKyMCALyzhAM465DANzJwAO45txAP0aRAQ0ojAR1LNAS47Fd"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcN57AIyviR8A8v45Kw7g5DDAARAByMRAC0olAD0EkAFyp0AGysTBHy6F8AqFSAI1K3AJy0yAKyMCALyzhAM465DANzJwAO45txAP0aRAQ0ojAR1LNAS47Fd"
   },
   {
    "id": 224,
@@ -65237,8 +65253,8 @@
     "Main Hand": {
      "id": 279910,
      "name": "Beastslayer's Trident",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
      "id": 278666,
@@ -65370,7 +65386,7 @@
      }
     }
    },
-   "key": "b079d6868465",
+   "key": "6ddee5dcbfa9",
    "alts": {},
    "log": "Jd2TG3vxR4HVDqYK",
    "prof": [
@@ -67692,7 +67708,7 @@
     ]
    ],
    "race": "troll",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcBFQ1MK8BBZwgJBFAAQBB41adzgKBCzgT8AosDAD0TeBF41YjzJVAG46PtBHza2zgKBIzJv8A8MUBJ4vIl8Aok3BKza30oMAL43RZAM46P4AN0aQAOzJtBPy_88AhfjAQ48FGBS47xqyyM"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/hunter/troll/FQBgcBFQ1MK8BBZwgJBFAAQBB41adzgKBCzgT8AosDAD0TeBF41YjzJVAG46PtBHza2zgKBIzJv8A8MUBJ4vIl8Aok3BKza30oMAL43RZAM46P4AN0aQAOzJtBPy_88AhfjBQ48FG2idBS47xqyyM"
   },
   {
    "id": 262,
@@ -90622,8 +90638,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:13746",
-     "enchant": "Enchant Cloak - Greater Defense"
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
     },
     "Main Hand": {
      "id": 13937,
@@ -90767,6 +90783,7 @@
      }
     }
    },
+   "key": "001c67debb98",
    "alts": {},
    "log": "YLtZT2dCWA7nMc6j",
    "prof": [
@@ -91010,7 +91027,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcJ57AICAS4TXo7RA7qJAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG46PpBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSALyzhAM46P2ANzJwAO1LcBP46P7zGSBQzJR8AooFAS0OC"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcJ57AICAS4TXo7RA7qJAAQBB4vJX1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG46PpBH4vJV1UcBI4vJT8AqFSBJ4vJR8AhvwBK4vJS8AqFSALyzhAM46P2ANzJwAO1LcBP46P70oPBQzJR8AooFAS0OC"
   },
   {
    "id": 209,
@@ -131341,8 +131358,8 @@
     "Hands": {
      "id": 226930,
      "name": "Sorcerer's Gauntlets",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 13345,
@@ -131515,6 +131532,7 @@
      }
     }
    },
+   "key": "c8c40399f764",
    "alts": {},
    "log": "xWVpyT3RhNqGLQZP",
    "seen": [
@@ -131623,7 +131641,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcS57AK4Qv5s5M8BMvgw_hDDAAQAByofBC0Z48AosBADz0RBF46QrzICAG46RWAHz0PAI46RYAJ46RXAK4vJSALzABAM45rhAN1LcAO46QWAP0aRBQ1Mf8AooFASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcS57AK4Qv5s5M8BMvgw_hDDAAQAByofBC0Z48AosBADz0RBF46QrzICAG46RWAHz0PAI46RYAJ46RXBK4vJSzJcALzABAM45rhAN1LcAO46QWAP0aRBQ1Mf8AooFASzJS"
   },
   {
    "id": 36,
@@ -131638,8 +131656,8 @@
     "Head": {
      "id": 226935,
      "name": "Sorcerer's Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:15404",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
      "id": 22403,
@@ -131656,8 +131674,8 @@
     "Chest": {
      "id": 226932,
      "name": "Sorcerer's Robes",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
+     "enchant_id": "spell:13917",
+     "enchant": "Enchant Chest - Superior Intellect"
     },
     "Waist": {
      "id": 272393,
@@ -131716,8 +131734,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 22335,
@@ -131857,7 +131875,7 @@
      }
     }
    },
-   "key": "d52ae86b68bd",
+   "key": "07060158d057",
    "alts": {
     "Wrist": [
      {
@@ -132125,7 +132143,7 @@
     ]
    ],
    "race": "troll",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcH4fwCR8Bk_45Kw7ZDDAAQAB4vJXBC1Nj8AosBAD4vJYBF4vJU8AqFSAG46PpBH4vJV8AqFSBI4vJT8A8MUBJ46RX0oLBK4vJSzJcALzABAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/troll/FQBgcH4fwCR8Bk_45Kw7ZDDAAQBB4vJXzgMBC1Nj8AosBAD4vJYBF4vJUzI9AG46PpBH4vJV8AqFSBI4vJT8A8MUBJ46RX0oLBK4vJSzJcALzABAM46P2ANzJwAO1LcBP46P70oOBQ1Mf8AooFASzJS"
   },
   {
    "id": 215,
@@ -132218,8 +132236,8 @@
     "Back": {
      "id": 272411,
      "name": "Arcanoweave Cloak",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 22335,
@@ -132361,6 +132379,7 @@
      }
     }
    },
+   "key": "841ac31ff6c3",
    "alts": {},
    "log": "9XPkQ2C6hZfydpr8",
    "seen": [
@@ -132469,7 +132488,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcN57CI3vjAS4jXg54_7qJAAQAB4vJXBC1Nj8AosBAD4vJYBF4vJU8AqFSAG46PpBH4vJV8AqFSBI4vJT8AqFSAJ4vJRBK4vJS8AqFSALzABAM46P2ANzJwAO1LcAP46P7BQ1Mf8AooFASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcN57CI3vjAS4jXg54_7qJAAQAB4vJXBC1Nj8AosBAD4vJYBF4vJU8AqFSAG46PpBH4vJV8AqFSBI4vJT8AqFSAJ4vJRBK4vJS8AqFSALzABAM46P2ANzJwAO1LcBP46P70oOBQ1Mf8AooFASzJS"
   },
   {
    "id": 216,
@@ -133125,8 +133144,8 @@
     "Chest": {
      "id": 22272,
      "name": "Forest's Embrace",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254767",
+     "enchant": "Mystic Thick Armor Kit"
     },
     "Waist": {
      "id": 286429,
@@ -133327,6 +133346,7 @@
      }
     }
    },
+   "key": "82c76dfd53e3",
    "alts": {
     "Head": [
      {
@@ -133742,7 +133762,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI5ixgBAQ8BlHl4644gJAAQAB0EsACxoKAD0gTAF1LgAG49q9BHyCfwbvAIz0TAJz0qAKz0tALy6pAM46tXANyS3AO45txAP0aRAQ0EvAS44DT"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI5ixgBAQ8BlHl4644gJAAQAB0EsACxoKAD0gTBF1Lg8AqFPAG49q9BHyCfwbvAIz0TAJz0qAKz0tALy6pAM46tXANyS3AO45txAP0aRAQ0EvAS44DT"
   },
   {
    "id": 21,
@@ -136587,8 +136607,8 @@
     "Head": {
      "id": 22267,
      "name": "Spellweaver's Turban",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 22403,
@@ -136818,7 +136838,7 @@
      }
     }
    },
-   "key": "69e98df70a97",
+   "key": "6c9fddcd1c2d",
    "alts": {
     "Trinket 2": [
      {
@@ -137894,7 +137914,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARAB1LbBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwBP46P70oOBQzJs8AooFBR1LN8AhfbAS46QO"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcQ8BjBw5EvrgJAEwaLAARBB1Lb1UYBC1Nj8AosBBD4vG61QlBF4vG48AqFSAG4vG0BH41Ym1UcBI4vG28A8MUBJ4vG38AhvwBK4vG58AgCaAL46P2AM1OBAN1LcAOzJwBP46P70oOBQzJs8AooFBR1LN8AhfbAS46QO"
   },
   {
    "id": 18,
@@ -141986,14 +142006,14 @@
     "Wrist": {
      "id": 226949,
      "name": "Virtuous Bracers",
-     "enchant_id": "spell:13822",
-     "enchant": "Enchant Bracer - Intellect"
+     "enchant_id": "spell:20009",
+     "enchant": "Enchant Bracer - Superior Spirit"
     },
     "Hands": {
      "id": 226950,
      "name": "Virtuous Mitts",
-     "enchant_id": "spell:13620",
-     "enchant": "Enchant Gloves - Fishing"
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 11987,
@@ -142022,14 +142042,14 @@
     "Back": {
      "id": 19121,
      "name": "Deep Woodlands Cloak",
-     "enchant_id": "spell:13421",
-     "enchant": "Enchant Cloak - Lesser Protection"
+     "enchant_id": "spell:13794",
+     "enchant": "Enchant Cloak - Resistance"
     },
     "Main Hand": {
      "id": 13360,
      "name": "Gift of the Elven Magi",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
     },
     "Off Hand": {
      "id": 19115,
@@ -142175,7 +142195,7 @@
      }
     }
    },
-   "key": "59281378c6d7",
+   "key": "8fe4f12fb15b",
    "alts": {
     "Neck": [
      {
@@ -142195,6 +142215,12 @@
      {
       "id": 11624,
       "name": "Kentic Amice",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 16695,
+      "name": "Devout Mantle",
       "enchant_id": null,
       "enchant": null
      },
@@ -142265,6 +142291,20 @@
       "enchant": "Enchant Chest - Stats"
      }
     ],
+    "Feet": [
+     {
+      "id": 278556,
+      "name": "Sayaadstep Sandals",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     {
+      "id": 11822,
+      "name": "Omnicast Boots",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Ring 2": [
      {
       "id": 16058,
@@ -142317,14 +142357,6 @@
      {
       "id": 13524,
       "name": "Skull of Burning Shadows",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
-    "Feet": [
-     {
-      "id": 11822,
-      "name": "Omnicast Boots",
       "enchant_id": null,
       "enchant": null
      }
@@ -142486,7 +142518,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIwIjR4U0g7Kwxk5AAARAB1LbAC48D5AD1NlBFyMFzE_AG4vJkAHz0WBI1LHzEsBJ4vJlzHeBK4vJmzEUALyqzAM465DAN45txAO47ToBP0aRzBNAQzAQAR0aLAS47Fd"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL0wIwIjR4U0g7Kwxk5AAARAB1LbAC48D5AD1NlBFyMFzE_AG4vJkAHz0WBI1LHzEsBJ4vJl0oJBK4vJmzJcALyqzAM465DAN45txAO47ToBP0aRzHCBQzAQ8AonVAR0aLAS47Fd"
   },
   {
    "id": 295,
@@ -142543,14 +142575,14 @@
     "Wrist": {
      "id": 226953,
      "name": "Virtuous Wraps",
-     "enchant_id": "spell:13622",
-     "enchant": "Enchant Bracer - Lesser Intellect"
+     "enchant_id": "spell:13939",
+     "enchant": "Enchant Bracer - Greater Strength"
     },
     "Hands": {
      "id": 226958,
      "name": "Virtuous Hands",
-     "enchant_id": "spell:13620",
-     "enchant": "Enchant Gloves - Fishing"
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
     },
     "Ring 1": {
      "id": 275043,
@@ -142735,7 +142767,7 @@
      }
     }
    },
-   "key": "a57390095f4f",
+   "key": "1732e4f0cf7d",
    "alts": {
     "Legs": [
      {
@@ -142901,7 +142933,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL4M_wDAR69Rw5K6qiJAARAB1LbAC48D5ADylIBFyMFzE_AG4vJkAHyYXBI1LHzEsBJ4vJpzEWBK4vJuzEUAL465DAMyqzAN45txAO47ToBP0aRzBNAQ47DSAR0aLAS47Fd"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcL4M_wDAR69Rw5K6qiJAARAB1LbAC48D5ADylIBFyMFzE_AG4vJkAHyYXBI1LHzEsBJ4vJpzJTBK4vJuzJcAL465DAMyqzAN45txAO47ToBP0aRzBNAQ47DSAR0aLAS47Fd"
   },
   {
    "id": 342,
@@ -152985,8 +153017,8 @@
     "Hands": {
      "id": 273419,
      "name": "Premier Champion's Kodohide Gloves",
-     "enchant_id": "spell:1254767",
-     "enchant": "Mystic Thick Armor Kit"
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
     },
     "Ring 1": {
      "id": 22334,
@@ -153169,7 +153201,7 @@
      }
     }
    },
-   "key": "98df355f570a",
+   "key": "9487d07f1c6b",
    "alts": {
     "Hands": [
      {
@@ -153313,8 +153345,30 @@
       "enchant": null
      },
      {
+      "id": 17780,
+      "name": "Blade of Eternal Darkness",
+      "enchant_id": "spell:1248757",
+      "enchant": "Enchant Weapon - Insight"
+     },
+     {
       "id": 10625,
       "name": "Stealthblade",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Wrist": [
+     {
+      "id": 19595,
+      "name": "Dryad's Wrist Bindings",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
+    "Waist": [
+     {
+      "id": 273412,
+      "name": "Premier Legionnaire's Wyrmhide Belt",
       "enchant_id": null,
       "enchant": null
      }
@@ -153632,7 +153686,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI4gxwBAQ8BlH14644gJAARBB41Zx1UcBC0EL8AosCAD46TiBF46TS0oaAG46fsBH41Ym1UcBI46fq8A8MUBJ46fp0oLBK46fr8AqFPAL1MeAMzqaAN46QXAO0c4BP0Qu0oOBQzAQ8AonVAR0dQAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI4gxwBAQ8BlH14644gJAARBB41Zx1UcBC0EL8AosCAD46TiBF46TS0oaAG46fsBH41Ym1UcBI46fq8A8MUBJ46fp0oLBK46fr8A2z7AL1MeAMzqaAN46QXAO0c4BP0Qu0oOBQzAQ8AonVAR0dQAS46QN"
   },
   {
    "id": 186,
@@ -167290,6 +167344,31 @@
    "ic": -1,
    "icon": "inv_misc_bone_elfskull_01"
   },
+  "6256": {
+   "n": "Fishing Pole",
+   "q": 1,
+   "sl": "Two-Hand",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 1,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_fishingpole_02"
+  },
   "7189": {
    "n": "Goblin Rocket Boots",
    "q": 2,
@@ -170115,6 +170194,31 @@
    "ic": -1,
    "icon": "inv_boots_05"
   },
+  "17780": {
+   "n": "Blade of Eternal Darkness",
+   "q": 4,
+   "sl": "Main Hand",
+   "sub": "",
+   "v": [
+    62,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 54,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_sword_09"
+  },
   "18048": {
    "n": "Mastersmith's Hammer",
    "q": 3,
@@ -171239,6 +171343,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shoulder_27"
+  },
+  "19595": {
+   "n": "Dryad's Wrist Bindings",
+   "q": 4,
+   "sl": "Wrist",
+   "sub": "",
+   "v": [
+    22,
+    8,
+    7,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 65,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_bracer_13"
   },
   "19812": {
    "n": "Rune of the Dawn",
@@ -175239,6 +175368,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shoulder_29"
+  },
+  "273412": {
+   "n": "Premier Legionnaire's Wyrmhide Belt",
+   "q": 4,
+   "sl": "Waist",
+   "sub": "",
+   "v": [
+    11,
+    14,
+    0,
+    0,
+    0,
+    29
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 68,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_belt_06"
   },
   "273413": {
    "n": "Premier Warlord's Kodohide Hauberk",
