@@ -101070,6 +101070,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "role": "dps",
    "subido": {
     "at": "2026-12-06T23:42:26+00:00",
@@ -113370,6 +113371,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797728225,
     "source": "log",
@@ -126272,6 +126274,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797820250,
     "source": "log",
