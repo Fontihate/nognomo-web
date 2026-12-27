@@ -112359,6 +112359,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797192778,
     "source": "log",
@@ -177334,7 +177335,7 @@
     "Ömeguita": "Duda"
    },
    "closes": 1798401600,
-   "roster": true,
+   "roster": false,
    "sets": {
     "Ömeguita": 217,
     "Kezz": 248,
@@ -177392,28 +177393,6 @@
     "Thila": 32,
     "bladorz": 5,
     "Emsis": 43
-   },
-   "team": {
-    "Hectortitas": 159,
-    "Arcash/Deadkel": 62,
-    "Cille": 22,
-    "Yolo": 144,
-    "Vicentarro": 161,
-    "Docma": 38,
-    "Txojanba": 54,
-    "bladorz": 5,
-    "Sacotico": 174,
-    "Emsis": 43,
-    "Thila": 32,
-    "Alejandro Sombritas": 35,
-    "Torvik": 155,
-    "Mommy Issu - Titat": 33,
-    "Axx (Ardi Beltza)": 141,
-    "Faletelol": 59,
-    "calentito chill": 28,
-    "Billy": 40,
-    "Fuwar": 51,
-    "Antha": 199
    }
   },
   {
