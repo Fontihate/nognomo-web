@@ -179573,6 +179573,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "xhe": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Billy": "Confirmados",
@@ -179584,6 +179585,7 @@
    "closes": 1798660800,
    "roster": false,
    "sets": {
+    "xhe": 219,
     "Axx (Ardi Beltza)": 141,
     "Lenaoxton": 63,
     "Billy": 191,
@@ -179627,6 +179629,7 @@
    "k": "raid10",
    "note": "Lidera Paris · Coalicion Galego-Canaria",
    "asis": {
+    "Yun Sam": "Confirmados",
     "Gloul": "Confirmados",
     "Pendregon": "Confirmados",
     "Varannis": "Confirmados",
@@ -179639,6 +179642,7 @@
    "roster": false,
    "sets": {
     "Javixo (Bru Tota)": 245,
+    "Yun Sam": 145,
     "Gloul": 169,
     "Pendregon": 232,
     "Varannis": 167,
