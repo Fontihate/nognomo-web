@@ -178971,7 +178971,7 @@
     "cicladosano": "Duda",
     "xhe": "Tarde"
    },
-   "closes": 1798576200,
+   "closes": 1798359180,
    "roster": false,
    "sets": {
     "cicladosano": 19,
@@ -179017,6 +179017,22 @@
    }
   },
   {
+   "id": "rh-1586659337814810696",
+   "d": "2026-12-30",
+   "t": "21:00",
+   "n": "10 · BARROW DEEPS",
+   "k": "raid10",
+   "note": "Lidera Thila · RAID PUG THILA",
+   "asis": {
+    "Thila": "Confirmados"
+   },
+   "closes": 1798660800,
+   "roster": false,
+   "sets": {
+    "Thila": 18
+   }
+  },
+  {
    "id": "rh-1584290227793694883",
    "d": "2027-01-03",
    "t": "21:00",
@@ -179050,6 +179066,7 @@
    "k": "raid10",
    "note": "Lidera Paris · Coalicion Galego-Canaria",
    "asis": {
+    "Pendregon": "Confirmados",
     "Varannis": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Gyoon": "Confirmados",
@@ -179060,6 +179077,7 @@
    "roster": false,
    "sets": {
     "Javixo (Bru Tota)": 245,
+    "Pendregon": 232,
     "Varannis": 167,
     "Axx (Ardi Beltza)": 141,
     "Gyoon": 156,
