@@ -178910,6 +178910,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar",
    "asis": {
+    "Varannis": "Confirmados",
     "Kezz": "Confirmados",
     "Tsugi": "Confirmados",
     "Fuwar": "Confirmados",
@@ -178933,6 +178934,7 @@
    "sets": {
     "Corle": 37,
     "kak0mena (Islero)": 200,
+    "Varannis": 167,
     "Kezz": 248,
     "Tsugi": 327,
     "Fuwar": 326,
