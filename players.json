@@ -179478,7 +179478,7 @@
     "Cille": "Confirmados"
    },
    "closes": 1798488000,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Cazalleta": 208,
     "Ömeguita": 217,
@@ -179489,6 +179489,17 @@
     "Talon": 216,
     "kak0mena (Islero)": 200,
     "Cille": 22
+   },
+   "team": {
+    "kak0mena (Islero)": 200,
+    "Cazalleta": 208,
+    "Cille": 22,
+    "Gloul": 169,
+    "Morge Simpson": null,
+    "Talon": 216,
+    "Axx (Ardi Beltza)": 141,
+    "Ömeguita": 217,
+    "Meuca": 198
    }
   },
   {
