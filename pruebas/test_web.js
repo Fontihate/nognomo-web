@@ -531,8 +531,11 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     await f.locator('#panel .gp').waitFor();
     assert.ok(!/Prueba/.test(await text(f, '#panel')), 'el perfil no se compara con ella');
     // y marca los mismos huecos sin encantar que su BIS de healers (lo que cuenta Preparación)
-    const bis = JSON.parse(fs.readFileSync('/web/site.json')).bis[h.class] || [], want = bis.filter(r => r.ench?.id && h.slots[r.slot] && !h.slots[r.slot].enchant_id).length;
-    assert.equal(await f.locator('#panel .gp .miss').count(), want, 'healer: sin encantar según su BIS');
+    // (solo donde enseña la pieza del set: el perfil de un healer lleva lo mejor que se le ha visto, healBest, 2026-12-19)
+    const shown = Object.fromEntries(await f.$$eval('#panel .gp .slot', L => L.map(e => [e.querySelector('.sl')?.innerText, {name: e.querySelector('.si > a')?.innerText, miss: !!e.querySelector('.miss')}])));
+    const same = n => h.slots[n] && shown[n]?.name === h.slots[n].name;
+    const bis = JSON.parse(fs.readFileSync('/web/site.json')).bis[h.class] || [], want = bis.filter(r => r.ench?.id && same(r.slot) && !h.slots[r.slot].enchant_id).length;
+    assert.equal(Object.keys(shown).filter(n => same(n) && shown[n].miss).length, want, 'healer: sin encantar según su BIS');
   }
 
   // Bonus de set: el BIS cambia a piezas de un set si el bonus da más de lo que se pierde (setSwap) y la tabla lo dice
