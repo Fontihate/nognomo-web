@@ -177709,6 +177709,7 @@
    "k": "raid10",
    "note": "Lidera Cille · Martes 29 a las 21:00",
    "asis": {
+    "Anuth": "Confirmados",
     "Cazalleta": "Confirmados",
     "Ömeguita": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
@@ -177723,6 +177724,7 @@
    "closes": 1798488000,
    "roster": true,
    "sets": {
+    "Anuth": 142,
     "Cazalleta": 208,
     "Ömeguita": 217,
     "Axx (Ardi Beltza)": 141,
@@ -177741,6 +177743,7 @@
     "Morge Simpson": null,
     "Talon": 216,
     "Axx (Ardi Beltza)": 141,
+    "Anuth": 142,
     "Ömeguita": 217,
     "Meuca": 198
    }
