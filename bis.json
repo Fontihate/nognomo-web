@@ -1,5 +1,5 @@
 {
- "_leeme": "Listas BIS de Fase 1 de NO GNOMO (WoW Forever), para quien las quiera usar (p. ej. el addon de Bladorz). Las publica el bot de la guild solo, sale de players.json (prebis). Formato 1: listas = [{class, spec, name, autor, origen, wowhead, slots: {hueco: {id, name, enchant_id, enchant}}}]. autor: de quién es la lista (WoWSims, xnwlk, toxickevinferm, doublezug, Wowhead, Thila); origen: el enlace del que se importó; wowhead: la misma lista en el planificador de Wowhead. Si cambia el formato, cambia «formato». URL: https://fontihate.github.io/nognomo-web/bis.json o raw.githubusercontent.com/Fontihate/nognomo-web/main/bis.json",
+ "_leeme": "Listas BIS de Fase 1 de NO GNOMO (WoW Forever), para quien las quiera usar (p. ej. el addon de Bladorz). Las publica el bot de la guild solo, sale de players.json (prebis). Formato 1: listas = [{class, spec, name, autor, origen, wowhead, slots: {hueco: {id, name, enchant_id, enchant}}}]. autor: de quién es la lista (WoWSims, xnwlk, toxickevinferm, TheSorm, doublezug, Wowhead, Thila); origen: el enlace del que se importó; wowhead: la misma lista en el planificador de Wowhead. Si cambia el formato, cambia «formato». URL: https://fontihate.github.io/nognomo-web/bis.json o raw.githubusercontent.com/Fontihate/nognomo-web/main/bis.json",
  "formato": 1,
  "listas": [
   {
@@ -1925,6 +1925,218 @@
      "name": "Bulwark of Lost Seasons",
      "enchant_id": "spell:1219581",
      "enchant": "Enchant Shield - Excellent Stamina"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Paladin Retribution",
+   "name": "Alternativo · Fase 1",
+   "autor": "TheSorm",
+   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/human/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG472tBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AolgAL471pAM48J0ANyoHAO1MRBP47uO8AhfjBQ47x20oiAS1aD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/human/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG472tBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AolgAL471pAM48J0ANyoHAO1MRBP47uO8AhfjBQ47x20oiAS1aD",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 278915,
+     "name": "Pauldrons of Shattered Summits",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 278452,
+     "name": "Warplate of Burden",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278989,
+     "name": "Worldbreaker Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278932,
+     "name": "Undertow Legplates",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 278459,
+     "name": "Direclaw Greaves",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 278948,
+     "name": "Destructive Bindings",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 279503,
+     "name": "Talons of the Iron Raven",
+     "enchant_id": "spell:1248640",
+     "enchant": "Enchant Gloves - Superior Strength"
+    },
+    "Ring 1": {
+     "id": 278921,
+     "name": "Ring of Violet Diamonds",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 11815,
+     "name": "Hand of Justice",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278678,
+     "name": "Drazhuul, Harvester of Empires",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Paladin Retribution",
+   "name": "Fase 1",
+   "autor": "TheSorm",
+   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/human/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD48VBBF48VA0oZAG472tBH48U_1UYBI48U-0oXBJ472E8AhvwBK48U98AolgAL471pAM48J0AN0c5AO1MRBP47uO8AhfjBQ47qp0oiAS1aD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/human/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD48VBBF48VA0oZAG472tBH48U_1UYBI48U-0oXBJ472E8AhvwBK48U98AolgAL471pAM48J0AN0c5AO1MRBP47uO8AhfjBQ47qp0oiAS1aD",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 280929,
+     "name": "Justice Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280928,
+     "name": "Justice Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278989,
+     "name": "Worldbreaker Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280927,
+     "name": "Justice Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280926,
+     "name": "Justice Greaves",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 278948,
+     "name": "Destructive Bindings",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 280925,
+     "name": "Justice Gauntlets",
+     "enchant_id": "spell:1248640",
+     "enchant": "Enchant Gloves - Superior Strength"
+    },
+    "Ring 1": {
+     "id": 278921,
+     "name": "Ring of Violet Diamonds",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278217,
+     "name": "Wyr'raendor, the Rotcleaver",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
      "id": 23203,
