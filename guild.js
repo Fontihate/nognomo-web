@@ -96,7 +96,7 @@
         el('span', '', name, ' ', el('span', 'lead', [s.spec, s.tag].filter(Boolean).join(' · '))));
     });
     view.replaceChildren(el('div', 'hero', left, kpis),
-      el('div', 'cards', card('Healers', 'Equipo de cada healer, listas BIS, hechizos y consumibles', 'roles.html#healer'),
+      el('div', 'cards', card('Healers', 'Equipo de cada healer, listas BIS y consumibles', 'roles.html#healer'),
         card('Tanks', 'Equipo de cada tank y listas BIS', 'roles.html#tank'), card('DPS', 'Equipo de cada DPS y listas BIS', 'roles.html#dps'),
         card('Calendario', 'Raids de 10, 20 y 40 con los apuntados', '#calendario')),
       el('div', 'two', el('div', '', el('h2', '', 'Siguientes eventos'), ...(events.length ? events : [el('p', 'muted', 'No hay más eventos.')])),

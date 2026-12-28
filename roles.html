@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261220a"></script><script src="fichas.js?v=20261218b"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="#healer" data-r="healer">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div>
-<nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tHech" href="./#healers-hechizos">Hechizos</a><a id="tCons">Consumibles</a></nav></div></header>
+<nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tCons">Consumibles</a></nav></div></header>
 <main class="wrap"><h1 id="title"></h1><p class="lead" id="lead"></p>
 <div class="bar" id="classes"></div><div class="roster" id="roster"></div><div id="panel" role="status">Cargando…</div>
 <div class="legend" id="legend"><span><span class="dot d-ok"></span>BIS o equivalente: está en una lista de su spec (en Hunter, Mage, Rogue y Warlock, de su clase) o rinde igual que la mejor probada</span><span><span class="dot d-mid"></span>Mejorable: cambiarla da menos de un 1 %, así que cuenta como BIS</span><span><span class="dot d-bad"></span>Cambiar: un 1 % o más, o fuera de las listas si aún no se ha simulado</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div><div id="usage"></div></main>
@@ -87,7 +87,7 @@ $('usage').replaceChildren();$('roster').classList.remove('people');
 const role=location.hash.startsWith('#tank')?'tank':location.hash.startsWith('#healer')?'healer':'dps',bis=location.hash.endsWith('-bis'),items=location.hash.endsWith('-items');
 
 document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===role));
-$('tHech').hidden=role!=='healer';$('tGuild').href='#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis&&!items);$('tBis').classList.toggle('on',bis);$('tItems').href='#'+role+'-items';$('tItems').classList.toggle('on',items);
+$('tGuild').href='#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis&&!items);$('tBis').classList.toggle('on',bis);$('tItems').href='#'+role+'-items';$('tItems').classList.toggle('on',items);
 $('title').textContent=bis?'Listas BIS · '+NAME[role]:NAME[role]+' de la guild';document.title='NO GNOMO · '+NAME[role];
 $('lead').textContent=bis?'Listas de la guild para cada spec, con su encantamiento y lo que lleva cada jugador.':'';
 const cons=location.hash.endsWith('-cons'),cl=D.cons.lists.filter(l=>l.role===role);

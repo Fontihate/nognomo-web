@@ -271,44 +271,10 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   for (const n of '12345') tags.push(await cal.locator(`#calList [data-ev="${n}"] .est`).allTextContents());
   assert.deepEqual(tags, [['Abierto'], ['🔒 Roster hecho'], ['🔒 Cerrado'], [], []]);
 
-  // Healers: todos los talentos al máximo, y la capa BIS de paladín por delante en 2 y 5 minutos
+  // Healers sin Hechizos (2026-12-28): la dirección vieja lleva a su Roster
   const hech = await open('#healers-hechizos');
-  await hech.waitForSelector('#hT .pen');
-  assert.match(await hech.locator('#hT').textContent(), /Rango 1 .*−90% por downrank/); // nunca se pierde más del 90 %
-  await hech.locator('#hMax').click();
-  assert(await hech.locator('#hinfo [data-ht]').evaluateAll(L => L.length > 1 && L.every(x => x.selectedIndex === x.options.length - 1)));
-  // Lo medido en logs por wowsims (EV-0274), con 351 de healing y los talentos de Restoration: Rejuvenation 10, Tranquility 4 y Wild Growth 3
-  const got = await hech.evaluate(() => {
-    const T = {'Gift of Nature': 5, 'Improved Rejuvenation': 3, Genesis: 5, "Nature's Splendor": 1};
-    const heal = (n, k, t) => rankOf(NG.spells.druid.find(s => s.n === n).r.find(r => r[0] === k), 351, smods('druid', t, n, 300)).heal;
-    return [heal('Rejuvenation', 10, T) / 5, heal('Tranquility', 4, T) / 5, heal('Wild Growth', 3, T) / 7, heal('Rejuvenation', 1, {...T, Bloom: 1}) - heal('Rejuvenation', 1, T)];
-  });
-  [321.71, 339.4, (97 + .066 * 351) * 1.21, 300].forEach((x, i) => assert(Math.abs(got[i] - x) < .2, `medido ${x}, calculadora ${got[i]}`));
-  // Críticos, Riptide, Mental Agility y el rango más barato que cubre la vida que falta
-  const calc = await hech.evaluate(() => {
-    const r = (c, n, t, crit) => rankOf(NG.spells[c].find(s => s.n === n).r.at(-1), 500, smods(c, t, n, 300), crit), q = (a, b, k) => a[k] / b[k];
-    const R = [{heal: 500, mn: 50, hpm: 10, hps: 1}, {heal: 1000, mn: 120, hpm: 8, hps: 2}, {heal: 1500, mn: 200, hpm: 7, hps: 3}];
-    return [q(r('druid', 'Regrowth', {'Improved Regrowth': 5}, 10), r('druid', 'Regrowth', {}, 0), 'hpm'), q(r('paladin', 'Holy Light', {'Holy Power': 5}, 20), r('paladin', 'Holy Light', {}, 0), 'hps'),
-      q(r('shaman', 'Chain Heal', {riptide: true}, 0), r('shaman', 'Chain Heal', {}, 0), 'heal'), q(r('priest', 'Renew', {'Mental Agility': 3}, 0), r('priest', 'Renew', {}, 0), 'mn'), pickRanks(R, 900).fit.mn, pickRanks(R, 2000).fit === undefined];
-  });
-  [1.3, 1.15, 1.5, .9, 120].forEach((x, i) => assert(Math.abs(calc[i] - x) < 1e-9, `esperado ${x}, sale ${calc[i]}`));
-  assert(calc[5]);
-  // Parche del 14-12: Purification −0,5 s en Chain Heal, Tidal Focus −10 % de maná, Soul Warding −60 % en el escudo
-  const patch = await hech.evaluate(() => [smods('shaman', {Purification: 5, 'Tidal Focus': 5}, 'Chain Heal', 300), smods('priest', {'Soul Warding': 1}, 'Power Word: Shield', 300)]);
-  assert.deepEqual([patch[0].faster, patch[0].less, patch[1].less], [.5, 10, 60]);
-  // Elegir un jugador pone su healing y sus talentos; si se toca algo, ya no es él
-  const heal0 = await hech.locator('#hH').inputValue(), who1 = await hech.locator('#hP option').nth(1).getAttribute('value');
-  await hech.locator('#hP').selectOption(who1);
-  assert.notEqual(await hech.locator('#hH').inputValue(), heal0);
-  assert.equal(await hech.locator('#hP').inputValue(), who1);
-  await hech.locator('#hN').fill('99999');
-  await hech.locator('#hN').blur();
-  assert.equal(await hech.locator('#hP').inputValue(), who1); // la vida que falta no es del jugador
-  assert.match(await hech.locator('#hAll').textContent(), /Para curar 99999.*No llega/);
-  await hech.locator('#hMax').click();
-  assert.equal(await hech.locator('#hP').inputValue(), '');
-  assert(await hech.locator('#hAll').evaluate(t => t.scrollWidth <= t.parentElement.clientWidth), 'la tabla de hechizos no cabe en el móvil');
-  assert(await hech.locator('#hT').evaluate(t => t.scrollWidth <= t.parentElement.clientWidth), 'la tabla de rangos no cabe en el móvil');
+  await hech.waitForURL(/roles\.html#healer$/);
+  assert.deepEqual(await hech.locator('nav.sub a:visible').allTextContents(), ['Roster', 'BIS', 'Items', 'Consumibles']);
 
   // DPS y tanks: equipado lo que elige el simulador, y lo demás al tocar
   for (const role of ['dps', 'tank']) {
@@ -441,7 +407,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   }
 
   // El bonus de efecto de Virtuous cuenta como 20 MP5
-  const sw = await open('#healers-guild');
+  const sw = await open('roles.html#healer');
   await sw.waitForFunction(() => Comun.setOf(226945));
   assert.ok(await sw.evaluate(() => Comun.setOf(226945).b.some(([n, , v]) => n === 4 && v && v[3] === 20)), 'el bonus de efecto de Virtuous cuenta como 20 MP5');
 
