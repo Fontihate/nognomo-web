@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261220a"></script><script src="fichas.js?v=20261218b"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
-<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild" data-r="healer">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div>
 <nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tCons">Consumibles</a></nav></div></header>
 <main class="wrap"><h1 id="title"></h1><p class="lead" id="lead"></p>
 <div class="bar" id="classes"></div><div class="roster" id="roster"></div><div id="panel" role="status">Cargando…</div>
@@ -15,7 +15,7 @@
 <script>
 const {CL,el,link,fecha,short,people,sheet}=Comun;
 // ---- página
-const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior']},NAME={dps:'DPS',tank:'Tanks'};
+const CAN={dps:Object.keys(CL),tank:['druid','paladin','warrior'],healer:['druid','paladin','priest','shaman']},NAME={dps:'DPS',tank:'Tanks',healer:'Healers'};
 const BASE='https://www.wowhead.com/forever/',$=id=>document.getElementById(id); // ni WH ni otra global de tooltips.js
 const st={cls:'',id:null,list:null};let D={sets:[],prebis:[],cons:{lists:[]},sims:{}};
 const chip=(text,small,on,cls,pick)=>Comun.chip(text,small,on,cls,()=>{pick();go()});
@@ -84,13 +84,15 @@ const here=()=>location.pathname+(st.id?'?set='+st.id:st.cls?'?class='+st.cls:''
 function go(){history.pushState({...st},'',here());draw()}
 function draw(){
 $('usage').replaceChildren();$('roster').classList.remove('people');
-const role=location.hash.startsWith('#tank')?'tank':'dps',bis=location.hash.endsWith('-bis'),items=location.hash.endsWith('-items');
+const role=location.hash.startsWith('#tank')?'tank':location.hash.startsWith('#healer')?'healer':'dps',bis=location.hash.endsWith('-bis'),items=location.hash.endsWith('-items');
+// Healers: aquí solo sus listas BIS, igual que las de DPS y tanks (2026-12-28); lo demás sigue en la portada
+if(role==='healer'&&!bis){location.replace('./#healers-'+(items?'items':location.hash.endsWith('-cons')?'consumibles':'guild'));return}
 document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===role));
-$('tGuild').href='#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis&&!items);$('tBis').classList.toggle('on',bis);$('tItems').href='#'+role+'-items';$('tItems').classList.toggle('on',items);
+$('tGuild').href=role==='healer'?'./#healers-guild':'#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis&&!items);$('tBis').classList.toggle('on',bis);$('tItems').href=role==='healer'?'./#healers-items':'#'+role+'-items';$('tItems').classList.toggle('on',items);
 $('title').textContent=bis?'Listas BIS · '+NAME[role]:NAME[role]+' de la guild';document.title='NO GNOMO · '+NAME[role];
 $('lead').textContent=bis?'Listas de la guild para cada spec, con su encantamiento y lo que lleva cada jugador.':'';
 const cons=location.hash.endsWith('-cons'),cl=D.cons.lists.filter(l=>l.role===role);
-$('tCons').hidden=!cl.length;$('tCons').href='#'+role+'-cons';$('tCons').classList.toggle('on',cons);
+$('tCons').hidden=!cl.length&&role!=='healer';$('tCons').href=role==='healer'?'./#healers-consumibles':'#'+role+'-cons';$('tCons').classList.toggle('on',cons);
 if(cons){const l=cl.find(x=>x.id===st.list)||cl.find(x=>x.class===st.cls)||cl[0];
 $('tGuild').classList.remove('on');$('legend').hidden=true;$('classes').replaceChildren();$('title').textContent='Consumibles · '+NAME[role];
 $('lead').textContent='Lo que cada uno tiene que llevar preparado a raid. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.';
@@ -131,7 +133,7 @@ if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas aquí. Los 
 const who=D.sets.filter(x=>x.role===role&&of(x).includes(l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
 panel(l,l.name,l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
 link(l.wowhead,'Abrir en el gear planner de Wowhead →'),Comun.addonCopy(l.spec));Comun.addPrices($('panel'));
-const more=el('a','hgo',`Ver los ítems más usados de ${l.spec} →`);more.href=`#${role}-items`;more.onclick=()=>{st.cls=l.class;st.spec=l.spec};$('usage').replaceChildren(more);
+const more=el('a','hgo',`Ver los ítems más usados de ${l.spec} →`);more.href=`#${role}-items`;more.onclick=()=>{st.cls=l.class;st.spec=l.spec};if(role!=='healer')$('usage').replaceChildren(more);
 }
 window.$WowheadPower?.refreshLinks?.()}
 // Al pasar de Guild a BIS se conserva la clase; en otro caso, sin estado guardado, se vuelve al resumen

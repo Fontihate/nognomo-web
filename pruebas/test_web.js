@@ -216,33 +216,29 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   await hc.locator('[data-ic=paladin]').click();
   await hc.waitForFunction(() => document.querySelector('#iTab tbody tr:not(.grp) a[data-item]'));
 
-  // BIS de Healers: en cada escenario, las opciones de cada hueco van de más a menos puntos
+  // Las listas BIS de Healers están en roles.html, como las de DPS y tanks (2026-12-28); la dirección vieja lleva allí
   const bs = await open('#healers-bis');
-  await bs.waitForSelector('#bisT tbody tr');
-  for (const v of ['bis', 'items', 'pesos']) assert.match(await text(bs, `#v-healers-${v} .aviso`), /estimados[^]*WoWSims[^]*logs/, 'aviso en ' + v);
+  await bs.waitForURL(/roles\.html#healer-bis$/);
+  await bs.locator('#panel .gp').waitFor();
+  assert.ok(!/Pre-raid/.test(await text(bs, 'main')), 'sin la lista calculada');
+  for (const v of ['items', 'pesos']) { const pg = await open('#healers-' + v); assert.match(await text(pg, `#v-healers-${v} .aviso`), /estimados[^]*WoWSims[^]*logs/, 'aviso en ' + v); }
   // Copiar para el addon de Bladorz: el JSON de la spec, del bot (addon/<Clase>-<Spec>.json)
-  for (const [pg, sel] of [[bs, '#bbar'], [await open('roles.html#dps-bis'), '#panel']]) {
+  for (const pg of [bs, await open('roles.html#dps-bis')]) {
     await pg.context().grantPermissions(['clipboard-read', 'clipboard-write'], {origin: N});
-    await pg.locator(`${sel} button:has-text("Copiar para el addon")`).click();
-    await pg.locator(`${sel} button:has-text("Copiado")`).waitFor();
+    await pg.locator('#panel button:has-text("Copiar para el addon")').click();
+    await pg.locator('#panel button:has-text("Copiado")').waitFor();
     const got = JSON.parse(await pg.evaluate(() => navigator.clipboard.readText()));
     assert(got.bando === 'Horde' && got.listas.length && got.listas.every(l => ['raid', 'pre-raid'].includes(l.lista)), JSON.stringify(got).slice(0, 200));
   }
   // Los números medidos salen de healers.json (los rehace el bot cada noche)
   const hjs = JSON.parse(fs.readFileSync('/web/healers.json'));
-  assert.ok((await text(bs, '#v-healers-bis .aviso')).includes(`de ${hjs.info.logs} logs de raid (${hjs.info.healers} healers)`));
+  await (await open('#healers-items')).waitForFunction(t => document.querySelector('#v-healers-items .aviso')?.textContent.includes(t), `de ${hjs.info.logs} logs de raid (${hjs.info.healers} healers)`);
   hjs.info.logs = 9; hjs.model.druid.x = 1999;
   const hj = await open('sets.html');
   await hj.route('**/healers.json', r => r.fulfill({json: hjs}));
   await hj.goto(N + '#healers-pesos');
   await hj.waitForFunction(() => /Druid 1999/.test(document.getElementById('fX').textContent));
   assert.match(await text(hj, '#v-healers-pesos .aviso'), /de 9 logs de raid/);
-  for (const sc of ['m2', 'sp']) {
-    await bs.selectOption('#bSc', sc);
-    const rows = await bs.evaluate(() => [...document.querySelectorAll('#bisT tbody tr')].filter(r => !/^(Ring|Trinket) 2|Main Hand/.test(r.querySelector('th').textContent))
-      .map(r => [...r.querySelectorAll('td .sv')].map(x => Number(x.textContent.replace(/\D/g, '')))));
-    assert.ok(rows.length > 10 && rows.every(L => L.every((x, i) => !i || x <= L[i - 1])), sc + ': opciones sin ordenar ' + JSON.stringify(rows));
-  }
 
   // Botín (oculto: nada lo enlaza, 2026-12-15): wishlists e historial (lo que publica botin.web(), sin prios); el filtro busca personaje y objeto
   const loot = JSON.parse(fs.readFileSync('/web/players.json')), [w1, w2, w3] = [...new Set(loot.sets.map(s => s.character))];
@@ -508,25 +504,18 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   await home.getByText('Últimos sets').waitFor();
   assert.match(await text(home, '#ayuda'), /Bladorz[^]*WoWSims[^]*Warcraft Logs/);
 
-  // Las listas de fase 1 de healers (/set fase1) se eligen en BIS; sin ninguna, no hay selector
+  // Una lista de healer subida sale en Listas BIS · Healers, como las de DPS y tanks
   {
     const d = JSON.parse(fs.readFileSync('/web/players.json')), h = d.sets.find(s => s.role === 'healer' && s.slots.Head);
-    const CLASS = h.class, other = ['druid', 'paladin', 'priest', 'shaman'].find(c => c !== CLASS);
+    const CLASS = h.class;
     d.prebis = [...d.prebis.filter(l => l.role !== 'healer'), {id: 9001, class: CLASS, role: 'healer', spec: h.spec, name: 'Prueba <b> · Fase 1', slots: h.slots}];
     const f = await open('sets.html');
     await f.route('**/players.json', r => r.fulfill({json: d}));
-    await f.goto(N + '#healers-bis');
-    await f.click(`[data-bc="${other}"]`);
-    assert.equal(await f.locator('#bList').count(), 0);
-    await f.click(`[data-bc="${CLASS}"]`);
-    assert.ok(await f.locator('#bisT').isVisible());
-    await f.selectOption('#bList', '9001');
-    assert.match(await text(f, '#bisGP'), /Prueba <b> · Fase 1/, 'el nombre, como texto');
-    assert.ok((await text(f, '#bisGP')).includes(h.slots.Head.name));
-    assert.ok(!/sin encantar|NaN/.test(await text(f, '#bisGP')));
-    assert.ok(await f.locator('#bisT').isHidden(), 'la tabla de alternativas es solo de la pre-raid');
-    await f.selectOption('#bList', '');
-    assert.ok(await f.locator('#bisT').isVisible());
+    await f.goto(N + 'roles.html#healer-bis');
+    await f.locator('#roster button', {hasText: 'Prueba <b>'}).click();
+    assert.match(await text(f, '#panel'), /Prueba <b> · Fase 1/, 'el nombre, como texto');
+    assert.ok((await text(f, '#panel')).includes(h.slots.Head.name));
+    assert.ok(!/NaN/.test(await text(f, '#panel')));
     await f.goto(N + 'perfil.html?pj=' + encodeURIComponent(h.character) + '#' + h.id);
     await f.locator('#panel .gp').waitFor();
     assert.ok(!/Prueba/.test(await text(f, '#panel')), 'el perfil no se compara con ella');
@@ -538,22 +527,9 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     assert.equal(Object.keys(shown).filter(n => same(n) && shown[n].miss).length, want, 'healer: sin encantar según su BIS');
   }
 
-  // Bonus de set: el BIS cambia a piezas de un set si el bonus da más de lo que se pierde (setSwap) y la tabla lo dice
-  const sw = await open('#healers-bis');
-  // la clase con un cambio por bonus depende de los logs (el 14-12 paladin dejó de tenerlo: ya llega a 6/8 sin cambiar)
-  let swapped = false;
-  for (const c of ['paladin', 'priest', 'druid', 'shaman']) {
-    await sw.click(`[data-bc="${c}"]`);
-    if (swapped = await sw.waitForFunction(() => /bonus de set/.test(document.getElementById('bisT').textContent), null, {timeout: 3000}).then(() => true, () => false)) break;
-  }
-  assert.ok(swapped, 'alguna clase cambia piezas del BIS por un bonus de set');
-  const bySet = await sw.evaluate(() => [...document.querySelectorAll('#bisT td')].filter(td => /En el BIS por el bonus de set/.test(td.textContent))
-    .map(td => Comun.setOf(+td.querySelector('[data-item]').dataset.item)?.n));
-  assert.ok(bySet.length && bySet.every(n => n), 'las piezas cambiadas son de un set: ' + bySet);
-  // Un set nuevo no rompe otro que da más: el BIS de priest sigue con 4 piezas o más de Virtuous (el de 4 da 20 MP5; desde el 22-12,
-  // con Shackles of Lost Sisters y Last Seer's Handwraps, 4/8: las dos dan 44 puntos y el bonus de 6, +23 de curación)
-  await sw.click('[data-bc="priest"]');
-  await sw.waitForFunction(() => /Vestments of the Virtuous\s*[4-8]\/8/.test(document.querySelector('#bisGP .stbox.sets')?.innerText || ''));
+  // El bonus de efecto de Virtuous cuenta como 20 MP5
+  const sw = await open('#healers-guild');
+  await sw.waitForFunction(() => Comun.setOf(226945));
   assert.ok(await sw.evaluate(() => Comun.setOf(226945).b.some(([n, , v]) => n === 4 && v && v[3] === 20)), 'el bonus de efecto de Virtuous cuenta como 20 MP5');
 
   // Plan de equipo (plan.html): se llega desde el perfil, en DPS con una columna y en tanks con dos

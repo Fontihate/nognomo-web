@@ -43,11 +43,11 @@
 </style><script src="comun.js?v=20261220a"></script><script src="healers.js?v=20261219a"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="#inicio">NO GNOMO<small>WoW Forever</small></a>
 <nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="#healers-guild" data-sec="healers">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="#calendario" data-sec="calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div>
-<nav class="sub" id="subnav" aria-label="Healers"><a href="#healers-guild">Roster</a><a href="#healers-bis">BIS</a><a href="#healers-items">Items</a><a href="#healers-pesos">Stats</a><a href="#healers-hechizos">Hechizos</a><a href="#healers-consumibles">Consumibles</a></nav></div></header>
+<nav class="sub" id="subnav" aria-label="Healers"><a href="#healers-guild">Roster</a><a href="roles.html#healer-bis">BIS</a><a href="#healers-items">Items</a><a href="#healers-pesos">Stats</a><a href="#healers-hechizos">Hechizos</a><a href="#healers-consumibles">Consumibles</a></nav></div></header>
 
 <main class="wrap">
 <section class="view" id="v-inicio"><div class="hero"><div><h1>NO GNOMO</h1><p class="lead">La base de datos de la guild en WoW Forever: equipo de cada jugador, listas BIS, valor de cada objeto según nuestros pesos y las fórmulas de los stats. Todo enlazado a Wowhead.</p><a class="card" href="#healers-guild" style="display:inline-block"><b>Entrar a Healers →</b><span>Guild, BIS, Items, Pesos, Talentos y Fórmulas</span></a></div></div>
-<div class="cards"><a class="card" href="#healers-guild"><b>Guild</b><span>Equipo y encantamientos de cada healer, con su puntuación</span></a><a class="card" href="#healers-bis"><b>BIS</b><span>Mejor objeto por slot para cada clase</span></a><a class="card" href="#healers-items"><b>Items</b><span>Todos los objetos valorados con nuestros pesos</span></a><a class="card" href="#healers-pesos"><b>Stats</b><span>Pesos, talentos y fórmulas en una página</span></a></div>
+<div class="cards"><a class="card" href="#healers-guild"><b>Guild</b><span>Equipo y encantamientos de cada healer, con su puntuación</span></a><a class="card" href="roles.html#healer-bis"><b>BIS</b><span>Mejor objeto por slot para cada clase</span></a><a class="card" href="#healers-items"><b>Items</b><span>Todos los objetos valorados con nuestros pesos</span></a><a class="card" href="#healers-pesos"><b>Stats</b><span>Pesos, talentos y fórmulas en una página</span></a></div>
 <div id="ayuda"><h2>Con la ayuda de</h2><div class="prep"><div class="pc"><h3>Addon NOGNOMO</h3><p>De Bladorz. Es la forma de subir tu equipo: en el juego escribe <b>/ng exportar</b>, copia el texto y pégalo en Discord con <b>/set añadir</b>.</p><p><a href="https://www.curseforge.com/wow/addons/nognomo-social-guild" target="_blank" rel="noopener">Descargar en CurseForge →</a></p></div>
 <div class="pc"><h3>WoWSims</h3><p>Su simulador calcula las mejoras de DPS y Tanks, y de ahí salen muchas de las listas pre-BIS.</p><p><a href="https://github.com/wowsims/forever" target="_blank" rel="noopener">WoWSims Forever →</a></p></div>
 <div class="pc"><h3>Warcraft Logs</h3><p>Con su API, el bot lee de los logs públicos el equipo, los talentos y los consumibles de cada raid.</p><p><a href="https://forever.warcraftlogs.com/" target="_blank" rel="noopener">Warcraft Logs →</a></p></div>
@@ -65,7 +65,7 @@
 <div class="bar" id="gbar"></div><div class="roster" id="roster"></div><div id="players"></div>
 <div class="legend" id="gLeg"><span><span class="dot d-ok"></span>BIS o equivalente</span><span><span class="dot d-mid"></span>Mejorable</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin datos</span></div></section>
 
-<section class="view" id="v-healers-bis"><h1>Listas BIS · Healers</h1><p class="lead">Mejor objeto por slot con segunda y tercera opción, ordenados por puntos con los pesos de la clase en el escenario elegido (2 min, 5 min o Speed Run). Las candidatas: la lista de Wowhead de Nardur, lo que llevan los healers de 5 logs de Hyjal de otras guilds, nuestras listas y los sets de la guild. Si el bonus de un set da más puntos de los que se pierden, el BIS lleva sus piezas. Las listas de fase 1 salen tal cual las suben los oficiales</p><div class="bar" id="bbar"></div><div id="bisGP"></div><h2>Lista BIS con alternativas</h2><div class="scroll"><table class="t bis" id="bisT"></table></div><p id="bplan"></p><div id="bisTal"></div></section>
+
 
 <section class="view" id="v-healers-items"><h1>Items · Healers</h1><p class="lead">Objetos de la guild y de las listas BIS de Wowhead. Valor = Σ stat × peso con los pesos de la pestaña Stats. Los efectos especiales no se valoran.</p>
 <div class="bar" id="ibar"></div><div class="bar"><select id="iSlot" aria-label="Slot"></select><input class="in" id="iQ" type="search" placeholder="Filtrar por nombre" aria-label="Filtrar por nombre"><label class="ck"><input type="checkbox" id="iUse" checked> Solo usables</label><label class="ck"><input type="checkbox" id="iMain"> Solo armadura principal</label><label class="ck"><input type="checkbox" id="iGuild"> Solo de la guild</label><button class="chip" id="iGroup">Agrupar por slot</button><span id="iCnt" class="muted"></span></div>
@@ -148,7 +148,7 @@ const showMedido=()=>{document.querySelectorAll('[data-m]').forEach(e=>e.textCon
 $('fM').textContent=Object.keys(MODEL).map(c=>`${N(c)}: maná gastado ${Math.round(MODEL[c].u*100)} %, crítico útil × ${String(MODEL[c].crit).replace('.',',')}, fuera de los 5 s ${Math.round(MODEL[c].out.m5*100)} %`).join(' · ')};
 const AVISO=`<details class="aviso"><summary>⚠ Puntos estimados, tómalos como orientación</summary><p>Salen de la fórmula de Nardur con números medidos: mecánicas de WoWSims y wago.tools, y maná, sobrecuración y hechizos por minuto de <span data-m="logs"></span> logs de raid (<span data-m="healers"></span> healers). No cuentan la mayoría de efectos de objetos, cada boss ni cómo juega cada uno; de paladín hay pocos datos. Piezas a pocos puntos son casi iguales; ante la duda, pregunta a un oficial. Detalle en Stats → Fórmulas.</p></details><p class="muted" data-antes hidden></p>`;
 // Sin esperar a site.json: si no carga, el aviso sigue
-for(const v of ['v-healers-bis','v-healers-items','v-healers-pesos'])$(v).querySelector('.lead').insertAdjacentHTML('afterend',AVISO);showMedido();
+for(const v of ['v-healers-items','v-healers-pesos'])$(v).querySelector('.lead').insertAdjacentHTML('afterend',AVISO);showMedido();
 let TAL=null;const TIC=Comun.talIcon,talHTML=Comun.talHTML;
 // El set BIS de una clase y su puntuación; el % de cada healer se mide contra ella
 // La lista BIS de una clase en un escenario: las candidatas de cada hueco (site.json) ordenadas por puntos, las 3 primeras.
@@ -179,23 +179,6 @@ return `<div class="score">Puntuación del equipo (${SC[st.gsc]})<b>${f0(score(p
 <div class="stbox"><div><span>Raza</span><b>${esc(rn)}</b></div><div><span>Healing</span><b>${Math.round(C.Heal)} <small class="muted">hoja ${esc(S.Healing)}</small></b></div><div><span>Intelecto</span><b>${Math.round(C.Int)} <small class="muted">hoja ${esc(S.Intelecto)}</small></b></div><div><span>Spirit</span><b>${Math.round(C.Spi)} <small class="muted">hoja ${esc(S.Spirit)}</small></b></div><div><span>Stamina</span><b>${Math.round(C.Sta)} <small class="muted">hoja ${esc(S.Stamina)}</small></b></div><div><span>Maná</span><b>${Math.round(C.Mana)}</b></div><div><span>Vida</span><b>${Math.round(C.HP)}</b></div><div><span>Crit hechizos</span><b>${f1(C.Crit)}%</b></div><div><span>MP5 en combate</span><b>${f1(C.MP5c)}</b></div></div>
 <table class="t"><caption class="muted" style="font-size:12px;padding-bottom:6px">Peso total del equipo ${C.asum?'(talentos supuestos)':'(según sus talentos)'}</caption><thead><tr>${Object.values(SC).map(n=>`<th style="text-align:center">${n}</th>`).join('')}</tr></thead><tbody><tr>${Object.keys(SC).map(k=>`<td class="v" style="text-align:center">${f0(score(p,k))}</td>`).join('')}</tr></tbody></table>`}
 
-function icoCell(o,c){if(!o||o.t!=='item')return '<span class="muted">—</span>';const it=IT[o.id];return `<span class="bi"><span class="ic sm" style="--qc:${QCOL[it?it.q:1]};${ICS(o.id,26)}"></span><span>${ilink(o.id,o.n)}${it?`<span class="sv">${f0(val(it,c,st.bsc))} pts</span>`:''}</span></span>`}
-function renderBis(){$('bbar').innerHTML=Object.entries(CL).map(([k,c])=>`<button class="chip${st.bc===k?' on':''}" data-bc="${k}" style="--c:${c[1]};--f:${c[2]}">${c[0]}</button>`).join('')+scSel('bSc',st.bsc);
-$('bbar').querySelectorAll('[data-bc]').forEach(b=>b.onclick=()=>{st.bc=b.dataset.bc;renderBis()});$('bSc').onchange=e=>{st.bsc=e.target.value;renderBis()};
-const c=st.bc,C=CL[c],LL=(D.lists||[]).filter(l=>l.class===c),fix=LL.find(l=>l.id===st.bl),label=l=>(l.spec.slice(c.length+1)+' · '+l.name);
-if(LL.length){$('bbar').insertAdjacentHTML('beforeend',`<select id="bList" aria-label="Lista"><option value="">Pre-raid</option>${LL.map(l=>`<option value="${+l.id}"${l===fix?' selected':''}>${esc(label(l))}</option>`).join('')}</select>`);
-$('bList').onchange=e=>{st.bl=+e.target.value;renderBis();$('bList').focus()}}
-$('bbar').append(Comun.addonCopy({druid:'Druid Restoration',shaman:'Shaman Restoration',priest:'Priest Holy',paladin:'Paladin Holy'}[c]));
-// la tabla de alternativas es de la nuestra: una lista subida solo tiene una pieza por hueco
-const tab=$('bisT').parentNode;tab.hidden=tab.previousElementSibling.hidden=!!fix;
-const p=fix?{name:label(fix),cls:c,gear:fix.gear,rows:[],swapped:[]}:bisSet(c,st.bsc);
-const tot=Comun.setStats(p);let sc=valW({v:tot},W[c][st.bsc]);for(const g of Object.values(p.gear))if(g.item.t==='item'&&IT[g.item.id]){IT[g.item.id].v.forEach((x,k)=>tot[k]+=x);sc+=val(IT[g.item.id],c,st.bsc)+(valE(g.ench,W[c][st.bsc])||0)}
-const best=D.players.filter(x=>x.cls===c).map(x=>[`${x.name} · ${x.tag}`,score(x,st.bsc)]).sort((a,b)=>b[1]-a[1]);
-$('bisGP').replaceChildren(Comun.sheet(c,'BIS '+C[0],[(fix?label(fix):'Pre-raid')+' · '+SC[st.bsc]],s=>Comun.html(slotHTML(p,s,st.bsc))[0],...Comun.html(`<div class="score">Puntuación BIS (${SC[st.bsc]})<b>${f0(sc)}</b></div>
-<div class="stbox"><h4>Suma de stats del set BIS</h4><div><span>Healing</span><b>${tot[0]}</b></div><div><span>Int · Spirit</span><b>${tot[1]} · ${tot[2]}</b></div><div><span>MP5 · Crit</span><b>${tot[3]} · ${f1(tot[4])}%</b></div><div><span>Stamina</span><b>${tot[5]}</b></div></div>
-<div class="stbox"><h4>Jugadores frente ${fix?'a esta lista':'al BIS'}</h4>${best.map(([n,s])=>`<div><span>${esc(n)}</span><b>${f0(s)} · ${Math.round(s/sc*100)}%</b></div>`).join('')}</div>`)));Comun.addSets($('bisGP').firstChild,p);Comun.addPrices($('bisGP'));$('bisTal').innerHTML=talHTML({name:'BIS '+C[0],cls:c,talents:Object.assign({note:'Build de raid de la guía de Wowhead.'},D.bis[c+'_tal']||{})},true);
-$('bisT').innerHTML='<thead><tr><th>Slot</th><th>Best in slot</th><th>2ª opción</th><th>3ª opción</th><th>Encantamiento</th></tr></thead><tbody>'+p.rows.map(r=>`<tr><th>${esc(r.slot)}</th>${[0,1,2].map(k=>`<td>${icoCell(r.opts[k],c)}${p.swapped.includes(r.slot)&&r.opts[k]?.id===p.gear[r.slot].item.id?'<div class="muted">En el BIS por el bonus de set</div>':''}</td>`).join('')}<td>${r.ench.t?`<a class="en" href="${WH}${r.ench.t}=${r.ench.id}" target="_blank" rel="noopener"${r.ench.t==='item'?` data-item="${r.ench.id}"`:''}>${esc(r.ench.n)}${enPts(r.ench,W[c][st.bsc])}</a>`:'<span class="muted">—</span>'}</td></tr>`).join('')+'</tbody>';
-$('bplan').innerHTML=''}
 
 function renderItems(){const c=st.ic,s=st.isc;
 $('ibar').innerHTML=Object.entries(CL).map(([k,x])=>`<button class="chip${c===k?' on':''}" data-ic="${k}" style="--c:${x[1]};--f:${x[2]}">${x[0]}</button>`).join('')+scSel('iSc',s);
@@ -216,7 +199,7 @@ ST.forEach((n,k)=>{h+=`<tr><th>${n}</th>`+Object.keys(CL).map(c=>Object.keys(SC)
 $('wT').innerHTML=h+'</tbody>';$('wT').querySelectorAll('input').forEach(i=>i.oninput=()=>{const v=parseFloat(String(i.value).replace(',','.'));if(!isNaN(v)){W[i.dataset.c][i.dataset.s][+i.dataset.k]=v;save();renderAll(false)}})}
 $('wReset').onclick=()=>{W=JSON.parse(JSON.stringify(WD));save();renderW();renderAll(false)};
 
-function renderAll(){renderGuild();renderBis();renderItems()}
+function renderAll(){renderGuild();renderItems()}
 const KC={raid:'#9a7b5f',raid10:'#3d7bff',raid20:'#ff8000',raid40:'#e5342b',speed:'#ffd100',dung:'#1eff00',reunion:'#c069ff',otro:'#3fc7eb'};let calM=null;
 function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function evCnt(e){const v=Object.values(e.asis||{});return v.length?v.filter(x=>/dispon|sí|si|confirm/i.test(x)).length:0}
@@ -280,7 +263,8 @@ if($('hR'))$('hR').onchange=e=>{pts.riptide=e.target.checked;renderHech();$('hR'
 // Un jugador: su healing, su Spirit y sus talentos. Si no los tenemos, se quedan los que haya puestos
 $('hP').onchange=e=>{const p=who.find(x=>x.id===+e.target.value);hst.p=p?p.id:'';if(p){hst.H=Math.round(p.C.Heal);hst.S=Math.round(p.C.Spi);hst.C=Math.round(p.C.Crit*10)/10;if(p.talents?.pts)for(const [n] of SMOD[cls])pts[n]=p.talents.pts[n]||0}renderHech();$('hP').focus()}}
 let seen='';
-function route(){let[h,arg='']=(location.hash||'#inicio').slice(1).split('/');if(h==='healers')h='healers-guild';if(h==='healers-talentos'||h==='healers-formulas')h='healers-pesos';if(!$('v-'+h))h='inicio';
+function route(){let[h,arg='']=(location.hash||'#inicio').slice(1).split('/');if(h==='healers-bis'){location.replace('roles.html#healer-bis');return} // las listas BIS de healers, como las de DPS y tanks (Andrés, 2026-12-28)
+if(h==='healers')h='healers-guild';if(h==='healers-talentos'||h==='healers-formulas')h='healers-pesos';if(!$('v-'+h))h='inicio';
 // #healers-guild: resumen · #healers-guild/druid: una clase · #healers-guild/44: un set (o el nombre del personaje)
 if(h==='healers-guild'&&D){try{arg=decodeURIComponent(arg)}catch(e){arg=''}const p=D.players.find(x=>String(x.id)===arg||x.name===arg);st.gc=p?p.cls:CL[arg]?arg:'';st.gp=p?.id;renderGuild()}
 document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+h));
