@@ -192713,6 +192713,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Kay": "Confirmados",
     "Sacotico": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Emar/Rata": "Confirmados",
@@ -192727,6 +192728,7 @@
    "closes": 1798660800,
    "roster": false,
    "sets": {
+    "Kay": 23,
     "Sacotico": 174,
     "Axx (Ardi Beltza)": 141,
     "Emar/Rata": 47,
@@ -192773,6 +192775,7 @@
    "k": "raid10",
    "note": "Lidera Paris · Coalicion Galego-Canaria",
    "asis": {
+    "Inspector Debilleteras": "Confirmados",
     "Guiko": "Confirmados",
     "Yun Sam": "Confirmados",
     "Gloul": "Confirmados",
