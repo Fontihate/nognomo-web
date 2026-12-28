@@ -75211,8 +75211,8 @@
    "spec": "Druid Restoration",
    "tag": "Equipo actual",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB41ZxzgOBC0UD8AosCBD4vHB1QnBF4vG_0oZAG4vG8BH48VrzgOBI4vG98A8MUBJ4vG-1jaBK4vHAzJcAL1MeAM46P3AN0QGAO46QXBP0Qu0oOBQ47xo8AonVAS46QN",
-   "updated": "2026-12-27T19:08:52+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB41ZxzgOBC0UD8AosCBD4vHB1QnBF4vG_0oZAG4vG8BH4vHDzgOBI4vG98A8MUBJ47vJ1jaBK4vHAzJcAL1MeAM46P3AN0QGAO46QXBP0Qu0oOBQ47xo8AonVAS476y",
+   "updated": "2026-12-28T22:55:38+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -75246,8 +75246,8 @@
      "enchant": null
     },
     "Legs": {
-     "id": 280971,
-     "name": "Grovekeeper Legguards",
+     "id": 226787,
+     "name": "Feralheart Pants",
      "enchant_id": "spell:15406",
      "enchant": "Lesser Arcane Amalgamation"
     },
@@ -75258,8 +75258,8 @@
      "enchant": "Enchant Boots - Speed"
     },
     "Wrist": {
-     "id": 226782,
-     "name": "Feralheart Bindings",
+     "id": 278505,
+     "name": "Shackles of Lost Sisters",
      "enchant_id": "spell:23802",
      "enchant": "Enchant Bracer - Healing Power"
     },
@@ -75306,38 +75306,38 @@
      "enchant": "Enchant Weapon - Insight"
     },
     "Ranged": {
-     "id": 272429,
-     "name": "Idol of Synthesis",
+     "id": 279250,
+     "name": "Idol of Swiftness",
      "enchant_id": null,
      "enchant": null
     }
    },
    "tree": {
-    "time": 1798398532,
-    "source": "log",
+    "time": 1798498504,
+    "source": "addon",
     "points": {
-     "e129572": 1,
-     "e129569": 2,
-     "e129570": 1,
-     "e129571": 3,
-     "e129573": 5,
-     "e129574": 3,
-     "e129576": 5,
-     "e129578": 1,
-     "e129580": 3,
-     "e129581": 1,
-     "e129582": 5,
-     "e129583": 3,
-     "e129584": 5,
-     "e129587": 2,
-     "e129588": 1,
-     "e129617": 5,
-     "e129618": 5
+     "s16814": 3,
+     "s1223081": 5,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s17123": 2,
+     "s408120": 1,
+     "s1309631": 3,
+     "s18562": 1,
+     "s17074": 5,
+     "s17111": 3,
+     "s17104": 5,
+     "s1328621": 1,
+     "s17106": 3,
+     "s17116": 1,
+     "s17069": 5,
+     "s17063": 5,
+     "s17003": 5
     }
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-25T17:07:47+00:00",
+    "at": "2026-12-28T22:55:38+00:00",
     "slots": {
      "Head": {
       "id": 252561,
@@ -75370,8 +75370,8 @@
       "enchant": null
      },
      "Legs": {
-      "id": 280971,
-      "name": "Grovekeeper Legguards",
+      "id": 226787,
+      "name": "Feralheart Pants",
       "enchant_id": "spell:15406",
       "enchant": "Lesser Arcane Amalgamation"
      },
@@ -75382,8 +75382,8 @@
       "enchant": "Enchant Boots - Speed"
      },
      "Wrist": {
-      "id": 226782,
-      "name": "Feralheart Bindings",
+      "id": 278505,
+      "name": "Shackles of Lost Sisters",
       "enchant_id": "spell:23802",
       "enchant": "Enchant Bracer - Healing Power"
      },
@@ -75430,8 +75430,8 @@
       "enchant": "Enchant Weapon - Insight"
      },
      "Ranged": {
-      "id": 272429,
-      "name": "Idol of Synthesis",
+      "id": 279250,
+      "name": "Idol of Swiftness",
       "enchant_id": null,
       "enchant": null
      }
@@ -75498,8 +75498,8 @@
       "enchant": null
      },
      {
-      "id": 226787,
-      "name": "Feralheart Pants",
+      "id": 280971,
+      "name": "Grovekeeper Legguards",
       "enchant_id": "spell:15406",
       "enchant": "Lesser Arcane Amalgamation"
      },
@@ -75530,6 +75530,12 @@
       "name": "Feralheart Bands",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 226782,
+      "name": "Feralheart Bindings",
+      "enchant_id": "spell:23802",
+      "enchant": "Enchant Bracer - Healing Power"
      }
     ],
     "Hands": [
@@ -75618,6 +75624,12 @@
       "name": "Idol of Shifting Tides",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 272429,
+      "name": "Idol of Synthesis",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Off Hand": [
@@ -75629,7 +75641,6 @@
      }
     ]
    },
-   "log": "PTvJdA8Xh39GfM1k",
    "prof": [
     {
      "id": 171,
@@ -76743,7 +76754,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI7fxgBAQ8BlHl4646gJAAQBB41ZxzgOBC0UD8AosCBD4vHB1QnBF4vG_0oZAG4vG8BH48VrzgOBI4vG98A8MUBJ4vG-1jaBK4vHAzJcAL1MeAM46P3AN0QGAO46QXBP0Qu0oOBQ47xo8AonVAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcI7fxgBAQ8BlHl4646gJAAQBB41ZxzgOBC0UD8AosCBD4vHB1QnBF4vG_0oZAG4vG8BH4vHDzgOBI4vG98A8MUBJ47vJ1jaBK4vHAzJcAL1MeAM46P3AN0QGAO46QXBP0Qu0oOBQ47xo8AonVAS476y"
   },
   {
    "id": 197,
@@ -191987,104 +191998,6 @@
    }
   },
   {
-   "id": "rh-1584926525223084033",
-   "d": "2026-12-28",
-   "t": "21:00",
-   "n": "20 · HYJAL FUPUG",
-   "k": "raid20",
-   "note": "Lidera Fuwar · Xhe no puede lotear icecaps",
-   "asis": {
-    "Emar/Rata": "Confirmados",
-    "Ömeguita": "Confirmados",
-    "Meuca": "Confirmados",
-    "Tsugi": "Confirmados",
-    "Thila": "Confirmados",
-    "Javixo": "Confirmados",
-    "Kezz": "Confirmados",
-    "Cazalleta": "Confirmados",
-    "Terrak": "Confirmados",
-    "Caramba": "Confirmados",
-    "Alejandro Sombritas": "Confirmados",
-    "Minicunga": "Confirmados",
-    "Guiko": "Confirmados",
-    "Muu Soliny": "Confirmados",
-    "Gagskull": "Confirmados",
-    "Morge Simpson": "Confirmados",
-    "Gyoon": "Confirmados",
-    "Talon": "Confirmados",
-    "Vasilisk": "Confirmados",
-    "Varannis": "Confirmados",
-    "Critikarrier": "Confirmados",
-    "xhe": "Confirmados",
-    "Axx (Ardi Beltza)": "Confirmados",
-    "Paris": "Confirmados",
-    "calentito chill": "Confirmados",
-    "Gloul": "Confirmados",
-    "Grem": "Confirmados",
-    "Arcash/Deadkel": "Confirmados",
-    "Reckless": "Confirmados",
-    "YunSam": "Confirmados",
-    "Fuwar": "Confirmados",
-    "kak0mena (Islero)": "Confirmados",
-    "Stenald": "Confirmados"
-   },
-   "closes": 1798488000,
-   "roster": true,
-   "sets": {
-    "Emar/Rata": 47,
-    "Ömeguita": 217,
-    "Meuca": 57,
-    "Tsugi": 327,
-    "Thila": 32,
-    "Javixo": 245,
-    "Kezz": 248,
-    "Cazalleta": 208,
-    "Terrak": 20,
-    "Caramba": 13,
-    "Alejandro Sombritas": 35,
-    "Muu Soliny": 157,
-    "Gagskull": 224,
-    "Gyoon": 156,
-    "Talon": 346,
-    "Vasilisk": 154,
-    "Varannis": 167,
-    "Critikarrier": 34,
-    "xhe": 219,
-    "Axx (Ardi Beltza)": 141,
-    "Paris": 140,
-    "calentito chill": 28,
-    "Gloul": 169,
-    "Grem": 31,
-    "Arcash/Deadkel": 62,
-    "Reckless": 151,
-    "YunSam": 145,
-    "Fuwar": 326,
-    "kak0mena (Islero)": 200
-   },
-   "team": {
-    "Critikarrier": 34,
-    "Terrak": 20,
-    "kak0mena (Islero)": 200,
-    "Paris": 140,
-    "Gloul": 169,
-    "Caramba": 13,
-    "YunSam": 145,
-    "Fuwar": 326,
-    "xhe": 219,
-    "Stenald": null,
-    "Emar/Rata": 47,
-    "Muu Soliny": 157,
-    "Talon": 346,
-    "Corle": 31,
-    "Reckless": 151,
-    "Vasilisk": 154,
-    "Gyoon": 156,
-    "Varannis": 167,
-    "Tsugi": 327,
-    "Guiko": null
-   }
-  },
-  {
    "id": "rh-1584290216594907170",
    "d": "2026-12-28",
    "t": "21:00",
@@ -192565,6 +192478,28 @@
     "Axx (Ardi Beltza)": 141,
     "Gyoon": 156,
     "Paris": 140
+   }
+  },
+  {
+   "id": "rh-1587239497727484016",
+   "d": "2027-01-04",
+   "t": "21:00",
+   "n": "FUPUG DEL AMOR",
+   "k": "raid",
+   "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA",
+   "asis": {
+    "Fuwar": "Confirmados",
+    "Talon": "Confirmados",
+    "Critikarrier": "Confirmados",
+    "kak0mena (Islero)": "Confirmados"
+   },
+   "closes": 1799092800,
+   "roster": false,
+   "sets": {
+    "Fuwar": 326,
+    "Talon": 346,
+    "Critikarrier": 34,
+    "kak0mena (Islero)": 200
    }
   },
   {
