@@ -185024,11 +185024,13 @@
    "k": "raid",
    "note": "Lidera Emsis · Umbrinoth avance",
    "asis": {
+    "Brencor": "Confirmados",
     "Emsis": "Confirmados"
    },
    "closes": 1798563600,
    "roster": false,
    "sets": {
+    "Brencor": 49,
     "Emsis": 43
    }
   },
