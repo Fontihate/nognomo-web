@@ -1,59 +1,5 @@
 {
  "Warrior Fury": {
-  "Nightwarden Bindings": [
-   {
-    "id": 278948,
-    "n": "Destructive Bindings"
-   }
-  ],
-  "Hand of Justice": [
-   {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
-   }
-  ],
-  "Heart of Wyrmthalak": [
-   {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
-   }
-  ],
-  "Eskhandar's Pelt": [
-   {
-    "id": 278412,
-    "n": "Cloak of the Unerring"
-   }
-  ],
-  "Shoulders of Glory": [
-   {
-    "id": 278915,
-    "n": "Pauldrons of Shattered Summits"
-   },
-   {
-    "id": 278297,
-    "n": "Thundercrest Pauldrons"
-   }
-  ],
-  "Grips of Fading Life": [
-   {
-    "id": 280209,
-    "n": "Gloves of Stolen Divinity"
-   }
-  ],
-  "Crystalstring Hornbow": [
-   {
-    "id": 278260,
-    "n": "Wraithfang Knives"
-   }
-  ],
   "Direclaw Greaves": [
    {
     "id": 280900,
@@ -62,6 +8,12 @@
    {
     "id": 278211,
     "n": "Grovewalker Treads"
+   }
+  ],
+  "Eskhandar's Pelt": [
+   {
+    "id": 278412,
+    "n": "Cloak of the Unerring"
    }
   ],
   "Darkmoon Card: Maelstrom": [
@@ -76,14 +28,22 @@
   ],
   "Ring of Last Light": [
    {
-    "id": 284716,
-    "n": "Band of the Better Half"
+    "id": 19325,
+    "n": "Don Julio's Band"
+   },
+   {
+    "id": 278433,
+    "n": "Loop of Lingering Echoes"
    }
   ],
-  "Moonsplitter Cord": [
+  "Heart of Wyrmthalak": [
    {
-    "id": 279517,
-    "n": "Frost Giant Belt"
+    "id": 13965,
+    "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
    }
   ],
   "Great-Horn Gauntlets": [
@@ -124,6 +84,30 @@
     "n": "Blackstone Ring"
    }
   ],
+  "Dark Warder's Pauldrons": [
+   {
+    "id": 272509,
+    "n": "Premier General's Mortarplate Shoulders"
+   },
+   {
+    "id": 12927,
+    "n": "Truestrike Shoulders"
+   }
+  ],
+  "Blackhand's Breadth": [
+   {
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 11815,
+    "n": "Hand of Justice"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   }
+  ],
   "Flurry Axe": [
    {
     "id": 272684,
@@ -138,30 +122,28 @@
     "n": "Greenhammer"
    }
   ],
-  "Blackhand's Breadth": [
+  "Mark of Fordring": [
    {
-    "id": 19289,
-    "n": "Darkmoon Card: Maelstrom"
-   },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
-   }
-  ],
-  "Dark Warder's Pauldrons": [
-   {
-    "id": 272509,
-    "n": "Premier General's Mortarplate Shoulders"
-   },
-   {
-    "id": 12927,
-    "n": "Truestrike Shoulders"
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
    }
   ],
   "Furbolg Berserker's Boots": [
    {
     "id": 226857,
     "n": "Battleboots of Heroism"
+   }
+  ],
+  "Battleborn Armbraces": [
+   {
+    "id": 13400,
+    "n": "Vambraces of the Sadist"
+   }
+  ],
+  "Don Julio's Band": [
+   {
+    "id": 275981,
+    "n": "Warden's Signet of Ferocity"
    }
   ],
   "Howler's Furs": [
@@ -174,24 +156,6 @@
    {
     "id": 13959,
     "n": "Omokk's Girth Restrainer"
-   }
-  ],
-  "Don Julio's Band": [
-   {
-    "id": 275981,
-    "n": "Warden's Signet of Ferocity"
-   }
-  ],
-  "Bloodseeker": [
-   {
-    "id": 2100,
-    "n": "Precisely Calibrated Boomstick"
-   }
-  ],
-  "Battleborn Armbraces": [
-   {
-    "id": 13400,
-    "n": "Vambraces of the Sadist"
    }
   ]
  },
@@ -554,6 +518,20 @@
   ]
  },
  "Druid Feral Tank": {
+  "Grovekeeper Armor": [
+   {
+    "id": 278935,
+    "n": "Scarletfang Vest"
+   },
+   {
+    "id": 278429,
+    "n": "Dreambound Husk"
+   },
+   {
+    "id": 226804,
+    "n": "Feralheart Armor"
+   }
+  ],
   "Roostkeeper's Visage": [
    {
     "id": 278488,
@@ -562,20 +540,6 @@
    {
     "id": 278936,
     "n": "Mask of the Dreadmother"
-   },
-   {
-    "id": 278237,
-    "n": "Mask of Festering Madness"
-   }
-  ],
-  "Grovekeeper Armor": [
-   {
-    "id": 278429,
-    "n": "Dreambound Husk"
-   },
-   {
-    "id": 226804,
-    "n": "Feralheart Armor"
    }
   ],
   "The Hanging Thread": [
@@ -590,12 +554,12 @@
     "n": "Defender's Grip Stabilizer"
    },
    {
-    "id": 14557,
-    "n": "The Lion Horn of Stormwind"
-   },
-   {
     "id": 17909,
     "n": "Frostwolf Insignia Rank 6"
+   },
+   {
+    "id": 14557,
+    "n": "The Lion Horn of Stormwind"
    },
    {
     "id": 10418,
@@ -614,22 +578,112 @@
     "n": "Stillwind's Bindings"
    }
   ],
-  "Idol of the Ursine Twins": [
+  "Feralheart Armor": [
+   {
+    "id": 278935,
+    "n": "Scarletfang Vest"
+   },
+   {
+    "id": 278429,
+    "n": "Dreambound Husk"
+   }
+  ],
+  "Regent's Veil": [
+   {
+    "id": 278446,
+    "n": "Cloak of the Verdant Conclave"
+   },
+   {
+    "id": 278962,
+    "n": "Omenfur Pelt"
+   },
+   {
+    "id": 278259,
+    "n": "Phantom Commander Cloak"
+   },
+   {
+    "id": 278412,
+    "n": "Cloak of the Unerring"
+   }
+  ],
+  "Warden's Signet of Vigilance": [
+   {
+    "id": 278945,
+    "n": "The Uncertain Circle"
+   },
+   {
+    "id": 279518,
+    "n": "Nordrassil's Ward"
+   },
+   {
+    "id": 278426,
+    "n": "Gloomrunner's Ring"
+   }
+  ],
+  "Thrall's Resolve": [
+   {
+    "id": 278945,
+    "n": "The Uncertain Circle"
+   },
+   {
+    "id": 279518,
+    "n": "Nordrassil's Ward"
+   }
+  ],
+  "Gorget of Remorse": [
+   {
+    "id": 279498,
+    "n": "Locket of Forbidden Love"
+   },
+   {
+    "id": 278298,
+    "n": "Skywarden Pendant"
+   }
+  ],
+  "Grovekeeper Leggings": [
+   {
+    "id": 278958,
+    "n": "Greatbear Legguards"
+   }
+  ],
+  "Idol of Brutality": [
+   {
+    "id": 279251,
+    "n": "Idol of the Ursine Twins"
+   },
    {
     "id": 279250,
     "n": "Idol of Swiftness"
    },
    {
-    "id": 272428,
-    "n": "Enraged Idol"
-   },
-   {
-    "id": 23198,
-    "n": "Idol of Brutality"
-   },
-   {
     "id": 278460,
     "n": "Idol of the Wild Court"
+   },
+   {
+    "id": 272428,
+    "n": "Enraged Idol"
+   }
+  ],
+  "Adaptive Combat Assistant": [
+   {
+    "id": 278304,
+    "n": "Prism of Duality"
+   }
+  ],
+  "Grovekeeper Treads": [
+   {
+    "id": 278503,
+    "n": "Boots of Hidden Tracks"
+   },
+   {
+    "id": 278930,
+    "n": "Stillwater Striders"
+   }
+  ],
+  "Grovekeeper Spaulders": [
+   {
+    "id": 278212,
+    "n": "Mantle of the Greatstag"
    }
   ],
   "Ring of Protection": [
@@ -640,10 +694,6 @@
    {
     "id": 22331,
     "n": "Band of the Steadfast Hero"
-   },
-   {
-    "id": 11669,
-    "n": "Naglering"
    }
   ],
   "Ouroboros Ring": [
@@ -656,12 +706,12 @@
     "n": "Cutthroat's Signet"
    },
    {
-    "id": 22331,
-    "n": "Band of the Steadfast Hero"
-   },
-   {
     "id": 11669,
     "n": "Naglering"
+   },
+   {
+    "id": 22331,
+    "n": "Band of the Steadfast Hero"
    }
   ],
   "Glimmering Mithril Insignia": [
@@ -676,24 +726,6 @@
    {
     "id": 13966,
     "n": "Mark of Tyranny"
-   },
-   {
-    "id": 276743,
-    "n": "Fingerbreaker Stamp"
-   }
-  ],
-  "Feralheart Waistguard": [
-   {
-    "id": 272396,
-    "n": "Shifter's Belt"
-   },
-   {
-    "id": 13252,
-    "n": "Cloudrunner Girdle"
-   },
-   {
-    "id": 13962,
-    "n": "Vosh'gajin's Strand"
    }
   ],
   "Feralheart Treads": [
@@ -704,10 +736,16 @@
    {
     "id": 272519,
     "n": "Premier Centurion's Dragonhide Boots"
+   }
+  ],
+  "Feralheart Waistguard": [
+   {
+    "id": 13252,
+    "n": "Cloudrunner Girdle"
    },
    {
-    "id": 275615,
-    "n": "Hivethrasher's Boots"
+    "id": 272396,
+    "n": "Shifter's Belt"
    }
   ],
   "Horn of Ve'han": [
@@ -716,34 +754,14 @@
     "n": "Amulet of the Darkmoon"
    }
   ],
-  "Idol of Brutality": [
-   {
-    "id": 279251,
-    "n": "Idol of the Ursine Twins"
-   },
-   {
-    "id": 272428,
-    "n": "Enraged Idol"
-   },
-   {
-    "id": 279250,
-    "n": "Idol of Swiftness"
-   }
-  ],
   "Feralheart Wristguards": [
-   {
-    "id": 272518,
-    "n": "Premier Legionnaire's Dragonhide Bracers"
-   },
    {
     "id": 12966,
     "n": "Blackmist Armguards"
-   }
-  ],
-  "Feralheart Faceguard": [
+   },
    {
-    "id": 279253,
-    "n": "Outlaw's Collar"
+    "id": 272518,
+    "n": "Premier Legionnaire's Dragonhide Bracers"
    }
   ],
   "Slaghide Gauntlets of the Bear": [
@@ -752,12 +770,12 @@
     "n": "Feralheart Grips"
    },
    {
-    "id": 18377,
-    "n": "Quickdraw Gloves"
-   },
-   {
     "id": 272520,
     "n": "Premier Champion's Dragonhide Gloves"
+   },
+   {
+    "id": 18377,
+    "n": "Quickdraw Gloves"
    },
    {
     "id": 260211,
@@ -1851,22 +1869,22 @@
     "n": "Blackhand's Breadth"
    },
    {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   },
-   {
     "id": 278939,
     "n": "The Hanging Thread"
+   },
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
    }
   ],
   "Eskhandar's Pelt": [
    {
-    "id": 278259,
-    "n": "Phantom Commander Cloak"
-   },
-   {
     "id": 278962,
     "n": "Omenfur Pelt"
+   },
+   {
+    "id": 278259,
+    "n": "Phantom Commander Cloak"
    },
    {
     "id": 13340,
@@ -1879,20 +1897,20 @@
   ],
   "Wraithfang Knives": [
    {
-    "id": 278666,
-    "n": "Crystalstring Hornbow"
-   },
-   {
     "id": 2100,
     "n": "Precisely Calibrated Boomstick"
    },
    {
-    "id": 19107,
-    "n": "Bloodseeker"
+    "id": 278666,
+    "n": "Crystalstring Hornbow"
    },
    {
-    "id": 12653,
-    "n": "Riphook"
+    "id": 228165,
+    "n": "Dragonslayer's Javelin"
+   },
+   {
+    "id": 284587,
+    "n": "Ankle Slicers"
    }
   ],
   "The Uncertain Circle": [
@@ -1901,14 +1919,12 @@
     "n": "Loop of Lingering Echoes"
    },
    {
+    "id": 19325,
+    "n": "Don Julio's Band"
+   },
+   {
     "id": 275981,
     "n": "Warden's Signet of Ferocity"
-   }
-  ],
-  "Band of Fallen Ambition": [
-   {
-    "id": 278433,
-    "n": "Loop of Lingering Echoes"
    }
   ],
   "Heart of Wyrmthalak": [
@@ -1917,48 +1933,10 @@
     "n": "Darkmoon Card: Maelstrom"
    }
   ],
-  "Grimstitch Chestpiece": [
+  "Band of Fallen Ambition": [
    {
-    "id": 278935,
-    "n": "Scarletfang Vest"
-   }
-  ],
-  "Rumination": [
-   {
-    "id": 17068,
-    "n": "Deathbringer"
-   },
-   {
-    "id": 278224,
-    "n": "Yjn'raathma, Sword of the Still Wind"
-   }
-  ],
-  "Eskhandar's Left Claw": [
-   {
-    "id": 278555,
-    "n": "Deepscar Knucklebreaker"
-   },
-   {
-    "id": 278447,
-    "n": "Sacred Glade Talwar"
-   },
-   {
-    "id": 278222,
-    "n": "Beastbreaker"
-   },
-   {
-    "id": 278224,
-    "n": "Yjn'raathma, Sword of the Still Wind"
-   }
-  ],
-  "Eskhandar's Collar": [
-   {
-    "id": 279498,
-    "n": "Locket of Forbidden Love"
-   },
-   {
-    "id": 278271,
-    "n": "Seed of Unreason"
+    "id": 278433,
+    "n": "Loop of Lingering Echoes"
    }
   ],
   "Nightwarden Bindings": [
@@ -1967,10 +1945,26 @@
     "n": "Bands of the Abyss"
    }
   ],
+  "Grimstitch Chestpiece": [
+   {
+    "id": 278935,
+    "n": "Scarletfang Vest"
+   }
+  ],
+  "Felstriker": [
+   {
+    "id": 272596,
+    "n": "Premier High Warlord's Razor"
+   }
+  ],
   "Distracting Dagger": [
    {
     "id": 279261,
     "n": "Greenhammer"
+   },
+   {
+    "id": 272684,
+    "n": "Premier High Warlord's Quickblade"
    },
    {
     "id": 279259,
@@ -1979,10 +1973,6 @@
    {
     "id": 13368,
     "n": "Bonescraper"
-   },
-   {
-    "id": 13246,
-    "n": "Argent Avenger"
    }
   ],
   "Hand of Justice": [
@@ -2019,28 +2009,28 @@
     "n": "Precisely Calibrated Boomstick"
    },
    {
-    "id": 19107,
-    "n": "Bloodseeker"
-   },
-   {
-    "id": 12653,
-    "n": "Riphook"
+    "id": 272594,
+    "n": "Premier High Warlord's Recurve"
    },
    {
     "id": 12651,
     "n": "Blackcrow"
-   }
-  ],
-  "Mark of Fordring": [
+   },
    {
-    "id": 19491,
-    "n": "Amulet of the Darkmoon"
+    "id": 284587,
+    "n": "Ankle Slicers"
    }
   ],
   "Howler's Furs": [
    {
     "id": 13340,
     "n": "Cape of the Black Baron"
+   }
+  ],
+  "Mark of Fordring": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
    }
   ],
   "Don Julio's Band": [
@@ -2055,11 +2045,19 @@
   ],
   "Persuader": [
    {
+    "id": 272597,
+    "n": "Premier High Warlord's Right Claw"
+   },
+   {
     "id": 1728,
     "n": "Teebu's Blazing Longsword"
    }
   ],
   "Flurry Axe": [
+   {
+    "id": 272684,
+    "n": "Premier High Warlord's Quickblade"
+   },
    {
     "id": 279259,
     "n": "Ironwood Blade"
