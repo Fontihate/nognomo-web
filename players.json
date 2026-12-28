@@ -350,6 +350,12 @@
       "name": "Channeler's Ring",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 18403,
+      "name": "Dragonslayer's Signet",
+      "enchant_id": null,
+      "enchant": null
      }
     ],
     "Back": [
@@ -405,7 +411,7 @@
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 4,
+     "skill": 5,
      "max": 75
     }
    ],
@@ -672,7 +678,7 @@
     {
      "id": 356,
      "name": "Fishing",
-     "skill": 4,
+     "skill": 5,
      "max": 75
     }
    ],
@@ -81591,7 +81597,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 292,
+     "skill": 293,
      "max": 300
     },
     {
@@ -83999,7 +84005,7 @@
     {
      "id": 197,
      "name": "Tailoring",
-     "skill": 292,
+     "skill": 293,
      "max": 300
     },
     {
@@ -84827,7 +84833,7 @@
     {
      "id": 185,
      "name": "Cooking",
-     "skill": 285,
+     "skill": 300,
      "max": 300
     },
     {
@@ -117018,8 +117024,8 @@
      {
       "id": 278615,
       "name": "Crown of the Hollow Queen",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
      }
     ],
     "Neck": [
@@ -161212,8 +161218,8 @@
     "Head": {
      "id": 252561,
      "name": "Living Crown",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 18723,
@@ -161290,8 +161296,8 @@
     "Back": {
      "id": 18510,
      "name": "Hide of the Wild",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 276404,
@@ -161441,7 +161447,7 @@
      }
     }
    },
-   "key": "2322d3775b91",
+   "key": "37a2a80015e6",
    "alts": {
     "Head": [
      {
@@ -161497,12 +161503,6 @@
       "name": "Premier Linked Greaves",
       "enchant_id": "spell:9783",
       "enchant": "Mithril Spurs"
-     },
-     {
-      "id": 227023,
-      "name": "Treads of The Five Thunders",
-      "enchant_id": null,
-      "enchant": null
      }
     ],
     "Wrist": [
@@ -162733,7 +162733,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARAB41ZxBC0UD8AosCAD4vKjBF4vKozI9AGzS5BH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKmzJcALzqaAM46P3AN46QXAO0OjAP0QuBQ47OU8AonVARzmdAS1aA"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADgNQ8Bivj7FY5gJAARBB41Zx1UYBC0UD8AosCAD4vKjBF4vKozI9AGzS5BH4vKk8AqFSBI4vKn8A8MUBJzJx1jaBK4vKmzJcALzqaAM46P3AN46QXAO0OjBP0Qu0oOBQ47OU8AonVARzmdAS1aA"
   },
   {
    "id": 219,
