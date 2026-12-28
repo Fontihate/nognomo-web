@@ -119032,6 +119032,7 @@
      "enchant": null
     }
    },
+   "dormido": true,
    "tree": {
     "time": 1797284298,
     "source": "addon",
@@ -192256,6 +192257,7 @@
    "k": "raid",
    "note": "Lidera Emsis · Umbrinoth avance",
    "asis": {
+    "Kilya": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Brencor": "Confirmados",
@@ -192264,6 +192266,7 @@
    "closes": 1798563600,
    "roster": false,
    "sets": {
+    "Kilya": 11,
     "Mommy Issu - Titat": 33,
     "Beren 🥔": 139,
     "Brencor": 49,
