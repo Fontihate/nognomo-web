@@ -192498,6 +192498,7 @@
    "k": "raid",
    "note": "Lidera Emsis · Umbrinoth avance",
    "asis": {
+    "Mommy Issu - Titat": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Brencor": "Confirmados",
     "Emsis": "Confirmados"
@@ -192505,6 +192506,7 @@
    "closes": 1798563600,
    "roster": false,
    "sets": {
+    "Mommy Issu - Titat": 33,
     "Beren 🥔": 139,
     "Brencor": 49,
     "Emsis": 43
