@@ -1,5 +1,5 @@
 {
- "_leeme": "Listas BIS de Fase 1 de NO GNOMO (WoW Forever), para quien las quiera usar (p. ej. el addon de Bladorz). Las publica el bot de la guild solo, sale de players.json (prebis). Formato 1: listas = [{class, spec, name, autor, origen, wowhead, slots: {hueco: {id, name, enchant_id, enchant}}}]. autor: de quién es la lista (WoWSims, xnwlk, toxickevinferm, TheSorm, doublezug, Wowhead, Thila); origen: el enlace del que se importó; wowhead: la misma lista en el planificador de Wowhead. Si cambia el formato, cambia «formato». URL: https://fontihate.github.io/nognomo-web/bis.json o raw.githubusercontent.com/Fontihate/nognomo-web/main/bis.json",
+ "_leeme": "Listas BIS de Fase 1 de NO GNOMO (WoW Forever), para quien las quiera usar (p. ej. el addon de Bladorz). Las publica el bot de la guild solo, sale de players.json (prebis). Formato 1: listas = [{class, spec, name, autor, origen, wowhead, slots: {hueco: {id, name, enchant_id, enchant}}}]. autor: de quién es la lista (WoWSims, xnwlk, toxickevinferm, TheSorm, doublezug, Wowhead; vacío en las que suben los oficiales); origen: el enlace del que se importó; wowhead: la misma lista en el planificador de Wowhead. Si cambia el formato, cambia «formato». URL: https://fontihate.github.io/nognomo-web/bis.json o raw.githubusercontent.com/Fontihate/nognomo-web/main/bis.json",
  "formato": 1,
  "listas": [
   {
@@ -111,116 +111,10 @@
   {
    "class": "druid",
    "spec": "Druid Feral DPS",
-   "name": "alt · Fase 1",
-   "autor": "Thila",
-   "origen": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47u4zgKBC0gD8AosDBD48WB1QnBF48WC0oZAG46PsBH48WDzgKBI48WE0oXBJ47uD8Aok3BK48WF0oMAL0ddAM47t6ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS4tme",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47u4zgKBC0gD8AosDBD48WB1QnBF48WC0oZAG46PsBH48WDzgKBI48WE0oXBJ47uD8Aok3BK48WF0oMAL0ddAM47t6ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS4tme",
-   "slots": {
-    "Head": {
-     "id": 278488,
-     "name": "Thaloruun, Crown of the Wild King",
-     "enchant_id": "spell:15402",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 19491,
-     "name": "Amulet of the Darkmoon",
-     "enchant_id": "spell:1249059",
-     "enchant": "Enchant Necklace - Agility"
-    },
-    "Shoulders": {
-     "id": 280993,
-     "name": "Grovekeeper Mantle",
-     "enchant_id": "spell:22599",
-     "enchant": "Chromatic Mantle of the Dawn"
-    },
-    "Chest": {
-     "id": 280994,
-     "name": "Grovekeeper Leathers",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Waist": {
-     "id": 272396,
-     "name": "Shifter's Belt",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 280995,
-     "name": "Grovekeeper Kilt",
-     "enchant_id": "spell:15402",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Feet": {
-     "id": 280996,
-     "name": "Grovekeeper Sandals",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
-    },
-    "Wrist": {
-     "id": 278435,
-     "name": "Bands of the Abyss",
-     "enchant_id": "spell:1248599",
-     "enchant": "Enchant Bracer - Superior Agility"
-    },
-    "Hands": {
-     "id": 280997,
-     "name": "Grovekeeper Mitts",
-     "enchant_id": "spell:20012",
-     "enchant": "Enchant Gloves - Greater Agility"
-    },
-    "Ring 1": {
-     "id": 19325,
-     "name": "Don Julio's Band",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 278426,
-     "name": "Gloomrunner's Ring",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 13965,
-     "name": "Blackhand's Breadth",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 280065,
-     "name": "Behemoth Bones",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 278412,
-     "name": "Cloak of the Unerring",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 278477,
-     "name": "Sorlandris, Branch of a Thousand Shapes",
-     "enchant_id": "spell:20030",
-     "enchant": "Enchant 2H Weapon - Superior Impact"
-    },
-    "Ranged": {
-     "id": 220606,
-     "name": "Idol of the Dream",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "class": "druid",
-   "spec": "Druid Feral DPS",
    "name": "Fase 1",
-   "autor": "Thila",
-   "origen": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47u4zgKBC0gD8AosDBD47xk1QnBF41Yk0oZAG46PsBHza5zgKBI471y0oXBJ47uD8Aok3BK48Jx0oMAL0ddAM47t6ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS4tme",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47u4zgKBC0gD8AosDBD47xk1QnBF41Yk0oZAG46PsBHza5zgKBI471y0oXBJ47uD8Aok3BK48Jx0oMAL0ddAM47t6ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS4tme",
+   "autor": "",
+   "origen": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47u4zgKBC47-q8AosDBD47xk1QnBF47vN0oZAG47sEBH47r2zgKBI471y0oXBJ472E8Aok3BK48Jx0oMAL472BAM48J0ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS472Z",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47u4zgKBC47-q8AosDBD47xk1QnBF47vN0oZAG47sEBH47r2zgKBI471y0oXBJ472E8Aok3BK48Jx0oMAL472BAM48J0ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS472Z",
    "slots": {
     "Head": {
      "id": 278488,
@@ -229,8 +123,8 @@
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
-     "id": 19491,
-     "name": "Amulet of the Darkmoon",
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
      "enchant_id": "spell:1249059",
      "enchant": "Enchant Necklace - Agility"
     },
@@ -241,20 +135,20 @@
      "enchant": "Chromatic Mantle of the Dawn"
     },
     "Chest": {
-     "id": 252484,
-     "name": "Timbermaw Tunic",
+     "id": 278509,
+     "name": "Vest of the Lightless Sky",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
     "Waist": {
-     "id": 272396,
-     "name": "Shifter's Belt",
+     "id": 278308,
+     "name": "Moonsplitter Cord",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 15065,
-     "name": "Warbear Woolies",
+     "id": 278294,
+     "name": "Dusksong Dungarees",
      "enchant_id": "spell:15402",
      "enchant": "Lesser Arcane Amalgamation"
     },
@@ -265,8 +159,8 @@
      "enchant": "Enchant Boots - Greater Agility"
     },
     "Wrist": {
-     "id": 278435,
-     "name": "Bands of the Abyss",
+     "id": 278948,
+     "name": "Destructive Bindings",
      "enchant_id": "spell:1248599",
      "enchant": "Enchant Bracer - Superior Agility"
     },
@@ -277,14 +171,14 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 19325,
-     "name": "Don Julio's Band",
+     "id": 278945,
+     "name": "The Uncertain Circle",
      "enchant_id": null,
      "enchant": null
     },
     "Ring 2": {
-     "id": 278426,
-     "name": "Gloomrunner's Ring",
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
      "enchant_id": null,
      "enchant": null
     },
@@ -313,8 +207,8 @@
      "enchant": "Enchant 2H Weapon - Superior Impact"
     },
     "Ranged": {
-     "id": 220606,
-     "name": "Idol of the Dream",
+     "id": 278969,
+     "name": "Idol of Primal Attraction",
      "enchant_id": null,
      "enchant": null
     }
@@ -324,7 +218,7 @@
    "class": "druid",
    "spec": "Druid Feral Tank",
    "name": "Fase 1",
-   "autor": "Thila",
+   "autor": "",
    "origen": "https://sixtyupgrades.com/forever/set/aBzj9KqwJMn1UeSmf6Q7yD",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB47rhzgIBC47-q8AorbBD48V71QnBF48V88A2z7AG472VBH48V98A2z7BI48V-8A8MUBJ47r80oLBK48V_8A2z7AL48J0AM472BAN47qgAO4717BP47uO0oPBQ47q08AonYAS476z",
    "slots": {
@@ -1714,7 +1608,7 @@
    "class": "paladin",
    "spec": "Paladin Holy",
    "name": "Fase 1",
-   "autor": "Thila",
+   "autor": "",
    "origen": "https://www.wowsims.com/forever/paladin/holy/?i=gt#eF6rYJE6yL2BmUWASaqei53j+V8BiafcXGwci7klZjtwsXB8/ysAJLe1MgIlp/0XkJjIDmRs/Ccg0SYCZLQDRRazAxVM/ycA5Hb8B+tm53gySVBioQtQ/NF/kPbH/YxA8jCQZObYEQOUn94gKDHTAci41yoo8cEaKHmhVVCrg1WChesAE8MooAgIjQYhpcBqLSsXAyEoNJpeqQJG0yvFAABvmSx8",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB47rHzgMBCwGD8AosCAD47rXBF47t2zI9AG47r3BH47tozgMBI48VE8A8MUBJ47sR1jaBK47tnzJcAL47vCAM0PDAN0OjAOyoYAPz6WBQ47v38AooFBR476-8AhvvAS476w",
    "slots": {
@@ -1826,7 +1720,7 @@
    "class": "paladin",
    "spec": "Paladin Protection",
    "name": "Fase 1",
-   "autor": "Thila",
+   "autor": "",
    "origen": "https://www.wowsims.com/forever/paladin/protection/?i=gt#eJyrYJU6zbOBmVWASaqdkYud4+UkQYkPwlzsHPf/C0jMZedi53g3SVBiB0hk3X8Bic/WXOwcG97ySvS7cLFzvP4vIDHNgYud49UkQYl71lwsHA/+CnCxc7yZJAhVAGGwcEx4I8DFwtHfLMjFwnHgL4i99QJI5ft1jBInQIaf+Csg8R5kwuKtjFo7WCVYuQ4wMYwCioDQh9EgpDOwusvKxUAICo2mb6qA0fRNd7CLSU7XwNTYwMjQwMjY0NjUwNDU2FDX1MDI2NjAwMDIwBAAe0E5ZA==",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB48VJ1UcBC47u_8AosEBD48VO1QnBF4vKQ8A2z7AG47rABH48VM8A2z7BI48VL8A2z7BJ47vL8Aol5BK48VK8AgCWAL47HwAM471vAN47qgAO46QVBP47uO8AhfjBQ1NP1S9BR47qo8AhfdAS1aD",
    "slots": {
@@ -2135,112 +2029,6 @@
     "Main Hand": {
      "id": 278217,
      "name": "Wyr'raendor, the Rotcleaver",
-     "enchant_id": "spell:20034",
-     "enchant": "Enchant Weapon - Crusader"
-    },
-    "Ranged": {
-     "id": 23203,
-     "name": "Libram of Fervor",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
-   "class": "paladin",
-   "spec": "Paladin Retribution",
-   "name": "Unsealed Wrath P1 · Fase 1",
-   "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG472tBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AolgAL471pAM48J0ANyoHAO1MRBP47uO8AhfjBQ47x20oiAS1aD",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG472tBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AolgAL471pAM48J0ANyoHAO1MRBP47uO8AhfjBQ47x20oiAS1aD",
-   "slots": {
-    "Head": {
-     "id": 278488,
-     "name": "Thaloruun, Crown of the Wild King",
-     "enchant_id": "spell:22840",
-     "enchant": "Arcanum of Rapidity"
-    },
-    "Neck": {
-     "id": 279498,
-     "name": "Locket of Forbidden Love",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
-    },
-    "Shoulders": {
-     "id": 278915,
-     "name": "Pauldrons of Shattered Summits",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 278452,
-     "name": "Warplate of Burden",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Waist": {
-     "id": 278989,
-     "name": "Worldbreaker Belt",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 278932,
-     "name": "Undertow Legplates",
-     "enchant_id": "spell:22840",
-     "enchant": "Arcanum of Rapidity"
-    },
-    "Feet": {
-     "id": 278459,
-     "name": "Direclaw Greaves",
-     "enchant_id": "spell:20023",
-     "enchant": "Enchant Boots - Greater Agility"
-    },
-    "Wrist": {
-     "id": 278948,
-     "name": "Destructive Bindings",
-     "enchant_id": "spell:1220624",
-     "enchant": "Enchant Bracer - Greater Spellpower"
-    },
-    "Hands": {
-     "id": 279503,
-     "name": "Talons of the Iron Raven",
-     "enchant_id": "spell:1248640",
-     "enchant": "Enchant Gloves - Superior Strength"
-    },
-    "Ring 1": {
-     "id": 278921,
-     "name": "Ring of Violet Diamonds",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 280212,
-     "name": "Band of Fallen Ambition",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 11815,
-     "name": "Hand of Justice",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 22321,
-     "name": "Heart of Wyrmthalak",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 278446,
-     "name": "Cloak of the Verdant Conclave",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
-    "Main Hand": {
-     "id": 278678,
-     "name": "Drazhuul, Harvester of Empires",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },

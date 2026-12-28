@@ -464,10 +464,10 @@
     },
     {
      "hueco": "Neck",
-     "id": 19491,
-     "nombre": "Amulet of the Darkmoon",
+     "id": 279498,
+     "nombre": "Locket of Forbidden Love",
      "ench": "Enchant Necklace - Agility",
-     "de": "Misión · 1200 Tickets - Amulet of the Darkmoon"
+     "de": "The Barrow Deeps · Darlissa"
     },
     {
      "hueco": "Shoulder",
@@ -478,23 +478,23 @@
     },
     {
      "hueco": "Chest",
-     "id": 252484,
-     "nombre": "Timbermaw Tunic",
+     "id": 278509,
+     "nombre": "Vest of the Lightless Sky",
      "ench": "Enchant Chest - Greater Stats",
-     "de": "Crafteo · Peletería"
+     "de": "Hyjal Summit · Bandalar, Summit Guardian"
     },
     {
      "hueco": "Waist",
-     "id": 272396,
-     "nombre": "Shifter's Belt",
-     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
+     "id": 278308,
+     "nombre": "Moonsplitter Cord",
+     "de": "Hyjal Summit · Anara Chillwind"
     },
     {
      "hueco": "Legs",
-     "id": 15065,
-     "nombre": "Warbear Woolies",
+     "id": 278294,
+     "nombre": "Dusksong Dungarees",
      "ench": "Lesser Arcane Amalgamation (s:15402)",
-     "de": "Crafteo · Peletería"
+     "de": "Hyjal Summit · Sylvestris Dusksong"
     },
     {
      "hueco": "Feet",
@@ -505,10 +505,10 @@
     },
     {
      "hueco": "Wrist",
-     "id": 278435,
-     "nombre": "Bands of the Abyss",
+     "id": 278948,
+     "nombre": "Destructive Bindings",
      "ench": "Enchant Bracer - Superior Agility",
-     "de": "Hyjal Summit · Gharalis the Abyssal"
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Hands",
@@ -519,15 +519,15 @@
     },
     {
      "hueco": "Finger 1",
-     "id": 19325,
-     "nombre": "Don Julio's Band",
-     "de": "Reputación · Frostwolf Clan, exaltado"
+     "id": 278945,
+     "nombre": "The Uncertain Circle",
+     "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {
      "hueco": "Finger 2",
-     "id": 278426,
-     "nombre": "Gloomrunner's Ring",
-     "de": "Hyjal Summit · Old Gloomlurker"
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
     },
     {
      "hueco": "Trinket 1",
@@ -557,123 +557,9 @@
     },
     {
      "hueco": "Relic",
-     "id": 220606,
-     "nombre": "Idol of the Dream",
-     "de": "Crafteo · Encantamiento"
-    }
-   ]
-  },
-  {
-   "clase": "Druid",
-   "spec": "Feral DPS",
-   "lista": "raid",
-   "build": "alt",
-   "objetos": [
-    {
-     "hueco": "Head",
-     "id": 278488,
-     "nombre": "Thaloruun, Crown of the Wild King",
-     "ench": "Lesser Arcane Amalgamation (s:15402)",
-     "de": "Hyjal Summit · The Wild King"
-    },
-    {
-     "hueco": "Neck",
-     "id": 19491,
-     "nombre": "Amulet of the Darkmoon",
-     "ench": "Enchant Necklace - Agility",
-     "de": "Misión · 1200 Tickets - Amulet of the Darkmoon"
-    },
-    {
-     "hueco": "Shoulder",
-     "id": 280993,
-     "nombre": "Grovekeeper Mantle",
-     "ench": "Chromatic Mantle of the Dawn (s:22599)",
-     "de": "Hyjal Summit · Kathris the Haunted"
-    },
-    {
-     "hueco": "Chest",
-     "id": 280994,
-     "nombre": "Grovekeeper Leathers",
-     "ench": "Enchant Chest - Greater Stats",
-     "de": "Hyjal Summit · The Wild King"
-    },
-    {
-     "hueco": "Waist",
-     "id": 272396,
-     "nombre": "Shifter's Belt",
-     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
-    },
-    {
-     "hueco": "Legs",
-     "id": 280995,
-     "nombre": "Grovekeeper Kilt",
-     "ench": "Lesser Arcane Amalgamation (s:15402)",
-     "de": "The Barrow Deeps · Sonya Darkhallow"
-    },
-    {
-     "hueco": "Feet",
-     "id": 280996,
-     "nombre": "Grovekeeper Sandals",
-     "ench": "Enchant Boots - Greater Agility",
-     "de": "Hyjal Summit · Tracker Stillwind"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 278435,
-     "nombre": "Bands of the Abyss",
-     "ench": "Enchant Bracer - Superior Agility",
-     "de": "Hyjal Summit · Gharalis the Abyssal"
-    },
-    {
-     "hueco": "Hands",
-     "id": 280997,
-     "nombre": "Grovekeeper Mitts",
-     "ench": "Enchant Gloves - Greater Agility",
-     "de": "The Barrow Deeps · Ravus"
-    },
-    {
-     "hueco": "Finger 1",
-     "id": 19325,
-     "nombre": "Don Julio's Band",
-     "de": "Reputación · Frostwolf Clan, exaltado"
-    },
-    {
-     "hueco": "Finger 2",
-     "id": 278426,
-     "nombre": "Gloomrunner's Ring",
-     "de": "Hyjal Summit · Old Gloomlurker"
-    },
-    {
-     "hueco": "Trinket 1",
-     "id": 13965,
-     "nombre": "Blackhand's Breadth",
-     "de": "Misión · For The Horde!"
-    },
-    {
-     "hueco": "Trinket 2",
-     "id": 280065,
-     "nombre": "Behemoth Bones",
-     "de": "Blackmaw Hold · Blackmaw Behemoth"
-    },
-    {
-     "hueco": "Back",
-     "id": 278412,
-     "nombre": "Cloak of the Unerring",
-     "ench": "Enchant Cloak - Agility",
-     "de": "Hyjal Summit · Tracker Stillwind"
-    },
-    {
-     "hueco": "Main Hand",
-     "id": 278477,
-     "nombre": "Sorlandris, Branch of a Thousand Shapes",
-     "ench": "Enchant 2H Weapon - Superior Impact",
-     "de": "Hyjal Summit · The Wild King"
-    },
-    {
-     "hueco": "Relic",
-     "id": 220606,
-     "nombre": "Idol of the Dream",
-     "de": "Crafteo · Encantamiento"
+     "id": 278969,
+     "nombre": "Idol of Primal Attraction",
+     "de": "The Barrow Deeps · Darlissa"
     }
    ]
   },
@@ -3890,119 +3776,6 @@
   {
    "clase": "Paladin",
    "spec": "Retribution",
-   "lista": "pre-raid",
-   "build": "Unsealed Wrath",
-   "objetos": [
-    {
-     "hueco": "Head",
-     "id": 12640,
-     "nombre": "Lionheart Helm",
-     "ench": "Arcanum of Rapidity (s:22840)",
-     "de": "Crafteo · Herrería"
-    },
-    {
-     "hueco": "Neck",
-     "id": 15411,
-     "nombre": "Mark of Fordring",
-     "ench": "Enchant Necklace - Spell Power",
-     "de": "Misión · In Dreams"
-    },
-    {
-     "hueco": "Shoulder",
-     "id": 226969,
-     "nombre": "Soulforge Spaulders",
-     "de": "Misión · Anthion's Parting Words"
-    },
-    {
-     "hueco": "Chest",
-     "id": 226973,
-     "nombre": "Soulforge Breastplate",
-     "ench": "Enchant Chest - Greater Stats",
-     "de": "Misión · Saving the Best for Last"
-    },
-    {
-     "hueco": "Waist",
-     "id": 226971,
-     "nombre": "Soulforge Belt",
-     "de": "Misión · Just Compensation"
-    },
-    {
-     "hueco": "Legs",
-     "id": 252606,
-     "nombre": "Pristine Scorpid Leggings",
-     "ench": "Arcanum of Rapidity (s:22840)",
-     "de": "Crafteo · Peletería"
-    },
-    {
-     "hueco": "Feet",
-     "id": 226974,
-     "nombre": "Soulforge Warboots",
-     "ench": "Enchant Boots - Greater Agility",
-     "de": "Misión · Anthion's Parting Words"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 226970,
-     "nombre": "Soulforge Bracers",
-     "ench": "Enchant Bracer - Greater Spellpower",
-     "de": "Misión · An Earnest Proposition"
-    },
-    {
-     "hueco": "Hands",
-     "id": 226975,
-     "nombre": "Soulforge Gauntlets",
-     "ench": "Enchant Gloves - Holy Power",
-     "de": "Misión · Just Compensation"
-    },
-    {
-     "hueco": "Finger 1",
-     "id": 19325,
-     "nombre": "Don Julio's Band",
-     "de": "Reputación · Frostwolf Clan, exaltado"
-    },
-    {
-     "hueco": "Finger 2",
-     "id": 272406,
-     "nombre": "Channeler's Ring",
-     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
-    },
-    {
-     "hueco": "Trinket 1",
-     "id": 22321,
-     "nombre": "Heart of Wyrmthalak",
-     "de": "Blackrock Spire · Overlord Wyrmthalak"
-    },
-    {
-     "hueco": "Trinket 2",
-     "id": 272437,
-     "nombre": "Adaptive Combat Assistant",
-     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
-    },
-    {
-     "hueco": "Back",
-     "id": 272411,
-     "nombre": "Arcanoweave Cloak",
-     "ench": "Enchant Cloak - Agility",
-     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
-    },
-    {
-     "hueco": "Main Hand",
-     "id": 647,
-     "nombre": "Destiny",
-     "ench": "Enchant Weapon - Crusader",
-     "de": "Stratholme · Hearthsinger Forresten"
-    },
-    {
-     "hueco": "Relic",
-     "id": 23203,
-     "nombre": "Libram of Fervor",
-     "de": "Drop de mundo (BOE)"
-    }
-   ]
-  },
-  {
-   "clase": "Paladin",
-   "spec": "Retribution",
    "lista": "raid",
    "objetos": [
     {
@@ -4117,119 +3890,6 @@
    "spec": "Retribution",
    "lista": "raid",
    "build": "Alternativo",
-   "objetos": [
-    {
-     "hueco": "Head",
-     "id": 278488,
-     "nombre": "Thaloruun, Crown of the Wild King",
-     "ench": "Arcanum of Rapidity (s:22840)",
-     "de": "Hyjal Summit · The Wild King"
-    },
-    {
-     "hueco": "Neck",
-     "id": 279498,
-     "nombre": "Locket of Forbidden Love",
-     "ench": "Enchant Necklace - Strength",
-     "de": "The Barrow Deeps · Darlissa"
-    },
-    {
-     "hueco": "Shoulder",
-     "id": 278915,
-     "nombre": "Pauldrons of Shattered Summits",
-     "de": "The Barrow Deeps · Umbrinoth"
-    },
-    {
-     "hueco": "Chest",
-     "id": 278452,
-     "nombre": "Warplate of Burden",
-     "ench": "Enchant Chest - Greater Stats",
-     "de": "Hyjal Summit · Nythus the Dreambound"
-    },
-    {
-     "hueco": "Waist",
-     "id": 278989,
-     "nombre": "Worldbreaker Belt",
-     "de": "The Barrow Deeps · Umbrinoth"
-    },
-    {
-     "hueco": "Legs",
-     "id": 278932,
-     "nombre": "Undertow Legplates",
-     "ench": "Arcanum of Rapidity (s:22840)",
-     "de": "The Barrow Deeps · Well of Sorrow"
-    },
-    {
-     "hueco": "Feet",
-     "id": 278459,
-     "nombre": "Direclaw Greaves",
-     "ench": "Enchant Boots - Greater Agility",
-     "de": "Hyjal Summit · Council of Thorns"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 278948,
-     "nombre": "Destructive Bindings",
-     "ench": "Enchant Bracer - Greater Spellpower",
-     "de": "The Barrow Deeps · Umbrinoth"
-    },
-    {
-     "hueco": "Hands",
-     "id": 279503,
-     "nombre": "Talons of the Iron Raven",
-     "ench": "Enchant Gloves - Superior Strength",
-     "de": "The Barrow Deeps · Sonya Darkhallow"
-    },
-    {
-     "hueco": "Finger 1",
-     "id": 278921,
-     "nombre": "Ring of Violet Diamonds",
-     "de": "The Barrow Deeps · Amethrax"
-    },
-    {
-     "hueco": "Finger 2",
-     "id": 280212,
-     "nombre": "Band of Fallen Ambition",
-     "de": "Hyjal Summit · Valdrus Blackthorne"
-    },
-    {
-     "hueco": "Trinket 1",
-     "id": 11815,
-     "nombre": "Hand of Justice",
-     "de": "Blackrock Depths · Emperor Dagran Thaurissan"
-    },
-    {
-     "hueco": "Trinket 2",
-     "id": 22321,
-     "nombre": "Heart of Wyrmthalak",
-     "de": "Blackrock Spire · Overlord Wyrmthalak"
-    },
-    {
-     "hueco": "Back",
-     "id": 278446,
-     "nombre": "Cloak of the Verdant Conclave",
-     "ench": "Enchant Cloak - Agility",
-     "de": "Hyjal Summit · Council of Thorns"
-    },
-    {
-     "hueco": "Main Hand",
-     "id": 278678,
-     "nombre": "Drazhuul, Harvester of Empires",
-     "ench": "Enchant Weapon - Crusader",
-     "de": "The Barrow Deeps · Umbrinoth"
-    },
-    {
-     "hueco": "Relic",
-     "id": 23203,
-     "nombre": "Libram of Fervor",
-     "de": "Drop de mundo (BOE)"
-    }
-   ]
-  },
-  {
-   "clase": "Paladin",
-   "spec": "Retribution",
-   "lista": "raid",
-   "build": "Unsealed Wrath P1",
    "objetos": [
     {
      "hueco": "Head",
