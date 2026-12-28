@@ -9,29 +9,34 @@
   const enchKey = e => !e || !e.id ? '' :
     e.t === 'spell' ? (ITEM_OF_SPELL[e.id] ? 'i' + ITEM_OF_SPELL[e.id] : 's' + e.id) : 'i' + e.id;
 
-  function toGear(set, bis) {
+  const enchOf = x => {
+    if (!x?.enchant_id) return null;
+    const [kind, num] = x.enchant_id.includes(':') ? x.enchant_id.split(':') : ['item', x.enchant_id];
+    const e = {t: kind === 'spell' ? 'spell' : 'item', id: parseInt(num, 10), n: x.enchant};
+    return e.t === 'spell' && ITEM_OF_SPELL[e.id] ? {t: 'item', id: ITEM_OF_SPELL[e.id], n: x.enchant} : e;
+  };
+  // Las listas de healer de su spec; si su spec no tiene (p. ej. Priest Discipline), las de su clase
+  const listsOf = (bot, s) => {
+    const all = (bot.prebis || []).filter(l => l.role === 'healer' && l.class === s.class), own = all.filter(l => l.spec === s.spec);
+    return own.length ? own : all;
+  };
+  // Cada pieza frente a las listas de su spec, como en DPS y tanks (Andrés, 2026-12-28): BIS si sale en alguna, cambiar si no.
+  // El encantamiento, el de las listas que lo llevan en ese hueco
+  function toGear(set, lists) {
     const gear = {};
     for (const slot of SLOTS) {
       const x = set.slots[slot], pair = slot.replace(/ [12]$/, '');
-      const rows = bis.filter(r => r.slot.replace(/ [12]$/, '') === pair);
-      const own = bis.find(r => r.slot === slot);
       if (!x) {
         gear[slot] = {item: {st: '', txt: '—'}, ench: {st: '', txt: ''}};
         continue;
       }
-      const tiers = rows.map(r => r.opts.findIndex(o => o.id === x.id || o.n === x.name)).filter(i => i >= 0);  // por nombre también: hay piezas con dos ids
-      const best = tiers.length ? Math.min(...tiers) : -1;
-      let ench = {st: '', txt: ''};
-      const want = own ? enchKey(own.ench) : '';
-      if (x.enchant_id) {
-        const [kind, num] = x.enchant_id.includes(':') ? x.enchant_id.split(':') : ['item', x.enchant_id];
-        ench = {t: kind === 'spell' ? 'spell' : 'item', id: parseInt(num, 10), n: x.enchant};
-        if (ench.t === 'spell' && ITEM_OF_SPELL[ench.id]) {
-          ench = {t: 'item', id: ITEM_OF_SPELL[ench.id], n: x.enchant};
-        }
-        ench.st = !want ? '' : enchKey(ench) === want ? 'ok' : 'bad';
-      } else if (want) ench = {st: 'bad', txt: '— sin encantar —'};
-      gear[slot] = {item: {st: best === 0 ? 'ok' : best > 0 ? 'mid' : 'bad', t: 'item', id: x.id, n: x.name}, ench};
+      const there = lists.flatMap(l => Object.entries(l.slots).filter(([n]) => n.replace(/ [12]$/, '') === pair).map(([, y]) => y));
+      const hit = there.some(y => y.id === x.id || y.name === x.name);  // por nombre también: hay piezas con dos ids
+      const want = lists.map(l => enchOf(l.slots[slot])).filter(Boolean).map(enchKey);
+      let ench = enchOf(x) || {st: '', txt: ''};
+      if (ench.id) ench.st = !want.length ? '' : want.includes(enchKey(ench)) ? 'ok' : 'bad';
+      else if (want.length) ench = {st: 'bad', txt: '— sin encantar —'};
+      gear[slot] = {item: {st: !there.length ? '' : hit ? 'ok' : 'bad', t: 'item', id: x.id, n: x.name}, ench};
     }
     return gear;
   }
@@ -42,13 +47,13 @@
     const players = bot.sets.filter(s => s.role === 'healer' && s.wowhead && site.bis[s.class]).map(s => {
       const own = site.players.find(p => p.name === s.character) || {};
       // Las otras piezas que tiene, vistas en sus logs. index.html decide cuál va equipada
-      const alts = Object.fromEntries(Object.entries(s.alts || {}).map(([n, L]) => [n, L.map(x => toGear({slots: {[n]: x}}, site.bis[s.class])[n])]));
-      return {...s, alts, name: s.character, cls: s.class, planner: s.wowhead, gear: toGear(s, site.bis[s.class]), short: own.short, talents: own.talents,
+      const mine = listsOf(bot, s), alts = Object.fromEntries(Object.entries(s.alts || {}).map(([n, L]) => [n, L.map(x => toGear({slots: {[n]: x}}, mine)[n])]));
+      return {...s, alts, name: s.character, cls: s.class, planner: s.wowhead, gear: toGear(s, mine), short: own.short, talents: own.talents,
         stats: own.planner === s.url ? own.stats : {Healing: '—', Intelecto: '—', Spirit: '—', MP5: '—', Stamina: '—'}};
     });
-    // Las listas de fase 1 que suben los oficiales (/set fase1), tal cual: sin compararlas con la nuestra
+    // Las listas de healer, tal cual
     const lists = (bot.prebis || []).filter(l => l.role === 'healer' && site.bis[l.class]).map(l => ({...l,
-      gear: Object.fromEntries(Object.entries(toGear(l, site.bis[l.class])).map(([n, g]) => [n, {
+      gear: Object.fromEntries(Object.entries(toGear(l, [l])).map(([n, g]) => [n, {
         item: g.item.t ? {...g.item, st: 'ok'} : g.item, ench: g.ench.id ? {...g.ench, st: ''} : {st: '', txt: ''}}]))}));
     return {...site, players, lists, items: {...bot.items, ...site.items},
       events: [...(site.events || []), ...(bot.events || [])]};

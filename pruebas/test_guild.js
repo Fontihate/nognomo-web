@@ -6,7 +6,8 @@ const set = (id, character, url, extra) => ({id, character, url, wowhead: 'wh' +
 const files = {
   'site.json': {players: [{name: 'Emsis Main', short: 'Emsis', planner: 'igual', stats: 'hoja', talents: 'suyos'}],
     events: [{id: 'suyo'}], bis: {druid: [], shaman: [{slot: 'Ring 1', opts: [{id: 1}, {id: 2}], ench: {t: 'spell', id: 5}}, {slot: 'Ring 2', opts: [{id: 3}]}]}, items: {}},
-  'players.json': {items: {}, events: [{id: 'rh-1'}], sets: [
+  'players.json': {items: {}, events: [{id: 'rh-1'}], prebis: [{role: 'healer', class: 'shaman', spec: 'Shaman Restoration',
+    slots: {'Ring 1': {id: 1, name: 'a', enchant_id: 'spell:5'}, 'Ring 2': {id: 3, name: 'c'}}}], sets: [
     set(1, 'Emsis Main', 'igual'), set(2, 'Emsis Main', 'otro', {slots: {'Ring 2': {id: 1, name: 'x'}, 'Ring 1': {id: 2, name: 'y', enchant_id: 'spell:5'}}}),
     set(3, 'Nuevo', 'n', {alts: {'Ring 2': [{id: 3, name: 'z'}]}}), set(4, 'Dps', 'd', {role: 'dps'}), set(5, 'Sin Leer', 's', {wowhead: undefined})]},
 };
@@ -20,8 +21,9 @@ eval(read('guild.js'));
   assert.deepEqual(players.map(p => p.talents), ['suyos', 'suyos', undefined]);
   assert.equal(players[0].stats, 'hoja'); // las stats de la hoja solo valen para el set del que salieron
   assert.equal(players[1].stats.Healing, '—');
+  // frente a las listas de su spec (2026-12-28)
   assert.equal(players[1].gear['Ring 2'].item.st, 'ok'); // el orden de los anillos no importa
-  assert.equal(players[1].gear['Ring 1'].item.st, 'mid');
+  assert.equal(players[1].gear['Ring 1'].item.st, 'bad');
   assert.equal(players[1].gear['Ring 1'].ench.st, 'ok');
   assert.deepEqual([players[2].alts['Ring 2'].map(g => [g.item.id, g.item.st]), players[0].alts], [[[3, 'ok']], {}]); // las otras piezas, con su color
   assert.deepEqual(events.map(e => e.id), ['suyo', 'rh-1']);

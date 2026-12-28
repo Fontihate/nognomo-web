@@ -63,7 +63,7 @@
 <p class="muted">«Cura» es la media sin críticos. Por maná y por segundo sí los cuentan: un crítico cura 1,5 veces, o 1,75 con Holy Power al máximo. Los HoT también hacen críticos: está medido en Druid y en Renew y Riptide se supone igual. Por segundo cuenta el GCD: un instantáneo ocupa 1,5 s. Los HoT y Tranquilidad comparan todo su efecto con el tiempo que pasas lanzándolos. Penalización de Forever: un rango pierde un 5% de su coeficiente por cada nivel que pases de su nivel máximo + 12, hasta quedarse en el 10%. Está medida en Priest y encaja en Druid. En Paladin encaja con las dos mediciones que hay, de Holy Light 1 a nivel bajo. En Shaman está en duda: la única medición, de Healing Wave 1 a nivel bajo, no encaja del todo. Chain Heal, Prayer of Healing, Holy Nova, Tranquility y Wild Growth cuentan un solo objetivo. Bloom cuenta si dejas que Rejuvenation o Regrowth acabe: si lo renuevas antes, no cura.</p></section>
 <section class="view" id="v-healers-guild"><h1>Healers de la guild</h1><p class="lead" id="gLead"></p>
 <div class="bar" id="gbar"></div><div class="roster" id="roster"></div><div id="players"></div>
-<div class="legend" id="gLeg"><span><span class="dot d-ok"></span>BIS o equivalente</span><span><span class="dot d-mid"></span>Mejorable</span><span><span class="dot d-bad"></span>Cambiar</span><span><span class="dot d-nd"></span>Sin datos</span></div></section>
+<div class="legend" id="gLeg"><span><span class="dot d-ok"></span>BIS: está en una lista de su spec</span><span><span class="dot d-bad"></span>Cambiar: no está en ninguna</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div></section>
 
 
 
@@ -166,11 +166,12 @@ if(IT[p.gear['Main Hand']?.item.id]?.sl==='Two-Hand')delete p.gear['Off Hand'];
 p.rows=rows;p.swapped=setSwap(p.gear,cands,W[c][s]);return p}
 const hgo=x=>'#healers-guild'+(x?'/'+x:'');
 // Lo único propio de Healers en el Roster: la puntuación de Nardur, sus stats y los talentos. Lo demás, en comun.js
-function renderGuild(){const s=st.gsc,top={};for(const c in CL)top[c]=score(bisSet(c,s),s);
+function renderGuild(){const s=st.gsc;
 Comun.roster({sets:D.players,classes:Object.keys(CL),cls:st.gc,id:st.gp,
 box:{lead:$('gLead'),classes:$('gbar'),roster:$('roster'),panel:$('players'),legend:$('gLeg')},
-pick:(c,id)=>{history.pushState(null,'',hgo(id||c));route()},average:'de la puntuación BIS de media',
-rate:p=>{const n=score(p,s),k=n/top[p.cls];return{p:k,n:f0(n),unit:`pts · ${Math.round(k*100)}%`,of:Math.round(k*100)+' % del BIS',bad:Object.values(p.gear).filter(g=>g.item.st==='bad').length,bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length}},
+pick:(c,id)=>{history.pushState(null,'',hgo(id||c));route()},average:'de piezas de sus listas de media',
+// Como en DPS y tanks: cuántas de sus piezas salen en las listas de su spec (Andrés, 2026-12-28)
+rate:p=>{const G=Object.values(p.gear),ok=G.filter(g=>g.item.st==='ok').length,all=G.filter(g=>g.item.st).length,k=all?ok/all:0;return{p:k,n:`${ok}/${all}`,unit:`piezas · ${Math.round(k*100)}%`,of:Math.round(k*100)+' % en sus listas',bad:G.filter(g=>g.item.st==='bad').length,bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length}},
 slot:(p,n)=>{const e=Comun.html(slotHTML(p,n))[0],L=p.alts[n];if(L)e.querySelector('.si').append(Comun.options(L.map(g=>[Comun.html(ilink(g.item.id,g.item.n))[0],f0(valW(IT[g.item.id],p.W[s]))+' pts'])));return e},mid:p=>Comun.html(midHTML(p)),setPts,after:p=>Comun.html(talHTML(p)),tools:()=>Comun.html(scSel('gSc',s))});
 $('gSc').onchange=e=>{st.gsc=e.target.value;renderGuild();$('gSc').focus()}}
 const setPts=(p,x)=>Healers.setPts(p.W?p.W[st.gsc]:W[p.cls][st.gsc],x);
