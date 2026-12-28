@@ -170939,6 +170939,115 @@
    }
   },
   {
+   "id": 275,
+   "class": "druid",
+   "spec": "Druid Feral Tank",
+   "role": "tank",
+   "name": "Aggro · Fase 1",
+   "fuente": null,
+   "autor": "",
+   "origen": "https://sixtyupgrades.com/forever/set/aBzj9KqwJMn1UeSmf6Q7yD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB47rhzgIBC47-q8AorbBD48V71QnBF48V88A2z7AG472VBH48V98A2z7BI48V-8A8MUBJ47r80oLBK48V_8A2z7AL48J0AM472BAN47qgAO4717BP47uO0oPBQ47q08AonYAS476z",
+   "slots": {
+    "Head": {
+     "id": 278273,
+     "name": "Roostkeeper's Visage",
+     "enchant_id": "spell:15400",
+     "enchant": "Lesser Arcanum of Voracity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 280987,
+     "name": "Grovekeeper Spaulders",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
+    },
+    "Chest": {
+     "id": 280988,
+     "name": "Grovekeeper Armor",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Wrist": {
+     "id": 278300,
+     "name": "Astral Bindings",
+     "enchant_id": "spell:20011",
+     "enchant": "Enchant Bracer - Superior Stamina"
+    },
+    "Hands": {
+     "id": 280991,
+     "name": "Grovekeeper Gauntlets",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Waist": {
+     "id": 278965,
+     "name": "Lover's Guile",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280989,
+     "name": "Grovekeeper Leggings",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Feet": {
+     "id": 280990,
+     "name": "Grovekeeper Treads",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Ring 1": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278945,
+     "name": "The Uncertain Circle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 278208,
+     "name": "Seed of Eternity",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 278939,
+     "name": "The Hanging Thread",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 278228,
+     "name": "Halberd of Regret",
+     "enchant_id": "spell:1248760",
+     "enchant": "Enchant Weapon - Recovery"
+    },
+    "Ranged": {
+     "id": 279251,
+     "name": "Idol of the Ursine Twins",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 152,
    "class": "druid",
    "spec": "Druid Feral Tank",
@@ -171048,115 +171157,6 @@
    }
   },
   {
-   "id": 275,
-   "class": "druid",
-   "spec": "Druid Feral Tank",
-   "role": "tank",
-   "name": "Fase 1",
-   "fuente": null,
-   "autor": "",
-   "origen": "https://sixtyupgrades.com/forever/set/aBzj9KqwJMn1UeSmf6Q7yD",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQBB47rhzgIBC47-q8AorbBD48V71QnBF48V88A2z7AG472VBH48V98A2z7BI48V-8A8MUBJ47r80oLBK48V_8A2z7AL48J0AM472BAN47qgAO4717BP47uO0oPBQ47q08AonYAS476z",
-   "slots": {
-    "Head": {
-     "id": 278273,
-     "name": "Roostkeeper's Visage",
-     "enchant_id": "spell:15400",
-     "enchant": "Lesser Arcanum of Voracity"
-    },
-    "Neck": {
-     "id": 279498,
-     "name": "Locket of Forbidden Love",
-     "enchant_id": "spell:1249019",
-     "enchant": "Enchant Necklace - Strength"
-    },
-    "Shoulders": {
-     "id": 280987,
-     "name": "Grovekeeper Spaulders",
-     "enchant_id": "spell:22599",
-     "enchant": "Chromatic Mantle of the Dawn"
-    },
-    "Back": {
-     "id": 278446,
-     "name": "Cloak of the Verdant Conclave",
-     "enchant_id": "spell:20015",
-     "enchant": "Enchant Cloak - Superior Defense"
-    },
-    "Chest": {
-     "id": 280988,
-     "name": "Grovekeeper Armor",
-     "enchant_id": "spell:1306907",
-     "enchant": "Wild Leather Armor Kit"
-    },
-    "Wrist": {
-     "id": 278300,
-     "name": "Astral Bindings",
-     "enchant_id": "spell:20011",
-     "enchant": "Enchant Bracer - Superior Stamina"
-    },
-    "Hands": {
-     "id": 280991,
-     "name": "Grovekeeper Gauntlets",
-     "enchant_id": "spell:1306907",
-     "enchant": "Wild Leather Armor Kit"
-    },
-    "Waist": {
-     "id": 278965,
-     "name": "Lover's Guile",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 280989,
-     "name": "Grovekeeper Leggings",
-     "enchant_id": "spell:1306907",
-     "enchant": "Wild Leather Armor Kit"
-    },
-    "Feet": {
-     "id": 280990,
-     "name": "Grovekeeper Treads",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
-    },
-    "Ring 1": {
-     "id": 280212,
-     "name": "Band of Fallen Ambition",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 278945,
-     "name": "The Uncertain Circle",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 278208,
-     "name": "Seed of Eternity",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 278939,
-     "name": "The Hanging Thread",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 278228,
-     "name": "Halberd of Regret",
-     "enchant_id": "spell:1248760",
-     "enchant": "Enchant Weapon - Recovery"
-    },
-    "Ranged": {
-     "id": 279251,
-     "name": "Idol of the Ursine Twins",
-     "enchant_id": null,
-     "enchant": null
-    }
-   }
-  },
-  {
    "id": 153,
    "class": "druid",
    "spec": "Druid Feral Tank",
@@ -171256,6 +171256,115 @@
      "name": "Unyielding Maul",
      "enchant_id": "spell:1248760",
      "enchant": "Enchant Weapon - Recovery"
+    },
+    "Ranged": {
+     "id": 23198,
+     "name": "Idol of Brutality",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "id": 311,
+   "class": "druid",
+   "spec": "Druid Feral Tank",
+   "role": "tank",
+   "name": "Mitigación · Fase 1",
+   "fuente": null,
+   "autor": "",
+   "origen": "https://sixtyupgrades.com/forever/set/9mWomWyqC4GGPQSFCvEnfC",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB48V6zf_BC47ur8AosEBD48V71QnBF4vHU8A2z7AG472VBH48V98A2z7BI48V-8A8MUBJ47r88Aol5BK48V_8A2z7ALyzgAM47HwAN46QVAO48PdBP47v20oPBQ47q02idAS1Z-",
+   "slots": {
+    "Head": {
+     "id": 280986,
+     "name": "Grovekeeper Headdress",
+     "enchant_id": "spell:15391",
+     "enchant": "Lesser Arcanum of Tenacity"
+    },
+    "Neck": {
+     "id": 278475,
+     "name": "Gorget of Remorse",
+     "enchant_id": "spell:1249060",
+     "enchant": "Enchant Necklace - Deflection"
+    },
+    "Shoulders": {
+     "id": 280987,
+     "name": "Grovekeeper Spaulders",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Back": {
+     "id": 278550,
+     "name": "Regent's Veil",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
+    },
+    "Chest": {
+     "id": 226804,
+     "name": "Feralheart Armor",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Wrist": {
+     "id": 278300,
+     "name": "Astral Bindings",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 280991,
+     "name": "Grovekeeper Gauntlets",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Waist": {
+     "id": 278965,
+     "name": "Lover's Guile",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280989,
+     "name": "Grovekeeper Leggings",
+     "enchant_id": "spell:1306907",
+     "enchant": "Wild Leather Armor Kit"
+    },
+    "Feet": {
+     "id": 280990,
+     "name": "Grovekeeper Treads",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Ring 1": {
+     "id": 12544,
+     "name": "Thrall's Resolve",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275984,
+     "name": "Warden's Signet of Vigilance",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272437,
+     "name": "Adaptive Combat Assistant",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 280573,
+     "name": "Right Tusk of Umbrinoth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 278228,
+     "name": "Halberd of Regret",
+     "enchant_id": "spell:27837",
+     "enchant": "Enchant 2H Weapon - Agility"
     },
     "Ranged": {
      "id": 23198,

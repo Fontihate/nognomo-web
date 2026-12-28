@@ -340,6 +340,120 @@
      "de": "Crafteo · Encantamiento"
     }
    ]
+  },
+  {
+   "clase": "Druid",
+   "spec": "Feral Tank",
+   "lista": "raid",
+   "build": "Mitigación",
+   "objetos": [
+    {
+     "hueco": "Head",
+     "id": 280986,
+     "nombre": "Grovekeeper Headdress",
+     "ench": "Lesser Arcanum of Tenacity (s:15391)",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278475,
+     "nombre": "Gorget of Remorse",
+     "ench": "Enchant Necklace - Deflection",
+     "de": "Hyjal Summit · Nythus the Dreambound"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280987,
+     "nombre": "Grovekeeper Spaulders",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Back",
+     "id": 278550,
+     "nombre": "Regent's Veil",
+     "ench": "Enchant Cloak - Superior Defense",
+     "de": "Onyxia's Lair · Onyxia"
+    },
+    {
+     "hueco": "Chest",
+     "id": 226804,
+     "nombre": "Feralheart Armor",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Misión · Saving the Best for Last"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278300,
+     "nombre": "Astral Bindings",
+     "ench": "Enchant Bracer - Superior Deflection",
+     "de": "Hyjal Summit · Anara Chillwind"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280991,
+     "nombre": "Grovekeeper Gauntlets",
+     "ench": "Wild Leather Armor Kit",
+     "de": "The Barrow Deeps · Ravus"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278965,
+     "nombre": "Lover's Guile",
+     "de": "The Barrow Deeps · Darlissa"
+    },
+    {
+     "hueco": "Legs",
+     "id": 280989,
+     "nombre": "Grovekeeper Leggings",
+     "ench": "Wild Leather Armor Kit",
+     "de": "The Barrow Deeps · Sonya Darkhallow"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280990,
+     "nombre": "Grovekeeper Treads",
+     "ench": "Enchant Boots - Speed",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 12544,
+     "nombre": "Thrall's Resolve",
+     "de": "Misión · The Princess Saved?"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 275984,
+     "nombre": "Warden's Signet of Vigilance",
+     "de": "Reputación · The Watchers, exaltado"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 272437,
+     "nombre": "Adaptive Combat Assistant",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 280573,
+     "nombre": "Right Tusk of Umbrinoth",
+     "de": "The Barrow Deeps · Umbrinoth"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278228,
+     "nombre": "Halberd of Regret",
+     "ench": "Enchant 2H Weapon - Agility",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23198,
+     "nombre": "Idol of Brutality",
+     "de": "Stratholme · Magistrate Barthilas"
+    }
+   ]
   }
  ]
 }
