@@ -192158,6 +192158,7 @@
    "k": "raid",
    "note": "Lidera Emsis · Umbrinoth avance",
    "asis": {
+    "Corle": "Confirmados",
     "Kilya": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Beren 🥔": "Confirmados",
@@ -192167,6 +192168,7 @@
    "closes": 1798563600,
    "roster": false,
    "sets": {
+    "Corle": 37,
     "Kilya": 11,
     "Mommy Issu - Titat": 33,
     "Beren 🥔": 139,
@@ -192423,6 +192425,26 @@
    }
   },
   {
+   "id": "rh-1587249351636295752",
+   "d": "2027-01-02",
+   "t": "20:00",
+   "n": "10 · BARROW DEEPS DEFINITIVO",
+   "k": "raid10",
+   "note": "Lidera Vicentarro · VAMOS A MATAR TODO JODER SI O SI VALE YA DE MORIR EN SONYA PUTOS CONOS SOIS MEGAGEIS(MARICONES) Y MISANDRICA.",
+   "asis": {
+    "Reckless": "Confirmados",
+    "Vicentarro": "Confirmados",
+    "Critikarrier": "Confirmados"
+   },
+   "closes": 1798916400,
+   "roster": false,
+   "sets": {
+    "Reckless": 151,
+    "Vicentarro": 161,
+    "Critikarrier": 34
+   }
+  },
+  {
    "id": "rh-1587241063733534832",
    "d": "2027-01-03",
    "t": "19:00",
@@ -192510,10 +192532,11 @@
    "id": "rh-1587239497727484016",
    "d": "2027-01-04",
    "t": "21:00",
-   "n": "FUPUG DEL AMOR",
-   "k": "raid",
-   "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA",
+   "n": "~10 · FUPUG DEL AMOR",
+   "k": "raid10",
+   "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Axx (Ardi Beltza)": "Confirmados",
     "Gagskull": "Confirmados",
     "xhe": "Confirmados",
     "Gloul": "Confirmados",
@@ -192527,6 +192550,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Axx (Ardi Beltza)": 141,
     "Gagskull": 224,
     "xhe": 219,
     "Gloul": 169,
