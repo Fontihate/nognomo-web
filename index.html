@@ -23,7 +23,7 @@
 /* En el móvil, solo la lista de eventos: en el mes no caben los nombres */
 @media(max-width:700px){.cal,.calbar>:not(.calleg){display:none}.calleg{margin-left:0}}
 .jump{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px}.jump a{color:var(--ink);background:var(--bg3);border-radius:6px;padding:8px 12px;font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
-#v-healers-pesos h2{margin-top:28px;scroll-margin-top:110px}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:1000px){.two{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:1000px){.two{grid-template-columns:1fr}}
 #wT input.wi{width:64px;padding:8px 4px;text-align:center;-moz-appearance:textfield}#wT input.wi::-webkit-inner-spin-button,#wT input.wi::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}#wT td.c{padding:6px 4px;text-align:center;background:color-mix(in srgb,var(--c) 22%,var(--bg2))}#wT .wc{background:var(--c);color:var(--f);text-align:center;font-size:15px;font-weight:700}#wT .wh{background:color-mix(in srgb,var(--c) 40%,var(--bg2));color:#fff;text-align:center}#wT .wc,#wT .wh:nth-child(3n+2),#wT td.c:nth-child(3n+2){border-left:3px solid var(--bg)}.ep{color:var(--gold)}.en small{font-size:inherit;white-space:nowrap}
 .prep{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0 8px}.pc{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:14px 18px}.pc h3{margin:0 0 6px;color:var(--gold)}.pc p{margin:6px 0;font-size:15px}.pc.warn{border-color:#a8551a}.pc.warn h3{color:#ff8000}
 .hinfo{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}.hinfo label{display:flex;gap:8px;align-items:center;font-weight:600}.hinfo input{width:90px}.hinfo .tm{font-size:13px;color:var(--dim);flex-basis:100%}.hinfo .tm b{color:#1eff00;font-weight:600}
@@ -42,12 +42,12 @@
 .wi{width:66px;text-align:center}
 </style><script src="comun.js?v=20261220a"></script><script src="healers.js?v=20261219a"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="#inicio">NO GNOMO<small>WoW Forever</small></a>
-<nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="#healers-guild" data-sec="healers">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="#calendario" data-sec="calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div>
-<nav class="sub" id="subnav" aria-label="Healers"><a href="#healers-guild">Roster</a><a href="roles.html#healer-bis">BIS</a><a href="#healers-items">Items</a><a href="#healers-pesos">Stats</a><a href="#healers-hechizos">Hechizos</a><a href="#healers-consumibles">Consumibles</a></nav></div></header>
+<nav class="main" aria-label="Secciones"><a href="#inicio" data-sec="inicio">Inicio</a><a href="roles.html#healer" data-sec="healers">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="#calendario" data-sec="calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div>
+<nav class="sub" id="subnav" aria-label="Healers"><a href="roles.html#healer">Roster</a><a href="roles.html#healer-bis">BIS</a><a href="roles.html#healer-items">Items</a><a href="#healers-hechizos">Hechizos</a><a href="roles.html#healer-cons">Consumibles</a></nav></div></header>
 
 <main class="wrap">
-<section class="view" id="v-inicio"><div class="hero"><div><h1>NO GNOMO</h1><p class="lead">La base de datos de la guild en WoW Forever: equipo de cada jugador, listas BIS, valor de cada objeto según nuestros pesos y las fórmulas de los stats. Todo enlazado a Wowhead.</p><a class="card" href="#healers-guild" style="display:inline-block"><b>Entrar a Healers →</b><span>Guild, BIS, Items, Pesos, Talentos y Fórmulas</span></a></div></div>
-<div class="cards"><a class="card" href="#healers-guild"><b>Guild</b><span>Equipo y encantamientos de cada healer, con su puntuación</span></a><a class="card" href="roles.html#healer-bis"><b>BIS</b><span>Mejor objeto por slot para cada clase</span></a><a class="card" href="#healers-items"><b>Items</b><span>Todos los objetos valorados con nuestros pesos</span></a><a class="card" href="#healers-pesos"><b>Stats</b><span>Pesos, talentos y fórmulas en una página</span></a></div>
+<section class="view" id="v-inicio"><div class="hero"><div><h1>NO GNOMO</h1><p class="lead">La web de la guild en WoW Forever: el equipo de cada jugador, las listas BIS y el calendario de raids.</p></div></div>
+<div class="cards"><a class="card" href="roles.html#healer"><b>Healers</b><span>Equipo de cada healer y listas BIS</span></a><a class="card" href="roles.html#tank"><b>Tanks</b><span>Equipo de cada tank y listas BIS</span></a><a class="card" href="roles.html#dps"><b>DPS</b><span>Equipo de cada DPS y listas BIS</span></a></div>
 <div id="ayuda"><h2>Con la ayuda de</h2><div class="prep"><div class="pc"><h3>Addon NOGNOMO</h3><p>De Bladorz. Es la forma de subir tu equipo: en el juego escribe <b>/ng exportar</b>, copia el texto y pégalo en Discord con <b>/set añadir</b>.</p><p><a href="https://www.curseforge.com/wow/addons/nognomo-social-guild" target="_blank" rel="noopener">Descargar en CurseForge →</a></p></div>
 <div class="pc"><h3>WoWSims</h3><p>Su simulador calcula las mejoras de DPS y Tanks, y de ahí salen muchas de las listas pre-BIS.</p><p><a href="https://github.com/wowsims/forever" target="_blank" rel="noopener">WoWSims Forever →</a></p></div>
 <div class="pc"><h3>Warcraft Logs</h3><p>Con su API, el bot lee de los logs públicos el equipo, los talentos y los consumibles de cada raid.</p><p><a href="https://forever.warcraftlogs.com/" target="_blank" rel="noopener">Warcraft Logs →</a></p></div>
@@ -56,151 +56,33 @@
 <section class="view" id="v-calendario"><h1>Calendario</h1><p class="lead">Raids, speed runs y eventos de la guild. Hora de España.</p>
 <div class="calbar"><button class="cbtn" id="calPrev" aria-label="Mes anterior">‹</button><h2 id="calT"></h2><button class="cbtn" id="calNext" aria-label="Mes siguiente">›</button><button class="cbtn" id="calHoy">Hoy</button><span class="calleg"><i class="k-raid10"></i>Raid 10 <i class="k-raid20"></i>Raid 20 <i class="k-raid40"></i>Raid 40 <i class="k-raid"></i>Raid sin tamaño <i class="k-speed"></i>Speed run <i class="k-dung"></i>Mazmorra <i class="k-reunion"></i>Reunión <i class="k-otro"></i>Otro <span class="est open">Abierto</span> te puedes apuntar <span class="est shut">🔒</span> roster hecho o cerrado</span></div>
 <div class="cal" id="cal"></div><div id="calDet"></div><h2 class="calh">Próximos eventos</h2><div id="calList"></div></section>
-<section class="view" id="v-healers-consumibles"><h1>Consumibles · Healers</h1><p class="lead">Lo que cada healer tiene que llevar preparado antes de entrar. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.</p>
-<div id="consL"></div></section>
+
 <section class="view" id="v-healers-hechizos"><h1>Hechizos y downrank · Healers</h1><p class="lead">Qué rango de cada cura da más por maná y cuál cura más por segundo, con los datos de un jugador de la guild o los que pongas a mano. Datos de hechizos del cliente de Forever (build 1.60.1) vía <a href="https://foreverchanges.pro/es/downrank-calculator" target="_blank" rel="noopener">ForeverChanges</a>, incluida la penalización de Forever a los rangos bajos, y revisados con las tablas del juego.</p>
 <div class="bar" id="hbar"></div><div class="hinfo" id="hinfo"></div><h2>Qué rango usar de cada hechizo</h2><div class="scroll"><table class="t hc" id="hAll"></table></div><p class="muted">En amarillo, el mejor de cada columna. «Para curar» es el rango más barato que llega sin crítico; los HoT tardan en curarlo y Power Word: Shield absorbe en vez de curar.</p><h2>Todos los rangos</h2><div class="hsp" id="hsp"></div><div id="hres"></div><div class="scroll"><table class="t ht" id="hT"></table></div>
 <p class="muted">«Cura» es la media sin críticos. Por maná y por segundo sí los cuentan: un crítico cura 1,5 veces, o 1,75 con Holy Power al máximo. Los HoT también hacen críticos: está medido en Druid y en Renew y Riptide se supone igual. Por segundo cuenta el GCD: un instantáneo ocupa 1,5 s. Los HoT y Tranquilidad comparan todo su efecto con el tiempo que pasas lanzándolos. Penalización de Forever: un rango pierde un 5% de su coeficiente por cada nivel que pases de su nivel máximo + 12, hasta quedarse en el 10%. Está medida en Priest y encaja en Druid. En Paladin encaja con las dos mediciones que hay, de Holy Light 1 a nivel bajo. En Shaman está en duda: la única medición, de Healing Wave 1 a nivel bajo, no encaja del todo. Chain Heal, Prayer of Healing, Holy Nova, Tranquility y Wild Growth cuentan un solo objetivo. Bloom cuenta si dejas que Rejuvenation o Regrowth acabe: si lo renuevas antes, no cura.</p></section>
-<section class="view" id="v-healers-guild"><h1>Healers de la guild</h1><p class="lead" id="gLead"></p>
-<div class="bar" id="gbar"></div><div class="roster" id="roster"></div><div id="players"></div>
-<div class="legend" id="gLeg"><span><span class="dot d-ok"></span>BIS: está en una lista de su spec</span><span><span class="dot d-bad"></span>Cambiar: no está en ninguna</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div></section>
 
 
 
-<section class="view" id="v-healers-items"><h1>Items · Healers</h1><p class="lead">Objetos de la guild y de las listas BIS de Wowhead. Valor = Σ stat × peso con los pesos de la pestaña Stats. Los efectos especiales no se valoran.</p>
-<div class="bar" id="ibar"></div><div class="bar"><select id="iSlot" aria-label="Slot"></select><input class="in" id="iQ" type="search" placeholder="Filtrar por nombre" aria-label="Filtrar por nombre"><label class="ck"><input type="checkbox" id="iUse" checked> Solo usables</label><label class="ck"><input type="checkbox" id="iMain"> Solo armadura principal</label><label class="ck"><input type="checkbox" id="iGuild"> Solo de la guild</label><button class="chip" id="iGroup">Agrupar por slot</button><span id="iCnt" class="muted"></span></div>
-<div class="scroll"><table class="t items" id="iTab"></table></div></section>
 
-<section class="view" id="v-healers-pesos"><h1>Stats · Healers</h1><p class="lead">Todo lo que mueve el valor de los objetos en una sola página: pesos, talentos que tocan stats y fórmulas.</p>
-<nav class="jump" aria-label="En esta página"><a href="#healers-pesos" data-j="sPesos">Pesos por clase</a><a href="#healers-pesos" data-j="sTal">Talentos</a><a href="#healers-pesos" data-j="sForm">Fórmulas</a></nav>
-<h2 id="sPesos">Pesos por clase</h2><p class="muted">Healing = 1. Cambia cualquier valor y todas las puntuaciones de la web se recalculan. Se guarda en tu navegador.</p><div class="scroll"><table class="t" id="wT"></table></div><p><button class="chip" id="wReset">Restablecer pesos</button></p>
-<p class="muted">2 min y 5 min: combate limitado por maná sin consumibles. Speed Run: 15 min sin beber, 60% del tiempo casteando. Stamina: valor mínimo fijado por la guild.</p>
-<div><h2 id="sTal">Talentos que afectan a stats</h2><p class="muted">Rango máximo. Datos del cliente de Forever y notas de Blizzard.</p><div class="scroll"><table class="t"><thead><tr><th></th><th style="color:#FF7C0A">Druid</th><th style="color:#0070DD">Shaman</th><th style="color:#F48CBA">Paladin</th><th style="color:#fff">Priest</th></tr></thead><tbody>
-<tr><th>Int</th><td>Heart of the Wild +10%</td><td>Ancestral Knowledge +10%</td><td>Divine Intellect +10%</td><td>Mental Strength +10%</td></tr>
-<tr><th>Spirit</th><td>Living Spirit +15% · Bloom cura 100% del Spirit</td><td>—</td><td>—</td><td>Spiritual Guidance 25% → Healing</td></tr>
-<tr><th>Regen casteando</th><td>Reflection 50%</td><td>Mindfulness 50%</td><td>Reverence 30%</td><td>Meditation 50%</td></tr>
-<tr><th>Crit</th><td>Improved Regrowth +50% (Regrowth)</td><td>Tidal Mastery +5% · Water Shield 2% maná máx.</td><td>Holy Power +50% bonus · Illumination 70% coste · Boundless Light +30% (HS)</td><td>Holy Specialization +5% · Divine Aegis 15% (Disc)</td></tr>
-<tr><th>Curación</th><td>Gift of Nature +10% · Genesis +10% periódica · Imp. Rejuv +15%</td><td>Purification +10% y −0,5 s (HW, CH) · Healing Way +25% (HW)</td><td>Healing Light +12%</td><td>Spiritual Healing +10% · Imp. Renew +15%</td></tr>
-<tr><th>Coste</th><td>Tranquil Spirit −10% (HT, Tranq)</td><td>Tidal Focus −10%</td><td>Benediction −10% (instant)</td><td>Improved Healing −15% · Litany of Light 10%</td></tr></tbody></table></div>
-<h2 id="sForm">Fórmulas</h2><p class="muted">Nivel 60. T = minutos de combate. X = cura base / coeficiente de las curas que usa cada clase + Healing (<span id="fX"></span>; medido en logs, ver abajo). M = maná inicial + regen/min × T.</p><div class="scroll"><table class="t"><tbody>
-<tr><th>Spirit → MP5</th><td>31,25 + 0,625 × Spirit (12,5 + Spirit/4 cada 2 s, todas las clases · confirmado: 347 Spirit = 248)</td></tr>
-<tr><th>Spirit casteando</th><td>× 50% Druid, Shaman, Priest · × 30% Paladin</td></tr>
-<tr><th>Maná</th><td>base + 20 + (Int − 20) × 15</td></tr><tr><th>Vida</th><td>base + 20 + (Stamina − 20) × 15</td></tr>
-<tr><th>Crit</th><td>Cura crítica = 150% · HoTs critican por tick · Druid 60 Int = 1% · Paladin/Shaman 54 · Priest 59,2</td></tr>
-<tr><th>Peso Int</th><td>1,1 × (15 × u × X/M + peso crit / Int por 1%)</td></tr><tr><th>Peso MP5</th><td>12 × T × u × X/M</td></tr>
-<tr><th>Peso Spirit</th><td>7,5 × (%casteando + (1 − %casteando) × fuera de los 5 s) × T × u × X/M · Druid × 1,15 + 0,9 (Bloom) · Priest + 0,25</td></tr>
-<tr><th>Peso Crit 1%</th><td>0,005 × X × crítico útil · Paladin 0,0145 × X × crítico útil (Holy Power + Illumination)</td></tr>
-<tr><th>Peso Haste 1%</th><td>Estimación: 0,01 × X × parte del combate que el maná permite castear sin parar = M / (T × gasto por min), máximo 1 · Speed Run: 9 min casteando · Gasto/min: Druid 15.120 (Healing Touch) · Shaman 9.234 (Chain Heal) · Paladin 5.600 (Flash of Light) · Priest 14.484 (Greater Heal)</td></tr>
-<tr><th>Speed Run</th><td>15 min sin beber</td></tr><tr><th>Medido en logs</th><td><span data-m="logs">6</span> logs (<span data-m="otras">5</span> de otras guilds y <span data-m="nuestros">1</span> nuestros), <span data-m="bosses">329</span> bosses-healer, <span data-m="date">2026-12-10</span>. u = parte del maná que se gasta (1 − maná al acabar el boss). Crítico útil = lo que cura el extra del crítico frente a una cura normal (sobrecuración). Fuera de los 5 s = parte del combate sin lanzar hechizos con coste. <span id="fM"></span></td></tr><tr><th>Bonus de set</th><td>Los de stats fijos cuentan tal cual. Los de efecto de los sets de healer, pasados a stats con lo medido en logs: Virtuous y Devout (5 % por hechizo de 200 de maná) = 20 MP5 · Feralheart y Wildheart (200 de maná, 1 por minuto) = 15 MP5 · Soulforge, Lightforge y Five Thunders (+65 de curación 10 s, 1 por minuto) = 10-11 de Healing. El equipo de cada healer y el BIS cambian a piezas de set cuando el bonus da más puntos de los que se pierden.</td></tr></tbody></table></div></div></section>
+
+
+
 </main>
 
 <div id="tt" role="tooltip"></div>
 <footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 
 <script>{
-const {BASE,KINT,ENCH,SPEND,DEFTAL,MODEL,FIGHTS,REGEN_TALENT,gearStats,calcP,ITEMFX,dot,valW,setSwap,equip,IT}=Healers;  // healers.js: el cálculo, también lo usa perfil.html
+const {MODEL,calcP,IT}=Healers;  // healers.js: las stats de cada healer para Hechizos (sin puntos desde el 2026-12-28)
 const CL={druid:['Druid','#FF7C0A','#000',1024,'d','Leather Armor'],shaman:['Shaman','#0070DD','#fff',64,'s','Mail Armor'],paladin:['Paladin','#F48CBA','#000',2,'p','Plate Armor'],priest:['Priest','#FFFFFF','#000',16,'r','Cloth Armor']};
-const SC={m2:'2 min',m5:'5 min',sp:'Speed Run'},ST=['Healing','Int','Spirit','MP5','Crit 1%','Stamina','Haste 1%'];
-// Pesos por clase con el equipo BIS (calcP; 2026-12-10, con los números medidos en logs)
-const WD={druid:{m2:[1,4.4,3.3,6.1,10.4,2,5.7],m5:[1,2.8,4.7,9.6,10.4,2,3.7],sp:[1,1.3,5.9,12.6,10.4,2,4.6]},shaman:{m2:[1,2.3,1.1,3.3,5.6,2,5.4],m5:[1,1.6,1.7,5.2,5.6,2,3.4],sp:[1,0.8,2.3,7.1,5.6,2,4]},paladin:{m2:[1,3.1,0.8,3.9,16,2,7.2],m5:[1,2.4,1.5,7.3,16,2,4],sp:[1,1.4,2.2,11.3,16,2,4.2]},priest:{m2:[1,2.3,1.3,3.1,5.7,2,4.2],m5:[1,1.5,2,5,5.7,2,2.8],sp:[1,0.7,2.4,6.5,5.7,2,3.5]}};
-const AR={'Cloth Armor':'dspr','Leather Armor':'dsp','Mail Armor':'sp','Plate Armor':'p','Shields':'sp','Idols':'d','Totems':'s','Librams':'p','Wands':'r','Daggers':'dsr','Staves':'dsr','One-Handed Maces':'dspr','Two-Handed Maces':'dsp','Fist Weapons':'ds'};
-const SO=['Head','Neck','Shoulder','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Finger','Trinket','Main Hand','One-Hand','Two-Hand','Off Hand','Held In Off-hand','Ranged','Relic'];
-const SN={Head:'Head',Neck:'Neck',Shoulder:'Shoulders',Back:'Back',Chest:'Chest',Wrist:'Wrist',Hands:'Hands',Waist:'Waist',Legs:'Legs',Feet:'Feet',Finger:'Ring',Trinket:'Trinket','Main Hand':'Main Hand','One-Hand':'One-Hand','Two-Hand':'Two-Hand','Off Hand':'Off Hand','Held In Off-hand':'Off Hand',Ranged:'Ranged',Relic:'Relic'};
-const BN={D:'Druid',S:'Shaman',P:'Paladin',R:'Priest'},WH='https://www.wowhead.com/forever/';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const f1=x=>(Math.round(x*10)/10).toLocaleString('es-ES');
-const f0=x=>Math.round(x).toLocaleString('es-ES');
 const $=id=>document.getElementById(id);
-const K='nognomo_web_pesos_v1';let W=null;try{W=JSON.parse(localStorage.getItem(K))}catch(e){}if(!W||!W.druid||!W.druid.sp)W=JSON.parse(JSON.stringify(WD));
-// Quien guardó los pesos en su navegador tiene los de paladín de antes del 2026-12-08: si no los tocó, pasan a los nuevos
-const OLDPAL={m2:'1,9,2.3,12.1,33.1,2',m5:'1,6.9,4.2,22.5,33.1,2',sp:'1,3,9.3,25.6,33.1,2'};
-for(const s in OLDPAL)if(W.paladin[s].slice(0,6).join()===OLDPAL[s])W.paladin[s]=[...WD.paladin[s]];
-// Pesos guardados en el navegador antes de existir la haste
-for(const c in WD)for(const s in WD[c])W[c][s][6]??=WD[c][s][6];
-// Quien guardó los pesos de antes del 2026-12-10 sin tocarlos pasa a los nuevos; los cambiados a mano se respetan
-const OLDWD={druid:{m2:[1,6.2,4.0,8.6,12.8,2,6.0],m5:[1,4.0,5.8,13.6,12.8,2,3.8],sp:[1,1.5,8.0,14.0,12.8,2,6.2]},shaman:{m2:[1,6.1,2.7,8.5,12.7,2,9.9],m5:[1,4.1,4.3,13.8,12.7,2,6.1],sp:[1,1.7,6.7,15.3,12.7,2,9.1]},paladin:{m2:[1,4.6,1.2,6.2,17.1,2,6.4],m5:[1,3.6,2.2,11.6,17.1,2,3.5],sp:[1,1.5,4.8,13.2,17.1,2,5.1]},priest:{m2:[1,5.8,2.8,8.0,13.0,2,7.0],m5:[1,3.8,4.3,12.8,13.0,2,4.4],sp:[1,1.5,6.1,13.5,13.0,2,6.9]}};
-for(const c in WD)for(const s in WD[c])if(W[c][s].join()===OLDWD[c][s].join())W[c][s]=[...WD[c][s]];
-const save=()=>{try{localStorage.setItem(K,JSON.stringify(W))}catch(e){}};
-let D,who={};const st={gc:'',gsc:'m5',bc:'druid',bsc:'m5',ic:'druid',isc:'m5',sortK:null,sortD:-1};
-const usable=(c,it)=>{if(it.cm&&!(it.cm&CL[c][3]))return false;const a=AR[it.sub];return a?a.includes(CL[c][4]):true};
-const val=(it,c,s)=>valW(it,W[c][s]);
-const ilink=(id,n,extra='')=>{const it=IT[id];return `<a href="${WH}item=${id}" target="_blank" rel="noopener" data-item="${id}" class="q${it?it.q:1}">${esc(it?it.n:n)}</a>${extra}`};
-const scSel=(id,v)=>`<label class="ft" for="${id}">Fight Time</label><select id="${id}" aria-label="Fight Time">${Object.entries(SC).map(([k,t])=>`<option value="${k}"${k===v?' selected':''}>${t}</option>`).join('')}</select>`;
+let D;
 
 const tt=$('tt');
 
-function score(p,s){const w=p.W?p.W[s]:W[p.cls][s];let t=valW({v:Comun.setStats(p)},w);for(const g of Object.values(p.gear))if(g.item.t==='item')t+=valW(IT[g.item.id],w)+(valE(g.ench,w)||0);return t}
-// Puntos de un encantamiento; null si no da stats fijos (Insight…)
-const valE=(e,w)=>{const v=e&&e.t&&ENCH[e.t[0]+e.id];return v?valW({v},w):null};
-const enPts=(e,w)=>{const v=valE(e,w);return v===null?'<small class="muted"> · sin valorar</small>':`<small class="ep"> · ${f0(v)} pts</small>`};
-const ICS=(id,s)=>{const it=IT[id];if(!it||it.ic<0)return Comun.icon(it?.icon);return `background-image:url(icons.webp);background-size:${16*s}px auto;background-position:-${(it.ic%16)*s}px -${Math.floor(it.ic/16)*s}px;`};
-const QCOL={1:'#9d9d9d',2:'#1eff00',3:'#0070dd',4:'#a335ee'};
-const AB={Head:'HD',Neck:'NK',Shoulders:'SH',Back:'BK',Chest:'CH',Wrist:'WR',Hands:'HN',Waist:'WA',Legs:'LG',Feet:'FT','Ring 1':'R1','Ring 2':'R2','Trinket 1':'T1','Trinket 2':'T2','Main Hand':'MH','Off Hand':'OH',Ranged:'RG'};
-function slotHTML(p,sl,sc=st.gsc){const g=p.gear[sl];if(!g)return '';const i=g.item,e=g.ench,it=i.t==='item'?IT[i.id]:null;
-const en=e.t?`<a class="en" href="${WH}${e.t}=${e.id}" target="_blank" rel="noopener"${e.t==='item'?` data-item="${e.id}"`:''}>${esc(e.n)}${enPts(e,p.W?p.W[sc]:W[p.cls][sc])}</a>`:(e.txt&&e.txt!=='sin datos')?`<span class="en ${e.st==='bad'?'miss':'nd'}">${esc(e.txt)}</span>`:'';
-const nm=i.t==='item'?ilink(i.id,i.n):`<span class="muted">${esc(i.txt||'Vacío')}</span>`;
-return `<div class="slot"><div class="ic" style="--qc:${QCOL[it?it.q:1]};${it?ICS(i.id,42):''}">${it&&it.ic>=0?'':(AB[sl]||'')}<i class="d-${i.st||'nd'}" title="${{ok:'BIS o equivalente',mid:'Mejorable',bad:'Cambiar',nd:'Sin datos'}[i.st||'nd']}"></i></div><div class="si"><div class="sl">${esc(sl)}</div>${nm}${en}${it?`<div class="sv">${f0(p.W?valW(it,p.W[sc]):val(it,p.cls,sc))} pts</div>`:''}</div></div>`}
-// Aviso de Healers (BIS, Items y Stats): de dónde salen los números y que son estimaciones
-// De dónde salen MODEL y los pesos (WD): los números salen en el aviso y en Stats → Fórmulas. Cambiarlos aquí al medir otros logs
-// Los cambia healers.json, que rehace el bot cada noche con los logs guardados con /set log (guardar)
-const MEDIDO={logs:6,otras:5,nuestros:1,healers:34,bosses:329,date:'2026-12-10'};
-const showMedido=()=>{document.querySelectorAll('[data-m]').forEach(e=>e.textContent=MEDIDO[e.dataset.m]);const N=c=>c[0].toUpperCase()+c.slice(1);const V=MEDIDO.antes||[];document.querySelectorAll('[data-antes]').forEach(e=>{e.hidden=!V.length;e.textContent=`Parche de healers del 16-12: los hechizos ya están al día. Los pesos de ${V.map(N).join(', ')} salen de logs de antes del parche; en cuanto haya bastantes logs nuevos de cada clase se usarán solo esos.`});$('fX').textContent=Object.keys(MODEL).map(c=>N(c)+' '+MODEL[c].x).join(' · ');
-$('fM').textContent=Object.keys(MODEL).map(c=>`${N(c)}: maná gastado ${Math.round(MODEL[c].u*100)} %, crítico útil × ${String(MODEL[c].crit).replace('.',',')}, fuera de los 5 s ${Math.round(MODEL[c].out.m5*100)} %`).join(' · ')};
-const AVISO=`<details class="aviso"><summary>⚠ Puntos estimados, tómalos como orientación</summary><p>Salen de la fórmula de Nardur con números medidos: mecánicas de WoWSims y wago.tools, y maná, sobrecuración y hechizos por minuto de <span data-m="logs"></span> logs de raid (<span data-m="healers"></span> healers). No cuentan la mayoría de efectos de objetos, cada boss ni cómo juega cada uno; de paladín hay pocos datos. Piezas a pocos puntos son casi iguales; ante la duda, pregunta a un oficial. Detalle en Stats → Fórmulas.</p></details><p class="muted" data-antes hidden></p>`;
-// Sin esperar a site.json: si no carga, el aviso sigue
-for(const v of ['v-healers-items','v-healers-pesos'])$(v).querySelector('.lead').insertAdjacentHTML('afterend',AVISO);showMedido();
 let TAL=null;const TIC=Comun.talIcon,talHTML=Comun.talHTML;
-// El set BIS de una clase y su puntuación; el % de cada healer se mide contra ella
-// La lista BIS de una clase en un escenario: las candidatas de cada hueco (site.json) ordenadas por puntos, las 3 primeras.
-// Anillos y abalorios comparten candidatas: el 1 lleva la mejor y el 2 la siguiente. En la mano derecha, una de una mano
-// cuenta con la mejor mano izquierda
-function bisRows(c,s){const w=W[c][s],pts=o=>valW(IT[o.id],w),by=(L,f=pts)=>[...L].sort((a,b)=>f(b)-f(a));
-const oh=by(D.bis[c].find(r=>r.slot==='Off Hand')?.opts||[])[0],two=o=>IT[o.id]?.sl==='Two-Hand';
-return D.bis[c].map(r=>{let L=r.slot==='Main Hand'?by(r.opts,o=>pts(o)+(two(o)||!oh?0:pts(oh))):by(r.opts);
-const pair=r.slot.match(/^(?:Ring|Trinket) ([12])$/);if(pair)L=pair[1]==='1'?[L[0],...L.slice(2)]:L.slice(1);
-return {...r,opts:L.slice(0,3)}})}
-// El set BIS de una clase en un escenario: la primera de cada hueco, salvo que el bonus de un set compense cambiar (setSwap)
-function bisSet(c,s='m5'){const p={name:'BIS '+CL[c][0],cls:c,gear:{}},cands={},g=(r,o)=>({item:Object.assign({},o,{st:'ok'}),ench:r.ench||{}}),rows=bisRows(c,s);
-for(const r of rows){p.gear[r.slot]=g(r,r.opts[0]||{});cands[r.slot]=r.opts.filter(o=>o?.t==='item').map(o=>g(r,o))}
-if(IT[p.gear['Main Hand']?.item.id]?.sl==='Two-Hand')delete p.gear['Off Hand'];
-p.rows=rows;p.swapped=setSwap(p.gear,cands,W[c][s]);return p}
-const hgo=x=>'#healers-guild'+(x?'/'+x:'');
-// Lo único propio de Healers en el Roster: la puntuación de Nardur, sus stats y los talentos. Lo demás, en comun.js
-function renderGuild(){const s=st.gsc;
-Comun.roster({sets:D.players,classes:Object.keys(CL),cls:st.gc,id:st.gp,
-box:{lead:$('gLead'),classes:$('gbar'),roster:$('roster'),panel:$('players'),legend:$('gLeg')},
-pick:(c,id)=>{history.pushState(null,'',hgo(id||c));route()},average:'de piezas de sus listas de media',
-// Como en DPS y tanks: cuántas de sus piezas salen en las listas de su spec (Andrés, 2026-12-28)
-rate:p=>{const G=Object.values(p.gear),ok=G.filter(g=>g.item.st==='ok').length,all=G.filter(g=>g.item.st).length,k=all?ok/all:0;return{p:k,n:`${ok}/${all}`,unit:`piezas · ${Math.round(k*100)}%`,of:Math.round(k*100)+' % en sus listas',bad:G.filter(g=>g.item.st==='bad').length,bare:Object.values(p.gear).filter(g=>/sin encantar/.test(g.ench.txt||'')).length}},
-slot:(p,n)=>{const e=Comun.html(slotHTML(p,n))[0],L=p.alts[n];if(L)e.querySelector('.si').append(Comun.options(L.map(g=>[Comun.html(ilink(g.item.id,g.item.n))[0],f0(valW(IT[g.item.id],p.W[s]))+' pts'])));return e},mid:p=>Comun.html(midHTML(p)),setPts,after:p=>Comun.html(talHTML(p)),tools:()=>Comun.html(scSel('gSc',s))});
-$('gSc').onchange=e=>{st.gsc=e.target.value;renderGuild();$('gSc').focus()}}
-const setPts=(p,x)=>Healers.setPts(p.W?p.W[st.gsc]:W[p.cls][st.gsc],x);
-function midHTML(p){const S=p.stats,C=p.C,rn=C.race.split('-').map(w=>w[0].toUpperCase()+w.slice(1)).join(' ');
-return `<div class="score">Puntuación del equipo (${SC[st.gsc]})<b>${f0(score(p,st.gsc))}</b></div>
-<div class="stbox"><div><span>Raza</span><b>${esc(rn)}</b></div><div><span>Healing</span><b>${Math.round(C.Heal)} <small class="muted">hoja ${esc(S.Healing)}</small></b></div><div><span>Intelecto</span><b>${Math.round(C.Int)} <small class="muted">hoja ${esc(S.Intelecto)}</small></b></div><div><span>Spirit</span><b>${Math.round(C.Spi)} <small class="muted">hoja ${esc(S.Spirit)}</small></b></div><div><span>Stamina</span><b>${Math.round(C.Sta)} <small class="muted">hoja ${esc(S.Stamina)}</small></b></div><div><span>Maná</span><b>${Math.round(C.Mana)}</b></div><div><span>Vida</span><b>${Math.round(C.HP)}</b></div><div><span>Crit hechizos</span><b>${f1(C.Crit)}%</b></div><div><span>MP5 en combate</span><b>${f1(C.MP5c)}</b></div></div>
-<table class="t"><caption class="muted" style="font-size:12px;padding-bottom:6px">Peso total del equipo ${C.asum?'(talentos supuestos)':'(según sus talentos)'}</caption><thead><tr>${Object.values(SC).map(n=>`<th style="text-align:center">${n}</th>`).join('')}</tr></thead><tbody><tr>${Object.keys(SC).map(k=>`<td class="v" style="text-align:center">${f0(score(p,k))}</td>`).join('')}</tr></tbody></table>`}
-
-
-function renderItems(){const c=st.ic,s=st.isc;
-$('ibar').innerHTML=Object.entries(CL).map(([k,x])=>`<button class="chip${c===k?' on':''}" data-ic="${k}" style="--c:${x[1]};--f:${x[2]}">${x[0]}</button>`).join('')+scSel('iSc',s);
-$('ibar').querySelectorAll('[data-ic]').forEach(b=>b.onclick=()=>{st.ic=b.dataset.ic;renderItems()});$('iSc').onchange=e=>{st.isc=e.target.value;renderItems()};$('iGroup').hidden=st.sortK===null;
-const sl=$('iSlot').value,q=$('iQ').value.trim().toLowerCase(),u=$('iUse').checked,mo=$('iMain').checked,g=$('iGuild').checked;
-let rows=Object.entries(IT).map(([id,it])=>({id:+id,it,val:val(it,c,s)})).filter(({id,it})=>(!u||usable(c,it))&&(!mo||!/Armor$/.test(it.sub)||it.sub===CL[c][5])&&(!sl||SN[it.sl]===sl)&&(!q||it.n.toLowerCase().includes(q))&&(!g||who[id]));
-if(st.sortK===null)rows.sort((a,b)=>SO.indexOf(a.it.sl)-SO.indexOf(b.it.sl)||b.val-a.val);else rows.sort((a,b)=>(st.sortK==='n'?a.it.n.localeCompare(b.it.n):SC[st.sortK]?val(a.it,c,st.sortK)-val(b.it,c,st.sortK):st.sortK==='il'?a.it.il-b.it.il:a.it.v[st.sortK]-b.it.v[st.sortK])*st.sortD);
-const H=[...Object.entries(SC),['n','Item'],['il','iLvl'],[null,'Tipo'],[0,'Heal'],[1,'Int'],[2,'Spi'],[3,'MP5'],[4,'Crit%'],[5,'Sta'],[null,'BIS Wowhead'],[null,'Lo lleva'],[null,'Efecto no valorado']];
-let h='<thead><tr>'+H.map(([k,t])=>k===null?`<th${t==='Lo lleva'?' class="who"':''}>${t}</th>`:`<th class="s" data-k="${k}" aria-sort="${st.sortK==k?(st.sortD<0?'descending':'ascending'):'none'}"><button>${t}${st.sortK==k?(st.sortD<0?' ▼':' ▲'):''}</button></th>`).join('')+'</tr></thead><tbody>';let prev='';
-for(const {id,it,val:v} of rows){const sn=SN[it.sl];if(st.sortK===null&&sn!==prev){h+=`<tr class="grp"><th colspan="15">${sn}</th></tr>`;prev=sn}
-const wl=(who[id]||[]).map(p=>`<span style="color:${CL[p.cls][1]}">${esc(p.name)}</span>`).join(', ');
-h+=`<tr>${Object.keys(SC).map(k=>`<td class="${k===s?'v':'n'}">${f0(k===s?v:val(it,c,k))}</td>`).join('')}<td><span class="bi"><span class="ic sm" style="--qc:${QCOL[it.q]};${ICS(id,26)}"></span><span>${ilink(id,it.n,[1024,64,2,16].includes(it.cm)&&/Armor$/.test(it.sub)?'<span class="tag">Set</span>':'')}</span></span><span class="wn">${wl}</span></td><td class="n">${it.il||''}</td><td class="muted">${esc(it.sub.replace(' Armor',''))}</td>`+it.v.map(x=>`<td class="n">${x?f1(x):''}</td>`).join('')+`<td class="muted">${(D.bismap[id]||'').split('').map(x=>BN[x]).join(', ')}</td><td class="who">${wl}</td><td class="ef">${esc(it.ef)}</td></tr>`}
-$('iTab').innerHTML=h+'</tbody>';$('iCnt').textContent=rows.length+' items';
-$('iTab').querySelectorAll('th.s').forEach(th=>th.onclick=()=>{const k=th.dataset.k,kk=SC[k]||['n','il'].includes(k)?k:+k;if(st.sortK===kk)st.sortD=-st.sortD;else{st.sortK=kk;st.sortD=kk==='n'?1:-1}renderItems();$('iTab').querySelector(`[data-k="${k}"] button`).focus()})}
-
-function renderW(){let h='<thead><tr><th>Stat</th>'+Object.values(CL).map(c=>`<th colspan="3" class="wc" style="--c:${c[1]};--f:${c[2]}">${c[0]}</th>`).join('')+'</tr><tr><th>Fight Time</th>'+Object.values(CL).map(c=>Object.values(SC).map(s=>`<th class="wh" style="--c:${c[1]}">${s}</th>`).join('')).join('')+'</tr></thead><tbody>';
-ST.forEach((n,k)=>{h+=`<tr><th>${n}</th>`+Object.keys(CL).map(c=>Object.keys(SC).map(s=>`<td class="c" style="--c:${CL[c][1]}"><input class="in wi" type="number" step="0.1" data-c="${c}" data-s="${s}" data-k="${k}" value="${W[c][s][k]}" aria-label="${n} ${CL[c][0]} ${SC[s]}"></td>`).join('')).join('')+'</tr>'});
-$('wT').innerHTML=h+'</tbody>';$('wT').querySelectorAll('input').forEach(i=>i.oninput=()=>{const v=parseFloat(String(i.value).replace(',','.'));if(!isNaN(v)){W[i.dataset.c][i.dataset.s][+i.dataset.k]=v;save();renderAll(false)}})}
-$('wReset').onclick=()=>{W=JSON.parse(JSON.stringify(WD));save();renderW();renderAll(false)};
-
-function renderAll(){renderGuild();renderItems()}
 const KC={raid:'#9a7b5f',raid10:'#3d7bff',raid20:'#ff8000',raid40:'#e5342b',speed:'#ffd100',dung:'#1eff00',reunion:'#c069ff',otro:'#3fc7eb'};let calM=null;
 function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function evCnt(e){const v=Object.values(e.asis||{});return v.length?v.filter(x=>/dispon|sí|si|confirm/i.test(x)).length:0}
@@ -222,9 +104,6 @@ $('cal').innerHTML=g;const td=ymd(now),up=E.filter(e=>e.d&&e.d>=td),nd=E.filter(
 $('calList').innerHTML=(up.length?up.map(evRow).join(''):'<p class="empty">No hay eventos próximos con fecha.</p>')+(nd.length?'<h2 class="calh">Por fechar</h2>'+nd.map(evRow).join(''):'')+(past.length?'<h2 class="calh">Eventos pasados</h2>'+past.map(evRow).join(''):'');
 document.querySelectorAll('#v-calendario [data-ev]').forEach(x=>{x.onclick=()=>evDet(x.dataset.ev);x.onkeydown=ev=>{if(ev.key==='Enter')evDet(x.dataset.ev)}})}
 $('calPrev').onclick=()=>{calM.setMonth(calM.getMonth()-1);renderCal()};$('calNext').onclick=()=>{calM.setMonth(calM.getMonth()+1);renderCal()};$('calHoy').onclick=()=>{calM=null;renderCal()};
-// La lista de consumibles.json, como en Tanks y DPS (Comun.consView), con los iconos y tooltips de Wowhead
-async function renderCons(){const cons=await fetch('consumibles.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>null),l=cons?.lists.find(x=>x.role==='healer');if(!l)return;
-$('consL').replaceChildren(...Comun.consView(cons,l,id=>Comun.el('span','ic sm',Comun.whIcon(id))));Comun.addNotes($('consL'));Comun.addPrices($('consL'));Comun.addShop($('consL'),cons,l);window.$WowheadPower?.refreshLinks?.()}
 // [talento, qué hace, cuánto por punto (o una lista, un valor por punto), hechizos]. A qué hechizos llega cada uno: tablas del juego, y los de druida medidos
 // en logs por wowsims (EV-0274). more: toda la cura; hot: solo la parte con el tiempo; less: % de maná; faster: s de casteo; ticks: golpes de más; bloom: tu Spirit al acabar; crit: % de crítico; critb: % más del extra de un crítico
 const SMOD={druid:[['Gift of Nature','more',2,['Healing Touch','Rejuvenation','Regrowth','Wild Growth']],['Improved Rejuvenation','more',5,['Rejuvenation']],['Genesis','hot',2,['Rejuvenation','Regrowth','Tranquility','Wild Growth']],['Naturalist','faster',0.1,['Healing Touch','Wild Growth']],['Tranquil Spirit','less',2,['Healing Touch','Tranquility']],["Nature's Splendor",'ticks',{Rejuvenation:1,Regrowth:2},['Rejuvenation','Regrowth']],['Bloom','bloom',1,['Rejuvenation','Regrowth']],['Improved Regrowth','crit',10,['Regrowth']]],
@@ -264,10 +143,11 @@ if($('hR'))$('hR').onchange=e=>{pts.riptide=e.target.checked;renderHech();$('hR'
 // Un jugador: su healing, su Spirit y sus talentos. Si no los tenemos, se quedan los que haya puestos
 $('hP').onchange=e=>{const p=who.find(x=>x.id===+e.target.value);hst.p=p?p.id:'';if(p){hst.H=Math.round(p.C.Heal);hst.S=Math.round(p.C.Spi);hst.C=Math.round(p.C.Crit*10)/10;if(p.talents?.pts)for(const [n] of SMOD[cls])pts[n]=p.talents.pts[n]||0}renderHech();$('hP').focus()}}
 let seen='';
-function route(){let[h,arg='']=(location.hash||'#inicio').slice(1).split('/');if(h==='healers-bis'){location.replace('roles.html#healer-bis');return} // las listas BIS de healers, como las de DPS y tanks (Andrés, 2026-12-28)
-if(h==='healers')h='healers-guild';if(h==='healers-talentos'||h==='healers-formulas')h='healers-pesos';if(!$('v-'+h))h='inicio';
-// #healers-guild: resumen · #healers-guild/druid: una clase · #healers-guild/44: un set (o el nombre del personaje)
-if(h==='healers-guild'&&D){try{arg=decodeURIComponent(arg)}catch(e){arg=''}const p=D.players.find(x=>String(x.id)===arg||x.name===arg);st.gc=p?p.cls:CL[arg]?arg:'';st.gp=p?.id;renderGuild()}
+function route(){let[h,arg='']=(location.hash||'#inicio').slice(1).split('/');
+// Healers están en roles.html, como DPS y tanks, sin puntos (Andrés, 2026-12-28); aquí solo queda Hechizos. Las direcciones viejas llevan allí
+const old={healers:'',  'healers-guild':'','healers-bis':'-bis','healers-items':'-items','healers-consumibles':'-cons','healers-pesos':'','healers-talentos':'','healers-formulas':''}[h];
+if(old!==undefined){try{arg=decodeURIComponent(arg)}catch(e){arg=''}location.replace('roles.html'+(/^\d+$/.test(arg)?'?set='+arg:CL[arg]?'?class='+arg:'')+'#healer'+old);return}
+if(!$('v-'+h))h='inicio';
 document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+h));
 const sec=h.startsWith('healers')?'healers':h==='calendario'?'calendario':'inicio';if(h==='calendario')renderCal();if(h==='healers-hechizos')renderHech();document.querySelectorAll('nav.main a[data-sec]').forEach(a=>a.classList.toggle('on',a.dataset.sec===sec));
 $('subnav').style.display=sec==='healers'?'flex':'none';document.querySelectorAll('#subnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));tt.style.display='none';
@@ -275,12 +155,8 @@ document.title='NO GNOMO · '+{healers:'Healers',calendario:'Calendario',inicio:
 addEventListener('hashchange',route);
 
 Promise.all([fetch('site.json').then(r=>r.json()),Comun.loadTalents(),Comun.loadSets(),Comun.loadPrices(),fetch('healers.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,ta,,,hl])=>{
-// healers.json: pesos y números medidos en los logs guardados. Los pesos guardados en el navegador se respetan si alguien los cambió
-if(hl){for(const c in hl.model){MODEL[c]=hl.model[c];for(const k in hl.wd[c]){if(W[c][k].join()===WD[c][k].join())W[c][k]=[...hl.wd[c][k]];WD[c][k]=hl.wd[c][k]}}Object.assign(MEDIDO,hl.info);showMedido()}
-D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const [id,v] of Object.entries(ITEMFX))if(IT[id])IT[id].fx=v;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p);p.W=p.C.W;if(Object.keys(p.alts).length)equip(p)};window.NG=d;
-for(const p of d.players)for(const g of Object.values(p.gear))if(g.item.t==='item')(who[g.item.id]=who[g.item.id]||[]).some(x=>x.name===p.name)||(who[g.item.id]=who[g.item.id]||[]).push(p);
-$('iSlot').innerHTML='<option value="">Todos los slots</option>'+[...new Set(SO.map(x=>SN[x]))].map(x=>`<option>${x}</option>`).join('');
-['iSlot','iUse','iMain','iGuild'].forEach(id=>$(id).onchange=renderItems);$('iQ').oninput=renderItems;$('iGroup').onclick=()=>{st.sortK=null;renderItems()};
-renderW();renderCons();document.querySelectorAll('.jump [data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();$(a.dataset.j).scrollIntoView({behavior:'smooth'})});renderAll();route()}).catch(()=>{$('v-inicio').insertAdjacentHTML('afterbegin','<p class="lead">No se pudieron cargar los datos.</p>');route()});
+if(hl)for(const c in hl.model)MODEL[c]=hl.model[c];
+D=d;TAL=ta;for(const [id,it] of Object.entries(d.items))IT[+id]=it;for(const p of d.players){p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=calcP(p)};window.NG=d;
+route()}).catch(()=>{$('v-inicio').insertAdjacentHTML('afterbegin','<p class="lead">No se pudieron cargar los datos.</p>');route()});
 }</script>
 </body></html>

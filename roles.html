@@ -4,8 +4,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261220a"></script><script src="fichas.js?v=20261218b"></script><script src="guild.js"></script></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
-<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild" data-r="healer">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div>
-<nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tCons">Consumibles</a></nav></div></header>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="#healer" data-r="healer">Healers</a><a href="#tank" data-r="tank">Tanks</a><a href="#dps" data-r="dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div>
+<nav class="sub" aria-label="Apartados"><a id="tGuild">Roster</a><a id="tBis">BIS</a><a id="tItems">Items</a><a id="tHech" href="./#healers-hechizos">Hechizos</a><a id="tCons">Consumibles</a></nav></div></header>
 <main class="wrap"><h1 id="title"></h1><p class="lead" id="lead"></p>
 <div class="bar" id="classes"></div><div class="roster" id="roster"></div><div id="panel" role="status">Cargando…</div>
 <div class="legend" id="legend"><span><span class="dot d-ok"></span>BIS o equivalente: está en una lista de su spec (en Hunter, Mage, Rogue y Warlock, de su clase) o rinde igual que la mejor probada</span><span><span class="dot d-mid"></span>Mejorable: cambiarla da menos de un 1 %, así que cuenta como BIS</span><span><span class="dot d-bad"></span>Cambiar: un 1 % o más, o fuera de las listas si aún no se ha simulado</span><span><span class="dot d-nd"></span>Sin lista para comparar</span></div><div id="usage"></div></main>
@@ -85,14 +85,13 @@ function go(){history.pushState({...st},'',here());draw()}
 function draw(){
 $('usage').replaceChildren();$('roster').classList.remove('people');
 const role=location.hash.startsWith('#tank')?'tank':location.hash.startsWith('#healer')?'healer':'dps',bis=location.hash.endsWith('-bis'),items=location.hash.endsWith('-items');
-// Healers: aquí solo sus listas BIS, igual que las de DPS y tanks (2026-12-28); lo demás sigue en la portada
-if(role==='healer'&&!bis){location.replace('./#healers-'+(items?'items':location.hash.endsWith('-cons')?'consumibles':'guild'));return}
+
 document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===role));
-$('tGuild').href=role==='healer'?'./#healers-guild':'#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis&&!items);$('tBis').classList.toggle('on',bis);$('tItems').href=role==='healer'?'./#healers-items':'#'+role+'-items';$('tItems').classList.toggle('on',items);
+$('tHech').hidden=role!=='healer';$('tGuild').href='#'+role;$('tBis').href='#'+role+'-bis';$('tGuild').classList.toggle('on',!bis&&!items);$('tBis').classList.toggle('on',bis);$('tItems').href='#'+role+'-items';$('tItems').classList.toggle('on',items);
 $('title').textContent=bis?'Listas BIS · '+NAME[role]:NAME[role]+' de la guild';document.title='NO GNOMO · '+NAME[role];
 $('lead').textContent=bis?'Listas de la guild para cada spec, con su encantamiento y lo que lleva cada jugador.':'';
 const cons=location.hash.endsWith('-cons'),cl=D.cons.lists.filter(l=>l.role===role);
-$('tCons').hidden=!cl.length&&role!=='healer';$('tCons').href=role==='healer'?'./#healers-consumibles':'#'+role+'-cons';$('tCons').classList.toggle('on',cons);
+$('tCons').hidden=!cl.length;$('tCons').href='#'+role+'-cons';$('tCons').classList.toggle('on',cons);
 if(cons){const l=cl.find(x=>x.id===st.list)||cl.find(x=>x.class===st.cls)||cl[0];
 $('tGuild').classList.remove('on');$('legend').hidden=true;$('classes').replaceChildren();$('title').textContent='Consumibles · '+NAME[role];
 $('lead').textContent='Lo que cada uno tiene que llevar preparado a raid. Pasa el ratón por cada consumible para ver su tooltip; el nombre abre Wowhead.';
@@ -108,15 +107,18 @@ $('roster').replaceChildren(...specs.map(s=>chip(short({spec:s}),'',s===spec,c,(
 if(spec)itemsView(of(D.prebis),of(D.sets));else $('panel').replaceChildren(el('p','muted','Aún no hay listas ni sets aquí.'));
 return}
 const size=l=>Object.keys(l.slots).length,of=s=>listsFor(s,D.prebis);
+// Healers, sin simulaciones: cuántas piezas suyas salen en las listas de su spec (Andrés, 2026-12-28)
+const heal=s=>{const L=of(s),N=Object.keys(s.slots),C=N.map(n=>check(s,n,L).st),ok=C.filter(x=>x==='ok').length,k=L.length&&N.length?ok/N.length:0;
+return{p:k,n:`${ok}/${N.length}`,unit:`piezas · ${Math.round(k*100)}%`,bad:C.filter(x=>x==='bad').length,bare:N.filter(n=>bare(s,n,L)).length}};
 if(!bis){
 // La lista elegida primero: de ella salen las sugerencias. Por defecto, la de su spec que más se parece
 const order=s=>{const all=of(s),own=all.filter(l=>same(l,s)),list=all.find(l=>l.id===st.list)||closest(s,own.length?own:all);return list?[list,...all.filter(l=>l!==list)]:[]};
 Comun.roster({sets:D.sets.filter(x=>x.role===role&&CL[x.class]),classes:CAN[role],cls:st.cls,id:st.id,
 box:{lead:$('lead'),classes:$('classes'),roster:$('roster'),panel:$('panel'),legend:$('legend')},
-pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},average:'listos para raid',kpi:L=>L.filter(r=>r.k===2).length,
-rate:s=>{const L=of(s),P=D.sims[s.id]&&D.plans[s.id];if(!P)return{p:null,k:-1,n:'Calculando',unit:'',bad:0,bare:0};const h=phase(s,P,L);return{p:h.v/100,k:h.k,n:PHASE[h.k],unit:'',bad:0,bare:h.un.length,gap:h.gap.length,set:KIND[P.kind],first:P.kind==='defensa',also:P.lone&&LONE}},
+pick:(cls,id)=>{Object.assign(st,{cls,id,list:null});go()},...(role==='healer'?{average:'de piezas de sus listas de media',rate:heal}:{average:'listos para raid',kpi:L=>L.filter(r=>r.k===2).length,
+rate:s=>{const L=of(s),P=D.sims[s.id]&&D.plans[s.id];if(!P)return{p:null,k:-1,n:'Calculando',unit:'',bad:0,bare:0};const h=phase(s,P,L);return{p:h.v/100,k:h.k,n:PHASE[h.k],unit:'',bad:0,bare:h.un.length,gap:h.gap.length,set:KIND[P.kind],first:P.kind==='defensa',also:P.lone&&LONE}}}),
 slot:(s,n)=>slot(s,n,order(s),D.sets),after:s=>[...Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)})),...simView(s)],best,
-mid:s=>{const P=D.sims[s.id]&&D.plans[s.id];return[P?el('div','score',PHASE[phase(s,P,of(s)).k]):el('p','muted','Su plan se está calculando.')]},
+mid:s=>{if(role==='healer'){const h=heal(s);return[el('div','score','Piezas en sus listas',el('b','',h.n))]}const P=D.sims[s.id]&&D.plans[s.id];return[P?el('div','score',PHASE[phase(s,P,of(s)).k]):el('p','muted','Su plan se está calculando.')]},
 tools:s=>{if(!s||of(s).length<2)return[];const sel=el('select','',...of(s).map(l=>{const o=el('option','',named(l));o.value=l.id;o.selected=l===order(s)[0];return o}));
 sel.id='cmp';sel.onchange=()=>{st.id=s.id;st.list=+sel.value;draw();$('cmp').focus()};return[el('label','ft pick','Sugerir piezas de',sel)]}});
 }else{
@@ -133,7 +135,7 @@ if(!l){$('panel').replaceChildren(el('p','muted','Aún no hay listas aquí. Los 
 const who=D.sets.filter(x=>x.role===role&&of(x).includes(l)).map(x=>[x,inList(x,l)]).sort((a,b)=>b[1]-a[1]);
 panel(l,l.name,l.spec,[l],...(who.length?[box('Jugadores frente a la lista',who.map(([x,k])=>[`${x.character} · ${x.tag}`,`${k}/${size(l)} · ${Math.round(k/size(l)*100)}%`]))]:[]),
 link(l.wowhead,'Abrir en el gear planner de Wowhead →'),Comun.addonCopy(l.spec));Comun.addPrices($('panel'));
-const more=el('a','hgo',`Ver los ítems más usados de ${l.spec} →`);more.href=`#${role}-items`;more.onclick=()=>{st.cls=l.class;st.spec=l.spec};if(role!=='healer')$('usage').replaceChildren(more);
+const more=el('a','hgo',`Ver los ítems más usados de ${l.spec} →`);more.href=`#${role}-items`;more.onclick=()=>{st.cls=l.class;st.spec=l.spec};$('usage').replaceChildren(more);
 }
 window.$WowheadPower?.refreshLinks?.()}
 // Al pasar de Guild a BIS se conserva la clase; en otro caso, sin estado guardado, se vuelve al resumen

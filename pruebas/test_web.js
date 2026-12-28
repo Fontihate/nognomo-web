@@ -35,7 +35,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   const text = (p, s) => p.locator(s).first().textContent();
 
   // Los tres roles, igual: resumen, ficha, enlace que se puede compartir y «atrás»
-  for (const [role, url, panel, classes] of [['healer', '#healers-guild', '#players', '#gbar'],
+  for (const [role, url, panel, classes] of [['healer', 'roles.html#healer', '#panel', '#classes'],
     ['tank', 'roles.html#tank', '#panel', '#classes'], ['dps', 'roles.html#dps', '#panel', '#classes']]) {
     const p = await open(url), title = panel + ' .mid h2';
     await p.waitForSelector(panel + ' .pl');
@@ -55,7 +55,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     await p.locator('#panel .roster').waitFor();
     assert.equal(await text(p, '#title'), name, role);
     const id = +new URL(p.url()).hash.slice(1);
-    await p.goto(N + (role === 'healer' ? '#healers-guild/' + id : `roles.html?set=${id}#${role}`));
+    await p.goto(N + `roles.html?set=${id}#${role}`);
     assert.equal(await text(p, title), name, role);
     assert.match(await text(p, panel + ' .sub2'), /^\S.*Actualizado: \d/, role);
     assert(await p.locator(panel + ' .slot').count() >= 16, role);
@@ -185,43 +185,26 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
 
   // Consumibles de Healers: la misma lista y la misma vista que Tanks y DPS (consumibles.json y Comun.consView)
   const hc = await open('#healers-consumibles'), hl = JSON.parse(fs.readFileSync('/web/consumibles.json')).lists.find(l => l.role === 'healer');
-  await hc.waitForSelector('#consL .cr');
-  assert.equal(await hc.locator('#consL .cr').count(), hl.items.length);
-  assert.equal(await hc.locator('#consL .cr .cx').count(), Object.keys(hl.notes).length);
-  assert.equal(await hc.locator('#consL .cr .ic a').count(), hl.items.length);  // los iconos de Wowhead, como en Tanks y DPS
+  await hc.waitForURL(/roles\.html#healer-cons$/);  // la dirección vieja lleva a la nueva
+  await hc.waitForSelector('#panel .cr');
+  assert.equal(await hc.locator('#panel .cr').count(), hl.items.length);
+  assert.equal(await hc.locator('#panel .cr .cx').count(), Object.keys(hl.notes).length);
+  assert.equal(await hc.locator('#panel .cr .ic a').count(), hl.items.length);  // los iconos de Wowhead, como en Tanks y DPS
   // los que dan lo mismo o menos (under) o valen igual (opt), plegados bajo uno con «+N»
-  const more = hc.locator('#consL .cmore').first(), alt = hc.locator('#consL .calts .cr').first();
+  const more = hc.locator('#panel .cmore').first(), alt = hc.locator('#panel .calts .cr').first();
   assert.equal(await alt.isVisible(), false);
   await more.click();
   assert(await alt.isVisible());
   assert.equal(await more.getAttribute('aria-expanded'), 'true');
-  // Items de Healers: el valor en los tres escenarios, y se ordena por cualquiera
-  await hc.goto(N + '#healers-items');
-  await hc.waitForSelector('#iTab tbody tr');
-  for (const t of ['2 min', '5 min', 'Speed Run']) assert.equal(await hc.locator('#iTab th.s', {hasText: t}).count(), 1, t);
-  await hc.locator('#iTab th.s', {hasText: '2 min'}).click();
-  const twoMin = (await hc.locator('#iTab tbody tr td:first-child').allTextContents()).map(x => Number(x.replace(/\./g, '').replace(',', '.')));
-  assert.deepEqual(twoMin, [...twoMin].sort((a, b) => b - a));
-
-  // Darkmoon Card: Blue Dragon no da stats: su efecto cuenta como Spirit (ITEMFX) y tiene puntos
-  await hc.fill('#iQ', 'Blue Dragon');
-  await hc.waitForFunction(() => document.querySelectorAll('#iTab tbody tr').length === 1);
-  assert.ok(Number((await text(hc, '#iTab tbody tr td:first-child')).replace(',', '.')) > 0, 'Blue Dragon sin puntos');
-
-  // Los ítems sin clase ni tipo de wowhead llevan los de WoWSims: unas placas de paladín no le salen a un priest
-  await hc.locator('[data-ic=priest]').click();
-  const wsOnly = Object.values(JSON.parse(fs.readFileSync('/web/site.json')).items).find(i => i.ic === -1 && i.cm === 2 && i.sub === 'Plate Armor');
-  await hc.fill('#iQ', wsOnly.n);
-  await hc.waitForFunction(() => !document.querySelector('#iTab tbody tr:not(.grp) a[data-item]'));
-  await hc.locator('[data-ic=paladin]').click();
-  await hc.waitForFunction(() => document.querySelector('#iTab tbody tr:not(.grp) a[data-item]'));
-
-  // Las listas BIS de Healers están en roles.html, como las de DPS y tanks (2026-12-28); la dirección vieja lleva allí
+  // Healers, como DPS y tanks y sin puntos (2026-12-28): las direcciones viejas llevan a roles.html
   const bs = await open('#healers-bis');
   await bs.waitForURL(/roles\.html#healer-bis$/);
   await bs.locator('#panel .gp').waitFor();
-  assert.ok(!/Pre-raid/.test(await text(bs, 'main')), 'sin la lista calculada');
-  for (const v of ['items', 'pesos']) { const pg = await open('#healers-' + v); assert.match(await text(pg, `#v-healers-${v} .aviso`), /estimados[^]*WoWSims[^]*logs/, 'aviso en ' + v); }
+  assert.ok(!/Pre-raid|pts/.test(await text(bs, 'main')), 'sin la lista calculada ni puntos');
+  for (const [old, now] of [['#healers-items', 'roles.html#healer-items'], ['#healers-pesos', 'roles.html#healer'], ['#healers-guild/druid', 'roles.html?class=druid#healer']]) {
+    const pg = await open(old);
+    await pg.waitForURL(u => u.href.endsWith(now), {timeout: 5000});
+  }
   // Copiar para el addon de Bladorz: el JSON de la spec, del bot (addon/<Clase>-<Spec>.json)
   for (const pg of [bs, await open('roles.html#dps-bis')]) {
     await pg.context().grantPermissions(['clipboard-read', 'clipboard-write'], {origin: N});
@@ -230,15 +213,6 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     const got = JSON.parse(await pg.evaluate(() => navigator.clipboard.readText()));
     assert(got.bando === 'Horde' && got.listas.length && got.listas.every(l => ['raid', 'pre-raid'].includes(l.lista)), JSON.stringify(got).slice(0, 200));
   }
-  // Los números medidos salen de healers.json (los rehace el bot cada noche)
-  const hjs = JSON.parse(fs.readFileSync('/web/healers.json'));
-  await (await open('#healers-items')).waitForFunction(t => document.querySelector('#v-healers-items .aviso')?.textContent.includes(t), `de ${hjs.info.logs} logs de raid (${hjs.info.healers} healers)`);
-  hjs.info.logs = 9; hjs.model.druid.x = 1999;
-  const hj = await open('sets.html');
-  await hj.route('**/healers.json', r => r.fulfill({json: hjs}));
-  await hj.goto(N + '#healers-pesos');
-  await hj.waitForFunction(() => /Druid 1999/.test(document.getElementById('fX').textContent));
-  assert.match(await text(hj, '#v-healers-pesos .aviso'), /de 9 logs de raid/);
 
   // Botín (oculto: nada lo enlaza, 2026-12-15): wishlists e historial (lo que publica botin.web(), sin prios); el filtro busca personaje y objeto
   const loot = JSON.parse(fs.readFileSync('/web/players.json')), [w1, w2, w3] = [...new Set(loot.sets.map(s => s.character))];
@@ -262,17 +236,6 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   assert.equal(await text(bt, '#count'), '1 wishlist · 1 objeto repartido');
   assert(await bt.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'botín: se sale de la pantalla en el móvil');
   assert.equal(await bt.locator('a[href*="botin"]').count(), 0);
-
-  // Healers: un ítem que no está en icons.webp sale con el icono de wowhead
-  const bot = JSON.parse(fs.readFileSync('/web/players.json')), healer = bot.sets.find(s => s.role === 'healer');
-  healer.slots.Head = {...healer.slots.Head, id: 999999, name: 'Nuevo'};
-  healer.alts = {}; healer.seen = [];  // sin más cascos suyos: si no, su mejor equipo podría elegir otro (Agrath, 2026-12-20)
-  bot.items[999999] = {...Object.values(bot.items)[0], n: 'Nuevo', ic: -1, icon: 'inv_nuevo'};
-  const fake = await open('sets.html');
-  await fake.route('**/players.json', r => r.fulfill({json: bot}));
-  await fake.goto(N + '#healers-guild/' + healer.id);
-  await fake.waitForSelector('#players .slot');
-  assert.match(await fake.locator('#players .slot .ic').first().getAttribute('style'), /large\/inv_nuevo\.jpg/);
 
   // Todos los sets
   const all = await open('sets.html');
@@ -346,51 +309,6 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   assert.equal(await hech.locator('#hP').inputValue(), '');
   assert(await hech.locator('#hAll').evaluate(t => t.scrollWidth <= t.parentElement.clientWidth), 'la tabla de hechizos no cabe en el móvil');
   assert(await hech.locator('#hT').evaluate(t => t.scrollWidth <= t.parentElement.clientWidth), 'la tabla de rangos no cabe en el móvil');
-  const items = await open('#healers-items');
-  const old = {m2: [1, 9, 2.3, 12.1, 33.1, 2, 12.4], m5: [1, 6.9, 4.2, 22.5, 33.1, 2, 6.7], sp: [1, 3, 9.3, 25.6, 33.1, 2, 9.8]};
-  const first = {};
-  for (const saved of [false, true]) { // con los pesos antiguos guardados en el navegador, lo mismo que sin ellos
-    if (saved) {
-      await items.evaluate(o => localStorage.setItem('nognomo_web_pesos_v1', JSON.stringify({druid: o, shaman: o, paladin: o, priest: o})), old);
-      await items.reload();
-    }
-    await items.locator('[data-ic=paladin]').click();
-    await items.locator('#iSlot').selectOption('Back');
-    for (const time of ['m2', 'm5']) {
-      await items.locator('#iSc').selectOption(time);
-      const top = await text(items, '#iTab tbody tr:not(.grp)');
-      if (saved) assert.equal(top, first[time], time); else first[time] = top;
-      assert.match(await items.locator('#iTab tbody').textContent(), /Hide of the Wild/, time);
-    }
-  }
-
-  // Healers con piezas vistas en sus logs: va equipada la de más puntos y las demás salen al tocar
-  const IT = {...JSON.parse(fs.readFileSync('/web/players.json')).items}, opt = JSON.parse(fs.readFileSync('/web/players.json'));
-  const me = opt.sets.find(s => s.role === 'healer' && s.class === 'priest' && s.wowhead), mk = (id, n, sl, heal) => {
-    opt.items[id] = {...Object.values(IT)[0], n, sl, v: [heal, 0, 0, 0, 0, 0], ic: -1, icon: 'x'};
-    return {id, name: n, enchant_id: null, enchant: null};
-  };
-  Object.assign(me.slots, {Back: mk(900001, 'Capa mala', 'Back', 1), Neck: mk(900002, 'Cuello bueno', 'Neck', 900), 'Ring 1': mk(900003, 'Anillo medio', 'Finger', 50),
-    'Ring 2': mk(900004, 'Anillo malo', 'Finger', 1), 'Main Hand': mk(900005, 'Maza', 'Main Hand', 50), 'Off Hand': mk(900006, 'Libro', 'Held In Off-hand', 60)});
-  me.alts = {Back: [mk(900007, 'Capa buena', 'Back', 900)], Neck: [mk(900008, 'Cuello malo', 'Neck', 1)], 'Ring 2': [mk(900009, 'Anillo bueno', 'Finger', 90)],
-    'Main Hand': [mk(900010, 'Vara', 'Two-Hand', 100)]};
-  me.log = 'PztRhXLj2NxKBdZg';
-  const bag = await open('sets.html');
-  await bag.route('**/players.json', r => r.fulfill({json: opt}));
-  await bag.goto(N + '#healers-guild/' + me.id);
-  await bag.waitForSelector('#players .alts');
-  const at = async n => (await bag.locator('#players .slot', {has: bag.locator('.sl', {hasText: new RegExp('^' + n + '$')})}).locator('.si').textContent());
-  for (const [n, on, off] of [['Back', 'Capa buena', 'Capa mala'], ['Neck', 'Cuello bueno', 'Cuello malo'], ['Ring 2', 'Anillo bueno', 'Anillo malo'],
-    ['Main Hand', 'Maza', 'Vara']]) assert.match(await at(n), new RegExp(`^${n}${on}.*\\+1 opción.*También tiene${off}`), n); // la vara (100) pierde con maza y libro (110)
-  assert.match(await at('Ring 1'), /Anillo medio/);
-  const tip = bag.locator('#players .alts').first();
-  assert.equal(await tip.locator('.stbox').isVisible(), false);
-  for (const x of await bag.locator('#players .alts').all()) {
-    await x.click({position: {x: 5, y: 5}});
-    const r = await x.locator('.stbox').boundingBox();
-    assert(r.x >= 0 && r.x + r.width <= 390, 'las opciones no caben en el móvil');
-  }
-  assert.equal(await bag.getByText('Último log').getAttribute('href'), 'https://forever.warcraftlogs.com/reports/' + me.log);
 
   // DPS y tanks: equipado lo que elige el simulador, y lo demás al tocar
   for (const role of ['dps', 'tank']) {
@@ -424,7 +342,7 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
       one.tree = {time: 1796757228, source: key === 'e' ? 'log' : 'addon', points: {[key + (key === 'e' ? x.e : x.sp)]: x.m, e1: 2}};
       const u = await open('sets.html');
       await u.route('**/players.json', r => r.fulfill({json: d}));
-      await u.goto(N + (role === 'healer' ? `index.html#healers-guild/${one.id}` : `roles.html?set=${one.id}#${role}`));
+      await u.goto(N + `roles.html?set=${one.id}#${role}`);
       const box = u.locator('.tal:visible').first();
       await box.waitFor();
       assert.match(await box.locator('h3').textContent(), new RegExp(`Talentos · ${x.m}/0/0`));
@@ -518,13 +436,8 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
     assert.ok(!/NaN/.test(await text(f, '#panel')));
     await f.goto(N + 'perfil.html?pj=' + encodeURIComponent(h.character) + '#' + h.id);
     await f.locator('#panel .gp').waitFor();
-    assert.ok(!/Prueba/.test(await text(f, '#panel')), 'el perfil no se compara con ella');
-    // y marca los mismos huecos sin encantar que su BIS de healers (lo que cuenta Preparación)
-    // (solo donde enseña la pieza del set: el perfil de un healer lleva lo mejor que se le ha visto, healBest, 2026-12-19)
-    const shown = Object.fromEntries(await f.$$eval('#panel .gp .slot', L => L.map(e => [e.querySelector('.sl')?.innerText, {name: e.querySelector('.si > a')?.innerText, miss: !!e.querySelector('.miss')}])));
-    const same = n => h.slots[n] && shown[n]?.name === h.slots[n].name;
-    const bis = JSON.parse(fs.readFileSync('/web/site.json')).bis[h.class] || [], want = bis.filter(r => r.ench?.id && same(r.slot) && !h.slots[r.slot].enchant_id).length;
-    assert.equal(Object.keys(shown).filter(n => same(n) && shown[n].miss).length, want, 'healer: sin encantar según su BIS');
+    assert.ok(/Prueba/.test(await text(f, '#panel')), 'el perfil se compara con sus listas, como en DPS y tanks');
+    assert.equal(await f.locator('#panel .gp .miss').count(), 0, 'su misma lista: nada sin encantar');
   }
 
   // El bonus de efecto de Virtuous cuenta como 20 MP5
@@ -633,8 +546,8 @@ Object.assign(prices.n, {8846: ['Gromsblood', 9500], 13423: ['Stonescale Oil', 1
   }
 
   // Sin los datos del bot, lo demás sigue
-  const off = await open('#healers-guild', true);
-  await off.waitForFunction(() => /Nadie ha subido/.test(document.getElementById('players').textContent));
+  const off = await open('roles.html#healer', true);
+  await off.waitForFunction(() => /No se han podido cargar/.test(document.getElementById('panel').textContent));
   assert.deepEqual(errors, []);
   console.log('ok test_web');
   await browser.close();

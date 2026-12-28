@@ -13,7 +13,9 @@ const PURE=['hunter','mage','rogue','warlock'],gearKey=l=>JSON.stringify(SLOTS.m
 // shortcut: las listas melee se reconocen por el nombre, el de wowsims; si un oficial sube otra, tiene que empezar por «Melee»
 const melee=l=>l.class==='hunter'&&l.name.startsWith('Melee');
 function closest(s,lists){const p=l=>inList(s,l)/Object.keys(l.slots).length;return lists.slice().sort((a,b)=>p(b)-p(a))[0]}
-function listsFor(s,all){const own=all.filter(l=>same(l,s));if(!PURE.includes(s.class))return own;
+function listsFor(s,all){const own=all.filter(l=>same(l,s));
+// Un healer sin listas de su spec (Priest Discipline): las de healer de su clase (2026-12-28)
+if(!own.length&&s.role==='healer')return all.filter(l=>l.role==='healer'&&l.class===s.class);if(!PURE.includes(s.class))return own;
 const near=own.length?closest(s,own):null,L=[...own,...all.filter(l=>l.class===s.class&&!same(l,s))].filter(l=>melee(l)===(!!near&&melee(near))),seen=new Set();
 return L.filter(l=>{const k=gearKey(l);return!seen.has(k)&&seen.add(k)})}
 // Estado de un hueco frente a esas listas: ok (la pieza está en cualquiera, o rinde igual) | mid | bad | '' (no cuenta).

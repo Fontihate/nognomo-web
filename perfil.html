@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NO GNOMO · Perfil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261220a"></script><script src="fichas.js?v=20261218b"></script><script src="healers.js?v=20261219a"></script><script src="guild.js"></script>
+<link rel="stylesheet" href="estilo.css"><script src="comun.js?v=20261220a"></script><script src="fichas.js?v=20261218b"></script><script src="guild.js"></script>
 <style>@media(max-width:700px){#panel .pr.visto{display:block;text-align:left}#panel .pr.visto .tag{display:block;white-space:normal;text-align:left}}
 
 .pf .card{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}.pf .card h2{margin:0 0 8px;font-size:18px}.pf .gp{margin-top:14px}.pf .mid .tag{margin:0}.pf .mid .lk{line-height:1.8}.pf .score b{display:block;font-size:34px;color:var(--c)}.pf .pbox{width:100%;text-align:left;background:#0e121bcc;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.pf .pbox h3{margin:0 0 6px;font-size:14px;color:var(--gold)}.pf .pbox .tag{margin:6px 0 0}.pf .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--line);font-size:13px}.pf .pr:first-of-type{border-top:0}.pf .pr[hidden]{display:none}.pf .pr b{font-size:12.5px;color:var(--ok);text-align:right;flex:0 1 auto;max-width:45%}.pf .pr>.tag{margin:0;white-space:nowrap}.pf .pr .ic.sm,.pf .pr a[data-wh-iconize-link]{flex:none}.pf .t td{vertical-align:middle;padding:6px 10px}.pf .bi a[data-wh-iconize-link]{flex:none}
@@ -12,7 +12,7 @@
 @media(max-width:700px){.pf .t td,.pf .t th{padding:6px 5px;font-size:13px}.pf .hide-mo{display:none}}
 </style></head><body>
 <header><div class="wrap"><div class="top"><a class="brand" href="./">NO GNOMO<small>WoW Forever</small></a>
-<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="./#healers-guild">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div></div></header>
+<nav class="main" aria-label="Secciones"><a href="./">Inicio</a><a href="roles.html#healer">Healers</a><a href="roles.html#tank">Tanks</a><a href="roles.html#dps">DPS</a><a href="./#calendario">Calendario</a><a href="sets.html"><span class="solopc">Todos los sets</span><span class="solomo">Sets</span></a><a href="preparacion.html">Preparación</a><a href="mejoras.html">Mejoras</a><a href="https://soflokos.github.io/ratometro/" target="_blank" rel="noopener">Ratómetro</a></nav></div></div></header>
 <main class="wrap pf"><h1 id="title">Perfil</h1><p class="lead" id="lead">Cargando… (la primera vez tarda unos segundos)</p><div id="panel" role="status"></div></main>
 <div id="tt" role="tooltip"></div><footer class="site"><div class="wrap">NO GNOMO · WoW Forever · Datos de objetos: Wowhead. Los enlaces abren Wowhead en otra pestaña.</div></footer>
 <script>const whTooltips={colorLinks:true,iconizeLinks:false,renameLinks:false};</script>
@@ -51,8 +51,8 @@ const PICK={};let redraw=()=>{},GOALL=()=>{};
 // Pestaña «Todo su equipo» de una spec: lo que se le ha visto en ella, por hueco, si lo lleva puesto, su valor para esa spec (DPS o
 // amenaza de la simulación, puntos en healers) y cuándo se vio. Cada spec por separado: no se mezcla Holy con Shadow (Andrés, 2026-12-19)
 function everything(s,focus){
-  const rows=new Map(),get=(x,n)=>rows.get(x.name)||rows.set(x.name,{x,slot:kind(n),last:0,on:false,val:''}).get(x.name),H=HEAL[s.id];
-  const val=y=>'dps' in y?pc(y.dps)+' DPS':'tps' in y?pc(y.tps)+' amenaza':H&&Healers.IT[y.id]?Math.round(Healers.valW(Healers.IT[y.id],H.W.m5))+' pts':'';
+  const rows=new Map(),get=(x,n)=>rows.get(x.name)||rows.set(x.name,{x,slot:kind(n),last:0,on:false,val:''}).get(x.name);
+  const val=y=>'dps' in y?pc(y.dps)+' DPS':'tps' in y?pc(y.tps)+' amenaza':'';
   for(const r of seen(s)){const o=get(r.x,r.slot);o.last=Math.max(o.last,r.last)}
   for(const[n,x]of Object.entries(s.slots)){const o=get(x,n);o.on=true;o.val=val(x)}
   for(const[n,L]of Object.entries(s.alts||{}))for(const y of L){const o=rows.get(y.name);if(o)o.val||=val(y)}  // solo lo visto en esta spec
@@ -61,8 +61,8 @@ function everything(s,focus){
     sec.id='todo-'+k.replace(/\W+/g,'-');return sec}).filter(Boolean);
   setTimeout(()=>document.getElementById('todo-'+(focus||'').replace(/\W+/g,'-'))?.scrollIntoView({block:'start'}));
   return [el('p','tag','Lo que se le ha visto como '+Comun.label(s,[s])+' además de lo que lleva puesto. Todo cuenta al calcular su mejor equipo.'),...(secs.length?secs:[el('p','muted','No se le ha visto nada más.')])]}
-// En healers las listas subidas son de fase 1 y solo se ven en su BIS: el perfil no las usa para decir qué está mal
-function order(s,prebis){if(s.role==='healer')return[];const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=all.find(l=>l.id===PICK[s.id])||closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
+// Healers también, frente a sus listas, como DPS y tanks (Andrés, 2026-12-28)
+function order(s,prebis){const all=listsFor(s,prebis),own=all.filter(l=>same(l,s)),first=all.find(l=>l.id===PICK[s.id])||closest(s,own.length?own:all);return first?[first,...all.filter(l=>l!==first)]:[]}
 
 // Las otras piezas: las SHOW primeras y un «Ver N más» para el resto, para que el centro de la ficha no la estire
 const SHOW=5;
@@ -123,54 +123,30 @@ function compare(s,lists,P){if(!lists.length)return[];const goal=new Set(P.steps
 function spec(s,sim,prebis,all,P){
   const lists=order(s,prebis),[ok,of]=total(s,lists),L=seen(s).filter(r=>!Object.values(s.slots).some(x=>x.name===r.x.name));
   const up=sim?(sim.best||[]).filter(r=>('dps' in r?r.dps:Math.max(r.tps,-r.dtps))>0).slice(0,3):[];
-  const old=s.role==='healer'?'./#healers-guild/'+s.id:`roles.html?set=${s.id}#${s.role}`;
+  const old=`roles.html?set=${s.id}#${s.role}`;
   const src=sim?.gear?'Su mejor equipo de todo lo que tiene, calculado el '+Comun.simAt(sim):sim?'Lo que lleva puesto: no hay otras piezas suyas que probar. Calculado el '+Comun.simAt(sim):s.role==='healer'?'Lo que lleva puesto':s.dormido?'Lo que lleva puesto':'Lo que lleva puesto (aún no está simulado)';
   const score=s.role!=='healer'?el('p','tag',s.dormido?Comun.DORMIDO:'Su plan se está calculando: en cuanto acabe saldrá si está listo para raid'):of?el('div','score','Piezas BIS o parecidas',el('b','',ok+'/'+of),el('span','tag','lista: ',lists.length<2?lists[0].name:pick(s,lists)))
-    :el('p','tag',s.role==='healer'?'Su puntuación frente al BIS de healers, de momento, en la ficha de antes':'Aún no hay lista de su spec');
+    :el('p','tag','Aún no hay lista de su spec');
   // Lo que más le mejoraría y las otras piezas van en el hueco del centro de la ficha (Andrés, 2026-12-13)
   const [tal]=Comun.html(Comun.talHTML({name:s.character,cls:s.class,talents:Comun.talents(s.class,s.tree)}));
   // Los talentos ocupan mucho: se abren con el botón del centro
   tal.hidden=true;
   const tb=el('button','chip',(tal.querySelector('h3')?.textContent||'Talentos').replace(/^Talentos/,'Ver talentos'));tb.type='button';tb.setAttribute('aria-expanded','false');
   tb.onclick=()=>{tal.hidden=!tal.hidden;tb.setAttribute('aria-expanded',!tal.hidden);tb.classList.toggle('on',!tal.hidden);if(!tal.hidden)tal.scrollIntoView({behavior:'smooth',block:'nearest'})};
-  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · '),...(s.prof?[el('br'),'Profesiones: '+s.prof.map(p=>p.name+' '+p.skill+(p.skill<p.max?'/'+p.max:'')).join(' · ')]:[])],n=>P?planSlot(s,n,P,lists):s.role==='healer'?healSlot(s,n,lists,all):slot(s,n,lists,all,lists),
+  const card=Comun.sheet(s.class,name(s)+' · '+ROLE[s.role],[[race(s.race),s.tag].filter(Boolean).join(' · '),...(s.prof?[el('br'),'Profesiones: '+s.prof.map(p=>p.name+' '+p.skill+(p.skill<p.max?'/'+p.max:'')).join(' · ')]:[])],n=>P?planSlot(s,n,P,lists):slot(s,n,lists,all,lists),
     P?nota(s,P,lists):score,el('p','tag',src+'.'),el('p','tag lk',...(s.wowhead?[link(s.wowhead,'Gear planner de Wowhead'),' · ']:[]),Comun.from(s),
       ...(s.log?[' · ',link('https://forever.warcraftlogs.com/reports/'+s.log,'Último log')]:[]),' · ',link(old,'Ficha de antes')),
     tb,
     ...(sim?.plan?[(()=>{const got=new Set(JSON.parse(localStorage.getItem('plan:'+s.id)||'[]')),nx=P?.steps.find(t=>Object.values(t.change).some(x=>x&&!got.has(x.n))),x=nx&&Object.values(nx.change).find(x=>x&&!got.has(x.n));const a=el('a','chip','Plan de equipo',...(x?[el('small','','\u00a0· siguiente: '+x.n)]:[]));a.href='plan.html?set='+s.id;return a})()]:[]),
     ...(P?following(s,P,lists):up.length?[box('Lo que más le mejoraría',...up.map(r=>el('div','pr',el('div','',...Object.values(r.change).filter(Boolean).map(item)),el('b','',gain(r)))))]:[]));
-  Comun.addSets(card,s,HEAL[s.id]&&(x=>Healers.setPts(HEAL[s.id].W.m5,x)));
+  Comun.addSets(card,s);
   // «+N opciones» del hueco: lleva a la pestaña «Todo su equipo», en vez del tooltip (Andrés, 2026-12-19)
   for(const d of card.querySelectorAll('.alts.tipped')){const n=d.parentElement.querySelector('.sl')?.textContent||'',b=el('button','alts',d.firstChild.textContent);
     b.type='button';b.style.cssText='background:none;border:0;padding:0 0 0 8px;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted;white-space:nowrap';b.onclick=()=>GOALL(kind(n));d.replaceWith(b)}
   return [card,...(P?compare(s,lists,P):[]),tal];
 }
 
-// Healers: los enchants de su BIS (site.json), los mismos que cuentan en su sección y en Preparación (Andrés, 2026-12-18)
-let SITE={};const healEnch=s=>[{slots:Object.fromEntries((SITE.bis?.[s.class]||[]).filter(r=>r.ench?.id).map(r=>[r.slot,{enchant:r.ench.n,enchant_id:r.ench.t==='spell'?'spell:'+r.ench.id:String(r.ench.id)}]))}];
-// Healers: el estado de cada hueco como en la lista de healers (guild.js toGear): BIS si es la primera de su lista, mejorable si es otra
-// de la lista, cambiar si no está; con sus pts (Andrés, 2026-12-20: «pone 2 por cambiar, pero no dice el qué»)
-function healCheck(s,n){const rows=SITE.bis?.[s.class]||[],k=n.replace(/ [12]$/,''),x=s.slots[n];if(!x||!rows.length)return null;
-  const other=/ [12]$/.test(n)?s.slots[k+(n.endsWith('1')?' 2':' 1')]?.name:null,opts=r=>r.opts.filter(o=>o.n!==other);  // lo del otro anillo o abalorio no cuenta
-  const t=rows.filter(r=>r.slot.replace(/ [12]$/,'')===k).map(r=>opts(r).findIndex(o=>o.id===x.id||o.n===x.name)).filter(i=>i>=0),b=t.length?Math.min(...t):-1;
-  const one=/ 2$/.test(n)&&healCheck(s,n.replace(/2$/,'1')),w=rows.find(r=>r.slot===n)?.opts?.find(o=>o.t==='item'&&o.id!==one?.want?.id&&o.id!==s.slots[n.replace(/2$/,'1')]?.id);return{st:b===0?'ok':b>0?'mid':'bad',...(b!==0&&w?{want:{id:w.id,name:w.n}}:{})}}
-function healSlot(s,n,lists,all){const e=slot(s,n,lists,all,healEnch(s),healCheck),x=s.slots[n],H=HEAL[s.id],it=x&&Healers.IT[x.id];
-  if(H&&it)e.querySelector('.si').append(el('div','sv',Math.round(Healers.valW(it,H.W.m5))+' pts'));return e}
-// Healers: lleva lo mejor de todo lo que se le ha visto, con el mismo cálculo que la página de Healers (Andrés, 2026-12-19).
-// site.json llega unido a players.json por guild.js: sus healers ya vienen como los usa healers.js
-const HEAL={};  // id del set: su healer de healers.js, para los puntos de sus bonus
-function healBest(all,site,hl){const H=Healers;
-  for(const c in hl?.model||{})H.MODEL[c]=hl.model[c];
-  for(const [id,it] of Object.entries(site.items||{}))H.IT[+id]=it;
-  for(const [id,v] of Object.entries(H.ITEMFX))if(H.IT[id])H.IT[id].fx=v;
-  for(const p of site.players||[]){const s=all.find(x=>x.id===p.id);if(!s)continue;
-    p.talents=Comun.talents(p.cls,p.tree)||p.talents;p.C=H.calcP(p);p.W=p.C.W;HEAL[s.id]=p;if(!Object.keys(p.alts||{}).length)continue;H.equip(p);
-    const mine=[...Object.values(s.slots),...Object.values(s.alts||{}).flat()],find=g=>g?.item?.t==='item'&&mine.find(x=>x.id===g.item.id);
-    const slots={},alts={};
-    for(const [n,g] of Object.entries(p.gear)){const x=find(g);if(x)slots[n]=x;else if(g?.item?.t==='item'&&s.slots[n])slots[n]=s.slots[n]}
-    for(const [n,L] of Object.entries(p.alts||{})){const xs=L.map(find).filter(Boolean);if(xs.length)alts[n]=xs}
-    s.slots=slots;s.alts=alts}}
-Promise.all([...['players.json','sims.json','planes.json','empates.json','site.json','healers.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims,plans,ties,site,hl])=>{TIES=ties;SITE=site;healBest(d.sets||[],site,hl);
+Promise.all([...['players.json','sims.json','planes.json','empates.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))),Comun.loadTalents(),Comun.loadSets()]).then(([d,sims,plans,ties])=>{TIES=ties;
   const pj=new URLSearchParams(location.search).get('pj')||'',all=d.sets||[],sets=all.filter(s=>s.character.toLowerCase()===pj.toLowerCase()&&CL[s.class]);
   join(all,sims); // su mejor equipo pasa a s.slots, y fuera las simulaciones de otro enlace u otras piezas
   const panel=document.getElementById('panel'),lead=document.getElementById('lead');

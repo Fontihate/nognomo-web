@@ -78,7 +78,7 @@
     const role = r => people(bot.sets.filter(s => s.role === r));
     const kpi = (n, text, href) => go(href, 'card kpi', el('b', '', n), el('span', '', text));
     const card = (title, text, href) => go(href, 'card', el('b', '', title), el('span', '', text));
-    const kpis = el('div', 'kpis', kpi(role('healer'), 'healers', '#healers-guild'), kpi(role('tank'), 'tanks', 'roles.html#tank'),
+    const kpis = el('div', 'kpis', kpi(role('healer'), 'healers', 'roles.html#healer'), kpi(role('tank'), 'tanks', 'roles.html#tank'),
       kpi(role('dps'), 'DPS', 'roles.html#dps'), kpi(bot.sets.length, 'sets', 'sets.html'));
     const left = el('div', '', el('h1', '', 'NO GNOMO'),
       el('p', 'lead', 'La web de la guild en WoW Forever: el equipo de cada jugador, las listas BIS y el calendario de raids.'));
@@ -96,7 +96,7 @@
         el('span', '', name, ' ', el('span', 'lead', [s.spec, s.tag].filter(Boolean).join(' · '))));
     });
     view.replaceChildren(el('div', 'hero', left, kpis),
-      el('div', 'cards', card('Healers', 'Equipo, listas BIS, stats, hechizos y consumibles', '#healers-guild'),
+      el('div', 'cards', card('Healers', 'Equipo de cada healer, listas BIS, hechizos y consumibles', 'roles.html#healer'),
         card('Tanks', 'Equipo de cada tank y listas BIS', 'roles.html#tank'), card('DPS', 'Equipo de cada DPS y listas BIS', 'roles.html#dps'),
         card('Calendario', 'Raids de 10, 20 y 40 con los apuntados', '#calendario')),
       el('div', 'two', el('div', '', el('h2', '', 'Siguientes eventos'), ...(events.length ? events : [el('p', 'muted', 'No hay más eventos.')])),
