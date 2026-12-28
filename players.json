@@ -192430,6 +192430,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Gagskull": "Confirmados",
     "Talon": "Confirmados",
     "Critikarrier": "Confirmados",
     "Fuwar": "Confirmados",
@@ -192439,6 +192440,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Gagskull": 224,
     "Talon": 346,
     "Critikarrier": 34,
     "Fuwar": 326
@@ -192478,6 +192480,7 @@
    "k": "raid10",
    "note": "Lidera Paris · Coalicion Galego-Canaria",
    "asis": {
+    "Gagskull": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Guiko": "Confirmados",
     "Yun Sam": "Confirmados",
@@ -192493,6 +192496,7 @@
    "roster": false,
    "sets": {
     "Javixo (Bru Tota)": 245,
+    "Gagskull": 224,
     "Yun Sam": 145,
     "Gloul": 169,
     "Pendregon": 232,
@@ -192510,6 +192514,7 @@
    "k": "raid",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA",
    "asis": {
+    "Gagskull": "Confirmados",
     "xhe": "Confirmados",
     "Gloul": "Confirmados",
     "Yun Sam": "Confirmados",
@@ -192522,6 +192527,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Gagskull": 224,
     "xhe": 219,
     "Gloul": 169,
     "Yun Sam": 145,
