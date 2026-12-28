@@ -80758,13 +80758,13 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM",
-   "updated": "2026-12-27T19:08:52+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrBC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5AK47ugALznPAM0NrANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM",
+   "updated": "2026-12-28T22:36:26+00:00",
    "class": "druid",
    "slots": {
     "Head": {
-     "id": 13404,
-     "name": "Mask of the Unforgiven",
+     "id": 14539,
+     "name": "Bone Ring Helm",
      "enchant_id": null,
      "enchant": null
     },
@@ -80799,8 +80799,8 @@
      "enchant": "Rugged Armor Kit"
     },
     "Feet": {
-     "id": 15426,
-     "name": "Peerless Boots of Arcane Protection",
+     "id": 278409,
+     "name": "Ashleaf Treads",
      "enchant_id": null,
      "enchant": null
     },
@@ -80811,10 +80811,10 @@
      "enchant": "Enchant Bracer - Superior Deflection"
     },
     "Hands": {
-     "id": 226802,
-     "name": "Feralheart Grips",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
+     "id": 278464,
+     "name": "Gloves of Bitter Service",
+     "enchant_id": null,
+     "enchant": null
     },
     "Ring 1": {
      "id": 15855,
@@ -80860,38 +80860,38 @@
     }
    },
    "tree": {
-    "time": 1798398532,
-    "source": "log",
+    "time": 1798497348,
+    "source": "addon",
     "points": {
-     "e129589": 2,
-     "e129582": 5,
-     "e129584": 5,
-     "e129587": 1,
-     "e129598": 5,
-     "e129600": 3,
-     "e129602": 3,
-     "e129603": 2,
-     "e129604": 1,
-     "e129606": 2,
-     "e129608": 2,
-     "e129609": 1,
-     "e129610": 2,
-     "e129611": 1,
-     "e129612": 3,
-     "e129613": 5,
-     "e129615": 1,
-     "e129616": 1,
-     "e129618": 5,
-     "e141188": 1
+     "s1223081": 5,
+     "s1223082": 1,
+     "s16819": 2,
+     "s16934": 5,
+     "s16947": 3,
+     "s16929": 3,
+     "s17002": 2,
+     "s1238122": 1,
+     "s16942": 2,
+     "s16998": 2,
+     "s1328617": 1,
+     "s1223242": 2,
+     "s1328613": 1,
+     "s16972": 3,
+     "s1223246": 5,
+     "s17007": 1,
+     "s407995": 1,
+     "s1322605": 1,
+     "s17069": 5,
+     "s17003": 5
     }
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-23T20:54:13+00:00",
+    "at": "2026-12-28T22:36:26+00:00",
     "slots": {
      "Head": {
-      "id": 13404,
-      "name": "Mask of the Unforgiven",
+      "id": 14539,
+      "name": "Bone Ring Helm",
       "enchant_id": null,
       "enchant": null
      },
@@ -80926,8 +80926,8 @@
       "enchant": "Rugged Armor Kit"
      },
      "Feet": {
-      "id": 15426,
-      "name": "Peerless Boots of Arcane Protection",
+      "id": 278409,
+      "name": "Ashleaf Treads",
       "enchant_id": null,
       "enchant": null
      },
@@ -80938,10 +80938,10 @@
       "enchant": "Enchant Bracer - Superior Deflection"
      },
      "Hands": {
-      "id": 226802,
-      "name": "Feralheart Grips",
-      "enchant_id": "spell:19057",
-      "enchant": "Rugged Armor Kit"
+      "id": 278464,
+      "name": "Gloves of Bitter Service",
+      "enchant_id": null,
+      "enchant": null
      },
      "Ring 1": {
       "id": 15855,
@@ -80987,18 +80987,6 @@
      }
     }
    },
-   "key": "db6f9120c404",
-   "alts": {
-    "Main Hand": [
-     {
-      "id": 18531,
-      "name": "Unyielding Maul",
-      "enchant_id": "spell:27837",
-      "enchant": "Enchant 2H Weapon - Agility"
-     }
-    ]
-   },
-   "log": "PTvJdA8Xh39GfM1k",
    "prof": [
     {
      "id": 171,
@@ -81343,7 +81331,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRhgIzgi19pBJ4vHM8Aol5BK4vHS0ZRALznPAM0NrANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzSrBC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5AK47ugALznPAM0NrANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM"
   },
   {
    "id": 23,
