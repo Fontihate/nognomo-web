@@ -192423,6 +192423,28 @@
    }
   },
   {
+   "id": "rh-1587241063733534832",
+   "d": "2027-01-03",
+   "t": "19:00",
+   "n": "40 · Onyxia del amor",
+   "k": "raid40",
+   "note": "Lidera Fuwar · Talon no te quedes dormido",
+   "asis": {
+    "Talon": "Confirmados",
+    "Critikarrier": "Confirmados",
+    "Fuwar": "Confirmados",
+    "kak0mena (Islero)": "Duda"
+   },
+   "closes": 1798999200,
+   "roster": false,
+   "sets": {
+    "kak0mena (Islero)": 200,
+    "Talon": 346,
+    "Critikarrier": 34,
+    "Fuwar": 326
+   }
+  },
+  {
    "id": "rh-1584290227793694883",
    "d": "2027-01-03",
    "t": "21:00",
@@ -192488,6 +192510,10 @@
    "k": "raid",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA",
    "asis": {
+    "xhe": "Confirmados",
+    "Gloul": "Confirmados",
+    "Yun Sam": "Confirmados",
+    "Kezz": "Confirmados",
     "Fuwar": "Confirmados",
     "Talon": "Confirmados",
     "Critikarrier": "Confirmados",
@@ -192496,6 +192522,10 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "xhe": 219,
+    "Gloul": 169,
+    "Yun Sam": 145,
+    "Kezz": 248,
     "Fuwar": 326,
     "Talon": 346,
     "Critikarrier": 34,
