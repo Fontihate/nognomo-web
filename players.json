@@ -136900,6 +136900,274 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcJ1HwJG4RvjS4NAi7DAopJAARBB4vHtzgKBCzgT8AosDBD4vHq1QhBF4vHpzJVAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN0QBAO1MRBPy_88AhfjBQ47xp0oiBRzAY0oiAS0Nz"
   },
   {
+   "id": 346,
+   "character": "Talon Furiaestelar",
+   "spec": "Druid Balance",
+   "tag": "pre-raid",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vG11UcBC1Nj8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym8AqFSBI4vG28AqFSBJ4vG38AhvwBK4vG58AqFSAL46P2AM1MjAN46QWAO47sAAP46P7BQ1Mf8AooFAS46QO",
+   "updated": "2026-12-28T14:25:27+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 226773,
+     "name": "Feralheart Cowl",
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
+    },
+    "Neck": {
+     "id": 22403,
+     "name": "Nacreous Shell Necklace",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226778,
+     "name": "Feralheart Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226776,
+     "name": "Feralheart Vest",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Waist": {
+     "id": 226772,
+     "name": "Feralheart Sash",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252486,
+     "name": "Ironfeather Leggings",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Feet": {
+     "id": 226774,
+     "name": "Feralheart Galoshes",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Wrist": {
+     "id": 226775,
+     "name": "Feralheart Wraps",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226777,
+     "name": "Feralheart Hands",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
+    "Ring 1": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 22339,
+     "name": "Rune Band of Wizardry",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 278304,
+     "name": "Prism of Duality",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 22335,
+     "name": "Lord Valthalak's Staff of Command",
+     "enchant_id": "spell:1248805",
+     "enchant": "Enchant Weapon - Revelation"
+    },
+    "Ranged": {
+     "id": 272430,
+     "name": "Swarming Idol",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1798467884,
+    "source": "addon",
+    "points": {
+     "s16814": 5,
+     "s1223081": 5,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s16819": 2,
+     "s5570": 1,
+     "s16821": 2,
+     "s16909": 5,
+     "s16880": 1,
+     "s408248": 3,
+     "s408258": 5,
+     "s24858": 1,
+     "s17118": 2,
+     "s17106": 3,
+     "s17069": 5,
+     "s17003": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-28T14:25:27+00:00",
+    "slots": {
+     "Head": {
+      "id": 226773,
+      "name": "Feralheart Cowl",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     "Neck": {
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     },
+     "Shoulders": {
+      "id": 226778,
+      "name": "Feralheart Spaulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226776,
+      "name": "Feralheart Vest",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Waist": {
+      "id": 226772,
+      "name": "Feralheart Sash",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 252486,
+      "name": "Ironfeather Leggings",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Feet": {
+      "id": 226774,
+      "name": "Feralheart Galoshes",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Wrist": {
+      "id": 226775,
+      "name": "Feralheart Wraps",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     },
+     "Hands": {
+      "id": 226777,
+      "name": "Feralheart Hands",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Ring 1": {
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 22339,
+      "name": "Rune Band of Wizardry",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 278304,
+      "name": "Prism of Duality",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 22335,
+      "name": "Lord Valthalak's Staff of Command",
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
+     },
+     "Ranged": {
+      "id": 272430,
+      "name": "Swarming Idol",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "prof": [
+    {
+     "id": 333,
+     "name": "Enchanting",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 182,
+     "name": "Herbalism",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 185,
+     "name": "Cooking",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 356,
+     "name": "Fishing",
+     "skill": 172,
+     "max": 225
+    },
+    {
+     "id": 129,
+     "name": "First Aid",
+     "skill": 41,
+     "max": 75
+    }
+   ],
+   "seen": [],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcQ8BjBw5EvrgJAG1aiAAQBB4vG11UcBC1Nj8AosBAD4vG6BF4vG48AqFSAG4vG0BH41Ym8AqFSBI4vG28AqFSBJ4vG38AhvwBK4vG58AqFSAL46P2AM1MjAN46QWAO47sAAP46P7BQ1Mf8AooFAS46QO"
+  },
+  {
    "id": 216,
    "character": "Talon Furiaestelar",
    "spec": "Druid Balance",
@@ -137765,6 +138033,12 @@
       "enchant": null
      },
      {
+      "id": 226773,
+      "name": "Feralheart Cowl",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
+     },
+     {
       "id": 22267,
       "name": "Spellweaver's Turban",
       "enchant_id": null,
@@ -137829,6 +138103,12 @@
       "name": "Necropile Robe",
       "enchant_id": "spell:1254767",
       "enchant": "Mystic Thick Armor Kit"
+     },
+     {
+      "id": 226776,
+      "name": "Feralheart Vest",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
      }
     ],
     "Waist": [
@@ -137881,8 +138161,8 @@
      {
       "id": 226774,
       "name": "Feralheart Galoshes",
-      "enchant_id": "spell:1254767",
-      "enchant": "Mystic Thick Armor Kit"
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
      },
      {
       "id": 226781,
@@ -177877,6 +178157,31 @@
    "ic": -1,
    "icon": "inv_belt_15"
   },
+  "226773": {
+   "n": "Feralheart Cowl",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    26,
+    18,
+    12,
+    0,
+    1.0,
+    15
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_27"
+  },
   "226774": {
    "n": "Feralheart Galoshes",
    "q": 4,
@@ -177926,6 +178231,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_bracer_09"
+  },
+  "226776": {
+   "n": "Feralheart Vest",
+   "q": 4,
+   "sl": "Chest",
+   "sub": "",
+   "v": [
+    26,
+    18,
+    0,
+    0,
+    0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 60,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_chest_plate06"
   },
   "226777": {
    "n": "Feralheart Hands",
