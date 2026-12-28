@@ -2151,14 +2151,14 @@
    "spec": "Priest Holy",
    "name": "PoM 2 piezas · Fase 1",
    "autor": "doublezug",
-   "origen": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcL0wIwIjR6U0g66wxk5AAARBB47sOzgOACwGDAD48U1BFzMq0oZAG47rgBH47uQzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB47sOzgOACwGDAD48U1BFzMq0oZAG47rgBH47uQzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "origen": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcL0wIwIjR6U0g66wxk5AAARBB47sO1UYACwGDAD48U1BFzMq0oZAG47rgBH47uQzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB47sO1UYACwGDAD48U1BFzMq0oZAG47rgBH47uQzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
    "slots": {
     "Head": {
      "id": 278318,
      "name": "Headdress of Enduring Faith",
-     "enchant_id": "spell:15406",
-     "enchant": "Lesser Arcane Amalgamation"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 1443,
@@ -2263,14 +2263,14 @@
    "spec": "Priest Holy",
    "name": "PoM 5 piezas · Fase 1",
    "autor": "doublezug",
-   "origen": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcL0wIwIjR6U0g66wxk5AAARBB48U2zgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB48U2zgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "origen": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcL0wIwIjR6U0g66wxk5AAARBB48U21UYACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB48U21UYACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
    "slots": {
     "Head": {
      "id": 280918,
      "name": "Halo of Conviction",
-     "enchant_id": "spell:15406",
-     "enchant": "Lesser Arcane Amalgamation"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 1443,
@@ -2375,14 +2375,14 @@
    "spec": "Priest Holy",
    "name": "PW:S spam · Fase 1",
    "autor": "doublezug",
-   "origen": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcO0wI6DHhR4U0g66wxj5AAARBB47sOzgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI48Uy8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47vXAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB47sOzgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI48Uy8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47vXAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "origen": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcO0wI6DHhR4U0g66wxj5AAARBB47sO1UYACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI48Uy8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47vXAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB47sO1UYACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI48Uy8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47vXAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
    "slots": {
     "Head": {
      "id": 278318,
      "name": "Headdress of Enduring Faith",
-     "enchant_id": "spell:15406",
-     "enchant": "Lesser Arcane Amalgamation"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 1443,
@@ -2487,14 +2487,14 @@
    "spec": "Priest Holy",
    "name": "Soul PoM 5 piezas · Fase 1",
    "autor": "doublezug",
-   "origen": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcO0wI6DHhR4U0g66wxj5AAARBB48U2zgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB48U2zgOACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "origen": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcO0wI6DHhR4U0g66wxj5AAARBB48U21UYACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/human/FQBgcAAAAARBB48U21UYACwGDAD48U1BF48Uw0oZAG47rgBH48UzzgOBI47uX8A8MUBJ47vJ1jaBK48UxzJcAL47vCAM47HvAN0c4AOyoYAP47sNBQ47qv8AonVBRzmd8AhfaAS476u",
    "slots": {
     "Head": {
      "id": 280918,
      "name": "Halo of Conviction",
-     "enchant_id": "spell:15406",
-     "enchant": "Lesser Arcane Amalgamation"
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 1443,
