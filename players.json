@@ -196249,6 +196249,7 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Gyoon": "Confirmados",
     "Muu Soliny": "Confirmados",
     "Meuca": "Confirmados",
     "Terrak": "Confirmados",
@@ -196270,6 +196271,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Gyoon": 156,
     "Muu Soliny": 157,
     "Meuca": 198,
     "Terrak": 20,
