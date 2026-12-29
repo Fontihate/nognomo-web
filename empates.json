@@ -2389,6 +2389,10 @@
    {
     "id": 280208,
     "n": "Bracers of the Unmade King"
+   },
+   {
+    "id": 278210,
+    "n": "Moonwake Bands"
    }
   ],
   "Tempestwing Circlet": [
@@ -2411,14 +2415,12 @@
     "n": "Eye of the Beast"
    },
    {
+    "id": 278304,
+    "n": "Prism of Duality"
+   },
+   {
     "id": 20534,
     "n": "Abyss Shard"
-   }
-  ],
-  "Astral Veil": [
-   {
-    "id": 17078,
-    "n": "Sapphiron Drape"
    }
   ],
   "Master's Belt": [
@@ -2441,16 +2443,16 @@
   ],
   "Master's Boots": [
    {
+    "id": 18102,
+    "n": "Dragonrider Boots"
+   },
+   {
     "id": 11822,
     "n": "Omnicast Boots"
    },
    {
     "id": 272554,
     "n": "Premier Centurion's Felweave Boots"
-   },
-   {
-    "id": 18102,
-    "n": "Dragonrider Boots"
    },
    {
     "id": 275606,
@@ -2487,12 +2489,12 @@
     "n": "Warden's Signet of Brilliance"
    },
    {
-    "id": 13001,
-    "n": "Maiden's Circle"
-   },
-   {
     "id": 12545,
     "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 13001,
+    "n": "Maiden's Circle"
    },
    {
     "id": 22339,
@@ -2519,12 +2521,12 @@
   ],
   "Nacreous Shell Necklace": [
    {
-    "id": 18691,
-    "n": "Dark Advisor's Pendant"
-   },
-   {
     "id": 19426,
     "n": "Orb of the Darkmoon"
+   },
+   {
+    "id": 18691,
+    "n": "Dark Advisor's Pendant"
    },
    {
     "id": 23125,
@@ -2543,16 +2545,16 @@
     "n": "Fel Cape"
    }
   ],
-  "Skul's Ghastly Touch": [
-   {
-    "id": 13938,
-    "n": "Bonecreeper Stylus"
-   }
-  ],
   "Felcloth Gloves": [
    {
     "id": 14146,
     "n": "Gloves of Spell Mastery"
+   }
+  ],
+  "Skul's Ghastly Touch": [
+   {
+    "id": 13938,
+    "n": "Bonecreeper Stylus"
    }
   ]
  },
