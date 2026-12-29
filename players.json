@@ -196113,6 +196113,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Sacotico": "Confirmados",
+    "Billy": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Yolo": "Confirmados",
     "Brencor": "Confirmados",
@@ -196139,6 +196141,8 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Sacotico": 174,
+    "Billy": 191,
     "Mommy Issu - Titat": 33,
     "Yolo": 144,
     "Brencor": 49,
@@ -196249,6 +196253,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Sacotico": "Confirmados",
+    "Billy": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
     "Yolo": "Confirmados",
     "Brencor": "Confirmados",
@@ -196277,6 +196283,8 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Sacotico": 174,
+    "Billy": 191,
     "Mommy Issu - Titat": 33,
     "Yolo": 144,
     "Brencor": 49,
