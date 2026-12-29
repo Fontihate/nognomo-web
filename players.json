@@ -64131,9 +64131,9 @@
    "character": "Falete Mandokiriano",
    "spec": "Druid Restoration",
    "tag": "resto gear",
-   "source": "60upgrades",
-   "url": "https://sixtyupgrades.com/forever/set/uM1MqNyjcLUJcdxPEfCcXw",
-   "updated": "2026-12-29T16:38:40+00:00",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0c4AO46QXBP47sN0oOBQzAQ8AonVBRzmd8AhfbAS46QN",
+   "updated": "2026-12-29T16:41:58+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -64154,29 +64154,11 @@
      "enchant_id": null,
      "enchant": null
     },
-    "Back": {
-     "id": 18510,
-     "name": "Hide of the Wild",
-     "enchant_id": "spell:20014",
-     "enchant": "Enchant Cloak - Greater Resistance"
-    },
     "Chest": {
      "id": 226783,
      "name": "Feralheart Embrace",
      "enchant_id": "spell:13941",
      "enchant": "Enchant Chest - Stats"
-    },
-    "Wrist": {
-     "id": 226782,
-     "name": "Feralheart Bindings",
-     "enchant_id": "spell:23802",
-     "enchant": "Enchant Bracer - Healing Power"
-    },
-    "Hands": {
-     "id": 226784,
-     "name": "Feralheart Gauntlets",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 272398,
@@ -64196,6 +64178,18 @@
      "enchant_id": "spell:1328948",
      "enchant": "Enchant Boots - Speed"
     },
+    "Wrist": {
+     "id": 226782,
+     "name": "Feralheart Bindings",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 226784,
+     "name": "Feralheart Gauntlets",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
     "Ring 1": {
      "id": 272407,
      "name": "Blessed Band of Light",
@@ -64209,8 +64203,8 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 18470,
-     "name": "Royal Seal of Eldre'Thalas",
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
      "enchant_id": null,
      "enchant": null
     },
@@ -64219,6 +64213,12 @@
      "name": "Serenity Field",
      "enchant_id": null,
      "enchant": null
+    },
+    "Back": {
+     "id": 278317,
+     "name": "Shroud of Vitality",
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
     },
     "Main Hand": {
      "id": 13360,
@@ -64240,31 +64240,31 @@
     }
    },
    "tree": {
-    "time": 1798404649,
-    "source": "log",
+    "time": 1798562478,
+    "source": "addon",
     "points": {
-     "e129572": 1,
-     "e129569": 2,
-     "e129570": 1,
-     "e129571": 3,
-     "e129573": 5,
-     "e129574": 3,
-     "e129575": 5,
-     "e129576": 5,
-     "e129578": 1,
-     "e129580": 3,
-     "e129581": 1,
-     "e129582": 5,
-     "e129584": 5,
-     "e129585": 3,
-     "e129587": 2,
-     "e129588": 1,
-     "e129618": 5
+     "s1223081": 5,
+     "s16845": 3,
+     "s1223082": 2,
+     "s1223083": 1,
+     "s17123": 2,
+     "s408120": 1,
+     "s1309631": 3,
+     "s18562": 1,
+     "s17074": 5,
+     "s17111": 3,
+     "s24968": 5,
+     "s17104": 5,
+     "s1328621": 1,
+     "s17106": 3,
+     "s17116": 1,
+     "s17069": 5,
+     "s17003": 5
     }
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-29T16:38:40+00:00",
+    "at": "2026-12-29T16:41:58+00:00",
     "slots": {
      "Head": {
       "id": 252561,
@@ -64284,29 +64284,11 @@
       "enchant_id": null,
       "enchant": null
      },
-     "Back": {
-      "id": 18510,
-      "name": "Hide of the Wild",
-      "enchant_id": "spell:20014",
-      "enchant": "Enchant Cloak - Greater Resistance"
-     },
      "Chest": {
       "id": 226783,
       "name": "Feralheart Embrace",
       "enchant_id": "spell:13941",
       "enchant": "Enchant Chest - Stats"
-     },
-     "Wrist": {
-      "id": 226782,
-      "name": "Feralheart Bindings",
-      "enchant_id": "spell:23802",
-      "enchant": "Enchant Bracer - Healing Power"
-     },
-     "Hands": {
-      "id": 226784,
-      "name": "Feralheart Gauntlets",
-      "enchant_id": "spell:1254770",
-      "enchant": "Mystic Rugged Armor Kit"
      },
      "Waist": {
       "id": 272398,
@@ -64326,6 +64308,18 @@
       "enchant_id": "spell:1328948",
       "enchant": "Enchant Boots - Speed"
      },
+     "Wrist": {
+      "id": 226782,
+      "name": "Feralheart Bindings",
+      "enchant_id": "spell:23802",
+      "enchant": "Enchant Bracer - Healing Power"
+     },
+     "Hands": {
+      "id": 226784,
+      "name": "Feralheart Gauntlets",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
      "Ring 1": {
       "id": 272407,
       "name": "Blessed Band of Light",
@@ -64339,8 +64333,8 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 18470,
-      "name": "Royal Seal of Eldre'Thalas",
+      "id": 19288,
+      "name": "Darkmoon Card: Blue Dragon",
       "enchant_id": null,
       "enchant": null
      },
@@ -64349,6 +64343,12 @@
       "name": "Serenity Field",
       "enchant_id": null,
       "enchant": null
+     },
+     "Back": {
+      "id": 278317,
+      "name": "Shroud of Vitality",
+      "enchant_id": "spell:20014",
+      "enchant": "Enchant Cloak - Greater Resistance"
      },
      "Main Hand": {
       "id": 13360,
@@ -64465,12 +64465,6 @@
       "name": "Seal of the Dawn",
       "enchant_id": null,
       "enchant": null
-     },
-     {
-      "id": 19288,
-      "name": "Darkmoon Card: Blue Dragon",
-      "enchant_id": null,
-      "enchant": null
      }
     ],
     "Trinket 2": [
@@ -64489,8 +64483,8 @@
       "enchant": "Enchant Cloak - Agility"
      },
      {
-      "id": 278317,
-      "name": "Shroud of Vitality",
+      "id": 18510,
+      "name": "Hide of the Wild",
       "enchant_id": "spell:20014",
       "enchant": "Enchant Cloak - Greater Resistance"
      }
@@ -66400,7 +66394,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcI4ixgBAQ4lHl5i46gJAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcI4ixgBAQ4lHl5i46gJAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0c4AO46QXBP47sN0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 223,
