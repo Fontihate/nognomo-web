@@ -196113,6 +196113,9 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Lenaoxton": "Confirmados",
+    "Docma": "Confirmados",
+    "Grem": "Confirmados",
     "xhe": "Confirmados",
     "calentito chill": "Confirmados",
     "Hectortitas": "Confirmados",
@@ -196126,6 +196129,9 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Lenaoxton": 209,
+    "Docma": 38,
+    "Grem": 31,
     "xhe": 219,
     "calentito chill": 28,
     "Hectortitas": 159,
@@ -196221,6 +196227,9 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Lenaoxton": "Confirmados",
+    "Docma": "Confirmados",
+    "Grem": "Confirmados",
     "Caramba": "Confirmados",
     "xhe": "Confirmados",
     "calentito chill": "Confirmados",
@@ -196235,6 +196244,9 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Lenaoxton": 209,
+    "Docma": 38,
+    "Grem": 31,
     "Caramba": 13,
     "xhe": 219,
     "calentito chill": 28,
