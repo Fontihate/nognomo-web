@@ -2743,6 +2743,20 @@
    {
     "id": 275977,
     "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   }
+  ],
+  "Royal Seal of Eldre'Thalas": [
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   },
+   {
+    "id": 278304,
+    "n": "Prism of Duality"
    }
   ],
   "King's Covenant": [
@@ -2752,12 +2766,6 @@
    }
   ],
   "Weakness Analyzer": [
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
-   }
-  ],
-  "Royal Seal of Eldre'Thalas": [
    {
     "id": 12930,
     "n": "Briarwood Reed"
@@ -2771,10 +2779,12 @@
    {
     "id": 228166,
     "n": "Key to the Kingdom"
-   },
+   }
+  ],
+  "Demonheart Boots": [
    {
-    "id": 278671,
-    "n": "Parallax"
+    "id": 278501,
+    "n": "Blackthorne Boots"
    }
   ],
   "Parallax": [
@@ -2797,34 +2807,6 @@
     "n": "Magician's Cord"
    }
   ],
-  "Channeler's Ring": [
-   {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
-   },
-   {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
-   },
-   {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   }
-  ],
-  "Rune Band of Wizardry": [
-   {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
-   },
-   {
-    "id": 275977,
-    "n": "Watcher's Signet of Brilliance"
-   },
-   {
-    "id": 12545,
-    "n": "Eye of Orgrimmar"
-   }
-  ],
   "Sandworm Skin Gloves": [
    {
     "id": 14146,
@@ -2839,14 +2821,32 @@
     "n": "Hands of Power"
    }
   ],
-  "Nacreous Shell Necklace": [
+  "Rune Band of Wizardry": [
    {
-    "id": 19426,
-    "n": "Orb of the Darkmoon"
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
    },
    {
-    "id": 23125,
-    "n": "Chains of the Lich"
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   }
+  ],
+  "Channeler's Ring": [
+   {
+    "id": 275982,
+    "n": "Warden's Signet of Brilliance"
+   },
+   {
+    "id": 275977,
+    "n": "Watcher's Signet of Brilliance"
+   },
+   {
+    "id": 12545,
+    "n": "Eye of Orgrimmar"
    }
   ],
   "Omnicast Boots": [
@@ -2865,10 +2865,26 @@
     "n": "Premier Legionnaire's Felweave Bracers"
    }
   ],
+  "Nacreous Shell Necklace": [
+   {
+    "id": 19426,
+    "n": "Orb of the Darkmoon"
+   },
+   {
+    "id": 23125,
+    "n": "Chains of the Lich"
+   }
+  ],
   "Sageblade": [
    {
     "id": 272683,
     "n": "Premier High Warlord's Spellblade"
+   }
+  ],
+  "Robes of Dark Summons": [
+   {
+    "id": 13314,
+    "n": "Alanna's Embrace"
    }
   ]
  },
