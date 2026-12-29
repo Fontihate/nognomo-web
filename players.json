@@ -195798,6 +195798,7 @@
    "k": "raid",
    "note": "Lidera Emsis · Umbrinoth avance",
    "asis": {
+    "Meuca": "Confirmados",
     "Caramba": "Confirmados",
     "Corle": "Confirmados",
     "Kilya": "Confirmados",
@@ -195809,6 +195810,7 @@
    "closes": 1798563600,
    "roster": false,
    "sets": {
+    "Meuca": 198,
     "Caramba": 13,
     "Corle": 37,
     "Kilya": 11,
@@ -196006,6 +196008,7 @@
    "k": "raid10",
    "note": "Lidera Thila · RAID PUG THILA",
    "asis": {
+    "Meuca": "Confirmados",
     "Kay": "Confirmados",
     "Sacotico": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
@@ -196021,6 +196024,7 @@
    "closes": 1798660800,
    "roster": true,
    "sets": {
+    "Meuca": 57,
     "Kay": 23,
     "Sacotico": 174,
     "Axx (Ardi Beltza)": 141,
@@ -196081,6 +196085,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Meuca": "Confirmados",
     "Gloul": "Confirmados",
     "Kukucha": "Confirmados",
     "Paris": "Confirmados",
@@ -196095,6 +196100,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Meuca": 198,
     "Gloul": 169,
     "Kukucha": 336,
     "Paris": 348,
@@ -196113,6 +196119,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Pendregon": "Confirmados",
+    "Meuca": "Confirmados",
     "Txojanba": "Confirmados",
     "Kukucha": "Confirmados",
     "Dayn": "Confirmados",
@@ -196144,6 +196152,8 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Pendregon": 220,
+    "Meuca": 57,
     "Txojanba": 54,
     "Kukucha": 16,
     "Dayn": 10,
@@ -196194,7 +196204,7 @@
     "Javixo (Bru Tota)": "Duda"
    },
    "closes": 1799078400,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Javixo (Bru Tota)": 245,
     "Gagskull": 224,
@@ -196205,6 +196215,17 @@
     "Axx (Ardi Beltza)": 141,
     "Gyoon": 156,
     "Paris": 348
+   },
+   "team": {
+    "Inspector Debilleteras": null,
+    "Gagskull": 224,
+    "Pendregon": 220,
+    "Gloul": 169,
+    "Paris": 348,
+    "Gyoon": 156,
+    "Guiko": null,
+    "Yun Sam": 145,
+    "Varannis": 167
    }
   },
   {
@@ -196215,6 +196236,7 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Meuca": "Confirmados",
     "Terrak": "Confirmados",
     "Caramba": "Confirmados",
     "calentito chill": "Confirmados",
@@ -196234,6 +196256,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Meuca": 198,
     "Terrak": 20,
     "Caramba": 13,
     "calentito chill": 28,
@@ -196259,6 +196282,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Meuca": "Confirmados",
     "Txojanba": "Confirmados",
     "Kukucha": "Confirmados",
     "Dayn": "Confirmados",
@@ -196292,6 +196316,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Meuca": 57,
     "Txojanba": 54,
     "Kukucha": 16,
     "Dayn": 10,
