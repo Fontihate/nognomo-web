@@ -196134,6 +196134,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kolmor": "Confirmados",
     "Yykk": "Confirmados",
     "Gyoon": "Confirmados",
     "Emar/Rata": "Confirmados",
@@ -196174,6 +196175,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Kolmor": 173,
     "Yykk": 44,
     "Gyoon": 156,
     "Emar/Rata": 47,
@@ -196315,6 +196317,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kolmor": "Confirmados",
     "Yykk": "Confirmados",
     "Gyoon": "Confirmados",
     "Emar/Rata": "Confirmados",
@@ -196358,6 +196361,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Kolmor": 173,
     "Yykk": 44,
     "Gyoon": 156,
     "Emar/Rata": 47,
