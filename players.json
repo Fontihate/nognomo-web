@@ -196131,6 +196131,9 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "xhe": "Confirmados",
+    "calentito chill": "Confirmados",
+    "Hectortitas": "Confirmados",
     "Emsis": "Confirmados",
     "Fuwar": "Confirmados",
     "Nardur": "Confirmados",
@@ -196141,6 +196144,9 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "xhe": 219,
+    "calentito chill": 28,
+    "Hectortitas": 159,
     "Emsis": 43,
     "Fuwar": 51,
     "Nardur": 138,
@@ -196191,6 +196197,8 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Caramba": "Confirmados",
+    "calentito chill": "Confirmados",
     "Vasilisk": "Confirmados",
     "Paris": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
@@ -196207,6 +196215,8 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Caramba": 13,
+    "calentito chill": 28,
     "Vasilisk": 316,
     "Paris": 348,
     "Axx (Ardi Beltza)": 141,
@@ -196229,6 +196239,10 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Caramba": "Confirmados",
+    "xhe": "Confirmados",
+    "calentito chill": "Confirmados",
+    "Hectortitas": "Confirmados",
     "Fuwar": "Confirmados",
     "Nardur": "Confirmados",
     "Thila": "Confirmados",
@@ -196239,6 +196253,10 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Caramba": 13,
+    "xhe": 219,
+    "calentito chill": 28,
+    "Hectortitas": 159,
     "Fuwar": 51,
     "Nardur": 138,
     "Thila": 32,
