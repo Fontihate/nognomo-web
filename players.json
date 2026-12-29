@@ -159736,7 +159736,6 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
     "time": 1797728225,
     "source": "log",
@@ -170088,6 +170087,121 @@
    }
   },
   {
+   "id": 323,
+   "class": "druid",
+   "spec": "Druid Restoration",
+   "role": "healer",
+   "name": "Fase 1",
+   "fuente": null,
+   "autor": "",
+   "origen": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAARBB48VxzgOBC471h8AosCBD48Vw1QnBF48Vu0oZAG47rgBH48VrzgOBI47va8A8MUBJ47vJ1jaBK48VlzJcAL47vCAM47HvAN46QXAO0c4BP47sN0oOBQ47qv8AonVBRzmd8AhfaAS476y",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAARBB48VxzgOBC471h8AosCBD48Vw1QnBF48Vu0oZAG47rgBH48VrzgOBI47va8A8MUBJ47vJ1jaBK48VlzJcAL47vCAM47HvAN46QXAO0c4BP47sN0oOBQ47qv8AonVBRzmd8AhfaAS476y",
+   "slots": {
+    "Head": {
+     "id": 280977,
+     "name": "Grovekeeper Cover",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Neck": {
+     "id": 278913,
+     "name": "Umbrinoth's Heart",
+     "enchant_id": "spell:1249058",
+     "enchant": "Enchant Necklace - Healing Power"
+    },
+    "Shoulders": {
+     "id": 280976,
+     "name": "Grovekeeper Pauldrons",
+     "enchant_id": "spell:22599",
+     "enchant": "Chromatic Mantle of the Dawn"
+    },
+    "Chest": {
+     "id": 280974,
+     "name": "Grovekeeper Chestguard",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278272,
+     "name": "Belt of Restorative Gales",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280971,
+     "name": "Grovekeeper Legguards",
+     "enchant_id": "spell:15406",
+     "enchant": "Lesser Arcane Amalgamation"
+    },
+    "Feet": {
+     "id": 278522,
+     "name": "Footpads of the Sisterhood",
+     "enchant_id": "spell:1328948",
+     "enchant": "Enchant Boots - Speed"
+    },
+    "Wrist": {
+     "id": 278505,
+     "name": "Shackles of Lost Sisters",
+     "enchant_id": "spell:23802",
+     "enchant": "Enchant Bracer - Healing Power"
+    },
+    "Hands": {
+     "id": 280965,
+     "name": "Grovekeeper Handguards",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 278498,
+     "name": "Astraea's Promise",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 275983,
+     "name": "Warden's Signet of Resolve",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 272439,
+     "name": "Serenity Field",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19288,
+     "name": "Darkmoon Card: Blue Dragon",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278317,
+     "name": "Shroud of Vitality",
+     "enchant_id": "spell:20014",
+     "enchant": "Enchant Cloak - Greater Resistance"
+    },
+    "Main Hand": {
+     "id": 278223,
+     "name": "Fang of the Forlorn",
+     "enchant_id": "spell:1248757",
+     "enchant": "Enchant Weapon - Insight"
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": "spell:1219578",
+     "enchant": "Enchant Off-Hand - Excellent Spirit"
+    },
+    "Ranged": {
+     "id": 279250,
+     "name": "Idol of Swiftness",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
    "id": 308,
    "class": "druid",
    "spec": "Druid Restoration",
@@ -170432,230 +170546,6 @@
      "name": "Mystic Mushroom",
      "enchant_id": null,
      "enchant": null
-    }
-   }
-  },
-  {
-   "id": 309,
-   "class": "druid",
-   "spec": "Druid Restoration",
-   "role": "healer",
-   "name": "T1 2 piezas · Fase 1",
-   "fuente": [
-    "DobleZug",
-    "https://docs.google.com/spreadsheets/d/1Ycd7oR97PGzJa0Vzm7LvbNo8qnSGc_rx2PvWkpdaPCw/htmlview#gid=55099301"
-   ],
-   "autor": "doublezug",
-   "origen": "https://www.wowsims.com/forever/druid/restoration/#eJyrYOFicGIQYpD6zL2BmWUWM1tATmJlahEHqwC3VAUXO8e6fwISz7i5mDkWc3OxcOxvF+Ri4Vj7T4CLnaNvsqDEYz4udo6X/wUk2kS42DkWNwtKLGbnYuFoACvoniwI0srO8eu/gMRCFy4Wjkf/BbhYOPrfgMjtF0DkjWmMXOwc5/8KSMxw4GLj2Fst8caai0GJ5QFjS6ZWB6sEC9cBJoZRQBEQGg1CSoHVWlYuBkJQaDS9UgWMpleKgRNDEZsUCxcTF8MJJu4LTMy3mBgeMTFJML5gSmlkhigxcehiZlDaxOzBwgnmN6Q5CEJkRBwkZ80EgZP2imlgcM3eqJG5YNVnxiruoMTMFIWQxKL01BIFey36x9SbwB1yreKlDtQ11Ru7eWprUcSXnDV1pK69DAyWoPBVu7vZYSajJEsYn+6mvfZQOzgcEhg7GBk3Mp49AwIf7KOYGJkSrjYyejDOYmQS4AIAMO9kBA==",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47sOzgOACwGDAD47-fBF48Vu0oZAG47rgBH48VrzgOBI47va8A8MUBJ47vJ1jaBK472DzJcAL47vCAM47HvAN46QXAO0c4AP47sNBQ47qv8AonVBRzmd8Ahfa",
-   "slots": {
-    "Head": {
-     "id": 278318,
-     "name": "Headdress of Enduring Faith",
-     "enchant_id": "spell:15406",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 1443,
-     "name": "Jeweled Amulet of Cainwyn",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Shoulders": {
-     "id": 279487,
-     "name": "Shoulders of the First Priestess",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 278317,
-     "name": "Shroud of Vitality",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 280974,
-     "name": "Grovekeeper Chestguard",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Wrist": {
-     "id": 278505,
-     "name": "Shackles of Lost Sisters",
-     "enchant_id": "spell:23802",
-     "enchant": "Enchant Bracer - Healing Power"
-    },
-    "Hands": {
-     "id": 278947,
-     "name": "Hands of the Ancestors",
-     "enchant_id": "spell:13948",
-     "enchant": "Enchant Gloves - Minor Haste"
-    },
-    "Waist": {
-     "id": 278272,
-     "name": "Belt of Restorative Gales",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 280971,
-     "name": "Grovekeeper Legguards",
-     "enchant_id": "spell:15406",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Feet": {
-     "id": 278522,
-     "name": "Footpads of the Sisterhood",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
-    },
-    "Ring 1": {
-     "id": 278498,
-     "name": "Astraea's Promise",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 275983,
-     "name": "Warden's Signet of Resolve",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 272439,
-     "name": "Serenity Field",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 19288,
-     "name": "Darkmoon Card: Blue Dragon",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 278223,
-     "name": "Fang of the Forlorn",
-     "enchant_id": "spell:1248757",
-     "enchant": "Enchant Weapon - Insight"
-    },
-    "Off Hand": {
-     "id": 15805,
-     "name": "Penelope's Rose",
-     "enchant_id": "spell:1219578",
-     "enchant": "Enchant Off-Hand - Excellent Spirit"
-    }
-   }
-  },
-  {
-   "id": 310,
-   "class": "druid",
-   "spec": "Druid Restoration",
-   "role": "healer",
-   "name": "T2 3 piezas · Fase 1",
-   "fuente": [
-    "DobleZug",
-    "https://docs.google.com/spreadsheets/d/1Ycd7oR97PGzJa0Vzm7LvbNo8qnSGc_rx2PvWkpdaPCw/htmlview#gid=55099301"
-   ],
-   "autor": "doublezug",
-   "origen": "https://www.wowsims.com/forever/druid/restoration/#eJyrYOFicGIQYpD6zL2BmWUWM1tATmJlahEHqwC3VAUXO8e6fwISz7i5mDkWc3OxcEyYLMjFwrH2nwAXO0ffZEGJx3xc7Bwv/wtItIlwsXMsbhaUWMzOxcLRAFbQPVkQpJWd49d/AYmFLlwsHI/+C3CxcPS/AZHbL4DIG9MYudg5zv8VkJjhwMXGsbda4o01F4MSywPGlkytDlYJFq4DTAyjgCIgNBqElAKrtaxcDISg0Gh6pQoYTa8UAyeGIjYpFi4mLoYTTNwXmJhvMTE8YmKSYHzBlNLIDFFi4tDFzKC0idmDhRPMb0hzEITIiDhIzpoJAiftFdPA4Jq9USNzwarPjFXcQYmZKQohiUXpqSUK9lr0j6k3gTvkWsVLHahrqjd289TWoogvOWvqSF17GRgsQeGrdnezw0xGSZYwPt1Ne+2hdnA4JDB2MDJuZDx7BgQ+2EcxMTIlXG1k9GCcxcgkwAUAKLBj4Q==",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/night-elf/FQBgcAAAAAQBB47sOzgOACwGDAD48VwBF48Vu0oZAG47rgBH48VrzgOBI47va8A8MUBJ47vJ1jaBK472DzJcAL47vCAM47HvAN46QXAO0c4AP47sNBQ47qv8AonVBRzmd8Ahfa",
-   "slots": {
-    "Head": {
-     "id": 278318,
-     "name": "Headdress of Enduring Faith",
-     "enchant_id": "spell:15406",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Neck": {
-     "id": 1443,
-     "name": "Jeweled Amulet of Cainwyn",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Shoulders": {
-     "id": 280976,
-     "name": "Grovekeeper Pauldrons",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Back": {
-     "id": 278317,
-     "name": "Shroud of Vitality",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Chest": {
-     "id": 280974,
-     "name": "Grovekeeper Chestguard",
-     "enchant_id": "spell:20025",
-     "enchant": "Enchant Chest - Greater Stats"
-    },
-    "Wrist": {
-     "id": 278505,
-     "name": "Shackles of Lost Sisters",
-     "enchant_id": "spell:23802",
-     "enchant": "Enchant Bracer - Healing Power"
-    },
-    "Hands": {
-     "id": 278947,
-     "name": "Hands of the Ancestors",
-     "enchant_id": "spell:13948",
-     "enchant": "Enchant Gloves - Minor Haste"
-    },
-    "Waist": {
-     "id": 278272,
-     "name": "Belt of Restorative Gales",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Legs": {
-     "id": 280971,
-     "name": "Grovekeeper Legguards",
-     "enchant_id": "spell:15406",
-     "enchant": "Lesser Arcane Amalgamation"
-    },
-    "Feet": {
-     "id": 278522,
-     "name": "Footpads of the Sisterhood",
-     "enchant_id": "spell:1328948",
-     "enchant": "Enchant Boots - Speed"
-    },
-    "Ring 1": {
-     "id": 278498,
-     "name": "Astraea's Promise",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Ring 2": {
-     "id": 275983,
-     "name": "Warden's Signet of Resolve",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 1": {
-     "id": 272439,
-     "name": "Serenity Field",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Trinket 2": {
-     "id": 19288,
-     "name": "Darkmoon Card: Blue Dragon",
-     "enchant_id": null,
-     "enchant": null
-    },
-    "Main Hand": {
-     "id": 278223,
-     "name": "Fang of the Forlorn",
-     "enchant_id": "spell:1248757",
-     "enchant": "Enchant Weapon - Insight"
-    },
-    "Off Hand": {
-     "id": 15805,
-     "name": "Penelope's Rose",
-     "enchant_id": "spell:1219578",
-     "enchant": "Enchant Off-Hand - Excellent Spirit"
     }
    }
   },
@@ -189885,6 +189775,31 @@
    "ic": -1,
    "icon": "inv_glove_mail_raidshamanhyjalc60_d_01"
   },
+  "280965": {
+   "n": "Grovekeeper Handguards",
+   "q": 4,
+   "sl": "Hands",
+   "sub": "",
+   "v": [
+    20,
+    16,
+    8,
+    0,
+    1.0,
+    17
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_glove_leather_raiddruidhyjalc60_d_01"
+  },
   "280971": {
    "n": "Grovekeeper Legguards",
    "q": 4,
@@ -189959,6 +189874,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_shoulder_leather_raiddruidhyjalc60_d_01"
+  },
+  "280977": {
+   "n": "Grovekeeper Cover",
+   "q": 4,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    34,
+    18,
+    17,
+    5,
+    0,
+    21
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 70,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helm_leather_raiddruidhyjalc60_d_01"
   },
   "286429": {
    "n": "Big-Belly Belt",
@@ -191502,6 +191442,7 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Vasilisk": "Confirmados",
     "Paris": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Gagskull": "Confirmados",
@@ -191517,6 +191458,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Vasilisk": 316,
     "Paris": 348,
     "Axx (Ardi Beltza)": 141,
     "Gagskull": 224,

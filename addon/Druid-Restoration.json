@@ -354,140 +354,24 @@
    "objetos": [
     {
      "hueco": "Head",
-     "id": 278318,
-     "nombre": "Headdress of Enduring Faith",
+     "id": 280977,
+     "nombre": "Grovekeeper Cover",
      "ench": "Lesser Arcane Amalgamation (s:15406)",
-     "de": "Hyjal Summit · Elder Minderel"
+     "de": "Onyxia's Lair · Onyxia"
     },
     {
      "hueco": "Neck",
-     "id": 1443,
-     "nombre": "Jeweled Amulet of Cainwyn",
-     "de": "Drop de mundo (BOE)"
-    },
-    {
-     "hueco": "Shoulder",
-     "id": 279487,
-     "nombre": "Shoulders of the First Priestess",
-     "de": "Hyjal Summit · Anara Chillwind"
-    },
-    {
-     "hueco": "Back",
-     "id": 278317,
-     "nombre": "Shroud of Vitality",
-     "de": "Hyjal Summit · Elder Minderel"
-    },
-    {
-     "hueco": "Chest",
-     "id": 280974,
-     "nombre": "Grovekeeper Chestguard",
-     "ench": "Enchant Chest - Greater Stats",
-     "de": "Hyjal Summit · The Wild King"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 278505,
-     "nombre": "Shackles of Lost Sisters",
-     "ench": "Enchant Bracer - Healing Power",
-     "de": "Hyjal Summit · Kathris"
-    },
-    {
-     "hueco": "Hands",
-     "id": 278947,
-     "nombre": "Hands of the Ancestors",
-     "ench": "Enchant Gloves - Minor Haste",
-     "de": "The Barrow Deeps · Elder Tangleclaw"
-    },
-    {
-     "hueco": "Waist",
-     "id": 278272,
-     "nombre": "Belt of Restorative Gales",
-     "de": "Hyjal Summit · Sylvestris Dusksong"
-    },
-    {
-     "hueco": "Legs",
-     "id": 280971,
-     "nombre": "Grovekeeper Legguards",
-     "ench": "Lesser Arcane Amalgamation (s:15406)",
-     "de": "The Barrow Deeps · Sonya Darkhallow"
-    },
-    {
-     "hueco": "Feet",
-     "id": 278522,
-     "nombre": "Footpads of the Sisterhood",
-     "ench": "Enchant Boots - Speed",
-     "de": "Hyjal Summit · Council of Thorns"
-    },
-    {
-     "hueco": "Finger 1",
-     "id": 278498,
-     "nombre": "Astraea's Promise",
-     "de": "Hyjal Summit · Time-Lost Battalion"
-    },
-    {
-     "hueco": "Finger 2",
-     "id": 275983,
-     "nombre": "Warden's Signet of Resolve",
-     "de": "Reputación · The Watchers, exaltado"
-    },
-    {
-     "hueco": "Trinket 1",
-     "id": 272439,
-     "nombre": "Serenity Field",
-     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
-    },
-    {
-     "hueco": "Trinket 2",
-     "id": 19288,
-     "nombre": "Darkmoon Card: Blue Dragon",
-     "de": "Misión · Darkmoon Beast Deck"
-    },
-    {
-     "hueco": "Main Hand",
-     "id": 278223,
-     "nombre": "Fang of the Forlorn",
-     "ench": "Enchant Weapon - Insight",
-     "de": "Hyjal Summit · Elder Minderel"
-    },
-    {
-     "hueco": "Off Hand",
-     "id": 15805,
-     "nombre": "Penelope's Rose",
-     "ench": "Enchant Off-Hand - Excellent Spirit",
-     "de": "Misión · Kirtonos the Herald"
-    }
-   ]
-  },
-  {
-   "clase": "Druid",
-   "spec": "Restoration",
-   "lista": "raid",
-   "build": "T2 3 piezas",
-   "objetos": [
-    {
-     "hueco": "Head",
-     "id": 278318,
-     "nombre": "Headdress of Enduring Faith",
-     "ench": "Lesser Arcane Amalgamation (s:15406)",
-     "de": "Hyjal Summit · Elder Minderel"
-    },
-    {
-     "hueco": "Neck",
-     "id": 1443,
-     "nombre": "Jeweled Amulet of Cainwyn",
-     "de": "Drop de mundo (BOE)"
+     "id": 278913,
+     "nombre": "Umbrinoth's Heart",
+     "ench": "Enchant Necklace - Healing Power",
+     "de": "The Barrow Deeps · Umbrinoth"
     },
     {
      "hueco": "Shoulder",
      "id": 280976,
      "nombre": "Grovekeeper Pauldrons",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
      "de": "Hyjal Summit · Kathris the Haunted"
-    },
-    {
-     "hueco": "Back",
-     "id": 278317,
-     "nombre": "Shroud of Vitality",
-     "de": "Hyjal Summit · Elder Minderel"
     },
     {
      "hueco": "Chest",
@@ -495,20 +379,6 @@
      "nombre": "Grovekeeper Chestguard",
      "ench": "Enchant Chest - Greater Stats",
      "de": "Hyjal Summit · The Wild King"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 278505,
-     "nombre": "Shackles of Lost Sisters",
-     "ench": "Enchant Bracer - Healing Power",
-     "de": "Hyjal Summit · Kathris"
-    },
-    {
-     "hueco": "Hands",
-     "id": 278947,
-     "nombre": "Hands of the Ancestors",
-     "ench": "Enchant Gloves - Minor Haste",
-     "de": "The Barrow Deeps · Elder Tangleclaw"
     },
     {
      "hueco": "Waist",
@@ -529,6 +399,20 @@
      "nombre": "Footpads of the Sisterhood",
      "ench": "Enchant Boots - Speed",
      "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278505,
+     "nombre": "Shackles of Lost Sisters",
+     "ench": "Enchant Bracer - Healing Power",
+     "de": "Hyjal Summit · Kathris"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280965,
+     "nombre": "Grovekeeper Handguards",
+     "ench": "Enchant Gloves - Minor Haste",
+     "de": "The Barrow Deeps · Ravus"
     },
     {
      "hueco": "Finger 1",
@@ -555,6 +439,13 @@
      "de": "Misión · Darkmoon Beast Deck"
     },
     {
+     "hueco": "Back",
+     "id": 278317,
+     "nombre": "Shroud of Vitality",
+     "ench": "Enchant Cloak - Greater Resistance",
+     "de": "Hyjal Summit · Elder Minderel"
+    },
+    {
      "hueco": "Main Hand",
      "id": 278223,
      "nombre": "Fang of the Forlorn",
@@ -567,6 +458,12 @@
      "nombre": "Penelope's Rose",
      "ench": "Enchant Off-Hand - Excellent Spirit",
      "de": "Misión · Kirtonos the Herald"
+    },
+    {
+     "hueco": "Relic",
+     "id": 279250,
+     "nombre": "Idol of Swiftness",
+     "de": "Crafteo · Encantamiento"
     }
    ]
   }
