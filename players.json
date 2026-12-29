@@ -192968,6 +192968,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Kukucha": "Confirmados",
     "Paris": "Confirmados",
     "Kezz": "Confirmados",
     "Gagskull": "Confirmados",
@@ -192980,6 +192981,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Kukucha": 336,
     "Paris": 140,
     "Kezz": 248,
     "Gagskull": 224,
