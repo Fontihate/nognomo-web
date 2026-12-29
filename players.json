@@ -157778,7 +157778,6 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
     "time": 1798367096,
     "source": "log",
@@ -196084,11 +196083,13 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD FULL PAPAYA",
    "asis": {
+    "Brencor": "Confirmados",
     "Emsis": "Confirmados"
    },
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Brencor": 49,
     "Emsis": 43
    }
   },
@@ -196317,6 +196318,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Dormamu": "Confirmados",
+    "Typhosy": "Confirmados",
     "Kolmor": "Confirmados",
     "Yykk": "Confirmados",
     "Gyoon": "Confirmados",
@@ -196361,6 +196364,8 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Dormamu": 184,
+    "Typhosy": 344,
     "Kolmor": 173,
     "Yykk": 44,
     "Gyoon": 156,
