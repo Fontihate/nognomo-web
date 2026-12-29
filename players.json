@@ -196155,6 +196155,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Faletelol": "Confirmados",
     "Zeon": "Confirmados",
     "Kolmor": "Confirmados",
     "Yykk": "Confirmados",
@@ -196197,6 +196198,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Faletelol": 59,
     "Zeon": 15,
     "Kolmor": 173,
     "Yykk": 44,
@@ -196340,6 +196342,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Faletelol": "Confirmados",
     "Zeon": "Confirmados",
     "Dormamu": "Confirmados",
     "Typhosy": "Confirmados",
@@ -196387,6 +196390,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Faletelol": 59,
     "Zeon": 15,
     "Dormamu": 184,
     "Typhosy": 344,
