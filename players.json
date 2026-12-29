@@ -196113,6 +196113,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Vicentarro": "Confirmados",
+    "Cille": "Confirmados",
     "Critikarrier": "Confirmados",
     "Terrak": "Confirmados",
     "Talon": "Confirmados",
@@ -196134,6 +196136,8 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Vicentarro": 161,
+    "Cille": 22,
     "Critikarrier": 34,
     "Terrak": 20,
     "Talon": 346,
@@ -196239,6 +196243,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Vicentarro": "Confirmados",
+    "Cille": "Confirmados",
     "Critikarrier": "Confirmados",
     "Terrak": "Confirmados",
     "Talon": "Confirmados",
@@ -196262,6 +196268,8 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Vicentarro": 161,
+    "Cille": 22,
     "Critikarrier": 34,
     "Terrak": 20,
     "Talon": 346,
