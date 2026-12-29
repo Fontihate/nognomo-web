@@ -196157,6 +196157,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Yun Sam": "Confirmados",
     "Faletelol": "Confirmados",
     "Zeon": "Confirmados",
     "Kolmor": "Confirmados",
@@ -196200,6 +196201,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Yun Sam": 145,
     "Faletelol": 59,
     "Zeon": 15,
     "Kolmor": 173,
