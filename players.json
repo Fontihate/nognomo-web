@@ -192946,11 +192946,13 @@
     "TUAREN": "Confirmados",
     "Reckless": "Confirmados",
     "Vicentarro": "Confirmados",
-    "Critikarrier": "Confirmados"
+    "Critikarrier": "Confirmados",
+    "Ömeguita": "Banquillo"
    },
    "closes": 1798916400,
    "roster": false,
    "sets": {
+    "Ömeguita": 217,
     "Arcash/Deadkel": 62,
     "Faletelol": 59,
     "Reckless": 151,
