@@ -196113,6 +196113,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Critikarrier": "Confirmados",
     "Terrak": "Confirmados",
     "Talon": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
@@ -196133,6 +196134,7 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Critikarrier": 34,
     "Terrak": 20,
     "Talon": 346,
     "Arcash/Deadkel": 62,
@@ -196237,6 +196239,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Critikarrier": "Confirmados",
     "Terrak": "Confirmados",
     "Talon": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
@@ -196259,6 +196262,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Critikarrier": 34,
     "Terrak": 20,
     "Talon": 346,
     "Arcash/Deadkel": 62,
