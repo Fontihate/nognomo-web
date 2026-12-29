@@ -196088,6 +196088,32 @@
    }
   },
   {
+   "id": "rh-1587590685127614676",
+   "d": "2027-01-03",
+   "t": "17:00",
+   "n": "10 · Barrow Deeps",
+   "k": "raid10",
+   "note": "Lidera bladorz",
+   "asis": {
+    "Zeon": "Confirmados",
+    "robuyo": "Confirmados",
+    "Typhosy": "Confirmados",
+    "Kezz": "Confirmados",
+    "Ömeguita": "Confirmados",
+    "bladorz": "Confirmados"
+   },
+   "closes": 1798992000,
+   "roster": false,
+   "sets": {
+    "Zeon": 15,
+    "robuyo": 9,
+    "Typhosy": 344,
+    "Kezz": 248,
+    "Ömeguita": 217,
+    "bladorz": 5
+   }
+  },
+  {
    "id": "rh-1587528518173069334",
    "d": "2027-01-03",
    "t": "17:00",
