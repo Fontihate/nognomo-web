@@ -192665,6 +192665,7 @@
    "k": "raid",
    "note": "Lidera Emsis · Umbrinoth avance",
    "asis": {
+    "Caramba": "Confirmados",
     "Corle": "Confirmados",
     "Kilya": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
@@ -192675,6 +192676,7 @@
    "closes": 1798563600,
    "roster": false,
    "sets": {
+    "Caramba": 13,
     "Corle": 37,
     "Kilya": 11,
     "Mommy Issu - Titat": 33,
