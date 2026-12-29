@@ -192968,6 +192968,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Paris": "Confirmados",
     "Kezz": "Confirmados",
     "Gagskull": "Confirmados",
     "Talon": "Confirmados",
@@ -192979,6 +192980,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Paris": 140,
     "Kezz": 248,
     "Gagskull": 224,
     "Talon": 346,
@@ -193054,6 +193056,7 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Paris": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
     "Gagskull": "Confirmados",
     "xhe": "Confirmados",
@@ -193068,6 +193071,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Paris": 140,
     "Axx (Ardi Beltza)": 141,
     "Gagskull": 224,
     "xhe": 219,
