@@ -195968,38 +195968,6 @@
    }
   },
   {
-   "id": "rh-1585446645808758846",
-   "d": "2026-12-29",
-   "t": "21:30",
-   "n": "10 · Barrow Deeps",
-   "k": "raid10",
-   "note": "Lidera Thila · Sonya",
-   "asis": {
-    "Txojanba": "Confirmados",
-    "Docma": "Confirmados",
-    "Billy": "Confirmados",
-    "Terrak": "Confirmados",
-    "Alejandro Sombritas": "Confirmados",
-    "Lenaoxton": "Confirmados",
-    "Thila": "Confirmados",
-    "cicladosano": "Duda",
-    "xhe": "Tarde"
-   },
-   "closes": 1798359180,
-   "roster": false,
-   "sets": {
-    "cicladosano": 19,
-    "xhe": 219,
-    "Txojanba": 54,
-    "Docma": 38,
-    "Billy": 191,
-    "Terrak": 20,
-    "Alejandro Sombritas": 35,
-    "Lenaoxton": 63,
-    "Thila": 18
-   }
-  },
-  {
    "id": "rh-1585679457379811419",
    "d": "2026-12-30",
    "t": "17:00",
@@ -196051,7 +196019,7 @@
     "Thila": "Confirmados"
    },
    "closes": 1798660800,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Kay": 23,
     "Sacotico": 174,
@@ -196064,6 +196032,18 @@
     "Terrak": 20,
     "Txojanba": 54,
     "Thila": 18
+   },
+   "team": {
+    "Terrak": 20,
+    "Txojanba": 54,
+    "Thila": 18,
+    "Docma": 38,
+    "Sacotico": 174,
+    "xhe": 219,
+    "Kay": 23,
+    "Emar/Rata": 47,
+    "Billy": 191,
+    "Lenaoxton": 63
    }
   },
   {
@@ -196101,6 +196081,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Gloul": "Confirmados",
     "Kukucha": "Confirmados",
     "Paris": "Confirmados",
     "Kezz": "Confirmados",
@@ -196114,6 +196095,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Gloul": 169,
     "Kukucha": 336,
     "Paris": 348,
     "Kezz": 248,
