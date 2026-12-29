@@ -196113,6 +196113,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Ömeguita": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Docma": "Confirmados",
     "Grem": "Confirmados",
@@ -196129,6 +196130,7 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Ömeguita": 217,
     "Lenaoxton": 209,
     "Docma": 38,
     "Grem": 31,
@@ -196227,6 +196229,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Ömeguita": "Confirmados",
+    "Axx (Ardi Beltza)": "Confirmados",
     "Lenaoxton": "Confirmados",
     "Docma": "Confirmados",
     "Grem": "Confirmados",
@@ -196244,6 +196248,8 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Ömeguita": 217,
+    "Axx (Ardi Beltza)": 141,
     "Lenaoxton": 209,
     "Docma": 38,
     "Grem": 31,
