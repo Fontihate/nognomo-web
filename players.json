@@ -196150,13 +196150,14 @@
     "Emsis": "Confirmados",
     "Fuwar": "Confirmados",
     "Nardur": "Confirmados",
-    "Thila": "Confirmados",
     "bladorz": "Confirmados",
-    "Kay": "Confirmados"
+    "Kay": "Confirmados",
+    "Thila": "Duda"
    },
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Thila": 32,
     "Yykk": 44,
     "Gyoon": 156,
     "Emar/Rata": 47,
@@ -196189,7 +196190,6 @@
     "Emsis": 43,
     "Fuwar": 51,
     "Nardur": 138,
-    "Thila": 32,
     "bladorz": 5,
     "Kay": 23
    }
@@ -196333,14 +196333,15 @@
     "Hectortitas": "Confirmados",
     "Fuwar": "Confirmados",
     "Nardur": "Confirmados",
-    "Thila": "Confirmados",
     "bladorz": "Confirmados",
     "Emsis": "Confirmados",
-    "Kay": "Confirmados"
+    "Kay": "Confirmados",
+    "Thila": "Duda"
    },
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Thila": 32,
     "Yykk": 44,
     "Gyoon": 156,
     "Emar/Rata": 47,
@@ -196375,7 +196376,6 @@
     "Hectortitas": 159,
     "Fuwar": 51,
     "Nardur": 138,
-    "Thila": 32,
     "bladorz": 5,
     "Emsis": 43,
     "Kay": 23
