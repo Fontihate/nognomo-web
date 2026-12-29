@@ -64133,7 +64133,7 @@
    "tag": "resto gear",
    "source": "60upgrades",
    "url": "https://sixtyupgrades.com/forever/set/uM1MqNyjcLUJcdxPEfCcXw",
-   "updated": "2026-12-27T20:50:49+00:00",
+   "updated": "2026-12-29T16:38:40+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -64209,8 +64209,8 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 19288,
-     "name": "Darkmoon Card: Blue Dragon",
+     "id": 18470,
+     "name": "Royal Seal of Eldre'Thalas",
      "enchant_id": null,
      "enchant": null
     },
@@ -64264,7 +64264,7 @@
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-07T15:23:43+00:00",
+    "at": "2026-12-29T16:38:40+00:00",
     "slots": {
      "Head": {
       "id": 252561,
@@ -64370,22 +64370,7 @@
      }
     }
    },
-   "key": "79fac8b3f5a3",
    "alts": {
-    "Trinket 1": [
-     {
-      "id": 18470,
-      "name": "Royal Seal of Eldre'Thalas",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 13209,
-      "name": "Seal of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ],
     "Head": [
      {
       "id": 12587,
@@ -64474,6 +64459,20 @@
       "enchant": null
      }
     ],
+    "Trinket 1": [
+     {
+      "id": 13209,
+      "name": "Seal of the Dawn",
+      "enchant_id": null,
+      "enchant": null
+     },
+     {
+      "id": 19288,
+      "name": "Darkmoon Card: Blue Dragon",
+      "enchant_id": null,
+      "enchant": null
+     }
+    ],
     "Trinket 2": [
      {
       "id": 13965,
@@ -64513,7 +64512,6 @@
      }
     ]
    },
-   "log": "JDVXng6Mhq4mByL9",
    "prof": [
     {
      "id": 186,
@@ -66402,7 +66400,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcI4ixgBAQ4lHl5i46gJAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0c4AO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcI4ixgBAQ4lHl5i46gJAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0QGAO46QXBP0Qu0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 223,
@@ -196058,6 +196056,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · VAMOS A MATAR TODO JODER SI O SI VALE YA DE MORIR EN SONYA PUTOS CONOS SOIS MEGAGEIS(MARICONES) Y MISANDRICA.",
    "asis": {
+    "Talon": "Confirmados",
     "Tsugi": "Confirmados",
     "Cazalleta": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
@@ -196072,6 +196071,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Talon": 346,
     "Tsugi": 327,
     "Cazalleta": 208,
     "Arcash/Deadkel": 62,
@@ -196123,6 +196123,9 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Yykk": "Confirmados",
+    "Gyoon": "Confirmados",
+    "Emar/Rata": "Confirmados",
     "Corle": "Confirmados",
     "skiizik": "Confirmados",
     "Cazalleta": "Confirmados",
@@ -196159,6 +196162,9 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Yykk": 44,
+    "Gyoon": 156,
+    "Emar/Rata": 47,
     "Corle": 37,
     "skiizik": 150,
     "Cazalleta": 208,
@@ -196296,6 +196302,9 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Yykk": "Confirmados",
+    "Gyoon": "Confirmados",
+    "Emar/Rata": "Confirmados",
     "Corle": "Confirmados",
     "skiizik": "Confirmados",
     "robuyo": "Confirmados",
@@ -196335,6 +196344,9 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Yykk": 44,
+    "Gyoon": 156,
+    "Emar/Rata": 47,
     "Corle": 37,
     "skiizik": 150,
     "robuyo": 8,
