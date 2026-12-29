@@ -196077,6 +196077,22 @@
    }
   },
   {
+   "id": "rh-1587528518173069334",
+   "d": "2027-01-03",
+   "t": "17:00",
+   "n": "10 · BARROW DEEPS",
+   "k": "raid10",
+   "note": "Lidera Emsis · BD FULL PAPAYA",
+   "asis": {
+    "Emsis": "Confirmados"
+   },
+   "closes": 1798992000,
+   "roster": false,
+   "sets": {
+    "Emsis": 43
+   }
+  },
+  {
    "id": "rh-1587241063733534832",
    "d": "2027-01-03",
    "t": "19:00",
