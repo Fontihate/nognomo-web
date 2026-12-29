@@ -196195,6 +196195,7 @@
    "k": "raid10",
    "note": "Lidera Paris · Coalicion Galego-Canaria",
    "asis": {
+    "Muu Soliny": "Confirmados",
     "Gagskull": "Confirmados",
     "Inspector Debilleteras": "Confirmados",
     "Guiko": "Confirmados",
@@ -196211,6 +196212,7 @@
    "roster": true,
    "sets": {
     "Javixo (Bru Tota)": 245,
+    "Muu Soliny": 157,
     "Gagskull": 224,
     "Yun Sam": 145,
     "Gloul": 169,
@@ -196240,6 +196242,7 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Muu Soliny": "Confirmados",
     "Meuca": "Confirmados",
     "Terrak": "Confirmados",
     "Caramba": "Confirmados",
@@ -196260,6 +196263,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Muu Soliny": 157,
     "Meuca": 198,
     "Terrak": 20,
     "Caramba": 13,
@@ -196286,6 +196290,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "cicladosano": "Confirmados",
     "Cazalleta": "Confirmados",
     "Meuca": "Confirmados",
     "Txojanba": "Confirmados",
@@ -196321,6 +196326,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "cicladosano": 19,
     "Cazalleta": 208,
     "Meuca": 57,
     "Txojanba": 54,
