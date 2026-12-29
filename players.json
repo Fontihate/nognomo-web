@@ -64133,13 +64133,13 @@
    "spec": "Druid Restoration",
    "tag": "resto gear",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0c4AO46QXBP47sN0oOBQzAQ8AonVBRzmd8AhfbAS46QN",
-   "updated": "2026-12-29T16:41:58+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAARBB48VxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0c4AO46QXBP47sN0oOBQzAQ8AonVBRzmd8AhfbAS46QN",
+   "updated": "2026-12-29T19:31:28+00:00",
    "class": "druid",
    "slots": {
     "Head": {
-     "id": 252561,
-     "name": "Living Crown",
+     "id": 280977,
+     "name": "Grovekeeper Cover",
      "enchant_id": "spell:15406",
      "enchant": "Lesser Arcane Amalgamation"
     },
@@ -64241,7 +64241,7 @@
     }
    },
    "tree": {
-    "time": 1798562478,
+    "time": 1798572671,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -64265,11 +64265,11 @@
    },
    "role": "healer",
    "subido": {
-    "at": "2026-12-29T16:41:58+00:00",
+    "at": "2026-12-29T19:31:28+00:00",
     "slots": {
      "Head": {
-      "id": 252561,
-      "name": "Living Crown",
+      "id": 280977,
+      "name": "Grovekeeper Cover",
       "enchant_id": "spell:15406",
       "enchant": "Lesser Arcane Amalgamation"
      },
@@ -64378,6 +64378,12 @@
       "name": "Eye of Rend",
       "enchant_id": null,
       "enchant": null
+     },
+     {
+      "id": 252561,
+      "name": "Living Crown",
+      "enchant_id": "spell:15406",
+      "enchant": "Lesser Arcane Amalgamation"
      }
     ],
     "Neck": [
@@ -66395,7 +66401,7 @@
     ]
    ],
    "race": "high-order-skyborne",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcI4ixgBAQ4lHl5i46gJAARBB41ZxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0c4AO46QXBP47sN0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcI4ixgBAQ4lHl5i46gJAARBB48VxzgOBC0UD8AosCAD4vHBBF4vG_zJVAG46PuBH4vHDzgOBI4vG98A8MUBJ4vG-1jaBK4vHA8AqFSAL46P3AM1MeAN0c4AO46QXBP47sN0oOBQzAQ8AonVBRzmd8AhfbAS46QN"
   },
   {
    "id": 223,
