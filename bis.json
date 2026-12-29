@@ -4323,7 +4323,119 @@
   {
    "class": "warrior",
    "spec": "Warrior Fury",
-   "name": "Fase 1",
+   "name": "Tier 1 · Fase 1",
+   "autor": "",
+   "origen": "https://www.wowsims.com/forever/warrior/dps/?i=gt#eJyrYJU6wbOBmVWAUaqFkYud48Z/AYn3wlzsHKfaBSVusHGxcByfJMjFztHzX0DiszUXO8eW/wISj/m42DmWNAtK3AUxOhsEJZpFuFg4lvwT4GLnuAYz4cgkQYn7fFwsHFN6BblYOJb/E+Bi4bg5jZGLhWPjOpBda1oZJd6ATNj0SQDEYOHoahTU2sEqwcp1gIlhFFAEhD6MBiGdgdVdVi4GQlBoNH1TBYymb7qDXUxyxgbGBsZGhsaGBka6BqYGpsYGBsamhkZGhgYGRsaGAPLXNdY=",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD48UnBF47uU0oZAG47sEBH47u21UYBI48Uk0oXBJ472E0oKBK47vp8AolgAL48J0AM47sHAN0c5AO1MRBP47ts8AhfjBQz6M0oiBR47US0oiAS47xq",
+   "slots": {
+    "Head": {
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 279498,
+     "name": "Locket of Forbidden Love",
+     "enchant_id": "spell:1249019",
+     "enchant": "Enchant Necklace - Strength"
+    },
+    "Shoulders": {
+     "id": 280903,
+     "name": "Shoulders of Glory",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278412,
+     "name": "Cloak of the Unerring",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Chest": {
+     "id": 278452,
+     "name": "Warplate of Burden",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Wrist": {
+     "id": 278948,
+     "name": "Destructive Bindings",
+     "enchant_id": "spell:20010",
+     "enchant": "Enchant Bracer - Superior Strength"
+    },
+    "Hands": {
+     "id": 278537,
+     "name": "Great-Horn Gauntlets",
+     "enchant_id": "spell:1248640",
+     "enchant": "Enchant Gloves - Superior Strength"
+    },
+    "Waist": {
+     "id": 278308,
+     "name": "Moonsplitter Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 278486,
+     "name": "Mortal King Legguards",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280900,
+     "name": "Greaves of Glory",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Ring 1": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 278311,
+     "name": "Ring of Last Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 19289,
+     "name": "Darkmoon Card: Maelstrom",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 17068,
+     "name": "Deathbringer",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Off Hand": {
+     "id": 276786,
+     "name": "Quel'Shalla, the Perfect Darkness",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 278666,
+     "name": "Crystalstring Hornbow",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Warrior Fury",
+   "name": "WoWSims alt · Fase 1",
    "autor": "WoWSims",
    "origen": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG47sEBH47u21UYBI47ub0oXBJ472E0oKBK47vp8AolgAL48J0AM47sHAN0c5AO1MRBP0L88AhfjBQz6M0oiBR47US0oiAS47xq",
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBB47u41UYBC47-q8AorbAD471jBF47uU0oZAG47sEBH47u21UYBI47ub0oXBJ472E0oKBK47vp8AolgAL48J0AM47sHAN0c5AO1MRBP0L88AhfjBQz6M0oiBR47US0oiAS47xq",
