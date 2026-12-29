@@ -196058,6 +196058,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · VAMOS A MATAR TODO JODER SI O SI VALE YA DE MORIR EN SONYA PUTOS CONOS SOIS MEGAGEIS(MARICONES) Y MISANDRICA.",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Faletelol": "Confirmados",
     "TUAREN": "Confirmados",
@@ -196070,6 +196071,7 @@
    "roster": false,
    "sets": {
     "Ömeguita": 217,
+    "Cazalleta": 208,
     "Arcash/Deadkel": 62,
     "Faletelol": 59,
     "Reckless": 151,
@@ -196119,6 +196121,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Pendregon": "Confirmados",
     "Meuca": "Confirmados",
     "Txojanba": "Confirmados",
@@ -196152,6 +196155,7 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "Pendregon": 220,
     "Meuca": 57,
     "Txojanba": 54,
@@ -196282,6 +196286,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Meuca": "Confirmados",
     "Txojanba": "Confirmados",
     "Kukucha": "Confirmados",
@@ -196316,6 +196321,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "Meuca": 57,
     "Txojanba": 54,
     "Kukucha": 16,
