@@ -2565,12 +2565,6 @@
     "n": "Decayer's Drape"
    }
   ],
-  "Wand of Forgotten Wails": [
-   {
-    "id": 278667,
-    "n": "Sorrow's Reflection"
-   }
-  ],
   "Band of the Bound Wyrm": [
    {
     "id": 275982,
@@ -2587,20 +2581,16 @@
     "n": "Bracers of the Unmade King"
    }
   ],
-  "Decayer's Drape": [
-   {
-    "id": 278539,
-    "n": "Astral Veil"
-   }
-  ],
   "Weakness Analyzer": [
    {
     "id": 18467,
     "n": "Royal Seal of Eldre'Thalas"
-   },
+   }
+  ],
+  "Prism of Duality": [
    {
-    "id": 12930,
-    "n": "Briarwood Reed"
+    "id": 13968,
+    "n": "Eye of the Beast"
    }
   ],
   "Soulrip Staff": [
@@ -2609,10 +2599,10 @@
     "n": "Key to the Kingdom"
    }
   ],
-  "Prism of Duality": [
+  "Decayer's Drape": [
    {
-    "id": 18467,
-    "n": "Royal Seal of Eldre'Thalas"
+    "id": 278539,
+    "n": "Astral Veil"
    }
   ],
   "Leggings of Torment": [
@@ -2627,12 +2617,12 @@
   ],
   "Tearfall Bracers": [
    {
-    "id": 18497,
-    "n": "Sublime Wristguards"
-   },
-   {
     "id": 272555,
     "n": "Premier Legionnaire's Felweave Bracers"
+   },
+   {
+    "id": 18497,
+    "n": "Sublime Wristguards"
    }
   ],
   "Ban'thok Sash": [
@@ -2659,40 +2649,6 @@
     "n": "Eye of Orgrimmar"
    }
   ],
-  "Royal Seal of Eldre'Thalas": [
-   {
-    "id": 13968,
-    "n": "Eye of the Beast"
-   },
-   {
-    "id": 12930,
-    "n": "Briarwood Reed"
-   }
-  ],
-  "Sandworm Skin Gloves": [
-   {
-    "id": 14146,
-    "n": "Gloves of Spell Mastery"
-   },
-   {
-    "id": 226911,
-    "n": "Deathmist Wraps"
-   },
-   {
-    "id": 18408,
-    "n": "Inferno Gloves"
-   }
-  ],
-  "Omnicast Boots": [
-   {
-    "id": 272554,
-    "n": "Premier Centurion's Felweave Boots"
-   },
-   {
-    "id": 275606,
-    "n": "Venomspew Footpads"
-   }
-  ],
   "Channeler's Ring": [
    {
     "id": 275982,
@@ -2707,20 +2663,54 @@
     "n": "Eye of Orgrimmar"
    }
   ],
-  "Nacreous Shell Necklace": [
+  "Royal Seal of Eldre'Thalas": [
    {
-    "id": 23125,
-    "n": "Chains of the Lich"
+    "id": 13968,
+    "n": "Eye of the Beast"
    },
+   {
+    "id": 12930,
+    "n": "Briarwood Reed"
+   }
+  ],
+  "Sandworm Skin Gloves": [
+   {
+    "id": 226911,
+    "n": "Deathmist Wraps"
+   },
+   {
+    "id": 14146,
+    "n": "Gloves of Spell Mastery"
+   },
+   {
+    "id": 18408,
+    "n": "Inferno Gloves"
+   }
+  ],
+  "Nacreous Shell Necklace": [
    {
     "id": 19426,
     "n": "Orb of the Darkmoon"
+   },
+   {
+    "id": 23125,
+    "n": "Chains of the Lich"
    }
   ],
   "Therazane's Touch": [
    {
     "id": 19311,
     "n": "Tome of Fiery Arcana"
+   }
+  ],
+  "Omnicast Boots": [
+   {
+    "id": 272554,
+    "n": "Premier Centurion's Felweave Boots"
+   },
+   {
+    "id": 275606,
+    "n": "Venomspew Footpads"
    }
   ],
   "Sageblade": [
