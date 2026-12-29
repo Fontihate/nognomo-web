@@ -196089,6 +196089,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD FULL PAPAYA",
    "asis": {
+    "Corle": "Confirmados",
     "Yykk": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Brencor": "Confirmados",
@@ -196097,6 +196098,7 @@
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Corle": 37,
     "Yykk": 44,
     "Beren 🥔": 139,
     "Brencor": 49,
