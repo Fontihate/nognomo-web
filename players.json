@@ -196113,6 +196113,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Terrak": "Confirmados",
     "Talon": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Ömeguita": "Confirmados",
@@ -196132,6 +196133,7 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Terrak": 20,
     "Talon": 346,
     "Arcash/Deadkel": 62,
     "Ömeguita": 217,
@@ -196191,6 +196193,7 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Terrak": "Confirmados",
     "Caramba": "Confirmados",
     "calentito chill": "Confirmados",
     "Vasilisk": "Confirmados",
@@ -196209,6 +196212,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Terrak": 20,
     "Caramba": 13,
     "calentito chill": 28,
     "Vasilisk": 316,
@@ -196233,6 +196237,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Terrak": "Confirmados",
     "Talon": "Confirmados",
     "Arcash/Deadkel": "Confirmados",
     "Ömeguita": "Confirmados",
@@ -196254,6 +196259,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Terrak": 20,
     "Talon": 346,
     "Arcash/Deadkel": 62,
     "Ömeguita": 217,
