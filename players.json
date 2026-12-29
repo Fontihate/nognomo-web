@@ -196083,12 +196083,14 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD FULL PAPAYA",
    "asis": {
+    "Beren 🥔": "Confirmados",
     "Brencor": "Confirmados",
     "Emsis": "Confirmados"
    },
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Beren 🥔": 139,
     "Brencor": 49,
     "Emsis": 43
    }
