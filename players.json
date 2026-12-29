@@ -192968,6 +192968,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Kezz": "Confirmados",
     "Gagskull": "Confirmados",
     "Talon": "Confirmados",
     "Critikarrier": "Confirmados",
@@ -192978,6 +192979,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Kezz": 248,
     "Gagskull": 224,
     "Talon": 346,
     "Critikarrier": 34,
