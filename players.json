@@ -196113,6 +196113,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Txojanba": "Confirmados",
+    "Kukucha": "Confirmados",
     "Dayn": "Confirmados",
     "Sacotico": "Confirmados",
     "Billy": "Confirmados",
@@ -196142,6 +196144,8 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "Txojanba": 54,
+    "Kukucha": 16,
     "Dayn": 10,
     "Sacotico": 174,
     "Billy": 191,
@@ -196255,6 +196259,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Txojanba": "Confirmados",
+    "Kukucha": "Confirmados",
     "Dayn": "Confirmados",
     "Sacotico": "Confirmados",
     "Billy": "Confirmados",
@@ -196286,6 +196292,8 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Txojanba": 54,
+    "Kukucha": 16,
     "Dayn": 10,
     "Sacotico": 174,
     "Billy": 191,
