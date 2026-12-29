@@ -196121,6 +196121,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "skiizik": "Confirmados",
     "Cazalleta": "Confirmados",
     "Pendregon": "Confirmados",
     "Meuca": "Confirmados",
@@ -196155,6 +196156,7 @@
    "closes": 1799006400,
    "roster": false,
    "sets": {
+    "skiizik": 150,
     "Cazalleta": 208,
     "Pendregon": 220,
     "Meuca": 57,
@@ -196290,6 +196292,8 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "skiizik": "Confirmados",
+    "robuyo": "Confirmados",
     "cicladosano": "Confirmados",
     "Cazalleta": "Confirmados",
     "Meuca": "Confirmados",
@@ -196326,6 +196330,8 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "skiizik": 150,
+    "robuyo": 8,
     "cicladosano": 19,
     "Cazalleta": 208,
     "Meuca": 57,
