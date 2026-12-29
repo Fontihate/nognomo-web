@@ -113001,6 +113001,275 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vxU8BRvj6CHq4CXhDgNAAQABy0LBC0gD8AosDAD46Q1BF41Yk0oZAG46PsAHza2BI46QuzJPBJ46Rm8Aok3BKza3zHXAL46P4AM0ddAN48HhAOzJtBPy_88AhfjAQ0dbAS1Nd"
   },
   {
+   "id": 348,
+   "character": "Paris Healton",
+   "spec": "Paladin Retribution",
+   "tag": "Equipped",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB48VC1UYBC0PE8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_0oNAL0ddAM46P2AN1MRAOzJtBP46P78AhfjBQ48Ju0oiAS1aD",
+   "updated": "2026-12-29T09:03:52+00:00",
+   "class": "paladin",
+   "slots": {
+    "Head": {
+     "id": 280930,
+     "name": "Justice Crown",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 18404,
+     "name": "Onyxia Tooth Pendant",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 226969,
+     "name": "Soulforge Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 226973,
+     "name": "Soulforge Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 226971,
+     "name": "Soulforge Belt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 252606,
+     "name": "Pristine Scorpid Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 226974,
+     "name": "Soulforge Warboots",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 226970,
+     "name": "Soulforge Bracers",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226975,
+     "name": "Soulforge Gauntlets",
+     "enchant_id": "spell:20013",
+     "enchant": "Enchant Gloves - Greater Strength"
+    },
+    "Ring 1": {
+     "id": 19325,
+     "name": "Don Julio's Band",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 272406,
+     "name": "Channeler's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 13965,
+     "name": "Blackhand's Breadth",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 280206,
+     "name": "Abysswalker Greathammer",
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1798535004,
+    "source": "addon",
+    "points": {
+     "s20224": 5,
+     "s1237268": 2,
+     "s20262": 5,
+     "s20257": 5,
+     "s20189": 3,
+     "s9453": 1,
+     "s1310735": 1,
+     "s20049": 3,
+     "s20066": 1,
+     "s20375": 1,
+     "s20111": 3,
+     "s26022": 2,
+     "s1311087": 1,
+     "s1311074": 3,
+     "s20117": 3,
+     "s25956": 2,
+     "s20101": 5,
+     "s1311084": 5
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-29T09:03:52+00:00",
+    "slots": {
+     "Head": {
+      "id": 280930,
+      "name": "Justice Crown",
+      "enchant_id": "spell:22840",
+      "enchant": "Arcanum of Rapidity"
+     },
+     "Neck": {
+      "id": 18404,
+      "name": "Onyxia Tooth Pendant",
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
+     },
+     "Shoulders": {
+      "id": 226969,
+      "name": "Soulforge Spaulders",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 226973,
+      "name": "Soulforge Breastplate",
+      "enchant_id": "spell:20025",
+      "enchant": "Enchant Chest - Greater Stats"
+     },
+     "Waist": {
+      "id": 226971,
+      "name": "Soulforge Belt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 252606,
+      "name": "Pristine Scorpid Leggings",
+      "enchant_id": "spell:22840",
+      "enchant": "Arcanum of Rapidity"
+     },
+     "Feet": {
+      "id": 226974,
+      "name": "Soulforge Warboots",
+      "enchant_id": "spell:20023",
+      "enchant": "Enchant Boots - Greater Agility"
+     },
+     "Wrist": {
+      "id": 226970,
+      "name": "Soulforge Bracers",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     },
+     "Hands": {
+      "id": 226975,
+      "name": "Soulforge Gauntlets",
+      "enchant_id": "spell:20013",
+      "enchant": "Enchant Gloves - Greater Strength"
+     },
+     "Ring 1": {
+      "id": 19325,
+      "name": "Don Julio's Band",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 13965,
+      "name": "Blackhand's Breadth",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": "spell:1219587",
+      "enchant": "Enchant Cloak - Agility"
+     },
+     "Main Hand": {
+      "id": 280206,
+      "name": "Abysswalker Greathammer",
+      "enchant_id": "spell:20034",
+      "enchant": "Enchant Weapon - Crusader"
+     },
+     "Ranged": {
+      "id": 23203,
+      "name": "Libram of Fervor",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "prof": [
+    {
+     "id": 186,
+     "name": "Mining",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 164,
+     "name": "Blacksmithing",
+     "skill": 251,
+     "max": 300
+    },
+    {
+     "id": 185,
+     "name": "Cooking",
+     "skill": 289,
+     "max": 300
+    },
+    {
+     "id": 356,
+     "name": "Fishing",
+     "skill": 191,
+     "max": 225
+    },
+    {
+     "id": 129,
+     "name": "First Aid",
+     "skill": 152,
+     "max": 225
+    }
+   ],
+   "seen": [],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcJ4f0gCDkjR4iKh5H6hjJAAQBB48VC1UYBC0PE8AosBAD4vJ5BF4vJ90oZAG4vJ7BH41ae1UYBI4vJ-0oXBJ4vJ68AhvwBK4vJ_0oNAL0ddAM46P2AN1MRAOzJtBP46P78AhfjBQ48Ju0oiAS1aD"
+  },
+  {
    "id": 220,
    "character": "Pendregon Sabroson",
    "spec": "Druid Feral DPS",
