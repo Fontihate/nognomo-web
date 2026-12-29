@@ -10,6 +10,7 @@
      "hueco": "Head",
      "id": 22267,
      "nombre": "Spellweaver's Turban",
+     "ench": "Arcanum of Focus",
      "de": "Blackrock Spire · General Drakkisath"
     },
     {
@@ -29,6 +30,7 @@
      "hueco": "Chest",
      "id": 14136,
      "nombre": "Robe of Winter Night",
+     "ench": "Mystic Rugged Armor Kit",
      "de": "Crafteo · Sastrería"
     },
     {
@@ -41,6 +43,7 @@
      "hueco": "Legs",
      "id": 22342,
      "nombre": "Leggings of Torment",
+     "ench": "Arcanum of Focus",
      "de": "Blackrock Spire · Lord Valthalak"
     },
     {
@@ -61,6 +64,7 @@
      "hueco": "Hands",
      "id": 18407,
      "nombre": "Felcloth Gloves",
+     "ench": "Mystic Rugged Armor Kit",
      "de": "Crafteo · Sastrería"
     },
     {
@@ -124,6 +128,7 @@
      "hueco": "Head",
      "id": 278280,
      "nombre": "Tempestwing Circlet",
+     "ench": "Arcanum of Focus",
      "de": "Hyjal Summit · Sylvestris Dusksong"
     },
     {
@@ -143,6 +148,7 @@
      "hueco": "Chest",
      "id": 14153,
      "nombre": "Robe of the Void",
+     "ench": "Mystic Rugged Armor Kit",
      "de": "Crafteo · Sastrería"
     },
     {
@@ -155,6 +161,7 @@
      "hueco": "Legs",
      "id": 279495,
      "nombre": "Leggings of Overwhelming Power",
+     "ench": "Arcanum of Focus",
      "de": "The Barrow Deeps · Well of Sorrow"
     },
     {
@@ -175,6 +182,7 @@
      "hueco": "Hands",
      "id": 278971,
      "nombre": "Gloves of Distant Self",
+     "ench": "Mystic Rugged Armor Kit",
      "de": "The Barrow Deeps · Del'lynar's Effects"
     },
     {

@@ -10,6 +10,7 @@
      "hueco": "Head",
      "id": 22267,
      "nombre": "Spellweaver's Turban",
+     "ench": "Arcanum of Focus",
      "de": "Blackrock Spire · General Drakkisath"
     },
     {
@@ -29,6 +30,7 @@
      "hueco": "Chest",
      "id": 280057,
      "nombre": "Robes of Dark Summons",
+     "ench": "Mystic Rugged Armor Kit",
      "de": "Blackmaw Hold · Impaan the Imprisoner"
     },
     {
@@ -41,6 +43,7 @@
      "hueco": "Legs",
      "id": 13170,
      "nombre": "Skyshroud Leggings",
+     "ench": "Arcanum of Focus",
      "de": "Blackrock Spire · Highlord Omokk"
     },
     {
@@ -126,6 +129,7 @@
      "hueco": "Head",
      "id": 22267,
      "nombre": "Spellweaver's Turban",
+     "ench": "Arcanum of Rapidity (s:22840)",
      "de": "Blackrock Spire · General Drakkisath"
     },
     {
@@ -145,6 +149,7 @@
      "hueco": "Chest",
      "id": 280057,
      "nombre": "Robes of Dark Summons",
+     "ench": "Mystic Rugged Armor Kit",
      "de": "Blackmaw Hold · Impaan the Imprisoner"
     },
     {
@@ -157,6 +162,7 @@
      "hueco": "Legs",
      "id": 13170,
      "nombre": "Skyshroud Leggings",
+     "ench": "Arcanum of Focus",
      "de": "Blackrock Spire · Highlord Omokk"
     },
     {
@@ -241,6 +247,7 @@
      "hueco": "Head",
      "id": 280887,
      "nombre": "Demonheart Skullcap",
+     "ench": "Arcanum of Rapidity (s:22840)",
      "de": "Onyxia's Lair · Onyxia"
     },
     {
@@ -260,6 +267,7 @@
      "hueco": "Chest",
      "id": 280883,
      "nombre": "Demonheart Robes",
+     "ench": "Mystic Rugged Armor Kit",
      "de": "Hyjal Summit · The Wild King"
     },
     {
@@ -272,6 +280,7 @@
      "hueco": "Legs",
      "id": 280886,
      "nombre": "Demonheart Leggings",
+     "ench": "Arcanum of Focus",
      "de": "The Barrow Deeps · Sonya Darkhallow"
     },
     {
@@ -350,6 +359,7 @@
      "hueco": "Head",
      "id": 280887,
      "nombre": "Demonheart Skullcap",
+     "ench": "Arcanum of Rapidity (s:22840)",
      "de": "Onyxia's Lair · Onyxia"
     },
     {
@@ -369,6 +379,7 @@
      "hueco": "Chest",
      "id": 280883,
      "nombre": "Demonheart Robes",
+     "ench": "Mystic Rugged Armor Kit",
      "de": "Hyjal Summit · The Wild King"
     },
     {
@@ -381,6 +392,7 @@
      "hueco": "Legs",
      "id": 280886,
      "nombre": "Demonheart Leggings",
+     "ench": "Arcanum of Focus",
      "de": "The Barrow Deeps · Sonya Darkhallow"
     },
     {

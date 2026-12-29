@@ -3689,14 +3689,14 @@
    "spec": "Warlock Affliction",
    "name": "Wrack DS · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB47roBC47u_8AosBAD472CAFzMpAG0PFAH47-nBI47uf8A8MUBJ0hr8AhvwAK472bAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB47roBC47u_8AosBAD472CAFzMpAG0PFAH47-nBI47uf8A8MUBJ0hr8AhvwAK472bAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB47ro1UcBC47u_8AosBAD472CBFzMp8AqFSAG0PFBH47-n1UcBI47uf8A8MUBJ0hr8AhvwBK472b8AqFSAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB47ro1UcBC47u_8AosBAD472CBFzMp8AqFSAG0PFBH47-n1UcBI47uf8A8MUBJ0hr8AhvwBK472b8AqFSAL472lAM47HuAN0QDAO46QWAP47vrBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 278280,
      "name": "Tempestwing Circlet",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 278495,
@@ -3713,8 +3713,8 @@
     "Chest": {
      "id": 14153,
      "name": "Robe of the Void",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 18405,
@@ -3725,8 +3725,8 @@
     "Legs": {
      "id": 279495,
      "name": "Leggings of Overwhelming Power",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Feet": {
      "id": 278463,
@@ -3743,8 +3743,8 @@
     "Hands": {
      "id": 278971,
      "name": "Gloves of Distant Self",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 278981,
@@ -3795,14 +3795,14 @@
    "spec": "Warlock Demonology",
    "name": "Fire Demo · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwAK472bAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB48UX1UcBC47u_8AosBAD472CBF48UT8AqFSAG0PFBH48UW1UcBI48UZ8A8MUBJ473n8AhvwBK472b8AqFSAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB48UX1UcBC47u_8AosBAD472CBF48UT8AqFSAG0PFBH48UW1UcBI48UZ8A8MUBJ473n8AhvwBK472b8AqFSAL472lAM47tbAN47sAAO46QWAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
      "name": "Demonheart Skullcap",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Neck": {
      "id": 278495,
@@ -3819,8 +3819,8 @@
     "Chest": {
      "id": 280883,
      "name": "Demonheart Robes",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 18405,
@@ -3831,8 +3831,8 @@
     "Legs": {
      "id": 280886,
      "name": "Demonheart Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Feet": {
      "id": 280889,
@@ -3849,8 +3849,8 @@
     "Hands": {
      "id": 278971,
      "name": "Gloves of Distant Self",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 278981,
@@ -3901,14 +3901,14 @@
    "spec": "Warlock Demonology",
    "name": "Shadow Demo · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH47-nBI47uf8A8MUBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD472CAF48UTAG0PFAH47-nBI47uf8A8MUBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB48UX1UYBC47u_8AosBAD472CBF48UT8AqFSAG0PFBH47-n1UYBI47uf8A8MUBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB48UX1UYBC47u_8AosBAD472CBF48UT8AqFSAG0PFBH47-n1UYBI47uf8A8MUBJ47qi8AhvwBK472bzJcAL472lAM47tbAN47sAAO46QWAP47vrBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
      "name": "Demonheart Skullcap",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 278495,
@@ -3925,8 +3925,8 @@
     "Chest": {
      "id": 280883,
      "name": "Demonheart Robes",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 18405,
@@ -3937,8 +3937,8 @@
     "Legs": {
      "id": 279495,
      "name": "Leggings of Overwhelming Power",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Feet": {
      "id": 278463,
@@ -4007,14 +4007,14 @@
    "spec": "Warlock Destruction",
    "name": "Incinerate DS · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB48UX1UYBC47u_8AosBAD48USBF48UT8AqFSAG0PFBH48UW1UcBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB48UX1UYBC47u_8AosBAD48USBF48UT8AqFSAG0PFBH48UW1UcBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47xv8AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
      "name": "Demonheart Skullcap",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 278495,
@@ -4031,8 +4031,8 @@
     "Chest": {
      "id": 280883,
      "name": "Demonheart Robes",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 18405,
@@ -4043,8 +4043,8 @@
     "Legs": {
      "id": 280886,
      "name": "Demonheart Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Feet": {
      "id": 280889,
@@ -4113,14 +4113,14 @@
    "spec": "Warlock Destruction",
    "name": "Incinerate Pandemic · Fase 1",
    "autor": "xnwlk",
-   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQAB48UXBC47u_8AosBAD48USAF48UTAG0PFAH48UWBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
+   "origen": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB48UX1UYBC47u_8AosBAD48USBF48UT8AqFSAG0PFBH48UW1UcBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAAQBB48UX1UYBC47u_8AosBAD48USBF48UT8AqFSAG0PFBH48UW1UcBI48UZ8A8MUBJ473n8AhvwBK472bzJcAL472lAM47HuAN0QDAO46QWAP47reBQ47q18AhfcAS47qy",
    "slots": {
     "Head": {
      "id": 280887,
      "name": "Demonheart Skullcap",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
     },
     "Neck": {
      "id": 278495,
@@ -4137,8 +4137,8 @@
     "Chest": {
      "id": 280883,
      "name": "Demonheart Robes",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
      "id": 18405,
@@ -4149,8 +4149,8 @@
     "Legs": {
      "id": 280886,
      "name": "Demonheart Leggings",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:22844",
+     "enchant": "Arcanum of Focus"
     },
     "Feet": {
      "id": 280889,
