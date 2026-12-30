@@ -215528,6 +215528,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · VAMOS A MATAR TODO JODER SI O SI VALE YA DE MORIR EN SONYA PUTOS CONOS SOIS MEGAGEIS(MARICONES) Y MISANDRICA.",
    "asis": {
+    "Rega": "Confirmados",
     "Stenald": "Confirmados",
     "Meuca": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
@@ -215602,6 +215603,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Hectortitas": "Confirmados",
     "Vasilisk": "Confirmados",
     "Meuca": "Confirmados",
     "Nardur": "Confirmados",
@@ -215617,6 +215619,7 @@
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Hectortitas": 159,
     "Vasilisk": 154,
     "Meuca": 198,
     "Nardur": 138,
@@ -215638,6 +215641,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Yun Sam": "Confirmados",
     "Terrak": "Confirmados",
     "Meuca": "Confirmados",
     "Gloul": "Confirmados",
@@ -215654,6 +215658,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Yun Sam": 145,
     "Terrak": 20,
     "Meuca": 198,
     "Gloul": 169,
