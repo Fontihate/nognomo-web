@@ -196128,6 +196128,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "skiizik": "Confirmados",
     "Dormamu": "Confirmados",
     "Zeon": "Confirmados",
     "robuyo": "Confirmados",
@@ -196139,6 +196140,7 @@
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "skiizik": 150,
     "Dormamu": 152,
     "Zeon": 15,
     "robuyo": 9,
