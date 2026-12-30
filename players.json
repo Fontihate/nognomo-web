@@ -215528,6 +215528,7 @@
    "k": "raid10",
    "note": "Lidera Vicentarro · VAMOS A MATAR TODO JODER SI O SI VALE YA DE MORIR EN SONYA PUTOS CONOS SOIS MEGAGEIS(MARICONES) Y MISANDRICA.",
    "asis": {
+    "Stenald": "Confirmados",
     "Meuca": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Talon": "Confirmados",
@@ -215565,6 +215566,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD FULL PAPAYA",
    "asis": {
+    "Talon": "Confirmados",
     "Czecras": "Confirmados",
     "Meuca": "Confirmados",
     "Kilya": "Confirmados",
@@ -215579,6 +215581,7 @@
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Talon": 346,
     "Czecras": 171,
     "Meuca": 198,
     "Kilya": 11,
