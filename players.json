@@ -215565,6 +215565,7 @@
    "k": "raid10",
    "note": "Lidera Emsis · BD FULL PAPAYA",
    "asis": {
+    "Czecras": "Confirmados",
     "Meuca": "Confirmados",
     "Kilya": "Confirmados",
     "Mommy Issu - Titat": "Confirmados",
@@ -215578,6 +215579,7 @@
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Czecras": 171,
     "Meuca": 198,
     "Kilya": 11,
     "Mommy Issu - Titat": 33,
