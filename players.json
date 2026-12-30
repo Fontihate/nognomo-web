@@ -215621,6 +215621,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Terrak": "Confirmados",
     "Meuca": "Confirmados",
     "Gloul": "Confirmados",
     "Kukucha": "Confirmados",
@@ -215636,6 +215637,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Terrak": 20,
     "Meuca": 198,
     "Gloul": 169,
     "Kukucha": 336,
@@ -215655,6 +215657,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Beren 🥔": "Confirmados",
     "Paris": "Confirmados",
     "Kezz": "Confirmados",
     "Dormamu": "Confirmados",
@@ -215705,6 +215708,7 @@
    "sets": {
     "Critikarrier": 34,
     "Thila": 32,
+    "Beren 🥔": 139,
     "Paris": 348,
     "Kezz": 248,
     "Dormamu": 184,
@@ -215856,6 +215860,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Beren 🥔": "Confirmados",
     "Paris": "Confirmados",
     "Kezz": "Confirmados",
     "Yun Sam": "Confirmados",
@@ -215912,6 +215917,7 @@
     "Cille": 22,
     "Critikarrier": 34,
     "Thila": 32,
+    "Beren 🥔": 139,
     "Paris": 348,
     "Kezz": 248,
     "Yun Sam": 145,
