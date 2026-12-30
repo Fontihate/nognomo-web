@@ -1463,6 +1463,10 @@
    {
     "id": 19289,
     "n": "Darkmoon Card: Maelstrom"
+   },
+   {
+    "id": 13965,
+    "n": "Blackhand's Breadth"
    }
   ],
   "Convergence Plate": [
@@ -1481,6 +1485,106 @@
     "n": "Huntmaster's Gauntlets"
    }
   ],
+  "Locket of Forbidden Love": [
+   {
+    "id": 278271,
+    "n": "Seed of Unreason"
+   }
+  ],
+  "Justice Leggings": [
+   {
+    "id": 278932,
+    "n": "Undertow Legplates"
+   },
+   {
+    "id": 278414,
+    "n": "Miststalker Leggings"
+   },
+   {
+    "id": 252606,
+    "n": "Pristine Scorpid Leggings"
+   },
+   {
+    "id": 250598,
+    "n": "Champion's Legplates"
+   }
+  ],
+  "Gorget of Remorse": [
+   {
+    "id": 279498,
+    "n": "Locket of Forbidden Love"
+   },
+   {
+    "id": 278495,
+    "n": "King's Covenant"
+   }
+  ],
+  "Justice Spaulders": [
+   {
+    "id": 278915,
+    "n": "Pauldrons of Shattered Summits"
+   }
+  ],
+  "Winterhide Cinch": [
+   {
+    "id": 278268,
+    "n": "Girdle of Living Granite"
+   },
+   {
+    "id": 279517,
+    "n": "Frost Giant Belt"
+   },
+   {
+    "id": 278916,
+    "n": "Waistguard of Hidden Splendor"
+   },
+   {
+    "id": 278308,
+    "n": "Moonsplitter Cord"
+   }
+  ],
+  "Wyr'raendor, the Rotcleaver": [
+   {
+    "id": 280206,
+    "n": "Abysswalker Greathammer"
+   },
+   {
+    "id": 278661,
+    "n": "Hexcalibur"
+   }
+  ],
+  "Justice Greaves": [
+   {
+    "id": 278459,
+    "n": "Direclaw Greaves"
+   }
+  ],
+  "Cloak of the Verdant Conclave": [
+   {
+    "id": 18204,
+    "n": "Eskhandar's Pelt"
+   },
+   {
+    "id": 17078,
+    "n": "Sapphiron Drape"
+   },
+   {
+    "id": 278215,
+    "n": "Drape of the Black Thorn"
+   }
+  ],
+  "Libram of Fervor": [
+   {
+    "id": 272435,
+    "n": "Libram of Law"
+   }
+  ],
+  "Justice Gauntlets": [
+   {
+    "id": 278537,
+    "n": "Great-Horn Gauntlets"
+   }
+  ],
   "Destiny": [
    {
     "id": 272682,
@@ -1497,12 +1601,6 @@
    {
     "id": 250598,
     "n": "Champion's Legplates"
-   }
-  ],
-  "Channeler's Ring": [
-   {
-    "id": 275982,
-    "n": "Warden's Signet of Brilliance"
    }
   ]
  },
