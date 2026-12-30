@@ -70183,10 +70183,10 @@
    "id": 341,
    "character": "Falete Mandokiriano",
    "spec": "Druid Feral DPS",
-   "tag": "",
-   "source": "log",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABy0LBCzgT8AosDADzSHBF41YkzJVAGy-kBHza58AqFUBIyyW0oXBJ1Kc8Aok3BK0ZJ0oMAL0ERAM0NeANy95AOzJtBPy_88AhfjBQ0PU0oeAS1Z-",
-   "updated": "2026-12-26T02:31:18+00:00",
+   "tag": "OS Feral Dps",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcAAAAAQABy0LBCzgT8AosDADzSHBF41YkzJVAGy-kBHza58AqFUBIyyW0oXBJ1Kc8Aok3BK0ZJ0oMAL0ERAM0NeANyoHAOzJtBPy_88AhfjBQ0PU0oeAS1Z-",
+   "updated": "2026-12-30T19:13:12+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -70256,8 +70256,8 @@
      "enchant": null
     },
     "Trinket 1": {
-     "id": 13209,
-     "name": "Seal of the Dawn",
+     "id": 11815,
+     "name": "Hand of Justice",
      "enchant_id": null,
      "enchant": null
     },
@@ -70286,10 +70286,9 @@
      "enchant": null
     }
    },
-   "dormido": true,
    "tree": {
-    "time": 1798252251,
-    "source": "log",
+    "time": 1798657952,
+    "source": "addon",
     "points": {
      "s1223081": 5,
      "s1223082": 2,
@@ -70298,22 +70297,22 @@
      "s17056": 3,
      "s17002": 2,
      "s16966": 3,
-     "s16998": 2,
      "s16942": 2,
-     "s16972": 3,
-     "s1328613": 1,
      "s16958": 2,
-     "s17007": 1,
+     "s16998": 2,
      "s1223242": 2,
+     "s1328613": 1,
+     "s16972": 3,
      "s1223246": 5,
+     "s17007": 1,
      "s1322605": 1,
-     "s17003": 5,
-     "s17069": 5
+     "s17069": 5,
+     "s17003": 5
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-26T02:31:18+00:00",
+    "at": "2026-12-30T19:13:12+00:00",
     "slots": {
      "Head": {
       "id": 12587,
@@ -70382,8 +70381,8 @@
       "enchant": null
      },
      "Trinket 1": {
-      "id": 13209,
-      "name": "Seal of the Dawn",
+      "id": 11815,
+      "name": "Hand of Justice",
       "enchant_id": null,
       "enchant": null
      },
@@ -70446,8 +70445,8 @@
     }
    ],
    "seen": [],
-   "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vyU8BRvj56Hq4CXhDgNAAQABy0LBCzgT8AosDADzSHBF41YkzJVAGy-kBHza58AqFUBIyyW0oXBJ1Kc8Aok3BK0ZJ0oMAL0ERAM0NeANy95AOzJtBPy_88AhfjBQ0PU0oeAS1Z-"
+   "race": "high-order-skyborne",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/high-order-skyborne/FQBgcG0vyU8BRvj56Hq4CXhDgNAAQABy0LBCzgT8AosDADzSHBF41YkzJVAGy-kBHza58AqFUBIyyW0oXBJ1Kc8Aok3BK0ZJ0oMAL0ERAM0NeANyoHAOzJtBPy_88AhfjBQ0PU0oeAS1Z-"
   },
   {
    "id": 59,
@@ -70825,6 +70824,12 @@
      }
     ],
     "Trinket 1": [
+     {
+      "id": 11815,
+      "name": "Hand of Justice",
+      "enchant_id": null,
+      "enchant": null
+     },
      {
       "id": 13209,
       "name": "Seal of the Dawn",
@@ -203143,6 +203148,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_chest_cloth_07"
+  },
+  "11815": {
+   "n": "Hand of Justice",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 58,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_talisman_01"
   },
   "11819": {
    "n": "Second Wind",
