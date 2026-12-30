@@ -215882,6 +215882,7 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Cazalleta": "Confirmados",
     "Tsugi": "Confirmados",
     "Vasilisk": "Confirmados",
     "Gyoon": "Confirmados",
@@ -215905,6 +215906,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Cazalleta": 208,
     "Tsugi": 327,
     "Vasilisk": 154,
     "Gyoon": 156,
