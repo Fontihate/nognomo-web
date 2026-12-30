@@ -4840,6 +4840,7 @@
      "enchant": "Sniper Scope"
     }
    },
+   "dormido": true,
    "role": "dps",
    "subido": {
     "at": "2026-12-07T11:33:14+00:00",
