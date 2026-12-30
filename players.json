@@ -215603,6 +215603,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Grem": "Confirmados",
     "Hectortitas": "Confirmados",
     "Vasilisk": "Confirmados",
     "Meuca": "Confirmados",
@@ -215619,6 +215620,7 @@
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Grem": 31,
     "Hectortitas": 159,
     "Vasilisk": 154,
     "Meuca": 198,
