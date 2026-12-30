@@ -215681,6 +215681,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Vasilisk": "Confirmados",
     "sneats": "Confirmados",
     "vak3ro": "Confirmados",
     "Gloul": "Confirmados",
@@ -215737,6 +215738,7 @@
    "sets": {
     "Critikarrier": 34,
     "Thila": 32,
+    "Vasilisk": 154,
     "sneats": 39,
     "vak3ro": 24,
     "Gloul": 169,
@@ -215894,6 +215896,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Vasilisk": "Confirmados",
     "sneats": "Confirmados",
     "vak3ro": "Confirmados",
     "Gloul": "Confirmados",
@@ -215956,6 +215959,7 @@
     "Cille": 22,
     "Critikarrier": 34,
     "Thila": 32,
+    "Vasilisk": 154,
     "sneats": 39,
     "vak3ro": 24,
     "Gloul": 169,
