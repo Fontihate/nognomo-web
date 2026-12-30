@@ -196091,6 +196091,36 @@
    }
   },
   {
+   "id": "rh-1587528518173069334",
+   "d": "2027-01-03",
+   "t": "17:00",
+   "n": "10 · BARROW DEEPS",
+   "k": "raid10",
+   "note": "Lidera Emsis · BD FULL PAPAYA",
+   "asis": {
+    "Kilya": "Confirmados",
+    "Mommy Issu - Titat": "Confirmados",
+    "calentito chill": "Confirmados",
+    "Corle": "Confirmados",
+    "Yykk": "Confirmados",
+    "Beren 🥔": "Confirmados",
+    "Brencor": "Confirmados",
+    "Emsis": "Confirmados"
+   },
+   "closes": 1798992000,
+   "roster": false,
+   "sets": {
+    "Kilya": 11,
+    "Mommy Issu - Titat": 33,
+    "calentito chill": 28,
+    "Corle": 37,
+    "Yykk": 44,
+    "Beren 🥔": 139,
+    "Brencor": 49,
+    "Emsis": 43
+   }
+  },
+  {
    "id": "rh-1587590685127614676",
    "d": "2027-01-03",
    "t": "17:00",
@@ -196116,34 +196146,6 @@
     "Kezz": 248,
     "Ömeguita": 217,
     "bladorz": 5
-   }
-  },
-  {
-   "id": "rh-1587528518173069334",
-   "d": "2027-01-03",
-   "t": "17:00",
-   "n": "10 · BARROW DEEPS",
-   "k": "raid10",
-   "note": "Lidera Emsis · BD FULL PAPAYA",
-   "asis": {
-    "Mommy Issu - Titat": "Confirmados",
-    "calentito chill": "Confirmados",
-    "Corle": "Confirmados",
-    "Yykk": "Confirmados",
-    "Beren 🥔": "Confirmados",
-    "Brencor": "Confirmados",
-    "Emsis": "Confirmados"
-   },
-   "closes": 1798992000,
-   "roster": false,
-   "sets": {
-    "Mommy Issu - Titat": 33,
-    "calentito chill": 28,
-    "Corle": 37,
-    "Yykk": 44,
-    "Beren 🥔": 139,
-    "Brencor": 49,
-    "Emsis": 43
    }
   },
   {
@@ -196188,6 +196190,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kilya": "Confirmados",
     "Czecras": "Confirmados",
     "Yun Sam": "Confirmados",
     "Faletelol": "Confirmados",
@@ -196233,6 +196236,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Kilya": 11,
     "Czecras": 171,
     "Yun Sam": 145,
     "Faletelol": 59,
@@ -196379,6 +196383,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Kilya": "Confirmados",
     "Czecras": "Confirmados",
     "Feromona": "Confirmados",
     "Faletelol": "Confirmados",
@@ -196429,6 +196434,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Kilya": 11,
     "Czecras": 171,
     "Feromona": 223,
     "Faletelol": 59,
