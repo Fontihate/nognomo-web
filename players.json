@@ -212659,6 +212659,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Nardur": "Confirmados",
     "skiizik": "Confirmados",
     "Dormamu": "Confirmados",
     "Zeon": "Confirmados",
@@ -212671,6 +212672,7 @@
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Nardur": 138,
     "skiizik": 150,
     "Dormamu": 152,
     "Zeon": 15,
