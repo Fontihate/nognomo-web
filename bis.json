@@ -2155,6 +2155,112 @@
   {
    "class": "paladin",
    "spec": "Paladin Shockadin",
+   "name": "Holy Shock P1 Realistic · Fase 1",
+   "autor": "WoWSims",
+   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBC47ur8AosBAD48VBBF48VA0oZAG47w4BH48U_1UYBI48U-0oXBJ472E8AhvwBK48U98AgCWAL471pAM48J0AN1MRAO0aQBP47uO8AhfjBQ47qp8AhfcAS1aD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBBy1A1UYBC47ur8AosBAD48VBBF48VA0oZAG47w4BH48U_1UYBI48U-0oXBJ472E8AhvwBK48U98AgCWAL471pAM48J0AN1MRAO0aQBP47uO8AhfjBQ47qp8AhfcAS1aD",
+   "slots": {
+    "Head": {
+     "id": 12640,
+     "name": "Lionheart Helm",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Neck": {
+     "id": 278475,
+     "name": "Gorget of Remorse",
+     "enchant_id": "spell:1249057",
+     "enchant": "Enchant Necklace - Spell Power"
+    },
+    "Shoulders": {
+     "id": 280929,
+     "name": "Justice Spaulders",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 280928,
+     "name": "Justice Breastplate",
+     "enchant_id": "spell:20025",
+     "enchant": "Enchant Chest - Greater Stats"
+    },
+    "Waist": {
+     "id": 278616,
+     "name": "Winterhide Cinch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 280927,
+     "name": "Justice Leggings",
+     "enchant_id": "spell:22840",
+     "enchant": "Arcanum of Rapidity"
+    },
+    "Feet": {
+     "id": 280926,
+     "name": "Justice Greaves",
+     "enchant_id": "spell:20023",
+     "enchant": "Enchant Boots - Greater Agility"
+    },
+    "Wrist": {
+     "id": 278948,
+     "name": "Destructive Bindings",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 280925,
+     "name": "Justice Gauntlets",
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
+    },
+    "Ring 1": {
+     "id": 278921,
+     "name": "Ring of Violet Diamonds",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
+    },
+    "Main Hand": {
+     "id": 278217,
+     "name": "Wyr'raendor, the Rotcleaver",
+     "enchant_id": "spell:1219580",
+     "enchant": "Enchant 2H Weapon - Spellblasting"
+    },
+    "Ranged": {
+     "id": 23203,
+     "name": "Libram of Fervor",
+     "enchant_id": null,
+     "enchant": null
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Paladin Shockadin",
    "name": "Holy Shock P1 · Fase 1",
    "autor": "WoWSims",
    "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAAQBB47u41UYBC47-q8AosBAD471jBF47vE0oZAG47sEBH47101UYBI47ub0oXBJ472E8AhvwBK47-v8AgCWAL471pAM48J0AN1MRAO0aQBP47ts8AhfjBQ47x28AhfcAS1aD",

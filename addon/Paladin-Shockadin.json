@@ -120,6 +120,119 @@
    "objetos": [
     {
      "hueco": "Head",
+     "id": 12640,
+     "nombre": "Lionheart Helm",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "Crafteo · Herrería"
+    },
+    {
+     "hueco": "Neck",
+     "id": 278475,
+     "nombre": "Gorget of Remorse",
+     "ench": "Enchant Necklace - Spell Power",
+     "de": "Hyjal Summit · Nythus the Dreambound"
+    },
+    {
+     "hueco": "Shoulder",
+     "id": 280929,
+     "nombre": "Justice Spaulders",
+     "de": "Hyjal Summit · Kathris the Haunted"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280928,
+     "nombre": "Justice Breastplate",
+     "ench": "Enchant Chest - Greater Stats",
+     "de": "Hyjal Summit · The Wild King"
+    },
+    {
+     "hueco": "Waist",
+     "id": 278616,
+     "nombre": "Winterhide Cinch",
+     "de": "The Barrow Deeps · Chillhowl"
+    },
+    {
+     "hueco": "Legs",
+     "id": 280927,
+     "nombre": "Justice Leggings",
+     "ench": "Arcanum of Rapidity (s:22840)",
+     "de": "The Barrow Deeps · Sonya Darkhallow"
+    },
+    {
+     "hueco": "Feet",
+     "id": 280926,
+     "nombre": "Justice Greaves",
+     "ench": "Enchant Boots - Greater Agility",
+     "de": "Hyjal Summit · Tracker Stillwind"
+    },
+    {
+     "hueco": "Wrist",
+     "id": 278948,
+     "nombre": "Destructive Bindings",
+     "ench": "Enchant Bracer - Greater Spellpower",
+     "de": "The Barrow Deeps · Umbrinoth"
+    },
+    {
+     "hueco": "Hands",
+     "id": 280925,
+     "nombre": "Justice Gauntlets",
+     "ench": "Enchant Gloves - Holy Power",
+     "de": "The Barrow Deeps · Ravus"
+    },
+    {
+     "hueco": "Finger 1",
+     "id": 278921,
+     "nombre": "Ring of Violet Diamonds",
+     "de": "The Barrow Deeps · Amethrax"
+    },
+    {
+     "hueco": "Finger 2",
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
+    },
+    {
+     "hueco": "Trinket 1",
+     "id": 22321,
+     "nombre": "Heart of Wyrmthalak",
+     "de": "Blackrock Spire · Overlord Wyrmthalak"
+    },
+    {
+     "hueco": "Trinket 2",
+     "id": 19120,
+     "nombre": "Rune of the Guard Captain",
+     "de": "Misión · Job Opening: Guard Captain of Revantusk Village"
+    },
+    {
+     "hueco": "Back",
+     "id": 278446,
+     "nombre": "Cloak of the Verdant Conclave",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Hyjal Summit · Council of Thorns"
+    },
+    {
+     "hueco": "Main Hand",
+     "id": 278217,
+     "nombre": "Wyr'raendor, the Rotcleaver",
+     "ench": "Enchant 2H Weapon - Spellblasting",
+     "de": "Hyjal Summit · Ancient of Decay"
+    },
+    {
+     "hueco": "Relic",
+     "id": 23203,
+     "nombre": "Libram of Fervor",
+     "de": "Drop de mundo (BOE)"
+    }
+   ]
+  },
+  {
+   "clase": "Paladin",
+   "spec": "Shockadin",
+   "lista": "raid",
+   "build": "Holy Shock P1",
+   "objetos": [
+    {
+     "hueco": "Head",
      "id": 278488,
      "nombre": "Thaloruun, Crown of the Wild King",
      "ench": "Arcanum of Rapidity (s:22840)",
