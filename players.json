@@ -212731,6 +212731,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Paris": "Confirmados",
     "Kezz": "Confirmados",
     "Dormamu": "Confirmados",
     "Kilya": "Confirmados",
@@ -212780,6 +212781,7 @@
    "sets": {
     "Critikarrier": 34,
     "Thila": 32,
+    "Paris": 348,
     "Kezz": 248,
     "Dormamu": 184,
     "Kilya": 11,
@@ -212930,6 +212932,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Paris": "Confirmados",
     "Kezz": "Confirmados",
     "Yun Sam": "Confirmados",
     "Kilya": "Confirmados",
@@ -212985,6 +212988,7 @@
     "Cille": 22,
     "Critikarrier": 34,
     "Thila": 32,
+    "Paris": 348,
     "Kezz": 248,
     "Yun Sam": 145,
     "Kilya": 11,
