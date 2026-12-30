@@ -215587,6 +215587,7 @@
    "k": "raid10",
    "note": "Lidera bladorz",
    "asis": {
+    "Vasilisk": "Confirmados",
     "Meuca": "Confirmados",
     "Nardur": "Confirmados",
     "skiizik": "Confirmados",
@@ -215601,6 +215602,7 @@
    "closes": 1798992000,
    "roster": false,
    "sets": {
+    "Vasilisk": 154,
     "Meuca": 198,
     "Nardur": 138,
     "skiizik": 150,
