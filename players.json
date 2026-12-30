@@ -212731,6 +212731,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Dormamu": "Confirmados",
     "Kilya": "Confirmados",
     "Czecras": "Confirmados",
     "Yun Sam": "Confirmados",
@@ -212777,6 +212778,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Dormamu": 184,
     "Kilya": 11,
     "Czecras": 171,
     "Yun Sam": 145,
@@ -212926,6 +212928,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Yun Sam": "Confirmados",
     "Kilya": "Confirmados",
     "Czecras": "Confirmados",
     "Feromona": "Confirmados",
@@ -212977,6 +212980,7 @@
    "roster": false,
    "sets": {
     "Thila": 32,
+    "Yun Sam": 145,
     "Kilya": 11,
     "Czecras": 171,
     "Feromona": 223,
