@@ -215657,6 +215657,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Antha": "Confirmados",
     "chechu": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Paris": "Confirmados",
@@ -215709,6 +215710,7 @@
    "sets": {
     "Critikarrier": 34,
     "Thila": 32,
+    "Antha": 199,
     "chechu": 166,
     "Beren 🥔": 139,
     "Paris": 348,
@@ -215862,6 +215864,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Antha": "Confirmados",
     "chechu": "Confirmados",
     "Beren 🥔": "Confirmados",
     "Paris": "Confirmados",
@@ -215920,6 +215923,7 @@
     "Cille": 22,
     "Critikarrier": 34,
     "Thila": 32,
+    "Antha": 199,
     "chechu": 166,
     "Beren 🥔": 139,
     "Paris": 348,
