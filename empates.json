@@ -2171,26 +2171,32 @@
   ]
  },
  "Shaman Enhancement": {
-  "Spiritcaller Crown": [
+  "Heart of Wyrmthalak": [
    {
-    "id": 278488,
-    "n": "Thaloruun, Crown of the Wild King"
-   }
-  ],
-  "Totem of the Maelstrom": [
-   {
-    "id": 23199,
-    "n": "Totem of the Storm"
-   }
-  ],
-  "Darkmoon Card: Maelstrom": [
-   {
-    "id": 272437,
-    "n": "Adaptive Combat Assistant"
+    "id": 19289,
+    "n": "Darkmoon Card: Maelstrom"
    },
    {
     "id": 13965,
     "n": "Blackhand's Breadth"
+   },
+   {
+    "id": 272437,
+    "n": "Adaptive Combat Assistant"
+   }
+  ],
+  "Totem of the Storm": [
+   {
+    "id": 22395,
+    "n": "Totem of Rage"
+   },
+   {
+    "id": 272432,
+    "n": "Totem of the Maelstrom"
+   },
+   {
+    "id": 272433,
+    "n": "Burning Totem"
    }
   ],
   "Wyr'raendor, the Rotcleaver": [
@@ -2199,13 +2205,21 @@
     "n": "Abysswalker Greathammer"
    }
   ],
-  "Heart of Wyrmthalak": [
+  "Treads of The Five Thunders": [
    {
-    "id": 272437,
-    "n": "Adaptive Combat Assistant"
+    "id": 14616,
+    "n": "Bloodmail Boots"
+   },
+   {
+    "id": 13967,
+    "n": "Windreaver Greaves"
    }
   ],
   "Blackhand's Breadth": [
+   {
+    "id": 19120,
+    "n": "Rune of the Guard Captain"
+   },
    {
     "id": 19289,
     "n": "Darkmoon Card: Maelstrom"
@@ -2215,24 +2229,38 @@
     "n": "Adaptive Combat Assistant"
    },
    {
-    "id": 18471,
-    "n": "Royal Seal of Eldre'Thalas"
+    "id": 280065,
+    "n": "Behemoth Bones"
+   }
+  ],
+  "Nacreous Shell Necklace": [
+   {
+    "id": 12103,
+    "n": "Star of Mystaria"
+   }
+  ],
+  "Totem of the Maelstrom": [
+   {
+    "id": 22395,
+    "n": "Totem of Rage"
    },
    {
-    "id": 10455,
-    "n": "Chained Essence of Eranikus"
+    "id": 272433,
+    "n": "Burning Totem"
+   },
+   {
+    "id": 23199,
+    "n": "Totem of the Storm"
+   },
+   {
+    "id": 279249,
+    "n": "Totem of Urgency"
    }
   ],
   "Ironfeather Leggings": [
    {
     "id": 252606,
     "n": "Pristine Scorpid Leggings"
-   }
-  ],
-  "Black Dragonscale Helm": [
-   {
-    "id": 227002,
-    "n": "Coif of The Five Thunders"
    }
   ]
  },
