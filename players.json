@@ -218394,6 +218394,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Feromona": "Confirmados",
     "Faletelol": "Confirmados",
     "Grunxd": "Confirmados",
     "Tsugi": "Confirmados",
@@ -218414,6 +218415,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Feromona": 223,
     "Faletelol": 59,
     "Tsugi": 327,
     "Yun Sam": 145,
