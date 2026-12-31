@@ -218622,6 +218622,7 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Fuwar": "Confirmados",
     "Stenald": "Confirmados",
     "Cazalleta": "Confirmados",
     "Tsugi": "Confirmados",
@@ -218639,7 +218640,6 @@
     "Gloul": "Confirmados",
     "Yun Sam": "Confirmados",
     "Kezz": "Confirmados",
-    "Fuwar": "Confirmados",
     "Talon": "Confirmados",
     "Critikarrier": "Confirmados",
     "kak0mena (Islero)": "Confirmados"
@@ -218647,6 +218647,7 @@
    "closes": 1799092800,
    "roster": false,
    "sets": {
+    "Fuwar": 326,
     "Cazalleta": 208,
     "Tsugi": 327,
     "Vasilisk": 154,
@@ -218663,7 +218664,6 @@
     "Gloul": 169,
     "Yun Sam": 145,
     "Kezz": 248,
-    "Fuwar": 326,
     "Talon": 346,
     "Critikarrier": 34,
     "kak0mena (Islero)": 200
