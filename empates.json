@@ -238,7 +238,35 @@
   ]
  },
  "Druid Feral DPS": {
-  "Cloak of the Unerring": [
+  "Feralheart Cap": [
+   {
+    "id": 278488,
+    "n": "Thaloruun, Crown of the Wild King"
+   }
+  ],
+  "Eskhandar's Collar": [
+   {
+    "id": 19491,
+    "n": "Amulet of the Darkmoon"
+   },
+   {
+    "id": 278933,
+    "n": "Riptide Pendant"
+   },
+   {
+    "id": 278271,
+    "n": "Seed of Unreason"
+   },
+   {
+    "id": 278475,
+    "n": "Gorget of Remorse"
+   }
+  ],
+  "Eskhandar's Pelt": [
+   {
+    "id": 278412,
+    "n": "Cloak of the Unerring"
+   },
    {
     "id": 278259,
     "n": "Phantom Commander Cloak"
@@ -248,22 +276,18 @@
     "n": "Cape of the Black Baron"
    },
    {
-    "id": 278215,
-    "n": "Drape of the Black Thorn"
-   },
-   {
-    "id": 278446,
-    "n": "Cloak of the Verdant Conclave"
+    "id": 278514,
+    "n": "Shroud of Bygone Thrones"
    }
   ],
-  "Behemoth Bones": [
+  "Rune of the Guard Captain": [
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
    {
     "id": 280032,
     "n": "Bolt's Charged Eyeball"
-   },
-   {
-    "id": 278939,
-    "n": "The Hanging Thread"
    },
    {
     "id": 18537,
@@ -274,28 +298,16 @@
     "n": "Hand of Justice"
    }
   ],
-  "The Uncertain Circle": [
-   {
-    "id": 278433,
-    "n": "Loop of Lingering Echoes"
-   },
+  "Loop of Lingering Echoes": [
    {
     "id": 284716,
     "n": "Band of the Better Half"
    }
   ],
-  "Moonsplitter Cord": [
+  "Timbermaw Tunic": [
    {
-    "id": 272396,
-    "n": "Shifter's Belt"
-   },
-   {
-    "id": 19044,
-    "n": "Might of the Timbermaw"
-   },
-   {
-    "id": 278497,
-    "n": "Cord of Ancient Burden"
+    "id": 278509,
+    "n": "Vest of the Lightless Sky"
    }
   ],
   "Dusksong Dungarees": [
@@ -304,210 +316,40 @@
     "n": "Warbear Woolies"
    }
   ],
-  "Vest of the Lightless Sky": [
-   {
-    "id": 252484,
-    "n": "Timbermaw Tunic"
-   }
-  ],
   "Blackhand's Breadth": [
    {
-    "id": 11815,
-    "n": "Hand of Justice"
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 280032,
+    "n": "Bolt's Charged Eyeball"
    },
    {
     "id": 278939,
     "n": "The Hanging Thread"
    },
    {
-    "id": 280032,
-    "n": "Bolt's Charged Eyeball"
-   },
+    "id": 11815,
+    "n": "Hand of Justice"
+   }
+  ],
+  "Moonsplitter Cord": [
    {
-    "id": 18537,
-    "n": "Counterattack Lodestone"
+    "id": 272396,
+    "n": "Shifter's Belt"
    }
   ],
   "Stillwater Striders": [
    {
     "id": 278480,
     "n": "Foreststalker Treads"
-   },
-   {
-    "id": 278503,
-    "n": "Boots of Hidden Tracks"
-   },
-   {
-    "id": 278211,
-    "n": "Grovewalker Treads"
    }
   ],
   "Warbear Woolies": [
    {
     "id": 18736,
     "n": "Plaguehound Leggings"
-   }
-  ],
-  "Slaghide Gauntlets of the Bear": [
-   {
-    "id": 19049,
-    "n": "Timbermaw Brawlers"
-   },
-   {
-    "id": 226793,
-    "n": "Feralheart Fists"
-   },
-   {
-    "id": 260211,
-    "n": "Panic Hands"
-   },
-   {
-    "id": 15063,
-    "n": "Devilsaur Gauntlets"
-   }
-  ],
-  "Feralheart Faceguard": [
-   {
-    "id": 226792,
-    "n": "Feralheart Cap"
-   },
-   {
-    "id": 279253,
-    "n": "Outlaw's Collar"
-   }
-  ],
-  "Glimmering Mithril Insignia": [
-   {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
-   },
-   {
-    "id": 280032,
-    "n": "Bolt's Charged Eyeball"
-   },
-   {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   },
-   {
-    "id": 19120,
-    "n": "Rune of the Guard Captain"
-   }
-  ],
-  "Feralheart Armor": [
-   {
-    "id": 252484,
-    "n": "Timbermaw Tunic"
-   },
-   {
-    "id": 226795,
-    "n": "Feralheart Tunic"
-   },
-   {
-    "id": 12757,
-    "n": "Breastplate of Bloodthirst"
-   }
-  ],
-  "Ouroboros Ring": [
-   {
-    "id": 272408,
-    "n": "Cutthroat's Signet"
-   },
-   {
-    "id": 13098,
-    "n": "Painweaver Band"
-   },
-   {
-    "id": 9533,
-    "n": "Masons Fraternity Ring"
-   },
-   {
-    "id": 275968,
-    "n": "Initiate's Signet of Ferocity"
-   }
-  ],
-  "Stalwart Cloak": [
-   {
-    "id": 13340,
-    "n": "Cape of the Black Baron"
-   },
-   {
-    "id": 287044,
-    "n": "Predator's Shroud"
-   },
-   {
-    "id": 279269,
-    "n": "Fel Cape"
-   }
-  ],
-  "Adaptive Combat Assistant": [
-   {
-    "id": 13965,
-    "n": "Blackhand's Breadth"
-   },
-   {
-    "id": 280032,
-    "n": "Bolt's Charged Eyeball"
-   },
-   {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   },
-   {
-    "id": 18537,
-    "n": "Counterattack Lodestone"
-   }
-  ],
-  "Feralheart Pauldrons": [
-   {
-    "id": 226790,
-    "n": "Feralheart Epaulets"
-   },
-   {
-    "id": 22241,
-    "n": "Dark Warder's Pauldrons"
-   }
-  ],
-  "Feralheart Wristguards": [
-   {
-    "id": 226788,
-    "n": "Feralheart Bands"
-   }
-  ],
-  "Feralheart Treads": [
-   {
-    "id": 226794,
-    "n": "Feralheart Walkers"
-   }
-  ],
-  "Feralheart Legguards": [
-   {
-    "id": 15065,
-    "n": "Warbear Woolies"
-   },
-   {
-    "id": 226791,
-    "n": "Feralheart Trousers"
-   },
-   {
-    "id": 18736,
-    "n": "Plaguehound Leggings"
-   }
-  ],
-  "Idol of Ferocity": [
-   {
-    "id": 272427,
-    "n": "Howling Idol"
-   },
-   {
-    "id": 263411,
-    "n": "Idol of Shifting Tides"
-   }
-  ],
-  "Don Julio's Band": [
-   {
-    "id": 272408,
-    "n": "Cutthroat's Signet"
    }
   ]
  },
@@ -1147,70 +989,14 @@
   ]
  },
  "Paladin Protection": {
-  "Justice Pauldrons": [
+  "Gorget of Remorse": [
    {
-    "id": 278297,
-    "n": "Thundercrest Pauldrons"
+    "id": 278323,
+    "n": "Great Bear's Mark"
    },
-   {
-    "id": 278394,
-    "n": "Drake Root Pauldrons"
-   }
-  ],
-  "Soulforge Chestguards": [
-   {
-    "id": 280941,
-    "n": "Justice Chestguard"
-   },
-   {
-    "id": 278935,
-    "n": "Scarletfang Vest"
-   },
-   {
-    "id": 278500,
-    "n": "Convergence Plate"
-   },
-   {
-    "id": 280928,
-    "n": "Justice Breastplate"
-   }
-  ],
-  "Justice Legguards": [
-   {
-    "id": 278920,
-    "n": "Talusguard Legplates"
-   },
-   {
-    "id": 278267,
-    "n": "Legguards of the Last Stand"
-   }
-  ],
-  "Justice Handguards": [
-   {
-    "id": 279493,
-    "n": "Chillhowl's Dominion"
-   },
-   {
-    "id": 278418,
-    "n": "Suffocating Gauntlets"
-   },
-   {
-    "id": 279264,
-    "n": "Heavy Thorium Gauntlets"
-   },
-   {
-    "id": 278277,
-    "n": "Huntmaster's Gauntlets"
-   }
-  ],
-  "King's Covenant": [
    {
     "id": 278298,
     "n": "Skywarden Pendant"
-   },
-   {
-    "id": 278475,
-    "n": "Gorget of Remorse"
    }
   ],
   "Rootbound Girdle": [
@@ -1219,55 +1005,29 @@
     "n": "Primeval Beast Girdle"
    }
   ],
-  "Justice Greathelm": [
+  "Weakness Analyzer": [
    {
-    "id": 278315,
-    "n": "Helm of the Unbreakable"
-   }
-  ],
-  "Justice Sabatons": [
-   {
-    "id": 278439,
-    "n": "Monolith Sabatons"
-   }
-  ],
-  "Purified Loop": [
-   {
-    "id": 278269,
-    "n": "Basaltus' Seal"
+    "id": 11810,
+    "n": "Force of Will"
    },
    {
-    "id": 279518,
-    "n": "Nordrassil's Ward"
-   }
-  ],
-  "Sageblade": [
-   {
-    "id": 2243,
-    "n": "Hand of Edward the Odd"
+    "id": 272437,
+    "n": "Adaptive Combat Assistant"
    }
   ],
   "Seed of Eternity": [
    {
     "id": 14557,
     "n": "The Lion Horn of Stormwind"
-   },
-   {
-    "id": 18370,
-    "n": "Vigilance Charm"
    }
   ],
   "Warden's Signet of Vigilance": [
    {
     "id": 275980,
     "n": "Watcher's Signet of Vigilance"
-   },
-   {
-    "id": 275975,
-    "n": "Tracker's Signet of Vigilance"
    }
   ],
-  "Rune Band of Wizardry": [
+  "Ring of Awareness": [
    {
     "id": 275980,
     "n": "Watcher's Signet of Vigilance"
@@ -1277,12 +1037,30 @@
     "n": "Warden's Signet of Vigilance"
    },
    {
+    "id": 275975,
+    "n": "Tracker's Signet of Vigilance"
+   },
+   {
     "id": 275971,
     "n": "Initiate's Signet of Vigilance"
-   },
+   }
+  ],
+  "Rune Band of Wizardry": [
    {
     "id": 275975,
     "n": "Tracker's Signet of Vigilance"
+   },
+   {
+    "id": 275984,
+    "n": "Warden's Signet of Vigilance"
+   },
+   {
+    "id": 275980,
+    "n": "Watcher's Signet of Vigilance"
+   },
+   {
+    "id": 275971,
+    "n": "Initiate's Signet of Vigilance"
    }
   ],
   "The Immovable Object": [
@@ -1295,40 +1073,22 @@
     "n": "Draconian Deflector"
    }
   ],
-  "Ring of Awareness": [
-   {
-    "id": 275984,
-    "n": "Warden's Signet of Vigilance"
-   },
-   {
-    "id": 275975,
-    "n": "Tracker's Signet of Vigilance"
-   },
-   {
-    "id": 275980,
-    "n": "Watcher's Signet of Vigilance"
-   },
-   {
-    "id": 275971,
-    "n": "Initiate's Signet of Vigilance"
-   }
-  ],
   "Orb of the Darkmoon": [
    {
     "id": 275736,
     "n": "Horn of Ve'han"
    }
   ],
+  "Sageblade": [
+   {
+    "id": 2243,
+    "n": "Hand of Edward the Odd"
+   }
+  ],
   "Furbolg Berserker's Boots": [
    {
     "id": 279263,
     "n": "Depleted Thorium Sabatons"
-   }
-  ],
-  "The Lion Horn of Stormwind": [
-   {
-    "id": 18370,
-    "n": "Vigilance Charm"
    }
   ]
  },
