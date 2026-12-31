@@ -7401,8 +7401,8 @@
    "spec": "Warlock Affliction",
    "tag": "1",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBAD48USBFzMp8AqFSAG46PpBH1Mm1UcBI0KW8A8MUBJ0Qh8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS",
-   "updated": "2026-12-27T20:50:49+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcAAAAAQBB1Lb1UcBC1Nj8AosBBD48US1QnBFzMp8AqFSAG0PFBH47tV1UcBI0KW8A8MUBJ0Qh8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS",
+   "updated": "2026-12-31T13:18:00+00:00",
    "class": "warlock",
    "slots": {
     "Head": {
@@ -7430,14 +7430,14 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
-     "id": 272393,
-     "name": "Magician's Cord",
+     "id": 18405,
+     "name": "Belt of the Archmage",
      "enchant_id": null,
      "enchant": null
     },
     "Legs": {
-     "id": 22342,
-     "name": "Leggings of Torment",
+     "id": 278389,
+     "name": "Wildweave Pants",
      "enchant_id": "spell:22844",
      "enchant": "Arcanum of Focus"
     },
@@ -7503,31 +7503,31 @@
     }
    },
    "tree": {
-    "time": 1798404649,
-    "source": "log",
+    "time": 1798723057,
+    "source": "addon",
     "points": {
-     "e130619": 5,
-     "e130630": 1,
-     "e130632": 2,
-     "e130633": 3,
-     "e130637": 5,
-     "e130639": 1,
-     "e130640": 5,
-     "e130641": 3,
-     "e130642": 1,
-     "e130644": 2,
-     "e130646": 1,
-     "e130647": 3,
-     "e130649": 2,
-     "e130651": 2,
-     "e130654": 5,
-     "e130655": 5,
-     "e137874": 5
+     "s1316697": 1,
+     "s18271": 5,
+     "s17804": 3,
+     "s18265": 1,
+     "s18094": 2,
+     "s18288": 1,
+     "s427712": 3,
+     "s18827": 2,
+     "s18182": 2,
+     "s17810": 5,
+     "s18174": 5,
+     "s1310949": 5,
+     "s18788": 1,
+     "s1235316": 2,
+     "s18731": 3,
+     "s18697": 5,
+     "s17793": 5
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-21T11:41:20+00:00",
+    "at": "2026-12-31T13:18:00+00:00",
     "slots": {
      "Head": {
       "id": 22267,
@@ -7544,8 +7544,8 @@
      "Shoulders": {
       "id": 280882,
       "name": "Demonheart Spaulders",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:22599",
+      "enchant": "Chromatic Mantle of the Dawn"
      },
      "Chest": {
       "id": 14153,
@@ -7554,14 +7554,14 @@
       "enchant": "Mystic Rugged Armor Kit"
      },
      "Waist": {
-      "id": 272393,
-      "name": "Magician's Cord",
+      "id": 18405,
+      "name": "Belt of the Archmage",
       "enchant_id": null,
       "enchant": null
      },
      "Legs": {
-      "id": 22342,
-      "name": "Leggings of Torment",
+      "id": 278389,
+      "name": "Wildweave Pants",
       "enchant_id": "spell:22844",
       "enchant": "Arcanum of Focus"
      },
@@ -7627,24 +7627,6 @@
      }
     }
    },
-   "key": "f7826175995c",
-   "alts": {
-    "Trinket 2": [
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 22268,
-      "name": "Draconic Infused Emblem",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "JDVXng6Mhq4mByL9",
    "prof": [
     {
      "id": 197,
@@ -9073,7 +9055,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC1Nj8AosBBD48US1QnBFzMp8AqFSAG46PpBH1Mm1UcBI0KW8A8MUBJ0Qh8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/undead/FQBgcR6kvi4DZhjJK0xjBCFAAQBB1Lb1UcBC1Nj8AosBBD48US1QnBFzMp8AqFSAG0PFBH47tV1UcBI0KW8A8MUBJ0Qh8AhvwBK0PH8AqFSALyzhAM1OBAN46QWAO0QDBP46P7zE5BQ4vcm8AhfcASzJS"
   },
   {
    "id": 139,
