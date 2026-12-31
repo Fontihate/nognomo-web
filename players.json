@@ -218453,6 +218453,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Thila": "Confirmados",
     "Tsugi": "Confirmados",
     "Vasilisk": "Confirmados",
     "sneats": "Confirmados",
@@ -218503,8 +218504,7 @@
     "Nardur": "Confirmados",
     "bladorz": "Confirmados",
     "Kay": "Confirmados",
-    "Critikarrier": "Duda",
-    "Thila": "Duda"
+    "Critikarrier": "Duda"
    },
    "closes": 1799006400,
    "roster": false,
@@ -218675,6 +218675,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Thila": "Confirmados",
     "Tsugi": "Confirmados",
     "Vasilisk": "Confirmados",
     "sneats": "Confirmados",
@@ -218730,8 +218731,7 @@
     "Emsis": "Confirmados",
     "Kay": "Confirmados",
     "Cille": "Duda",
-    "Critikarrier": "Duda",
-    "Thila": "Duda"
+    "Critikarrier": "Duda"
    },
    "closes": 1799092800,
    "roster": false,
