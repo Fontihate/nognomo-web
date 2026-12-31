@@ -40776,6 +40776,281 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcADFQ8Bi0j7FY5gJAARABy6AACzuVAD46yuAF48GtAG4vKqAH0OyAIzJiAJzJxAK0Q_ALy9aAM46P3ANyoLAO0QHAP0O1AQzAQARzSgAS1Z_A"
   },
   {
+   "id": 351,
+   "character": "Coorle Onee",
+   "spec": "Shaman Elemental",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAARAB0EsAC48D5ADyoiBFynDwbxAG46yNAHyoPBI1LAwbxAJ47TgBKz1FyRIAL465DAMxlhAN46mQAO45txAP0aRAQ464WARylJAS44DU",
+   "updated": "2026-12-31T03:00:09+00:00",
+   "class": "shaman",
+   "slots": {
+    "Head": {
+     "id": 17740,
+     "name": "Soothsayer's Headdress",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 279833,
+     "name": "Courier's Clasp",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 11842,
+     "name": "Lead Surveyor's Mantle",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 11747,
+     "name": "Flamestrider Robes",
+     "enchant_id": "spell:2833",
+     "enchant": "Heavy Armor Kit"
+    },
+    "Waist": {
+     "id": 274605,
+     "name": "Briny Sash",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 11823,
+     "name": "Luminary Kilt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 22240,
+     "name": "Greaves of Withering Despair",
+     "enchant_id": "spell:2833",
+     "enchant": "Heavy Armor Kit"
+    },
+    "Wrist": {
+     "id": 276736,
+     "name": "Seascale Bracers",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 16741,
+     "name": "Oilrag Handwraps",
+     "enchant_id": "spell:10344",
+     "enchant": "Thick Armor Kit"
+    },
+    "Ring 1": {
+     "id": 275043,
+     "name": "Bloodmaster's Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 7553,
+     "name": "Band of the Unicorn",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 273840,
+     "name": "Cursed Murloc Eye",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 270225,
+     "name": "Jewel of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 19121,
+     "name": "Deep Woodlands Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 274998,
+     "name": "Shadowlight Athame",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 11625,
+     "name": "Enthralled Sphere",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 263412,
+     "name": "Totem of Charged Flames",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "dormido": true,
+   "tree": {
+    "time": 1798686008,
+    "source": "log",
+    "points": {
+     "s16039": 5,
+     "s16035": 5,
+     "s16578": 3,
+     "s16038": 3,
+     "s16164": 1,
+     "s16086": 1,
+     "s29062": 3,
+     "s16120": 1,
+     "s408438": 3,
+     "s16089": 5,
+     "s16166": 1,
+     "s16255": 5,
+     "s17485": 5,
+     "s1223030": 1,
+     "s16179": 5,
+     "s1223033": 3,
+     "s29187": 1
+    }
+   },
+   "role": "dps",
+   "subido": {
+    "at": "2026-12-31T03:00:09+00:00",
+    "slots": {
+     "Head": {
+      "id": 17740,
+      "name": "Soothsayer's Headdress",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 279833,
+      "name": "Courier's Clasp",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 11842,
+      "name": "Lead Surveyor's Mantle",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 11747,
+      "name": "Flamestrider Robes",
+      "enchant_id": "spell:2833",
+      "enchant": "Heavy Armor Kit"
+     },
+     "Waist": {
+      "id": 274605,
+      "name": "Briny Sash",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 11823,
+      "name": "Luminary Kilt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 22240,
+      "name": "Greaves of Withering Despair",
+      "enchant_id": "spell:2833",
+      "enchant": "Heavy Armor Kit"
+     },
+     "Wrist": {
+      "id": 276736,
+      "name": "Seascale Bracers",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 16741,
+      "name": "Oilrag Handwraps",
+      "enchant_id": "spell:10344",
+      "enchant": "Thick Armor Kit"
+     },
+     "Ring 1": {
+      "id": 275043,
+      "name": "Bloodmaster's Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 7553,
+      "name": "Band of the Unicorn",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 273840,
+      "name": "Cursed Murloc Eye",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 270225,
+      "name": "Jewel of the Guard Captain",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 19121,
+      "name": "Deep Woodlands Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 274998,
+      "name": "Shadowlight Athame",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Off Hand": {
+      "id": 11625,
+      "name": "Enthralled Sphere",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 263412,
+      "name": "Totem of Charged Flames",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "prof": [
+    {
+     "id": 171,
+     "name": "Alchemy",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 182,
+     "name": "Herbalism",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 185,
+     "name": "Cooking",
+     "skill": 60,
+     "max": 150
+    },
+    {
+     "id": 129,
+     "name": "First Aid",
+     "skill": 300,
+     "max": 300
+    }
+   ],
+   "seen": [],
+   "race": "orc",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcQ8Bfy54CvrgJI4kvgBEk5AARAB0EsAC48D5ADyoiBFynDwbxAG46yNAHyoPBI1LAwbxAJ47TgBKz1FyRIAL465DAMxlhAN46mQAO45txAP0aRAQ464WARylJAS44DU"
+  },
+  {
    "id": 37,
    "character": "Corle One",
    "spec": "Hunter Beast Mastery",
@@ -111386,10 +111661,10 @@
    "id": 33,
    "character": "Mommy Issu",
    "spec": "Mage Arcane",
-   "tag": "prebis",
-   "source": "60upgrades",
-   "url": "https://sixtyupgrades.com/forever/set/a1vBfJt3rTTSHvimjPXJ6r",
-   "updated": "2026-12-27T20:50:49+00:00",
+   "tag": "BIS",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcAAAAAQBB48Nn1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG46PpBH47vY1UcBI48Nk8A8MUBJ4vJR8AhvwBK4vJS8AqFSAL47HlAM46P2AN1LcAOzJwBP46P70oPBQzJR8AooFAS0OC",
+   "updated": "2026-12-31T03:06:47+00:00",
    "class": "mage",
    "slots": {
     "Head": {
@@ -111410,27 +111685,9 @@
      "enchant_id": null,
      "enchant": null
     },
-    "Back": {
-     "id": 272411,
-     "name": "Arcanoweave Cloak",
-     "enchant_id": "spell:20015",
-     "enchant": "Enchant Cloak - Superior Defense"
-    },
     "Chest": {
      "id": 14152,
      "name": "Robe of the Archmage",
-     "enchant_id": "spell:1254770",
-     "enchant": "Mystic Rugged Armor Kit"
-    },
-    "Wrist": {
-     "id": 226929,
-     "name": "Sorcerer's Bindings",
-     "enchant_id": "spell:1220624",
-     "enchant": "Enchant Bracer - Greater Spellpower"
-    },
-    "Hands": {
-     "id": 226930,
-     "name": "Sorcerer's Gauntlets",
      "enchant_id": "spell:1254770",
      "enchant": "Mystic Rugged Armor Kit"
     },
@@ -111452,29 +111709,47 @@
      "enchant_id": "spell:1328948",
      "enchant": "Enchant Boots - Speed"
     },
+    "Wrist": {
+     "id": 226929,
+     "name": "Sorcerer's Bindings",
+     "enchant_id": "spell:1220624",
+     "enchant": "Enchant Bracer - Greater Spellpower"
+    },
+    "Hands": {
+     "id": 226930,
+     "name": "Sorcerer's Gauntlets",
+     "enchant_id": "spell:1254770",
+     "enchant": "Mystic Rugged Armor Kit"
+    },
     "Ring 1": {
+     "id": 275973,
+     "name": "Tracker's Signet of Brilliance",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
      "id": 272406,
      "name": "Channeler's Ring",
      "enchant_id": null,
      "enchant": null
     },
-    "Ring 2": {
-     "id": 12545,
-     "name": "Eye of Orgrimmar",
+    "Trinket 1": {
+     "id": 22268,
+     "name": "Draconic Infused Emblem",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 1": {
+    "Trinket 2": {
      "id": 13968,
      "name": "Eye of the Beast",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 22268,
-     "name": "Draconic Infused Emblem",
-     "enchant_id": null,
-     "enchant": null
+    "Back": {
+     "id": 272411,
+     "name": "Arcanoweave Cloak",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
     },
     "Main Hand": {
      "id": 13937,
@@ -111490,45 +111765,47 @@
     }
    },
    "tree": {
-    "time": 1798404649,
-    "source": "log",
+    "time": 1798686355,
+    "source": "addon",
     "points": {
-     "e130523": 5,
-     "e130507": 3,
-     "e130515": 1,
-     "e130519": 1,
-     "e130524": 2,
-     "e130525": 5,
-     "e130526": 2,
-     "e130527": 1,
-     "e130528": 3,
-     "e130529": 5,
-     "e130530": 1,
-     "e130532": 3,
-     "e130535": 1,
-     "e130536": 3,
-     "e130538": 2,
-     "e130539": 5,
-     "e130541": 2,
-     "e130542": 5,
-     "e141289": 1
+     "s28574": 3,
+     "s18462": 3,
+     "s11242": 3,
+     "s11213": 5,
+     "s29441": 2,
+     "s6057": 2,
+     "s11426": 1,
+     "s400647": 1,
+     "s11190": 2,
+     "s12472": 1,
+     "s1312002": 1,
+     "s11170": 3,
+     "s11958": 1,
+     "s16757": 2,
+     "s11185": 3,
+     "s11160": 3,
+     "s11165": 2,
+     "s11175": 3,
+     "s11207": 5,
+     "s29438": 3,
+     "s11189": 2
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-08T22:48:51+00:00",
+    "at": "2026-12-31T03:06:47+00:00",
     "slots": {
      "Head": {
-      "id": 226935,
-      "name": "Sorcerer's Crown",
+      "id": 280455,
+      "name": "Manaflare Crown",
       "enchant_id": "spell:22844",
       "enchant": "Arcanum of Focus"
      },
      "Neck": {
       "id": 22403,
       "name": "Nacreous Shell Necklace",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1249057",
+      "enchant": "Enchant Necklace - Spell Power"
      },
      "Shoulders": {
       "id": 226936,
@@ -111536,29 +111813,11 @@
       "enchant_id": null,
       "enchant": null
      },
-     "Back": {
-      "id": 272411,
-      "name": "Arcanoweave Cloak",
-      "enchant_id": null,
-      "enchant": null
-     },
      "Chest": {
       "id": 14152,
       "name": "Robe of the Archmage",
-      "enchant_id": null,
-      "enchant": null
-     },
-     "Wrist": {
-      "id": 226929,
-      "name": "Sorcerer's Bindings",
-      "enchant_id": null,
-      "enchant": null
-     },
-     "Hands": {
-      "id": 226930,
-      "name": "Sorcerer's Gauntlets",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
      },
      "Waist": {
       "id": 272393,
@@ -111567,46 +111826,64 @@
       "enchant": null
      },
      "Legs": {
-      "id": 226933,
-      "name": "Sorcerer's Leggings",
-      "enchant_id": null,
-      "enchant": null
+      "id": 278520,
+      "name": "Moonscribe Trousers",
+      "enchant_id": "spell:22844",
+      "enchant": "Arcanum of Focus"
      },
      "Feet": {
-      "id": 226931,
-      "name": "Sorcerer's Sandals",
+      "id": 280452,
+      "name": "Manaflare Boots",
+      "enchant_id": "spell:1328948",
+      "enchant": "Enchant Boots - Speed"
+     },
+     "Wrist": {
+      "id": 226929,
+      "name": "Sorcerer's Bindings",
+      "enchant_id": "spell:1220624",
+      "enchant": "Enchant Bracer - Greater Spellpower"
+     },
+     "Hands": {
+      "id": 226930,
+      "name": "Sorcerer's Gauntlets",
+      "enchant_id": "spell:1254770",
+      "enchant": "Mystic Rugged Armor Kit"
+     },
+     "Ring 1": {
+      "id": 275973,
+      "name": "Tracker's Signet of Brilliance",
       "enchant_id": null,
       "enchant": null
      },
-     "Ring 1": {
+     "Ring 2": {
       "id": 272406,
       "name": "Channeler's Ring",
       "enchant_id": null,
       "enchant": null
      },
-     "Ring 2": {
-      "id": 12545,
-      "name": "Eye of Orgrimmar",
-      "enchant_id": null,
-      "enchant": null
-     },
      "Trinket 1": {
-      "id": 13968,
-      "name": "Eye of the Beast",
-      "enchant_id": null,
-      "enchant": null
-     },
-     "Trinket 2": {
       "id": 22268,
       "name": "Draconic Infused Emblem",
       "enchant_id": null,
       "enchant": null
      },
+     "Trinket 2": {
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "enchant_id": "spell:20015",
+      "enchant": "Enchant Cloak - Superior Defense"
+     },
      "Main Hand": {
       "id": 13937,
       "name": "Headmaster's Charge",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:1248805",
+      "enchant": "Enchant Weapon - Revelation"
      },
      "Ranged": {
       "id": 18338,
@@ -111616,24 +111893,6 @@
      }
     }
    },
-   "key": "181ccd36e81c",
-   "alts": {
-    "Trinket 2": [
-     {
-      "id": 19812,
-      "name": "Rune of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     },
-     {
-      "id": 270225,
-      "name": "Jewel of the Guard Captain",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "JDVXng6Mhq4mByL9",
    "prof": [
     {
      "id": 197,
@@ -114667,7 +114926,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcS4gAK4Qv5s5M8BMvgw_hDDAAQBB48Nn1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG46PpBH47vY1UcBI48Nk8A8MUBJ4vJR8AhvwBK4vJS8AqFSAL46P2AMyzhANzJwAO1LcBP46P70oPBQzJR8AooFAS0OC"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/mage/orc/FQBgcN56yIyvjAS57Xz7RA6ohAAQBB48Nn1UcBC1Nj8AosBAD4vJYBFzMo8AqFSAG46PpBH47vY1UcBI48Nk8A8MUBJ4vJR8AhvwBK4vJS8AqFSAL47HlAM46P2AN1LcAOzJwBP46P70oPBQzJR8AooFAS0OC"
   },
   {
    "id": 185,
