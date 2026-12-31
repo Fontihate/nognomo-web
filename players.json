@@ -218453,6 +218453,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Reckless": "Confirmados",
     "Thila": "Confirmados",
     "Tsugi": "Confirmados",
     "Vasilisk": "Confirmados",
@@ -218510,6 +218511,7 @@
    "roster": false,
    "sets": {
     "Critikarrier": 34,
+    "Reckless": 151,
     "Thila": 32,
     "Tsugi": 327,
     "Vasilisk": 154,
@@ -218675,6 +218677,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Reckless": "Confirmados",
     "Thila": "Confirmados",
     "Tsugi": "Confirmados",
     "Vasilisk": "Confirmados",
@@ -218738,6 +218741,7 @@
    "sets": {
     "Cille": 22,
     "Critikarrier": 34,
+    "Reckless": 151,
     "Thila": 32,
     "Tsugi": 327,
     "Vasilisk": 154,
