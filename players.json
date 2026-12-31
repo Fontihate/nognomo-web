@@ -188357,10 +188357,10 @@
    "id": 145,
    "character": "Yun Sam",
    "spec": "Warlock Affliction",
-   "tag": "Prebis",
+   "tag": "Raid",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD48USBFzMp8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ47qi8AhvwBK0PH8AqFSAL46P2AM1OBAN0QDAO46QWBP46P7zHCBQzJs8AooFBRzAJ8AhfbAS1No",
-   "updated": "2026-12-28T22:34:23+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcAAAAARAB1LbBC1Nj8AosBAD48USBFzMp8AqFSAG0PFBHy9S8AqFSBI0KW8AqFSBJ47qi8AhvwBK0PH8AqFSAL46P2AM1OBAN0QDAO46QWBP46P7zHCBQzJs8AooFBRzAJ8AhfbAS1No",
+   "updated": "2026-12-31T18:30:28+00:00",
    "class": "warlock",
    "slots": {
     "Head": {
@@ -188388,8 +188388,8 @@
      "enchant": "Mystic Rugged Armor Kit"
     },
     "Waist": {
-     "id": 254087,
-     "name": "Black Waistcord",
+     "id": 18405,
+     "name": "Belt of the Archmage",
      "enchant_id": null,
      "enchant": null
     },
@@ -188467,7 +188467,7 @@
     }
    },
    "tree": {
-    "time": 1798497246,
+    "time": 1798741798,
     "source": "addon",
     "points": {
      "s1316697": 1,
@@ -188491,7 +188491,7 @@
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-28T22:34:23+00:00",
+    "at": "2026-12-31T18:30:28+00:00",
     "slots": {
      "Head": {
       "id": 22267,
@@ -188518,8 +188518,8 @@
       "enchant": "Mystic Rugged Armor Kit"
      },
      "Waist": {
-      "id": 254087,
-      "name": "Black Waistcord",
+      "id": 18405,
+      "name": "Belt of the Archmage",
       "enchant_id": null,
       "enchant": null
      },
@@ -189195,7 +189195,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6kvi4DZhjJK0xjBCFAARAB1LbBC1Nj8AosBAD48USBFzMp8AqFSAG41xnBHy9S8AqFSBI0KW8AqFSBJ47qi8AhvwBK0PH8AqFSAL46P2AM1OBAN0QDAO46QWBP46P7zHCBQzJs8AooFBRzAJ8AhfbAS1No"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warlock/orc/FQBgcR6kvi4DZhjJK0xjBCFAARAB1LbBC1Nj8AosBAD48USBFzMp8AqFSAG0PFBHy9S8AqFSBI0KW8AqFSBJ47qi8AhvwBK0PH8AqFSAL46P2AM1OBAN0QDAO46QWBP46P7zHCBQzJs8AooFBRzAJ8AhfbAS1No"
   },
   {
    "id": 328,
