@@ -218453,6 +218453,7 @@
    "k": "raid20",
    "note": "Lidera chechu · MOUNT HYJAL",
    "asis": {
+    "Typhosy": "Confirmados",
     "Reckless": "Confirmados",
     "Thila": "Confirmados",
     "Tsugi": "Confirmados",
@@ -218508,9 +218509,10 @@
     "Critikarrier": "Duda"
    },
    "closes": 1799006400,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Critikarrier": 34,
+    "Typhosy": 344,
     "Reckless": 151,
     "Thila": 32,
     "Tsugi": 327,
@@ -218563,6 +218565,28 @@
     "Nardur": 138,
     "bladorz": 5,
     "Kay": 23
+   },
+   "team": {
+    "Arcash/Deadkel": 62,
+    "Terrak": 20,
+    "chechu": 166,
+    "skiizik": 150,
+    "Typhosy": 344,
+    "Docma": 38,
+    "Kukucha": 16,
+    "Cille": 22,
+    "Yolo": 144,
+    "Emsis": 43,
+    "Thila": 32,
+    "Reckless": 151,
+    "Cazalleta": 208,
+    "Mommy Issu - Titat": 33,
+    "Corle": 37,
+    "Nardur": 138,
+    "Billy": 191,
+    "Emar/Rata": 47,
+    "Fuwar": 51,
+    "Grem": 31
    }
   },
   {
@@ -218622,6 +218646,12 @@
    "k": "raid10",
    "note": "Lidera Fuwar · TALON NO DESENCANTES EL ARMA · Tamaño estimado por los apuntados",
    "asis": {
+    "Alejandro Sombritas": "Confirmados",
+    "cicladosano": "Confirmados",
+    "Faletelol": "Confirmados",
+    "Feromona": "Confirmados",
+    "Kilya": "Confirmados",
+    "Czecras": "Confirmados",
     "Fuwar": "Confirmados",
     "Stenald": "Confirmados",
     "Cazalleta": "Confirmados",
@@ -218645,8 +218675,14 @@
     "kak0mena (Islero)": "Confirmados"
    },
    "closes": 1799092800,
-   "roster": false,
+   "roster": true,
    "sets": {
+    "Alejandro Sombritas": 35,
+    "cicladosano": 19,
+    "Faletelol": 59,
+    "Feromona": 223,
+    "Kilya": 11,
+    "Czecras": 171,
     "Fuwar": 326,
     "Cazalleta": 208,
     "Tsugi": 327,
@@ -218667,6 +218703,28 @@
     "Talon": 346,
     "Critikarrier": 34,
     "kak0mena (Islero)": 200
+   },
+   "team": {
+    "Czecras": 171,
+    "kak0mena (Islero)": 200,
+    "Kilya": 11,
+    "Gloul": 169,
+    "Vasilisk": 316,
+    "xhe": 219,
+    "Critikarrier": 34,
+    "Paris": 348,
+    "Feromona": 223,
+    "Alejandro Sombritas": 35,
+    "Talon": 346,
+    "Fuwar": 326,
+    "Yun Sam": 145,
+    "Axx (Ardi Beltza)": 141,
+    "Kezz": 248,
+    "Muu Soliny": 157,
+    "Tsugi": 327,
+    "Meuca": 198,
+    "Faletelol": 59,
+    "cicladosano": 19
    }
   },
   {
@@ -218737,7 +218795,7 @@
     "Critikarrier": "Duda"
    },
    "closes": 1799092800,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Cille": 22,
     "Critikarrier": 34,
@@ -218797,6 +218855,28 @@
     "bladorz": 5,
     "Emsis": 43,
     "Kay": 23
+   },
+   "team": {
+    "Kolmor": 173,
+    "Hectortitas": 159,
+    "bladorz": 5,
+    "Zeon": 15,
+    "Sacotico": 174,
+    "robuyo": 8,
+    "Caramba": 13,
+    "Beren 🥔": 139,
+    "Txojanba": 54,
+    "Lenaoxton": 209,
+    "Kay": 23,
+    "Dormamu": 184,
+    "sneats": 39,
+    "Antha": 199,
+    "Vicentarro": 161,
+    "Yykk": 44,
+    "Dayn": 10,
+    "calentito chill": 28,
+    "Brencor": 49,
+    "Gyoon": 262
    }
   }
  ]
