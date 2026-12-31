@@ -218394,6 +218394,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Faletelol": "Confirmados",
     "Grunxd": "Confirmados",
     "Tsugi": "Confirmados",
     "Yun Sam": "Confirmados",
@@ -218413,6 +218414,7 @@
    "roster": false,
    "sets": {
     "kak0mena (Islero)": 200,
+    "Faletelol": 59,
     "Tsugi": 327,
     "Yun Sam": 145,
     "Terrak": 20,
