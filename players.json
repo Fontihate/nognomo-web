@@ -92173,13 +92173,13 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzSrBC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5AK47ugALznPAM0NrANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM",
-   "updated": "2026-12-28T22:36:26+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHAF48GwAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5BK47ug0ZRALznPAM0NrANzJuAOy4OBP0PN0oPBQ47q08AonYAS46QM",
+   "updated": "2026-12-31T23:18:15+00:00",
    "class": "druid",
    "slots": {
     "Head": {
-     "id": 14539,
-     "name": "Bone Ring Helm",
+     "id": 13404,
+     "name": "Mask of the Unforgiven",
      "enchant_id": null,
      "enchant": null
     },
@@ -92196,10 +92196,10 @@
      "enchant": null
     },
     "Chest": {
-     "id": 19042,
-     "name": "Jangdor's Handcrafted Tunic",
-     "enchant_id": "spell:19057",
-     "enchant": "Rugged Armor Kit"
+     "id": 280016,
+     "name": "Spiderchitin Wrap",
+     "enchant_id": null,
+     "enchant": null
     },
     "Waist": {
      "id": 278497,
@@ -92228,8 +92228,8 @@
     "Hands": {
      "id": 278464,
      "name": "Gloves of Bitter Service",
-     "enchant_id": null,
-     "enchant": null
+     "enchant_id": "spell:19057",
+     "enchant": "Rugged Armor Kit"
     },
     "Ring 1": {
      "id": 15855,
@@ -92250,8 +92250,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 280065,
-     "name": "Behemoth Bones",
+     "id": 12846,
+     "name": "Argent Dawn Commission",
      "enchant_id": null,
      "enchant": null
     },
@@ -92275,7 +92275,7 @@
     }
    },
    "tree": {
-    "time": 1798497348,
+    "time": 1798759079,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -92302,11 +92302,11 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-28T22:36:26+00:00",
+    "at": "2026-12-31T23:18:15+00:00",
     "slots": {
      "Head": {
-      "id": 14539,
-      "name": "Bone Ring Helm",
+      "id": 13404,
+      "name": "Mask of the Unforgiven",
       "enchant_id": null,
       "enchant": null
      },
@@ -92323,10 +92323,10 @@
       "enchant": null
      },
      "Chest": {
-      "id": 19042,
-      "name": "Jangdor's Handcrafted Tunic",
-      "enchant_id": "spell:19057",
-      "enchant": "Rugged Armor Kit"
+      "id": 280016,
+      "name": "Spiderchitin Wrap",
+      "enchant_id": null,
+      "enchant": null
      },
      "Waist": {
       "id": 278497,
@@ -92355,8 +92355,8 @@
      "Hands": {
       "id": 278464,
       "name": "Gloves of Bitter Service",
-      "enchant_id": null,
-      "enchant": null
+      "enchant_id": "spell:19057",
+      "enchant": "Rugged Armor Kit"
      },
      "Ring 1": {
       "id": 15855,
@@ -92377,8 +92377,8 @@
       "enchant": null
      },
      "Trinket 2": {
-      "id": 280065,
-      "name": "Behemoth Bones",
+      "id": 12846,
+      "name": "Argent Dawn Commission",
       "enchant_id": null,
       "enchant": null
      },
@@ -92746,7 +92746,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzSrBC47D48AosEADzSHBF0ZC0ZRAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5AK47ugALznPAM0NrANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHAF48GwAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5BK47ug0ZRALznPAM0NrANzJuAOy4OBP0PN0oPBQ47q08AonYAS46QM"
   },
   {
    "id": 23,
