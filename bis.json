@@ -111,20 +111,20 @@
   {
    "class": "druid",
    "spec": "Druid Feral DPS",
-   "name": "Fase 1",
-   "autor": "",
-   "origen": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47u4zgKBC47-q8AosDBD47xk1QnBF47vN0oZAG47sEBH47r2zgKBI471y0oXBJ472E8Aok3BK48Jx0oMAL472BAM48J0ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS472Z",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB47u4zgKBC47-q8AosDBD47xk1QnBF47vN0oZAG47sEBH47r2zgKBI471y0oXBJ472E8Aok3BK48Jx0oMAL472BAM48J0ANzJtAO48HhBP47ts8AhfjBQ47ut0oeAS472Z",
+   "name": "WoWSims · Fase 1",
+   "autor": "WoWSims",
+   "origen": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHIzgKBC0L98AosDBD47xk1QnBF41Yk0oZAG47sEBH47r2zgKBI471y0oXBJ472E8Aok3BK48Jx0oMAL47uBAM48J0AN0aQAOzJtBP0L88AhfjBQ47ut0oeAS472Z",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQBB4vHIzgKBC0L98AosDBD47xk1QnBF41Yk0oZAG47sEBH47r2zgKBI471y0oXBJ472E8Aok3BK48Jx0oMAL47uBAM48J0AN0aQAOzJtBP0L88AhfjBQ47ut0oeAS472Z",
    "slots": {
     "Head": {
-     "id": 278488,
-     "name": "Thaloruun, Crown of the Wild King",
+     "id": 226792,
+     "name": "Feralheart Cap",
      "enchant_id": "spell:15402",
      "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
-     "id": 279498,
-     "name": "Locket of Forbidden Love",
+     "id": 18205,
+     "name": "Eskhandar's Collar",
      "enchant_id": "spell:1249059",
      "enchant": "Enchant Necklace - Agility"
     },
@@ -135,8 +135,8 @@
      "enchant": "Chromatic Mantle of the Dawn"
     },
     "Chest": {
-     "id": 278509,
-     "name": "Vest of the Lightless Sky",
+     "id": 252484,
+     "name": "Timbermaw Tunic",
      "enchant_id": "spell:20025",
      "enchant": "Enchant Chest - Greater Stats"
     },
@@ -171,8 +171,8 @@
      "enchant": "Enchant Gloves - Greater Agility"
     },
     "Ring 1": {
-     "id": 278945,
-     "name": "The Uncertain Circle",
+     "id": 278433,
+     "name": "Loop of Lingering Echoes",
      "enchant_id": null,
      "enchant": null
     },
@@ -183,20 +183,20 @@
      "enchant": null
     },
     "Trinket 1": {
+     "id": 19120,
+     "name": "Rune of the Guard Captain",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
      "id": 13965,
      "name": "Blackhand's Breadth",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 280065,
-     "name": "Behemoth Bones",
-     "enchant_id": null,
-     "enchant": null
-    },
     "Back": {
-     "id": 278412,
-     "name": "Cloak of the Unerring",
+     "id": 18204,
+     "name": "Eskhandar's Pelt",
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
@@ -1831,52 +1831,34 @@
   {
    "class": "paladin",
    "spec": "Paladin Protection",
-   "name": "Fase 1",
-   "autor": "",
-   "origen": "https://www.wowsims.com/forever/paladin/protection/?i=gt#eJyrYJU6zbOBmVWASaqdkYud4+UkQYkPwlzsHPf/C0jMZedi53g3SVBiB0hk3X8Bic/WXOwcG97ySvS7cLFzvP4vIDHNgYud49UkQYl71lwsHA/+CnCxc7yZJAhVAGGwcEx4I8DFwtHfLMjFwnHgL4i99QJI5ft1jBInQIaf+Csg8R5kwuKtjFo7WCVYuQ4wMYwCioDQh9EgpDOwusvKxUAICo2mb6qA0fRNd7CLSU7XwNTYwMjQwMjY0NjUwNDU2FDX1MDI2NjAwMDIwBAAe0E5ZA==",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB48VJ1UcBC47u_8AosEBD48VO1QnBF4vKQ8A2z7AG47rABH48VM8A2z7BI48VL8A2z7BJ47vL8Aol5BK48VK8AgCWAL47HwAM471vAN47qgAO46QVBP47uO8AhfjBQ1NP1S9BR47qo8AhfdAS1aD",
+   "name": "Balanced · Fase 1",
+   "autor": "WoWSims",
+   "origen": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB48VJzf9BC47ur8AosEBD47r51QnBF48VN8A2z7AG47rABH48VM8A2z7BI48VL8A2z7BJ47vL8Aol5BK47ty8AgCWAL47HwAM47t6AN46QWAO47qgBP47uO8AhfjBQ48JvzIqBR47qozFZAS1aD",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/paladin/undead/FQBgcAAAAARBB48VJzf9BC47ur8AosEBD47r51QnBF48VN8A2z7AG47rABH48VM8A2z7BI48VL8A2z7BJ47vL8Aol5BK47ty8AgCWAL47HwAM47t6AN46QWAO47qgBP47uO8AhfjBQ48JvzIqBR47qozFZAS1aD",
    "slots": {
     "Head": {
      "id": 280937,
      "name": "Justice Greathelm",
-     "enchant_id": "spell:22844",
-     "enchant": "Arcanum of Focus"
+     "enchant_id": "spell:15389",
+     "enchant": "Lesser Arcane Amalgamation"
     },
     "Neck": {
-     "id": 278495,
-     "name": "King's Covenant",
+     "id": 278475,
+     "name": "Gorget of Remorse",
      "enchant_id": "spell:1249060",
      "enchant": "Enchant Necklace - Deflection"
     },
     "Shoulders": {
-     "id": 280942,
-     "name": "Justice Pauldrons",
+     "id": 278297,
+     "name": "Thundercrest Pauldrons",
      "enchant_id": "spell:22599",
      "enchant": "Chromatic Mantle of the Dawn"
     },
-    "Back": {
-     "id": 278446,
-     "name": "Cloak of the Verdant Conclave",
-     "enchant_id": "spell:1219587",
-     "enchant": "Enchant Cloak - Agility"
-    },
     "Chest": {
-     "id": 226992,
-     "name": "Soulforge Chestguards",
+     "id": 280941,
+     "name": "Justice Chestguard",
      "enchant_id": "spell:1306907",
      "enchant": "Wild Leather Armor Kit"
-    },
-    "Wrist": {
-     "id": 278507,
-     "name": "Dream Prison Shackles",
-     "enchant_id": "spell:1248665",
-     "enchant": "Enchant Bracer - Superior Deflection"
-    },
-    "Hands": {
-     "id": 280938,
-     "name": "Justice Handguards",
-     "enchant_id": "spell:1213622",
-     "enchant": "Enchant Gloves - Holy Power"
     },
     "Waist": {
      "id": 278240,
@@ -1896,6 +1878,18 @@
      "enchant_id": "spell:1306907",
      "enchant": "Wild Leather Armor Kit"
     },
+    "Wrist": {
+     "id": 278507,
+     "name": "Dream Prison Shackles",
+     "enchant_id": "spell:1248665",
+     "enchant": "Enchant Bracer - Superior Deflection"
+    },
+    "Hands": {
+     "id": 278418,
+     "name": "Suffocating Gauntlets",
+     "enchant_id": "spell:1213622",
+     "enchant": "Enchant Gloves - Holy Power"
+    },
     "Ring 1": {
      "id": 275984,
      "name": "Warden's Signet of Vigilance",
@@ -1903,34 +1897,40 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 278927,
-     "name": "Purified Loop",
+     "id": 278426,
+     "name": "Gloomrunner's Ring",
      "enchant_id": null,
      "enchant": null
     },
     "Trinket 1": {
+     "id": 272438,
+     "name": "Weakness Analyzer",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
      "id": 278208,
      "name": "Seed of Eternity",
      "enchant_id": null,
      "enchant": null
     },
-    "Trinket 2": {
-     "id": 272437,
-     "name": "Adaptive Combat Assistant",
-     "enchant_id": null,
-     "enchant": null
+    "Back": {
+     "id": 278446,
+     "name": "Cloak of the Verdant Conclave",
+     "enchant_id": "spell:1219587",
+     "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 22383,
-     "name": "Sageblade",
-     "enchant_id": "spell:22749",
-     "enchant": "Enchant Weapon - Spell Power"
+     "id": 280207,
+     "name": "Amalgamation Splitter",
+     "enchant_id": "spell:13898",
+     "enchant": "Enchant Weapon - Fiery Weapon"
     },
     "Off Hand": {
      "id": 278216,
      "name": "Bulwark of Lost Seasons",
-     "enchant_id": "spell:1219581",
-     "enchant": "Enchant Shield - Excellent Stamina"
+     "enchant_id": "spell:13689",
+     "enchant": "Enchant Shield - Lesser Block"
     },
     "Ranged": {
      "id": 23203,
@@ -3483,12 +3483,12 @@
    "spec": "Shaman Enhancement",
    "name": "Fase 1",
    "autor": "WoWSims",
-   "origen": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB48Vd1UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ472E8AhvwBK47198AolgAL471pAM47sHAN1MRAO0c5BP47vr8AhfjBQ47qp8AhfcAS46QQ",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB48Vd1UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ472E8AhvwBK47198AolgAL471pAM47sHAN1MRAO0c5BP47vr8AhfjBQ47qp8AhfcAS46QQ",
+   "origen": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ472E8AhvwBK48VY8AolgAL471pAM48J0AN1MRAO47sABP47vr8AhfjBQ47qp0oiAS1Z_A",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/shaman/orc/FQBgcAAAAAQBB47u41UYBC47-q8AorbAD48VcBF48Vb0oZAG47sEBH48Va1UYBI48VZ8A8MUBJ472E8AhvwBK48VY8AolgAL471pAM48J0AN1MRAO47sABP47vr8AhfjBQ47qp0oiAS1Z_A",
    "slots": {
     "Head": {
-     "id": 280957,
-     "name": "Spiritcaller Crown",
+     "id": 278488,
+     "name": "Thaloruun, Crown of the Wild King",
      "enchant_id": "spell:22840",
      "enchant": "Arcanum of Rapidity"
     },
@@ -3535,8 +3535,8 @@
      "enchant": "Enchant Bracer - Greater Spellpower"
     },
     "Hands": {
-     "id": 278941,
-     "name": "Songwood Grasps",
+     "id": 280952,
+     "name": "Spiritcaller Grips",
      "enchant_id": "spell:1248640",
      "enchant": "Enchant Gloves - Superior Strength"
     },
@@ -3547,8 +3547,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 278311,
-     "name": "Ring of Last Light",
+     "id": 280212,
+     "name": "Band of Fallen Ambition",
      "enchant_id": null,
      "enchant": null
     },
@@ -3559,8 +3559,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 19289,
-     "name": "Darkmoon Card: Maelstrom",
+     "id": 278304,
+     "name": "Prism of Duality",
      "enchant_id": null,
      "enchant": null
     },
@@ -3573,12 +3573,12 @@
     "Main Hand": {
      "id": 278217,
      "name": "Wyr'raendor, the Rotcleaver",
-     "enchant_id": "spell:1219580",
-     "enchant": "Enchant 2H Weapon - Spellblasting"
+     "enchant_id": "spell:20034",
+     "enchant": "Enchant Weapon - Crusader"
     },
     "Ranged": {
-     "id": 272432,
-     "name": "Totem of the Maelstrom",
+     "id": 23199,
+     "name": "Totem of the Storm",
      "enchant_id": null,
      "enchant": null
     }

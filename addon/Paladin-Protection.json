@@ -130,50 +130,29 @@
      "hueco": "Head",
      "id": 280937,
      "nombre": "Justice Greathelm",
-     "ench": "Arcanum of Focus",
+     "ench": "Lesser Arcane Amalgamation (s:15389)",
      "de": "Onyxia's Lair · Onyxia"
     },
     {
      "hueco": "Neck",
-     "id": 278495,
-     "nombre": "King's Covenant",
+     "id": 278475,
+     "nombre": "Gorget of Remorse",
      "ench": "Enchant Necklace - Deflection",
-     "de": "Hyjal Summit · Valdrus Blackthorne"
-    },
-    {
-     "hueco": "Shoulder",
-     "id": 280942,
-     "nombre": "Justice Pauldrons",
-     "ench": "Chromatic Mantle of the Dawn (s:22599)",
-     "de": "Hyjal Summit · Kathris the Haunted"
-    },
-    {
-     "hueco": "Back",
-     "id": 278446,
-     "nombre": "Cloak of the Verdant Conclave",
-     "ench": "Enchant Cloak - Agility",
-     "de": "Hyjal Summit · Council of Thorns"
-    },
-    {
-     "hueco": "Chest",
-     "id": 226992,
-     "nombre": "Soulforge Chestguards",
-     "ench": "Wild Leather Armor Kit",
-     "de": "Misión · Saving the Best for Last"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 278507,
-     "nombre": "Dream Prison Shackles",
-     "ench": "Enchant Bracer - Superior Deflection",
      "de": "Hyjal Summit · Nythus the Dreambound"
     },
     {
-     "hueco": "Hands",
-     "id": 280938,
-     "nombre": "Justice Handguards",
-     "ench": "Enchant Gloves - Holy Power",
-     "de": "The Barrow Deeps · Ravus"
+     "hueco": "Shoulder",
+     "id": 278297,
+     "nombre": "Thundercrest Pauldrons",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280941,
+     "nombre": "Justice Chestguard",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Hyjal Summit · The Wild King"
     },
     {
      "hueco": "Waist",
@@ -196,6 +175,20 @@
      "de": "Hyjal Summit · Tracker Stillwind"
     },
     {
+     "hueco": "Wrist",
+     "id": 278507,
+     "nombre": "Dream Prison Shackles",
+     "ench": "Enchant Bracer - Superior Deflection",
+     "de": "Hyjal Summit · Nythus the Dreambound"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278418,
+     "nombre": "Suffocating Gauntlets",
+     "ench": "Enchant Gloves - Holy Power",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    },
+    {
      "hueco": "Finger 1",
      "id": 275984,
      "nombre": "Warden's Signet of Vigilance",
@@ -203,34 +196,41 @@
     },
     {
      "hueco": "Finger 2",
-     "id": 278927,
-     "nombre": "Purified Loop",
-     "de": "The Barrow Deeps · Well of Sorrow"
+     "id": 278426,
+     "nombre": "Gloomrunner's Ring",
+     "de": "Hyjal Summit · Old Gloomlurker"
     },
     {
      "hueco": "Trinket 1",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
      "id": 278208,
      "nombre": "Seed of Eternity",
      "de": "Hyjal Summit · Bandalar, Summit Guardian"
     },
     {
-     "hueco": "Trinket 2",
-     "id": 272437,
-     "nombre": "Adaptive Combat Assistant",
-     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+     "hueco": "Back",
+     "id": 278446,
+     "nombre": "Cloak of the Verdant Conclave",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Hyjal Summit · Council of Thorns"
     },
     {
      "hueco": "Main Hand",
-     "id": 22383,
-     "nombre": "Sageblade",
-     "ench": "Enchant Weapon - Spell Power",
-     "de": "Crafteo · Herrería"
+     "id": 280207,
+     "nombre": "Amalgamation Splitter",
+     "ench": "Enchant Weapon - Fiery Weapon",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
     },
     {
      "hueco": "Off Hand",
      "id": 278216,
      "nombre": "Bulwark of Lost Seasons",
-     "ench": "Enchant Shield - Excellent Stamina",
+     "ench": "Enchant Shield - Lesser Block",
      "de": "Hyjal Summit · Ancient of Decay"
     },
     {

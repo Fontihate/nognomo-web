@@ -120,10 +120,10 @@
    "objetos": [
     {
      "hueco": "Head",
-     "id": 280957,
-     "nombre": "Spiritcaller Crown",
+     "id": 278488,
+     "nombre": "Thaloruun, Crown of the Wild King",
      "ench": "Arcanum of Rapidity (s:22840)",
-     "de": "Onyxia's Lair · Onyxia"
+     "de": "Hyjal Summit · The Wild King"
     },
     {
      "hueco": "Neck",
@@ -174,10 +174,10 @@
     },
     {
      "hueco": "Hands",
-     "id": 278941,
-     "nombre": "Songwood Grasps",
+     "id": 280952,
+     "nombre": "Spiritcaller Grips",
      "ench": "Enchant Gloves - Superior Strength",
-     "de": "The Barrow Deeps · Del'lynar's Effects"
+     "de": "The Barrow Deeps · Ravus"
     },
     {
      "hueco": "Finger 1",
@@ -187,9 +187,9 @@
     },
     {
      "hueco": "Finger 2",
-     "id": 278311,
-     "nombre": "Ring of Last Light",
-     "de": "Hyjal Summit · Anara Chillwind"
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
     },
     {
      "hueco": "Trinket 1",
@@ -199,9 +199,9 @@
     },
     {
      "hueco": "Trinket 2",
-     "id": 19289,
-     "nombre": "Darkmoon Card: Maelstrom",
-     "de": "Misión · Darkmoon Elementals Deck"
+     "id": 278304,
+     "nombre": "Prism of Duality",
+     "de": "Hyjal Summit · Anara Chillwind"
     },
     {
      "hueco": "Back",
@@ -214,14 +214,14 @@
      "hueco": "Main Hand",
      "id": 278217,
      "nombre": "Wyr'raendor, the Rotcleaver",
-     "ench": "Enchant 2H Weapon - Spellblasting",
+     "ench": "Enchant Weapon - Crusader",
      "de": "Hyjal Summit · Ancient of Decay"
     },
     {
      "hueco": "Relic",
-     "id": 272432,
-     "nombre": "Totem of the Maelstrom",
-     "de": "Vendedor · Pix Xizzix · Stranglethorn Vale"
+     "id": 23199,
+     "nombre": "Totem of the Storm",
+     "de": "Drop de mundo (BOE)"
     }
    ]
   }

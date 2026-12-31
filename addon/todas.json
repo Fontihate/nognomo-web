@@ -310,9 +310,9 @@
     },
     {
      "hueco": "Trinket 2",
-     "id": 280065,
-     "nombre": "Behemoth Bones",
-     "de": "Blackmaw Hold · Blackmaw Behemoth"
+     "id": 19120,
+     "nombre": "Rune of the Guard Captain",
+     "de": "Misión · Job Opening: Guard Captain of Revantusk Village"
     },
     {
      "hueco": "Back",
@@ -339,135 +339,21 @@
   {
    "clase": "Druid",
    "spec": "Feral DPS",
-   "lista": "pre-raid",
-   "build": "Hybrid",
-   "objetos": [
-    {
-     "hueco": "Head",
-     "id": 226801,
-     "nombre": "Feralheart Faceguard",
-     "ench": "Lesser Arcane Amalgamation (s:15400)",
-     "de": "Misión · Saving the Best for Last"
-    },
-    {
-     "hueco": "Neck",
-     "id": 19491,
-     "nombre": "Amulet of the Darkmoon",
-     "ench": "Enchant Necklace - Agility",
-     "de": "Misión · 1200 Tickets - Amulet of the Darkmoon"
-    },
-    {
-     "hueco": "Shoulder",
-     "id": 226798,
-     "nombre": "Feralheart Pauldrons",
-     "ench": "Chromatic Mantle of the Dawn (s:22599)",
-     "de": "Misión · Anthion's Parting Words"
-    },
-    {
-     "hueco": "Chest",
-     "id": 226804,
-     "nombre": "Feralheart Armor",
-     "ench": "Rugged Armor Kit",
-     "de": "Misión · Saving the Best for Last"
-    },
-    {
-     "hueco": "Waist",
-     "id": 272396,
-     "nombre": "Shifter's Belt",
-     "de": "Vendedor · Pix Xizzix (STV), 100 Tarnished Undermine Real"
-    },
-    {
-     "hueco": "Legs",
-     "id": 226799,
-     "nombre": "Feralheart Legguards",
-     "ench": "Rugged Armor Kit",
-     "de": "Misión · Anthion's Parting Words"
-    },
-    {
-     "hueco": "Feet",
-     "id": 226803,
-     "nombre": "Feralheart Treads",
-     "ench": "Enchant Boots - Minor Speed",
-     "de": "Misión · Anthion's Parting Words"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 226796,
-     "nombre": "Feralheart Wristguards",
-     "ench": "Enchant Bracer - Superior Stamina",
-     "de": "Misión · An Earnest Proposition"
-    },
-    {
-     "hueco": "Hands",
-     "id": 13258,
-     "nombre": "Slaghide Gauntlets of the Bear",
-     "ench": "Rugged Armor Kit",
-     "de": "Blackrock Spire · Urok Doomhowl"
-    },
-    {
-     "hueco": "Finger 1",
-     "id": 19325,
-     "nombre": "Don Julio's Band",
-     "de": "Reputación · Frostwolf Clan, exaltado"
-    },
-    {
-     "hueco": "Finger 2",
-     "id": 260216,
-     "nombre": "Ouroboros Ring",
-     "de": "Misión · Blackmaw Reclamation"
-    },
-    {
-     "hueco": "Trinket 1",
-     "id": 10418,
-     "nombre": "Glimmering Mithril Insignia",
-     "de": "Misión · Did You Lose This?"
-    },
-    {
-     "hueco": "Trinket 2",
-     "id": 272437,
-     "nombre": "Adaptive Combat Assistant",
-     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
-    },
-    {
-     "hueco": "Back",
-     "id": 272415,
-     "nombre": "Stalwart Cloak",
-     "ench": "Enchant Cloak - Superior Defense",
-     "de": "Vendedor · Pix Xizzix (STV), 75 Tarnished Undermine Real"
-    },
-    {
-     "hueco": "Main Hand",
-     "id": 19323,
-     "nombre": "The Unstoppable Force",
-     "ench": "Enchant 2H Weapon - Superior Impact",
-     "de": "Reputación · Frostwolf Clan, exaltado"
-    },
-    {
-     "hueco": "Relic",
-     "id": 22397,
-     "nombre": "Idol of Ferocity",
-     "de": "Blackrock Depths · Lord Roccor"
-    }
-   ]
-  },
-  {
-   "clase": "Druid",
-   "spec": "Feral DPS",
    "lista": "raid",
    "objetos": [
     {
      "hueco": "Head",
-     "id": 278488,
-     "nombre": "Thaloruun, Crown of the Wild King",
+     "id": 226792,
+     "nombre": "Feralheart Cap",
      "ench": "Lesser Arcane Amalgamation (s:15402)",
-     "de": "Hyjal Summit · The Wild King"
+     "de": "Misión · Saving the Best for Last"
     },
     {
      "hueco": "Neck",
-     "id": 279498,
-     "nombre": "Locket of Forbidden Love",
+     "id": 18205,
+     "nombre": "Eskhandar's Collar",
      "ench": "Enchant Necklace - Agility",
-     "de": "The Barrow Deeps · Darlissa"
+     "de": "Onyxia's Lair · Onyxia"
     },
     {
      "hueco": "Shoulder",
@@ -478,10 +364,10 @@
     },
     {
      "hueco": "Chest",
-     "id": 278509,
-     "nombre": "Vest of the Lightless Sky",
+     "id": 252484,
+     "nombre": "Timbermaw Tunic",
      "ench": "Enchant Chest - Greater Stats",
-     "de": "Hyjal Summit · Bandalar, Summit Guardian"
+     "de": "Crafteo · Peletería"
     },
     {
      "hueco": "Waist",
@@ -519,9 +405,9 @@
     },
     {
      "hueco": "Finger 1",
-     "id": 278945,
-     "nombre": "The Uncertain Circle",
-     "de": "The Barrow Deeps · Del'lynar's Effects"
+     "id": 278433,
+     "nombre": "Loop of Lingering Echoes",
+     "de": "Hyjal Summit · Gharalis the Abyssal"
     },
     {
      "hueco": "Finger 2",
@@ -531,22 +417,22 @@
     },
     {
      "hueco": "Trinket 1",
+     "id": 19120,
+     "nombre": "Rune of the Guard Captain",
+     "de": "Misión · Job Opening: Guard Captain of Revantusk Village"
+    },
+    {
+     "hueco": "Trinket 2",
      "id": 13965,
      "nombre": "Blackhand's Breadth",
      "de": "Misión · For The Horde!"
     },
     {
-     "hueco": "Trinket 2",
-     "id": 280065,
-     "nombre": "Behemoth Bones",
-     "de": "Blackmaw Hold · Blackmaw Behemoth"
-    },
-    {
      "hueco": "Back",
-     "id": 278412,
-     "nombre": "Cloak of the Unerring",
+     "id": 18204,
+     "nombre": "Eskhandar's Pelt",
      "ench": "Enchant Cloak - Agility",
-     "de": "Hyjal Summit · Tracker Stillwind"
+     "de": "The Barrow Deeps · Chillhowl"
     },
     {
      "hueco": "Main Hand",
@@ -3786,50 +3672,29 @@
      "hueco": "Head",
      "id": 280937,
      "nombre": "Justice Greathelm",
-     "ench": "Arcanum of Focus",
+     "ench": "Lesser Arcane Amalgamation (s:15389)",
      "de": "Onyxia's Lair · Onyxia"
     },
     {
      "hueco": "Neck",
-     "id": 278495,
-     "nombre": "King's Covenant",
+     "id": 278475,
+     "nombre": "Gorget of Remorse",
      "ench": "Enchant Necklace - Deflection",
-     "de": "Hyjal Summit · Valdrus Blackthorne"
-    },
-    {
-     "hueco": "Shoulder",
-     "id": 280942,
-     "nombre": "Justice Pauldrons",
-     "ench": "Chromatic Mantle of the Dawn (s:22599)",
-     "de": "Hyjal Summit · Kathris the Haunted"
-    },
-    {
-     "hueco": "Back",
-     "id": 278446,
-     "nombre": "Cloak of the Verdant Conclave",
-     "ench": "Enchant Cloak - Agility",
-     "de": "Hyjal Summit · Council of Thorns"
-    },
-    {
-     "hueco": "Chest",
-     "id": 226992,
-     "nombre": "Soulforge Chestguards",
-     "ench": "Wild Leather Armor Kit",
-     "de": "Misión · Saving the Best for Last"
-    },
-    {
-     "hueco": "Wrist",
-     "id": 278507,
-     "nombre": "Dream Prison Shackles",
-     "ench": "Enchant Bracer - Superior Deflection",
      "de": "Hyjal Summit · Nythus the Dreambound"
     },
     {
-     "hueco": "Hands",
-     "id": 280938,
-     "nombre": "Justice Handguards",
-     "ench": "Enchant Gloves - Holy Power",
-     "de": "The Barrow Deeps · Ravus"
+     "hueco": "Shoulder",
+     "id": 278297,
+     "nombre": "Thundercrest Pauldrons",
+     "ench": "Chromatic Mantle of the Dawn (s:22599)",
+     "de": "Hyjal Summit · Sylvestris Dusksong"
+    },
+    {
+     "hueco": "Chest",
+     "id": 280941,
+     "nombre": "Justice Chestguard",
+     "ench": "Wild Leather Armor Kit",
+     "de": "Hyjal Summit · The Wild King"
     },
     {
      "hueco": "Waist",
@@ -3852,6 +3717,20 @@
      "de": "Hyjal Summit · Tracker Stillwind"
     },
     {
+     "hueco": "Wrist",
+     "id": 278507,
+     "nombre": "Dream Prison Shackles",
+     "ench": "Enchant Bracer - Superior Deflection",
+     "de": "Hyjal Summit · Nythus the Dreambound"
+    },
+    {
+     "hueco": "Hands",
+     "id": 278418,
+     "nombre": "Suffocating Gauntlets",
+     "ench": "Enchant Gloves - Holy Power",
+     "de": "Hyjal Summit · Old Gloomlurker"
+    },
+    {
      "hueco": "Finger 1",
      "id": 275984,
      "nombre": "Warden's Signet of Vigilance",
@@ -3859,34 +3738,41 @@
     },
     {
      "hueco": "Finger 2",
-     "id": 278927,
-     "nombre": "Purified Loop",
-     "de": "The Barrow Deeps · Well of Sorrow"
+     "id": 278426,
+     "nombre": "Gloomrunner's Ring",
+     "de": "Hyjal Summit · Old Gloomlurker"
     },
     {
      "hueco": "Trinket 1",
+     "id": 272438,
+     "nombre": "Weakness Analyzer",
+     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+    },
+    {
+     "hueco": "Trinket 2",
      "id": 278208,
      "nombre": "Seed of Eternity",
      "de": "Hyjal Summit · Bandalar, Summit Guardian"
     },
     {
-     "hueco": "Trinket 2",
-     "id": 272437,
-     "nombre": "Adaptive Combat Assistant",
-     "de": "Vendedor · Pix Xizzix (STV), 125 Tarnished Undermine Real"
+     "hueco": "Back",
+     "id": 278446,
+     "nombre": "Cloak of the Verdant Conclave",
+     "ench": "Enchant Cloak - Agility",
+     "de": "Hyjal Summit · Council of Thorns"
     },
     {
      "hueco": "Main Hand",
-     "id": 22383,
-     "nombre": "Sageblade",
-     "ench": "Enchant Weapon - Spell Power",
-     "de": "Crafteo · Herrería"
+     "id": 280207,
+     "nombre": "Amalgamation Splitter",
+     "ench": "Enchant Weapon - Fiery Weapon",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
     },
     {
      "hueco": "Off Hand",
      "id": 278216,
      "nombre": "Bulwark of Lost Seasons",
-     "ench": "Enchant Shield - Excellent Stamina",
+     "ench": "Enchant Shield - Lesser Block",
      "de": "Hyjal Summit · Ancient of Decay"
     },
     {
@@ -6561,10 +6447,10 @@
    "objetos": [
     {
      "hueco": "Head",
-     "id": 280957,
-     "nombre": "Spiritcaller Crown",
+     "id": 278488,
+     "nombre": "Thaloruun, Crown of the Wild King",
      "ench": "Arcanum of Rapidity (s:22840)",
-     "de": "Onyxia's Lair · Onyxia"
+     "de": "Hyjal Summit · The Wild King"
     },
     {
      "hueco": "Neck",
@@ -6615,10 +6501,10 @@
     },
     {
      "hueco": "Hands",
-     "id": 278941,
-     "nombre": "Songwood Grasps",
+     "id": 280952,
+     "nombre": "Spiritcaller Grips",
      "ench": "Enchant Gloves - Superior Strength",
-     "de": "The Barrow Deeps · Del'lynar's Effects"
+     "de": "The Barrow Deeps · Ravus"
     },
     {
      "hueco": "Finger 1",
@@ -6628,9 +6514,9 @@
     },
     {
      "hueco": "Finger 2",
-     "id": 278311,
-     "nombre": "Ring of Last Light",
-     "de": "Hyjal Summit · Anara Chillwind"
+     "id": 280212,
+     "nombre": "Band of Fallen Ambition",
+     "de": "Hyjal Summit · Valdrus Blackthorne"
     },
     {
      "hueco": "Trinket 1",
@@ -6640,9 +6526,9 @@
     },
     {
      "hueco": "Trinket 2",
-     "id": 19289,
-     "nombre": "Darkmoon Card: Maelstrom",
-     "de": "Misión · Darkmoon Elementals Deck"
+     "id": 278304,
+     "nombre": "Prism of Duality",
+     "de": "Hyjal Summit · Anara Chillwind"
     },
     {
      "hueco": "Back",
@@ -6655,14 +6541,14 @@
      "hueco": "Main Hand",
      "id": 278217,
      "nombre": "Wyr'raendor, the Rotcleaver",
-     "ench": "Enchant 2H Weapon - Spellblasting",
+     "ench": "Enchant Weapon - Crusader",
      "de": "Hyjal Summit · Ancient of Decay"
     },
     {
      "hueco": "Relic",
-     "id": 272432,
-     "nombre": "Totem of the Maelstrom",
-     "de": "Vendedor · Pix Xizzix · Stranglethorn Vale"
+     "id": 23199,
+     "nombre": "Totem of the Storm",
+     "de": "Drop de mundo (BOE)"
     }
    ]
   },
