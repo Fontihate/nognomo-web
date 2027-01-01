@@ -145061,6 +145061,286 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcJ1HwJG4RvjS4VCg7DAgpJAARBB4vHtzgKBC0PE8AosDBD4vHq1QkBF48UPzJVAG46PrBHza2zgKBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4AN1MRAO0c5BPy_88AhfjBQymE0oiBR47uP0oiAS47xq"
   },
   {
+   "id": 353,
+   "character": "Sepulcravo Groan",
+   "spec": "Priest Holy",
+   "tag": "BiS",
+   "source": "addon",
+   "url": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcAAAAARAB48FcACy81AD0gTBFzACzE_AG0N3AHyohBI41x70oUBJ4vJlzHeBK0zNzJcAL46P3AMzqaAN0QFAO0n2BP47JI0oPAQ0QbARzmdAS1LO",
+   "updated": "2027-01-01T19:02:42+00:00",
+   "class": "priest",
+   "slots": {
+    "Head": {
+     "id": 279932,
+     "name": "Slime-Resistant Shroud",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 13141,
+     "name": "Tooth of Gnarr",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 19507,
+     "name": "Inquisitor's Shawl",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 13346,
+     "name": "Robes of the Exalted",
+     "enchant_id": "spell:13663",
+     "enchant": "Enchant Chest - Greater Intellect"
+    },
+    "Waist": {
+     "id": 18327,
+     "name": "Whipvine Cord",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 11841,
+     "name": "Senior Designer's Pantaloons",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 254107,
+     "name": "Gilded Sandals",
+     "enchant_id": "spell:20020",
+     "enchant": "Enchant Boots - Greater Stamina"
+    },
+    "Wrist": {
+     "id": 226949,
+     "name": "Virtuous Bracers",
+     "enchant_id": "spell:13822",
+     "enchant": "Enchant Bracer - Intellect"
+    },
+    "Hands": {
+     "id": 20717,
+     "name": "Desert Bloom Gloves",
+     "enchant_id": "spell:13948",
+     "enchant": "Enchant Gloves - Minor Haste"
+    },
+    "Ring 1": {
+     "id": 272407,
+     "name": "Blessed Band of Light",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 16058,
+     "name": "Fordring's Seal",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 18469,
+     "name": "Royal Seal of Eldre'Thalas",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 19990,
+     "name": "Blessed Prayer Beads",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 276072,
+     "name": "Soulwoven Drape",
+     "enchant_id": "spell:20015",
+     "enchant": "Enchant Cloak - Superior Defense"
+    },
+    "Main Hand": {
+     "id": 18491,
+     "name": "Lorespinner",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Off Hand": {
+     "id": 15805,
+     "name": "Penelope's Rose",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 22254,
+     "name": "Wand of Eternal Light",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "tree": {
+    "time": 1798830156,
+    "source": "addon",
+    "points": {
+     "s402174": 1,
+     "s18551": 5,
+     "s14520": 3,
+     "s14521": 3,
+     "s14751": 1,
+     "s14748": 3,
+     "s1225132": 5,
+     "s14898": 3,
+     "s14901": 4,
+     "s20711": 1,
+     "s1317006": 2,
+     "s1328569": 1,
+     "s14912": 3,
+     "s14892": 3,
+     "s18530": 5,
+     "s14908": 3,
+     "s14889": 5
+    }
+   },
+   "role": "healer",
+   "subido": {
+    "at": "2027-01-01T19:02:42+00:00",
+    "slots": {
+     "Head": {
+      "id": 279932,
+      "name": "Slime-Resistant Shroud",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 13141,
+      "name": "Tooth of Gnarr",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 19507,
+      "name": "Inquisitor's Shawl",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 13346,
+      "name": "Robes of the Exalted",
+      "enchant_id": "spell:13663",
+      "enchant": "Enchant Chest - Greater Intellect"
+     },
+     "Waist": {
+      "id": 18327,
+      "name": "Whipvine Cord",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 11841,
+      "name": "Senior Designer's Pantaloons",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 254107,
+      "name": "Gilded Sandals",
+      "enchant_id": "spell:20020",
+      "enchant": "Enchant Boots - Greater Stamina"
+     },
+     "Wrist": {
+      "id": 226949,
+      "name": "Virtuous Bracers",
+      "enchant_id": "spell:13822",
+      "enchant": "Enchant Bracer - Intellect"
+     },
+     "Hands": {
+      "id": 20717,
+      "name": "Desert Bloom Gloves",
+      "enchant_id": "spell:13948",
+      "enchant": "Enchant Gloves - Minor Haste"
+     },
+     "Ring 1": {
+      "id": 272407,
+      "name": "Blessed Band of Light",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 16058,
+      "name": "Fordring's Seal",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 18469,
+      "name": "Royal Seal of Eldre'Thalas",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 19990,
+      "name": "Blessed Prayer Beads",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 276072,
+      "name": "Soulwoven Drape",
+      "enchant_id": "spell:20015",
+      "enchant": "Enchant Cloak - Superior Defense"
+     },
+     "Main Hand": {
+      "id": 18491,
+      "name": "Lorespinner",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Off Hand": {
+      "id": 15805,
+      "name": "Penelope's Rose",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 22254,
+      "name": "Wand of Eternal Light",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "prof": [
+    {
+     "id": 197,
+     "name": "Tailoring",
+     "skill": 246,
+     "max": 300
+    },
+    {
+     "id": 333,
+     "name": "Enchanting",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 185,
+     "name": "Cooking",
+     "skill": 261,
+     "max": 300
+    },
+    {
+     "id": 356,
+     "name": "Fishing",
+     "skill": 179,
+     "max": 225
+    },
+    {
+     "id": 129,
+     "name": "First Aid",
+     "skill": 1,
+     "max": 75
+    }
+   ],
+   "seen": [],
+   "race": "undead",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/priest/undead/FQBgcP0wI7DHgBQ4U0g66wxgDAAARAB48FcACy81AD0gTBFzACzE_AG0N3AHyohBI41x70oUBJ4vJlzHeBK0zNzJcAL46P3AMzqaAN0QFAO0n2BP47JI0oPAQ0QbARzmdAS1LO"
+  },
+  {
    "id": 340,
    "character": "Señor Caramba",
    "spec": "Warrior Arms",
@@ -208421,6 +208701,31 @@
    "ic": -1,
    "icon": "inv_misc_rune_06"
   },
+  "19990": {
+   "n": "Blessed Prayer Beads",
+   "q": 3,
+   "sl": "Trinket",
+   "sub": "",
+   "v": [
+    11,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 52,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_jewelry_necklace_11"
+  },
   "20134": {
    "n": "Skyfury Helm",
    "q": 4,
@@ -211546,6 +211851,31 @@
    "ic": -1,
    "icon": "inv_belt_04"
   },
+  "254107": {
+   "n": "Gilded Sandals",
+   "q": 3,
+   "sl": "Feet",
+   "sub": "",
+   "v": [
+    31,
+    9,
+    0,
+    0,
+    0,
+    13
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 55,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_boots_cloth_06"
+  },
   "254113": {
    "n": "Black Sandals",
    "q": 3,
@@ -213646,6 +213976,31 @@
    "ic": -1,
    "icon": "inv_jewelry_ring_11"
   },
+  "276072": {
+   "n": "Soulwoven Drape",
+   "q": 3,
+   "sl": "Back",
+   "sub": "",
+   "v": [
+    20,
+    0,
+    12,
+    0,
+    0,
+    8
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 61,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_misc_cape_20"
+  },
   "276073": {
    "n": "Band of the Damned",
    "q": 3,
@@ -215170,6 +215525,31 @@
    "set": "",
    "ic": -1,
    "icon": "inv_misc_orb_01"
+  },
+  "279932": {
+   "n": "Slime-Resistant Shroud",
+   "q": 3,
+   "sl": "Head",
+   "sub": "",
+   "v": [
+    29,
+    19,
+    0,
+    0,
+    0,
+    16
+   ],
+   "cm": 0,
+   "ef": "",
+   "ar": 0,
+   "rl": 0,
+   "b": "",
+   "il": 62,
+   "u": 0,
+   "dps": 0,
+   "set": "",
+   "ic": -1,
+   "icon": "inv_helmet_29"
   },
   "280010": {
    "n": "Gargantuan Wristguards",
