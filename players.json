@@ -217848,7 +217848,7 @@
     "bladorz": "Confirmados"
    },
    "closes": 1798992000,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Hectortitas": 159,
     "Vasilisk": 154,
@@ -217862,6 +217862,18 @@
     "Kezz": 248,
     "Ömeguita": 217,
     "bladorz": 5
+   },
+   "team": {
+    "Hectortitas": 159,
+    "robuyo": 9,
+    "bladorz": 5,
+    "Typhosy": 344,
+    "Zeon": 15,
+    "skiizik": 150,
+    "Dormamu": 152,
+    "Vasilisk": 154,
+    "Nardur": 138,
+    "Kezz": 248
    }
   },
   {
