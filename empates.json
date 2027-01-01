@@ -242,6 +242,10 @@
    {
     "id": 278488,
     "n": "Thaloruun, Crown of the Wild King"
+   },
+   {
+    "id": 278237,
+    "n": "Mask of Festering Madness"
    }
   ],
   "Eskhandar's Collar": [
@@ -276,47 +280,15 @@
     "n": "Cape of the Black Baron"
    },
    {
-    "id": 278514,
-    "n": "Shroud of Bygone Thrones"
+    "id": 278215,
+    "n": "Drape of the Black Thorn"
    }
   ],
   "Rune of the Guard Captain": [
    {
-    "id": 280065,
-    "n": "Behemoth Bones"
-   },
-   {
-    "id": 280032,
-    "n": "Bolt's Charged Eyeball"
-   },
-   {
     "id": 18537,
     "n": "Counterattack Lodestone"
    },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
-   }
-  ],
-  "Loop of Lingering Echoes": [
-   {
-    "id": 284716,
-    "n": "Band of the Better Half"
-   }
-  ],
-  "Timbermaw Tunic": [
-   {
-    "id": 278509,
-    "n": "Vest of the Lightless Sky"
-   }
-  ],
-  "Dusksong Dungarees": [
-   {
-    "id": 15065,
-    "n": "Warbear Woolies"
-   }
-  ],
-  "Blackhand's Breadth": [
    {
     "id": 280065,
     "n": "Behemoth Bones"
@@ -328,22 +300,58 @@
    {
     "id": 278939,
     "n": "The Hanging Thread"
-   },
-   {
-    "id": 11815,
-    "n": "Hand of Justice"
    }
   ],
-  "Moonsplitter Cord": [
+  "Loop of Lingering Echoes": [
    {
-    "id": 272396,
-    "n": "Shifter's Belt"
+    "id": 284716,
+    "n": "Band of the Better Half"
+   }
+  ],
+  "Dusksong Dungarees": [
+   {
+    "id": 15065,
+    "n": "Warbear Woolies"
+   }
+  ],
+  "Timbermaw Tunic": [
+   {
+    "id": 278509,
+    "n": "Vest of the Lightless Sky"
+   }
+  ],
+  "Blackhand's Breadth": [
+   {
+    "id": 280065,
+    "n": "Behemoth Bones"
+   },
+   {
+    "id": 278939,
+    "n": "The Hanging Thread"
+   },
+   {
+    "id": 280032,
+    "n": "Bolt's Charged Eyeball"
+   },
+   {
+    "id": 22321,
+    "n": "Heart of Wyrmthalak"
    }
   ],
   "Stillwater Striders": [
    {
     "id": 278480,
     "n": "Foreststalker Treads"
+   },
+   {
+    "id": 278503,
+    "n": "Boots of Hidden Tracks"
+   }
+  ],
+  "Moonsplitter Cord": [
+   {
+    "id": 272396,
+    "n": "Shifter's Belt"
    }
   ],
   "Warbear Woolies": [
