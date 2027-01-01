@@ -217770,11 +217770,13 @@
    "k": "raid10",
    "note": "Lidera kak0mena (Islero)",
    "asis": {
+    "Ömeguita": "Confirmados",
     "kak0mena (Islero)": "Confirmados"
    },
    "closes": 1798920000,
    "roster": false,
    "sets": {
+    "Ömeguita": 217,
     "kak0mena (Islero)": 200
    }
   },
