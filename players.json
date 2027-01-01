@@ -217383,6 +217383,22 @@
    }
   },
   {
+   "id": "rh-1588558406707453973",
+   "d": "2027-01-02",
+   "t": "21:00",
+   "n": "10 · PUG BARROW DEEP",
+   "k": "raid10",
+   "note": "Lidera kak0mena (Islero)",
+   "asis": {
+    "kak0mena (Islero)": "Confirmados"
+   },
+   "closes": 1798920000,
+   "roster": false,
+   "sets": {
+    "kak0mena (Islero)": 200
+   }
+  },
+  {
    "id": "rh-1587528518173069334",
    "d": "2027-01-03",
    "t": "17:00",
