@@ -148071,6 +148071,272 @@
    "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAI4gXoFS4ga556wirJAARAB4vIVAC47D4AD4vITAF4vIYAG4vISAH4vIUAI4vIXAJ4vIRAK4vIWAL0ddAM46P4ANyoHAO1MRBP46P-8AhfjAQzJgARy0aAS4vcl"
   },
   {
+   "id": 352,
+   "character": "Skiizik Drood",
+   "spec": "Druid Feral Tank",
+   "tag": "",
+   "source": "log",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQAB45sFAC0a3ADzSHAF1LiAG4vHNAHyoNAIyYRAJ4vHMAK4vHSAL465FAM46yyAN0FOAO1MRAP47FZAQzAcAS44DT",
+   "updated": "2027-01-01T03:00:09+00:00",
+   "class": "druid",
+   "slots": {
+    "Head": {
+     "id": 270117,
+     "name": "Shapeshifter's Helm",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Neck": {
+     "id": 19159,
+     "name": "Woven Ivy Necklace",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Shoulders": {
+     "id": 14503,
+     "name": "Death's Clutch",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Chest": {
+     "id": 22274,
+     "name": "Grizzled Pelt",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Waist": {
+     "id": 226797,
+     "name": "Feralheart Waistguard",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Legs": {
+     "id": 11821,
+     "name": "Warstrife Leggings",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Feet": {
+     "id": 10801,
+     "name": "Slitherscale Boots",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Wrist": {
+     "id": 226796,
+     "name": "Feralheart Wristguards",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Hands": {
+     "id": 226802,
+     "name": "Feralheart Grips",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 1": {
+     "id": 275045,
+     "name": "Ogre Horn Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ring 2": {
+     "id": 274642,
+     "name": "Blood Ritual Ring",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 1": {
+     "id": 17774,
+     "name": "Mark of the Chosen",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Trinket 2": {
+     "id": 22321,
+     "name": "Heart of Wyrmthalak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Back": {
+     "id": 275833,
+     "name": "Bristlecone Cloak",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Main Hand": {
+     "id": 13372,
+     "name": "Slavedriver's Cane",
+     "enchant_id": null,
+     "enchant": null
+    },
+    "Ranged": {
+     "id": 263411,
+     "name": "Idol of Shifting Tides",
+     "enchant_id": null,
+     "enchant": null
+    }
+   },
+   "dormido": true,
+   "tree": {
+    "time": 1798772408,
+    "source": "log",
+    "points": {
+     "s1223081": 5,
+     "s1223082": 2,
+     "s16819": 2,
+     "s16934": 5,
+     "s17002": 2,
+     "s16947": 3,
+     "s16929": 3,
+     "s16998": 2,
+     "s1238122": 1,
+     "s16942": 2,
+     "s16972": 3,
+     "s1328617": 1,
+     "s1328613": 1,
+     "s17007": 1,
+     "s1223242": 2,
+     "s1223246": 4,
+     "s407995": 1,
+     "s1322605": 1,
+     "s17003": 5,
+     "s17069": 5
+    }
+   },
+   "role": "tank",
+   "subido": {
+    "at": "2027-01-01T03:00:09+00:00",
+    "slots": {
+     "Head": {
+      "id": 270117,
+      "name": "Shapeshifter's Helm",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Neck": {
+      "id": 19159,
+      "name": "Woven Ivy Necklace",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Shoulders": {
+      "id": 14503,
+      "name": "Death's Clutch",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Chest": {
+      "id": 22274,
+      "name": "Grizzled Pelt",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Waist": {
+      "id": 226797,
+      "name": "Feralheart Waistguard",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Legs": {
+      "id": 11821,
+      "name": "Warstrife Leggings",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Feet": {
+      "id": 10801,
+      "name": "Slitherscale Boots",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Wrist": {
+      "id": 226796,
+      "name": "Feralheart Wristguards",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Hands": {
+      "id": 226802,
+      "name": "Feralheart Grips",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 1": {
+      "id": 275045,
+      "name": "Ogre Horn Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ring 2": {
+      "id": 274642,
+      "name": "Blood Ritual Ring",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 1": {
+      "id": 17774,
+      "name": "Mark of the Chosen",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Trinket 2": {
+      "id": 22321,
+      "name": "Heart of Wyrmthalak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Back": {
+      "id": 275833,
+      "name": "Bristlecone Cloak",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Main Hand": {
+      "id": 13372,
+      "name": "Slavedriver's Cane",
+      "enchant_id": null,
+      "enchant": null
+     },
+     "Ranged": {
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "enchant_id": null,
+      "enchant": null
+     }
+    }
+   },
+   "prof": [
+    {
+     "id": 171,
+     "name": "Alchemy",
+     "skill": 277,
+     "max": 300
+    },
+    {
+     "id": 182,
+     "name": "Herbalism",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "id": 185,
+     "name": "Cooking",
+     "skill": 1,
+     "max": 75
+    },
+    {
+     "id": 129,
+     "name": "First Aid",
+     "skill": 292,
+     "max": 300
+    }
+   ],
+   "seen": [],
+   "race": "tauren",
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vyU8A6H46CIo4CPpDgNAAQAB45sFAC0a3ADzSHAF1LiAG4vHNAHyoNAIyYRAJ4vHMAK4vHSAL465FAM46yyAN0FOAO1MRAP47FZAQzAcAS44DT"
+  },
+  {
    "id": 150,
    "character": "Skiizik Iaoshu",
    "spec": "Rogue Combat",
