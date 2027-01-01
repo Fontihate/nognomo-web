@@ -218857,6 +218857,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "kak0mena (Islero)": "Confirmados",
     "Feromona": "Confirmados",
     "Faletelol": "Confirmados",
     "Grunxd": "Confirmados",
@@ -218871,8 +218872,7 @@
     "Gagskull": "Confirmados",
     "Talon": "Confirmados",
     "Critikarrier": "Confirmados",
-    "Fuwar": "Confirmados",
-    "kak0mena (Islero)": "Duda"
+    "Fuwar": "Confirmados"
    },
    "closes": 1798999200,
    "roster": false,
