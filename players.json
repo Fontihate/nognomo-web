@@ -92276,8 +92276,8 @@
    "spec": "Druid Feral Tank",
    "tag": "Prebis",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHAF48GwAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5BK47ug0ZRALznPAM0NrANzJuAOy4OBP0PN0oPBQ47q08AonYAS46QM",
-   "updated": "2026-12-31T23:18:15+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcAAAAAQABzA8BC47D48AosEADzSHAF48GwAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5BK47ug0ZRALznPAM47HjANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM",
+   "updated": "2027-01-01T16:26:10+00:00",
    "class": "druid",
    "slots": {
     "Head": {
@@ -92341,8 +92341,8 @@
      "enchant": null
     },
     "Ring 2": {
-     "id": 18315,
-     "name": "Ring of Demonic Potency",
+     "id": 275971,
+     "name": "Initiate's Signet of Vigilance",
      "enchant_id": null,
      "enchant": null
     },
@@ -92353,8 +92353,8 @@
      "enchant": null
     },
     "Trinket 2": {
-     "id": 12846,
-     "name": "Argent Dawn Commission",
+     "id": 280065,
+     "name": "Behemoth Bones",
      "enchant_id": null,
      "enchant": null
     },
@@ -92378,7 +92378,7 @@
     }
    },
    "tree": {
-    "time": 1798759079,
+    "time": 1798820745,
     "source": "addon",
     "points": {
      "s1223081": 5,
@@ -92405,7 +92405,7 @@
    },
    "role": "tank",
    "subido": {
-    "at": "2026-12-31T23:18:15+00:00",
+    "at": "2027-01-01T16:26:10+00:00",
     "slots": {
      "Head": {
       "id": 13404,
@@ -92468,8 +92468,8 @@
       "enchant": null
      },
      "Ring 2": {
-      "id": 18315,
-      "name": "Ring of Demonic Potency",
+      "id": 275971,
+      "name": "Initiate's Signet of Vigilance",
       "enchant_id": null,
       "enchant": null
      },
@@ -92480,8 +92480,8 @@
       "enchant": null
      },
      "Trinket 2": {
-      "id": 12846,
-      "name": "Argent Dawn Commission",
+      "id": 280065,
+      "name": "Behemoth Bones",
       "enchant_id": null,
       "enchant": null
      },
@@ -92849,7 +92849,7 @@
     ]
    ],
    "race": "tauren",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHAF48GwAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5BK47ug0ZRALznPAM0NrANzJuAOy4OBP0PN0oPBQ47q08AonYAS46QM"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/druid/tauren/FQBgcG0vqU8A6H46CIo4CXpDgNAAQABzA8BC47D48AosEADzSHAF48GwAG47vBBH472O0ZRAI47tpBJ4vHM8Aol5BK47ug0ZRALznPAM47HjANzJuAO48HhBP0PN0oPBQ47q08AonYAS46QM"
   },
   {
    "id": 23,
