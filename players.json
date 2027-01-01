@@ -217799,7 +217799,7 @@
     "Emsis": "Confirmados"
    },
    "closes": 1798992000,
-   "roster": false,
+   "roster": true,
    "sets": {
     "Talon": 346,
     "Czecras": 171,
@@ -217812,6 +217812,18 @@
     "Beren 🥔": 139,
     "Brencor": 49,
     "Emsis": 43
+   },
+   "team": {
+    "Beren 🥔": 139,
+    "Czecras": 171,
+    "Kilya": 11,
+    "Corle": 37,
+    "Talon": 346,
+    "Brencor": 49,
+    "Yykk": 44,
+    "Emsis": 43,
+    "Mommy Issu - Titat": 33,
+    "calentito chill": 28
    }
   },
   {
@@ -217860,6 +217872,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Sepulcravo Groan": "Confirmados",
     "Stenald": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
     "Feromona": "Confirmados",
@@ -217880,6 +217893,7 @@
    "closes": 1798999200,
    "roster": false,
    "sets": {
+    "Sepulcravo Groan": 353,
     "kak0mena (Islero)": 200,
     "Feromona": 223,
     "Faletelol": 59,
