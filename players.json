@@ -49614,8 +49614,8 @@
    "spec": "Warrior Fury",
    "tag": "Fury",
    "source": "addon",
-   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1A1UYBCzgT8AorbAD4vITBF4vIOzJVAG46PzBHzCa1UYBI4vIJ8A8MUBJy5o0oKBK4vIN0oNAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQy5s0oiBRy5r0oiAS0Nz",
-   "updated": "2026-12-30T20:09:52+00:00",
+   "url": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcAAAAARBBy1A1UYBCzgT8AorbBD4vIK1QlBF4vIOzJVAG46PzBHzCa1UYBI4vIJ8A8MUBJy5o0oKBK4vIN0oNAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ46Qk0oiBR46Sw0oiAS0Nz",
+   "updated": "2027-01-01T14:00:47+00:00",
    "class": "warrior",
    "slots": {
     "Head": {
@@ -49703,14 +49703,14 @@
      "enchant": "Enchant Cloak - Agility"
     },
     "Main Hand": {
-     "id": 12940,
-     "name": "Dal'Rend's Sacred Charge",
+     "id": 272452,
+     "name": "Premier High Warlord's Blade",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 12939,
-     "name": "Dal'Rend's Tribal Guardian",
+     "id": 272592,
+     "name": "Premier High Warlord's Cleaver",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
     },
@@ -49722,34 +49722,32 @@
     }
    },
    "tree": {
-    "time": 1798661392,
-    "source": "log",
+    "time": 1798812011,
+    "source": "addon",
     "points": {
-     "e130657": 1,
-     "e130658": 3,
-     "e130660": 1,
-     "e130661": 3,
-     "e130662": 2,
-     "e130663": 5,
-     "e130667": 5,
-     "e130669": 5,
-     "e130677": 2,
-     "e130679": 1,
-     "e130680": 3,
-     "e130681": 1,
-     "e130682": 2,
-     "e130683": 3,
-     "e130684": 3,
-     "e130686": 3,
-     "e130688": 3,
-     "e130707": 2,
-     "e130708": 2,
-     "e141298": 1
+     "s16493": 2,
+     "s12834": 3,
+     "s12296": 1,
+     "s12295": 3,
+     "s12286": 3,
+     "s16462": 5,
+     "s12328": 1,
+     "s12319": 3,
+     "s23881": 1,
+     "s12317": 5,
+     "s23584": 5,
+     "s16487": 3,
+     "s12322": 5,
+     "s12320": 5,
+     "s1310315": 2,
+     "s20500": 1,
+     "s1323967": 2,
+     "s1329555": 1
     }
    },
    "role": "dps",
    "subido": {
-    "at": "2026-12-19T00:10:31+00:00",
+    "at": "2027-01-01T14:00:47+00:00",
     "slots": {
      "Head": {
       "id": 12640,
@@ -49764,10 +49762,10 @@
       "enchant": "Enchant Necklace - Strength"
      },
      "Shoulders": {
-      "id": 226867,
-      "name": "Pauldrons of Heroism",
-      "enchant_id": null,
-      "enchant": null
+      "id": 226858,
+      "name": "Spaulders of Heroism",
+      "enchant_id": "spell:22597",
+      "enchant": "Nature Mantle of the Dawn"
      },
      "Chest": {
       "id": 226862,
@@ -49836,14 +49834,14 @@
       "enchant": "Enchant Cloak - Agility"
      },
      "Main Hand": {
-      "id": 12940,
-      "name": "Dal'Rend's Sacred Charge",
+      "id": 272452,
+      "name": "Premier High Warlord's Blade",
       "enchant_id": "spell:20034",
       "enchant": "Enchant Weapon - Crusader"
      },
      "Off Hand": {
-      "id": 12939,
-      "name": "Dal'Rend's Tribal Guardian",
+      "id": 272592,
+      "name": "Premier High Warlord's Cleaver",
       "enchant_id": "spell:20034",
       "enchant": "Enchant Weapon - Crusader"
      },
@@ -49855,18 +49853,6 @@
      }
     }
    },
-   "key": "a98477336969",
-   "alts": {
-    "Trinket 2": [
-     {
-      "id": 13209,
-      "name": "Seal of the Dawn",
-      "enchant_id": null,
-      "enchant": null
-     }
-    ]
-   },
-   "log": "BQtK3b7M8pyChaWG",
    "prof": [
     {
      "id": 186,
@@ -51600,7 +51586,7 @@
     ]
    ],
    "race": "orc",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL66yxwIiS4gag7hBoh5AAARBBy1A1UYBCzgT8AorbBD4vIK1QlBF4vIOzJVAG46PzBHzCa1UYBI4vIJ8A8MUBJy5o0oKBK4vIN0oNAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQy5s0oiBRy5r0oiAS0Nz"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/warrior/orc/FQBgcL4iyhwHiS4gXj8Bgwqh5AAARBBy1A1UYBCzgT8AorbBD4vIK1QlBF4vIOzJVAG46PzBHzCa1UYBI4vIJ8A8MUBJy5o0oKBK4vIN0oNAL46P4AM0ddANzJtAO1MRBPy_88AhfjBQ46Qk0oiBR46Sw0oiAS0Nz"
   },
   {
    "id": 55,
