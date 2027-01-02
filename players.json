@@ -145653,14 +145653,6 @@
       "enchant": null
      }
     ],
-    "Back": [
-     {
-      "id": 19121,
-      "name": "Deep Woodlands Cloak",
-      "enchant_id": "spell:20015",
-      "enchant": "Enchant Cloak - Superior Defense"
-     }
-    ],
     "Chest": [
      {
       "id": 11924,
@@ -145715,6 +145707,14 @@
       "name": "Eye of the Beast",
       "enchant_id": null,
       "enchant": null
+     }
+    ],
+    "Back": [
+     {
+      "id": 19121,
+      "name": "Deep Woodlands Cloak",
+      "enchant_id": "spell:20015",
+      "enchant": "Enchant Cloak - Superior Defense"
      }
     ],
     "Main Hand": [
