@@ -219414,6 +219414,7 @@
    "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "Muu Soliny": "Confirmados",
     "Kolmor": "Confirmados",
     "Dayn": "Confirmados",
     "Axx (Ardi Beltza)": "Confirmados",
@@ -219422,6 +219423,7 @@
    "closes": 1799179200,
    "roster": false,
    "sets": {
+    "Muu Soliny": 157,
     "Kolmor": 173,
     "Dayn": 10,
     "Axx (Ardi Beltza)": 141,
