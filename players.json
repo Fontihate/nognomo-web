@@ -219414,6 +219414,8 @@
    "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "Corle": "Confirmados",
+    "kak0mena (Islero)": "Confirmados",
     "Fuwar": "Confirmados",
     "sneats": "Confirmados",
     "Muu Soliny": "Confirmados",
@@ -219425,6 +219427,8 @@
    "closes": 1799179200,
    "roster": false,
    "sets": {
+    "Corle": 37,
+    "kak0mena (Islero)": 200,
     "Fuwar": 51,
     "sneats": 39,
     "Muu Soliny": 157,
