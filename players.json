@@ -159184,6 +159184,12 @@
      "enchant_id": "spell:1219587",
      "enchant": "Enchant Cloak - Agility"
     },
+    "Ranged": {
+     "id": 18323,
+     "name": "Satyr's Bow",
+     "enchant_id": null,
+     "enchant": null
+    },
     "Main Hand": {
      "id": 811,
      "name": "Axe of the Deep Woods",
@@ -159191,16 +159197,10 @@
      "enchant": "Enchant Weapon - Crusader"
     },
     "Off Hand": {
-     "id": 871,
-     "name": "Flurry Axe",
+     "id": 18202,
+     "name": "Eskhandar's Left Claw",
      "enchant_id": "spell:20034",
      "enchant": "Enchant Weapon - Crusader"
-    },
-    "Ranged": {
-     "id": 18323,
-     "name": "Satyr's Bow",
-     "enchant_id": null,
-     "enchant": null
     }
    },
    "tree": {
@@ -159340,7 +159340,7 @@
      }
     }
    },
-   "key": "cb2f70cacfde",
+   "key": "bb095a6c45b1",
    "alts": {
     "Trinket 2": [
      {
@@ -159348,14 +159348,6 @@
       "name": "Royal Seal of Eldre'Thalas",
       "enchant_id": null,
       "enchant": null
-     }
-    ],
-    "Off Hand": [
-     {
-      "id": 18202,
-      "name": "Eskhandar's Left Claw",
-      "enchant_id": "spell:20034",
-      "enchant": "Enchant Weapon - Crusader"
      }
     ]
    },
@@ -162417,7 +162409,7 @@
     ]
    ],
    "race": "undead",
-   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcJ1HwJG4RvjS4NAi7DAopJAARBB48UNzgKBCzgT8AosDBD4vHq1QhBF48UP0oZAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBPy_88AhfjBQsL0oiBRtH0oiAS0Nz"
+   "wowhead": "https://www.wowhead.com/forever/gear-planner/rogue/undead/FQBgcJ1HwJG4RvjS4NAi7DAopJAARBB48UNzgKBCzgT8AosDBD4vHq1QhBF48UP0oZAG46PrBHza28AqFUBI4vHv8A8MUBJ4vHu8Aok3BKza30oMAL0ddAM46P4ANyoHAO1MRBPy_88AhfjBQsL0oiBR0L60oiAS0Nz"
   },
   {
    "id": 346,
@@ -218803,24 +218795,6 @@
     "Reckless": 151,
     "Vicentarro": 161,
     "Critikarrier": 34
-   }
-  },
-  {
-   "id": "rh-1588558406707453973",
-   "d": "2027-01-02",
-   "t": "21:00",
-   "n": "10 · PUG BARROW DEEP",
-   "k": "raid10",
-   "note": "Lidera kak0mena (Islero)",
-   "asis": {
-    "Ömeguita": "Confirmados",
-    "kak0mena (Islero)": "Confirmados"
-   },
-   "closes": 1798920000,
-   "roster": false,
-   "sets": {
-    "Ömeguita": 217,
-    "kak0mena (Islero)": 200
    }
   },
   {
