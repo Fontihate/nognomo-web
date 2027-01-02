@@ -219408,17 +219408,19 @@
   },
   {
    "id": "rh-1588857852053692578",
-   "d": "2027-02-05",
+   "d": "2027-01-05",
    "t": "21:00",
    "n": "Martes 2100",
    "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "Axx (Ardi Beltza)": "Confirmados",
     "chechu": "Confirmados"
    },
-   "closes": 1801857600,
+   "closes": 1799179200,
    "roster": false,
    "sets": {
+    "Axx (Ardi Beltza)": 141,
     "chechu": 166
    }
   }
