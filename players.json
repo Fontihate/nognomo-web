@@ -219414,6 +219414,8 @@
    "k": "raid",
    "note": "Lidera chechu",
    "asis": {
+    "Fuwar": "Confirmados",
+    "sneats": "Confirmados",
     "Muu Soliny": "Confirmados",
     "Kolmor": "Confirmados",
     "Dayn": "Confirmados",
@@ -219423,6 +219425,8 @@
    "closes": 1799179200,
    "roster": false,
    "sets": {
+    "Fuwar": 51,
+    "sneats": 39,
     "Muu Soliny": 157,
     "Kolmor": 173,
     "Dayn": 10,
