@@ -218929,6 +218929,7 @@
    "k": "raid40",
    "note": "Lidera Fuwar · Talon no te quedes dormido",
    "asis": {
+    "Muu Soliny": "Confirmados",
     "Sepulcravo Groan": "Confirmados",
     "Stenald": "Confirmados",
     "kak0mena (Islero)": "Confirmados",
@@ -218950,6 +218951,7 @@
    "closes": 1798999200,
    "roster": false,
    "sets": {
+    "Muu Soliny": 157,
     "Sepulcravo Groan": 353,
     "kak0mena (Islero)": 200,
     "Feromona": 223,
@@ -219402,6 +219404,22 @@
     "calentito chill": 28,
     "Brencor": 49,
     "Gyoon": 262
+   }
+  },
+  {
+   "id": "rh-1588857852053692578",
+   "d": "2027-02-05",
+   "t": "21:00",
+   "n": "Martes 2100",
+   "k": "raid",
+   "note": "Lidera chechu",
+   "asis": {
+    "chechu": "Confirmados"
+   },
+   "closes": 1801857600,
+   "roster": false,
+   "sets": {
+    "chechu": 166
    }
   }
  ]
